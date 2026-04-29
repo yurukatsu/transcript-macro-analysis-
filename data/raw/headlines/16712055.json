@@ -1,0 +1,71 @@
+{
+    "EventId": 16712055,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Hancock Whitney Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T23:55:34.220000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Hancock Whitney Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HWC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "8545141",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8D1DCAFE-8613-4DD2-9CD8-6C5BE1D11DD2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1E6E8833-BE0F-4A46-87D8-5241AE6FC20E"
+    },
+    "Transcript": {
+        "TranscriptId": "A0385066-ED70-46B8-A855-5F9429BD129C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

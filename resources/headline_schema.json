@@ -1,0 +1,342 @@
+{
+    "$defs": {
+        "BriefModel": {
+            "description": "Model representing a brief summary of an event.",
+            "properties": {
+                "BriefId": {
+                    "title": "Briefid",
+                    "type": "string"
+                },
+                "Locale": {
+                    "title": "Locale",
+                    "type": "string"
+                },
+                "Status": {
+                    "enum": [
+                        "Preliminary",
+                        "Final",
+                        "Expected",
+                        "InProgress"
+                    ],
+                    "title": "Status",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "BriefId",
+                "Locale",
+                "Status"
+            ],
+            "title": "BriefModel",
+            "type": "object"
+        },
+        "DurationModel": {
+            "description": "Model representing the duration of an event.",
+            "properties": {
+                "StartDateTime": {
+                    "format": "date-time",
+                    "title": "Startdatetime",
+                    "type": "string"
+                },
+                "StartQualifier": {
+                    "title": "Startqualifier",
+                    "type": "string"
+                },
+                "EndDateTime": {
+                    "format": "date-time",
+                    "title": "Enddatetime",
+                    "type": "string"
+                },
+                "EndQualifier": {
+                    "title": "Endqualifier",
+                    "type": "string"
+                },
+                "IsEstimate": {
+                    "title": "Isestimate",
+                    "type": "boolean"
+                }
+            },
+            "required": [
+                "StartDateTime",
+                "StartQualifier",
+                "EndDateTime",
+                "EndQualifier",
+                "IsEstimate"
+            ],
+            "title": "DurationModel",
+            "type": "object"
+        },
+        "LiveDialInModel": {
+            "description": "Model representing live dial-in information for an event.",
+            "properties": {
+                "Duration": {
+                    "$ref": "#/$defs/DurationModel"
+                },
+                "PhoneNumber": {
+                    "title": "Phonenumber",
+                    "type": "string"
+                },
+                "Password": {
+                    "anyOf": [
+                        {
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "title": "Password"
+                },
+                "Status": {
+                    "title": "Status",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "Duration",
+                "PhoneNumber",
+                "Password",
+                "Status"
+            ],
+            "title": "LiveDialInModel",
+            "type": "object"
+        },
+        "OrganizationModel": {
+            "description": "Model representing an organization.",
+            "properties": {
+                "Name": {
+                    "title": "Name",
+                    "type": "string"
+                },
+                "Symbols": {
+                    "anyOf": [
+                        {
+                            "$ref": "#/$defs/SymbolsModel"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null
+                }
+            },
+            "required": [
+                "Name"
+            ],
+            "title": "OrganizationModel",
+            "type": "object"
+        },
+        "SymbolModel": {
+            "description": "Model representing a organization symbol.",
+            "properties": {
+                "Type": {
+                    "title": "Type",
+                    "type": "string"
+                },
+                "Value": {
+                    "title": "Value",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "Type",
+                "Value"
+            ],
+            "title": "SymbolModel",
+            "type": "object"
+        },
+        "SymbolsModel": {
+            "description": "Model representing a collection of organization symbols.",
+            "properties": {
+                "Symbol": {
+                    "items": {
+                        "$ref": "#/$defs/SymbolModel"
+                    },
+                    "title": "Symbol",
+                    "type": "array"
+                }
+            },
+            "required": [
+                "Symbol"
+            ],
+            "title": "SymbolsModel",
+            "type": "object"
+        },
+        "TranscriptModel": {
+            "description": "Model representing a transcript of an event.",
+            "properties": {
+                "TranscriptId": {
+                    "title": "Transcriptid",
+                    "type": "string"
+                },
+                "Locale": {
+                    "title": "Locale",
+                    "type": "string"
+                },
+                "Status": {
+                    "enum": [
+                        "Preliminary",
+                        "Final",
+                        "Expected",
+                        "InProgress"
+                    ],
+                    "title": "Status",
+                    "type": "string"
+                },
+                "DeliveryType": {
+                    "title": "Deliverytype",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "TranscriptId",
+                "Locale",
+                "Status",
+                "DeliveryType"
+            ],
+            "title": "TranscriptModel",
+            "type": "object"
+        },
+        "WebcastModel": {
+            "description": "Model representing webcast information for an event.",
+            "properties": {
+                "Duration": {
+                    "$ref": "#/$defs/DurationModel"
+                },
+                "Provider": {
+                    "title": "Provider",
+                    "type": "string"
+                },
+                "Type": {
+                    "title": "Type",
+                    "type": "string"
+                },
+                "Url": {
+                    "anyOf": [
+                        {
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "title": "Url"
+                },
+                "WebcastId": {
+                    "title": "Webcastid",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "Duration",
+                "Provider",
+                "Type",
+                "Url",
+                "WebcastId"
+            ],
+            "title": "WebcastModel",
+            "type": "object"
+        }
+    },
+    "description": "Model representing an event headline.",
+    "properties": {
+        "EventId": {
+            "title": "Eventid",
+            "type": "integer"
+        },
+        "EventType": {
+            "title": "Eventtype",
+            "type": "string"
+        },
+        "Name": {
+            "title": "Name",
+            "type": "string"
+        },
+        "CountryCode": {
+            "title": "Countrycode",
+            "type": "string"
+        },
+        "LastUpdate": {
+            "format": "date-time",
+            "title": "Lastupdate",
+            "type": "string"
+        },
+        "Duration": {
+            "$ref": "#/$defs/DurationModel"
+        },
+        "Brief": {
+            "anyOf": [
+                {
+                    "$ref": "#/$defs/BriefModel"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null
+        },
+        "Organization": {
+            "$ref": "#/$defs/OrganizationModel"
+        },
+        "LiveDialIn": {
+            "anyOf": [
+                {
+                    "$ref": "#/$defs/LiveDialInModel"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null
+        },
+        "LiveWebcast": {
+            "anyOf": [
+                {
+                    "$ref": "#/$defs/WebcastModel"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null
+        },
+        "ReplayWebcast": {
+            "anyOf": [
+                {
+                    "$ref": "#/$defs/WebcastModel"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null
+        },
+        "Transcript": {
+            "anyOf": [
+                {
+                    "$ref": "#/$defs/TranscriptModel"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null
+        },
+        "RsvpRequired": {
+            "title": "Rsvprequired",
+            "type": "boolean"
+        }
+    },
+    "required": [
+        "EventId",
+        "EventType",
+        "Name",
+        "CountryCode",
+        "LastUpdate",
+        "Duration",
+        "Organization",
+        "RsvpRequired"
+    ],
+    "title": "EventHeadlineModel",
+    "type": "object"
+}

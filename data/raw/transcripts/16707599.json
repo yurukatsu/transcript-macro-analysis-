@@ -1,0 +1,1982 @@
+{
+    "event_id": "16707599",
+    "last_edited": "2026-04-01T17:39:26Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139528638227\nEvent Name: Full Year 2025 Sealsq Corp Earnings Call\nEvent Date: 2026-04-01T13:00:00 UTC\n\nP: Operator;;\nC: Carlos Moreira;Sealsq Corp;Executive Chairman of the Board of Directors, Chief Executive Officer\nC: John O'hara;Sealsq Corp;Chief Financial Officer\nP: Matthew Glinko;Maxim Group;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "carlosmoreira": {
+                "id": "carlosmoreira",
+                "first_name": "Carlos",
+                "last_name": "Moreira",
+                "company_name": "Sealsq Corp",
+                "position": "Executive Chairman of the Board of Directors, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "johno'hara": {
+                "id": "johno'hara",
+                "first_name": "John",
+                "last_name": "O'hara",
+                "company_name": "Sealsq Corp",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "matthewglinko": {
+                "id": "matthewglinko",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "Maxim Group",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:38",
+                                    "text": "Greetings, ladies and gentlemen, and welcome to the SEALSQ Fiscal Year 2025 Financial Results Earnings Conference Call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:46",
+                                    "text": "As a reminder, this conference call contains forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:50",
+                                    "text": "Such statements involve certain known and unknown risks, uncertainties, and other factors which could cause actual results, financial condition, performance, or achievements of SEALSQ to be materially different from any future results, performance, or achievements expressed or implied by such forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:08",
+                                    "text": "SEALSQ is providing this communication as of this date and does not undertake to update any forward-looking statements contained herein as a result of new information, future events, or otherwise."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:20",
+                                    "text": "These risks are also discussed in our filings made with the Securities and Exchange Commission."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:27",
+                                    "text": "Please be advised our fiscal year 2025 earnings release was issued on Tuesday, March 31, 2026."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:33",
+                                    "text": "Also, our Form 10-K for the full year ended December 31, 2025, which was filed with the SEC on Tuesday, March 31, 2026, can be found by visiting the Investors section of SEALSQ website at http.com."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:55",
+                                    "text": "(Operator Instructions) As a reminder, this conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:02:00",
+                                    "text": "It's now my pleasure to introduce Carlos Moreira, Founder and Chief Executive Officer of SEALSQ."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:02:13",
+                                    "text": "Mr. Moreira, please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlosmoreira",
+                            "segments": [
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:22",
+                                    "text": "Thank you very much, Kevin, and good morning in the United States and good afternoon in Europe to everybody."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:28",
+                                    "text": "Welcome to our full-year 2025 earnings call."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:32",
+                                    "text": "I am joined today by our Chief Financial Officer, John O'hara."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:36",
+                                    "text": "I'll begin with an overview of our key highlights and major developments from the year."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:42",
+                                    "text": "John will then walk you through the financial results in more detail."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:47",
+                                    "text": "After that, I'll return to share our outlook for 2026 and beyond, and we'll conclude by opening the line for your questions."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:56",
+                                    "text": "2025 was a defining year for SEALSQ."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:00",
+                                    "text": "It was a year where we stepped decisively into the role we had been building towards science or founding."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:07",
+                                    "text": "That of the world-leading platform for post-quantum secure semiconductor and trusted digital infrastructure."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:15",
+                                    "text": "Every investment, product launch and partnership this year advances one central thesis that the quantum threat to encryption is real, it is accelerating and hardware-rooted post-quantum security is the only durable answer."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:31",
+                                    "text": "Let me walk you through those accomplishments one by one."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:36",
+                                    "text": "In October 2025, SEALSQ market valuation surpassed $1 billion, and we achieved an upgrade to the NASA Global Select Market, its highest tier."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:50",
+                                    "text": "This reflects our growing scale, institutional governance standards and investors' recognition and our positioning at the interception of semiconductor cybersecurity and quantum resilience."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:04:03",
+                                    "text": "November 2024, we have raised more than $530 million in capital, providing us with a substantial financial flexibility to accelerate our growth strategy and deepen our investment in innovation."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:19",
+                                    "text": "This founding strengthens our balance sheet and enable us to scale product development, expand our commercial reach and support the industrialization of our next-generation secure semiconductor platform."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:33",
+                                    "text": "It also positions us to advance key strategic initiatives, including post-quantum product development, certification programs and potential partnerships or acquisitions that we can enhance or technology capabilities and market presence."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:48",
+                                    "text": "I will provide more detailed color shortly on our use of capital and how we are allocating these resources to drive long-term value creation."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:58",
+                                    "text": "I will start with our QS7001, the world's first post-quantum semiconductor."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:05:05",
+                                    "text": "The most consequential milestone of 2025 was the commercial launch of the Quantum Shield QS7001 in Q4."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:05:15",
+                                    "text": "This is the most first."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:18",
+                                    "text": "Commercial available secure semiconductor embedding NIST standardized post-quantum cryptography algorithms such as ML-KEM and ML-DSA directly in hardware delivering up to 10 times higher performance than PQC software implementation."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:38",
+                                    "text": "We unveiled the QS7001 at the IQT Quantum and AI Conference in New York in October."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:46",
+                                    "text": "And formally launched development kits at Las Vegas Grand Prix in November."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:52",
+                                    "text": "The pipeline on QS7001 and Qvault TPM has already grown to over $60 million for 2026 to 2029, up from approximately $11.4 million at the same point last year."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:06:08",
+                                    "text": "I will now discuss the SEALSQ made in US strategy and restaurant development."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:14",
+                                    "text": "The US Government and enterprise market increasingly required root of trust, PTI infrastructure and cryptographic provisioning on American soil driven by national security imperative and regulatory mandates."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:28",
+                                    "text": "In November 2025, we launched a sovereign US."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:06:32",
+                                    "text": "Post-quantum root of trust, the first of its kind, marking a foundational milestone."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:39",
+                                    "text": "In or made in US strategy."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:41",
+                                    "text": "This initiative ensures that the entire trust chain from silicon design to cryptographic provisioning can be executed within the United States under the highest level of certification and control."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:54",
+                                    "text": "To operationalize this vision, we engage trusted semiconductor solution, TSS, as our US manufacturing and distribution partner and establishing a US-based secure personalization hub in 2026, reinforcing supply chain sovereignty and resilience."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:13",
+                                    "text": "This strategy is further strengthened through key partnerships."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:17",
+                                    "text": "Collaboration with Lattice Semiconductor enables the integration of low-power FPGA technologies."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:25",
+                                    "text": "Supporting flexible, secure, and post-quantum-ready hardware architectures for defense, IoT, and HAI applications."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:34",
+                                    "text": "At the same time, engagement with PirateDrone extends secure root of trust capability into autonomous and defense-grade UAV system, where cyber-resilient and trusted communications are mission-critical."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:07:48",
+                                    "text": "Trusted Semiconductor Solution, TSS, a Category 1A trusted accredited company meeting the highest standard for handling classified and mission-critical macroelectronics, has announced a strategic partnership to co-develop made-in-US PQC-enabled semiconductor secure semiconductor solution."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:08:08",
+                                    "text": "These solutions are designed to reach the highest level of hardware certification required by US Defense and government agencies."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:08:17",
+                                    "text": "Leveraging TSS established a relationship and trusted position within the US Defense ecosystem, this collaboration has strengthened SEALSQ footprint and accelerate access to sensitive national security market."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:08:31",
+                                    "text": "TSS serves as a critical interface to US Agencies, insurance compliance with the Department of Defense, DOD, and federal requirements while enabling the development of SEALSQ quantum-resistant silicon quest-on-chip design."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:47",
+                                    "text": "Advanced certification and secure personalization technologies."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:08:52",
+                                    "text": "EeroQ represents the quantum computer layer of this long-term vision."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:57",
+                                    "text": "It is electron-on-alien approach enables quantum processor as small as a thumbnail and compatible with the standard semiconductor manufacturing processes."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:09:08",
+                                    "text": "This breakthrough aligns directly with the objectives of building an end-to-end sovereign quantum security stack, bringing today post-quantum cryptography chips with tomorrow quantum processors."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:09:19",
+                                    "text": "The follow-on investment in February 2026 reflects a strong conviction in this trajectory and reinforces the strategic position and the intersection of semiconductor cybersecurity and quantum computing."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:09:34",
+                                    "text": "By combining US-based manufacturing and personalization through TSS programmable secure hardware via lattice semiconductor, trusted autonomous system with power drone and future quantum capabilities enabled by EE Rock, we are establishing a vertical integrated sovereign and quantum resilient security ecosystem tailored to the most demanding requirements of U.S. Defense, critical infrastructure and next-generation AI system."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:10:03",
+                                    "text": "Our total activity sorry, our total active pipeline across all products, STAR stands to an estimated $200 million in March 2026."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:10:14",
+                                    "text": "We published a certification roadmap confirming all the products variants, which are QS7001v1, QS7001v2, Qvault TPN183 and Qvault TPN185, which are on track for SEALSQ plus FIPS 140 slot 3 and TCG certification through Q4 2026."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:10:44",
+                                    "text": "While our customers are actively testing development kits and progressing through the design in progress, signaling strong engagement and readiness for adaptation, we see that gating factor for conversion to revenue are twofold."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:10:59",
+                                    "text": "First is the certification completion or SEALSQ and FIPS 143 milestones remain on track."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:11:11",
+                                    "text": "Through Q4 2026, and customers in regulated sectors typically require these certifications before committing to volume purchases."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:11:21",
+                                    "text": "As already mentioned, the laboratory has confirmed that the Common Criteria evaluation required to achieve Evaluation Assurance Level EAL5+, namely fault injection on side-channel attacks, passed its March certification as anticipated."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:11:40",
+                                    "text": "Second, integration cycles in the semiconductor industry, the path from design into full production usually spans 6 to 18 months."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:11:51",
+                                    "text": "We are actively accelerating this timeline through co-development, partnerships and close collaboration with customers, shortening the time from prototyping to deployment."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:12:03",
+                                    "text": "Critically, regulatory pressures such as the CNSA 2.0 in the United States and the European Union Cyber Resilient Act are creating tangible urgency."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:12:14",
+                                    "text": "These deadlines are not theoretically, they are influencing procurement decisions today, and we are seeing this urgency directly reflected in commercial conversations, driven faster designing and a stronger early adoption."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:12:31",
+                                    "text": "This combination of mature pipeline, accelerating integration and regulatory-driven demand positioned us well for meaningful near-term revenue growth, while laying the foundation for continued expansion through 2028."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:12:48",
+                                    "text": "Now moving to acquisitions."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:12:51",
+                                    "text": "In 2025, we complete the acquisition of IC'Alps SAS a leading ASIC design specialized."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:13:00",
+                                    "text": "A company based in Grenoble and Toulouse in France."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:13:04",
+                                    "text": "This added approximately 100 highest skilled engineers, bringing our global workforce to approximately 300 people."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:13:12",
+                                    "text": "ICOps bring expertise in custom chip design for healthcare, automobile and IoT and positioned us to develop the Q ASIC, which is the Quantum ASIC, a purpose-built, post-quantum cryptographic ASIC."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:13:27",
+                                    "text": "ASIC revenues also grew from $1.4 million in Q3 to $2.2 million in Q4, confirming the value of this acquisition."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:13:37",
+                                    "text": "Additionally, last month, we signed a letter of intent to acquire 100% of Miraex, a Swiss developer or photonics-based quantum interconnected solution."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:13:49",
+                                    "text": "Miraex represents a key strategic asset in completing our quantum vertical stack."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:13:55",
+                                    "text": "Its technology provides a critical interconnect layer linking quantum computing networking and post-quantum cryptography into a unified architecture."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:14:05",
+                                    "text": "Once completed, the acquisition is expected to accelerate our QSOC initiative and strengthen our ability to deliver resilient end-to-end quantum securing."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:14:16",
+                                    "text": "Across both terrestrial and space-based environments."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:14:20",
+                                    "text": "Another key milestone in the establishment of our Quantum Fund and the strategic investment made through it."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:14:27",
+                                    "text": "Our Quantum Fund launched in 2025 with a $20 million initial allocation, has grown now to $200 million as of today."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:14:36",
+                                    "text": "We deployed approximately $30 million across IC'ALPS, ColibriTD, [EROC], WISeSat, Quantix Edge Security and the Weekend Group."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:14:46",
+                                    "text": "Each reinforcing our quantum vertical from silicon to space."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:14:50",
+                                    "text": "On November 2025, investment in EROC, deepened with a follow-on in February 2025, is particularly strategic."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:15:00",
+                                    "text": "EROC is building a quantum processor based on single electron on superfluid helium."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:15:06",
+                                    "text": "A design approach that yields processor as small as a thumbnail manufacture on a standard semiconductor processes."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:15:14",
+                                    "text": "This underlines our made in US Vision and our long-term route to qubit ecosystem."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:15:20",
+                                    "text": "The US Government and enterprise market increasingly requires root of trust, PKI infrastructure and cryptographic provision on American soil."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:15:29",
+                                    "text": "In November 2025, we launched a sovereign US-based post-quantum root of trust, the first of its kind."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:15:36",
+                                    "text": "We HTROSS Semiconductor Solution as US manufacturing and distribution partner, and we are building a US personalization hub in 2026."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:15:46",
+                                    "text": "EROSS is the quantum computer layer of this vision."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:15:49",
+                                    "text": "Their electron on alien approach allows processor as small as a thumbnail to be manufactured on a standard semiconductor processes directly aligned with the long-term goal of an end-to-end sovereign quantum security stack from post-quantum chips today to quantum processors in the future."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:16:07",
+                                    "text": "The follow-on investment in February 2026 reflects our convention in this direction."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:16:13",
+                                    "text": "All these advances tie well with our Quantum Highway global expansion strategy."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:16:20",
+                                    "text": "We advanced our Quantum Highway, linking industrial capabilities around several locations like Murcia, Toulouse."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:16:28",
+                                    "text": "Green Noble, Geneva, and Chicago, connecting Spain, France, and the United States and Switzerland."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:16:34",
+                                    "text": "In September 2025, we signed a eur40 milliono joint venture with the Spanish government to establish Quantum Age Security in a city located in the southern part of Spain, Murcia."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:16:48",
+                                    "text": "Spain's first post-quantum semiconductor personalization center."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:16:53",
+                                    "text": "We are establishing two additional hubs in the US and in Asia in 2026."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:16:59",
+                                    "text": "In November 2025, we launched a sovereign US-based post-quantum root of trust, enabling US government agencies to manage quantum-secure digital identity centering in US soil."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:17:12",
+                                    "text": "In November, 2025, SEALSQ invested 10 million in YSAT to develop a quantum secure satellite infrastructure platform."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:17:22",
+                                    "text": "The contemplated model is based on an anticipated reworkable right of use over 12 satellites."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:17:29",
+                                    "text": "YSAT will remain ownership of the operation while SEALSQ will secure dedicated capacity for quantum spatial orbit cloud initiative, delivering quantum key distribution, quantum random number."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:17:42",
+                                    "text": "Generation and post-quantum identity services as a subscription offering to enterprises and government."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:17:49",
+                                    "text": "The YSAT 3.0 launch in June 2025 already included a proof of concept for CL coin machine-to-machine transaction secured by our semiconductor stack, while their."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:18:01",
+                                    "text": "There cannot be no assurance that the contemplated arrangement will be completed on currently anticipated terms."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:18:08",
+                                    "text": "We believe this represents a significant long-term opportunity as the world's first Quantum Secure Orbital Cloud."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:18:15",
+                                    "text": "I am turning now the call to John, who will discuss financial results for the year 2025."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:18:22",
+                                    "text": "Go ahead, John."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johno'hara",
+                            "segments": [
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:18:22",
+                                    "text": "Thank you, Carlos, and hello to everybody on the call."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:18:27",
+                                    "text": "So, SEALSQ delivered total revenue of $18.3 million in fiscal year '25, representing growth of 66% compared to $11 million in 2024."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:18:36",
+                                    "text": "This was driven by two factors, first, a strong recovery in our core semiconductor segment, which grew to $14.7 million from $11 million in the prior year and second, the addition of our new ASIC segment, which contributed $3.6 million following our acquisition of IC out in August 2025, representing five months of consolidated revenue."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:18:57",
+                                    "text": "Within the semiconductor segment, we saw particular strength in our smart card reader SCR200 product line, which delivered 51% revenue growth year-on-year, driven by expanded deployments at key customers."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:19:09",
+                                    "text": "Our secure element product lines, notably the VIC-405 and VIC-408, also saw significant demand growth in smart metering and secure communications applications."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:19:19",
+                                    "text": "Trust services, which include our PKI and provisioning solutions."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:19:23",
+                                    "text": "Grew by almost 600% year-on-year, though from a small base and currently represent just 2% of total revenue."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:19:31",
+                                    "text": "Geographically, North America remains our largest market at 57% of revenue."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:19:36",
+                                    "text": "We are pleased to report strong momentum, in particular in Asia Pacific, where revenue grew 95% year-on-year, driven by adoption of the Matter protocol in smart home and HVAC applications."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:19:48",
+                                    "text": "We also recognized some small revenues relating to sampling of the QS7001 quantum-resistant chip as clients commenced their first testing of this product, and we expect first production revenues from the QS7001 in the second-half of 2026."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:20:06",
+                                    "text": "Gross profit improved substantially to $8.6 million in 2025, up from $3.7 million in the prior year, with gross margin expanding 13 percentage points to 47%."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:20:17",
+                                    "text": "This was primarily driven by the addition of the ASIC segment, which carried significantly higher margins at 88%, reflecting the design service nature of that business with low directly attributable costs."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:20:29",
+                                    "text": "Semiconductor's segment gross margin partially recovered to 37%, up from 34% in 2024, as shipments of new products to our existing customer base resumed following a period where customers were drawing down their own inventory."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:20:43",
+                                    "text": "Total operating expenses were $48.4 million in 2025 compared to $20.9 million in 2024, an increase of 132%."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:20:51",
+                                    "text": "However, I want to be clear about what is driving this increase as context matters significantly here."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:20:56",
+                                    "text": "The single largest factor is a non-cash stock-based compensation charge of $11.2 million."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:21:01",
+                                    "text": "Following the significant change in SEALSQ's market capitalization since our original listing."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:21:06",
+                                    "text": "The management made the deliberate decision alongside the compensation committee to issue equity awards to our staff and senior staff as recognition of their commitment and to align their interests with our shareholders."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:21:17",
+                                    "text": "This is a one-time accounting charge with no cash in."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:21:21",
+                                    "text": "Beyond that, the increase in operating expenses reflects three structural changes in our business."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:21:26",
+                                    "text": "The consolidation of five months of ICL's operating expenses following the August acquisition."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:21:31",
+                                    "text": "The build out of our own management team with C-suite and central functions that were previously provided by our parent, WiseKey, now directly employed by SEALSQ from January 2025, and continued investment in research and development and sales and marketing to support our post-quantum product roadmap."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:21:48",
+                                    "text": "Net of stock-based compensation, in particular, R&D expenditure was $10.1 million, representing 25% of our total operating expenses and reflecting the investment required to bring our QUASAR post-quantum product program to commercial launch."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:22:04",
+                                    "text": "The net loss for the year was $34.2 million, compared to $21.2 million in 2024, and a meaningful offset to our operating loss came from the non-operating income of $8.9 million, the majority of which, $6.1 million, was interest income earned on our substantial cash balance throughout the year."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:22:22",
+                                    "text": "Turning to the balance sheet and liquidity, we ended the year with cash and cash equivalents of $417.7 million, with short-term investments of $10 million on top of that."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:22:31",
+                                    "text": "Which was up from $84.6 million at the end of 2024."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:22:35",
+                                    "text": "Working capital was positive at $421 million."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:22:39",
+                                    "text": "This cash position is a result of highly successful equity capital markets activity throughout 2025."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:22:44",
+                                    "text": "And in aggregate, since November 2024 until the current date, SEALSQ has raised over $575 million in cash for a series of registered direct offerings, warrant exercises and are at the market facility."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:22:59",
+                                    "text": "This puts us in a genuinely strong position to execute on our strategy in the years ahead, and Carlos will come back to that later in the course."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:23:06",
+                                    "text": "Operating cash outflow for the year was $31.3 million, reflecting our continued investment phase."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:23:12",
+                                    "text": "Investing activities consumed $35.3 million, primarily comprising our acquisitions and strategic investments, including the acquisition of IC'ALPS, our investments in AIROC, YSAT, the WCAN Group and Quantix Exa Security in Spain."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:23:27",
+                                    "text": "Total debt at the year end was a modest 1.7 million, all of which relates to French government-supported loans acquired with ICLs."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:23:34",
+                                    "text": "The balance sheet is therefore essentially debt-free at the parent company level."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:23:38",
+                                    "text": "Based on our cash projections through to March 2027, we have confirmed sufficient liquidity to fund operations and the business is not dependent on further capital raises for its immediate operational continuity."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:23:50",
+                                    "text": "Moving on to our balance sheet, total assets grew to over $500 million at the end of 2024, at the end of 2025, principally reflecting the increase in cash."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:23:59",
+                                    "text": "Non-current assets grew from $4.5 million to $54.5 million, which was driven by the IC Alps acquisition, which added $5.7 million of goodwill and $21 million of intangible assets net of amortization, as well as our strategic investment portfolio."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:24:17",
+                                    "text": "On the other hand, total liabilities were $42.7 million at the year-end and the accumulated deficits at $76 million, up from $41.9 million the prior year, reflecting the net loss for the period."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:24:27",
+                                    "text": "Looking to 2026, there are a number of important milestones we are targeting."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:24:31",
+                                    "text": "On revenue, we expect fiscal '26 to represent a year of acceleration."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:24:36",
+                                    "text": "The ASIC segment will contribute a full 12 months of ICL to revenue for the first time."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:24:40",
+                                    "text": "We anticipate the first production revenues from the QS7001 and the QVault TPM in the second half of 2026."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:24:47",
+                                    "text": "The estimated combined pipeline for these two products is at 60 million as of December 31, 2025, and as of today, and that's across approximately 115 potential customers."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:24:59",
+                                    "text": "Just for clarity, this is a management estimate and is subject to convert conversion risk, customer validation, timelines and the certification process."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:25:06",
+                                    "text": "R&D expenditure is expected to continue to increase in 2026, with a particular focus on our post-quantum cryptography roadmap and the build-out of our test and personalization infrastructure in Spain and, respectively, in the United States and Asia."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:25:22",
+                                    "text": "Finally, we expect to continue executing on our strategic investment program."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:25:25",
+                                    "text": "The Quantum Fund has a total allocation of $200 million, of which we have spent just over $30 million to date."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:25:31",
+                                    "text": "We will continue to evaluate opportunities in quantum computing, quantum as a service, and secure semiconductor technologies aligned with our roadmap."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:25:42",
+                                    "text": "We have $530 million in cash generating meaningful interest income, and we are investing from a position of strength."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:25:47",
+                                    "text": "Profitability, we believe, runs through revenue scaling with a $200 million pipeline for 2026 to 2029, revenue expected to grow by between 50% and 100% in 2026, Q1 expected to more than double year-on-year, and gross margins firmly trending upward, we are confident in that trajectory."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:26:06",
+                                    "text": "Now, I am turning the call back to Carlos, who will provide additional details on our growth strategy."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:26:10",
+                                    "text": "Carlos, please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlosmoreira",
+                            "segments": [
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:26:11",
+                                    "text": "Thank you, John."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:26:13",
+                                    "text": "So let me start with two milestones that we believe will define our 2026 product calendar."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:26:20",
+                                    "text": "So first is the full-scale commercial deployment of the Q-Vault TPM or RISC-V based semiconductor controller, which marks SEALSQ formal entry into the trusted platform module market and is expected."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:26:35",
+                                    "text": "Drive significant new revenue in H2 2026, as indicated by John."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:26:41",
+                                    "text": "Second, we anticipate a custom post-quantum ASIC engagement with contractualization in H2 2026, reflecting IC'ALPS contribution to the QASIC initiative."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:26:54",
+                                    "text": "Furthermore, our $200 million pipeline, which spans from 2026 to 2029."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:27:01",
+                                    "text": "And the near-term portion, particularly the QS7001 and QVault TPM program, is at the most advanced stage, with customers actively running development kits and moving through design in processes."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:27:17",
+                                    "text": "This is a traditional practice in this industry where the testing kits are used and completed before further acquisition of the product."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:27:28",
+                                    "text": "The key conversion factors are."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:27:30",
+                                    "text": "First, certification completion or SEALSQ plus the fifth 143 milestones are on track through Q4 2026, and regulated sector customers required this before committing to volume."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:27:47",
+                                    "text": "Second, integration cycles in semiconductor design to production typically runs six to 18 months."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:27:55",
+                                    "text": "We are actively compressing this through co-development partnerships."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:28:00",
+                                    "text": "CNSA 2.0 and EU CRA deadlines are creating a genuine urgency we see directly in our commercial conversation."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:28:09",
+                                    "text": "This to be completed with the announcement yesterday on Google of the acceleration of the Quantum Day and Quantum Thread on cryptography and cryptographic tokens, which will also create an urgency aspect in the market and the consumer application of this technology."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:28:25",
+                                    "text": "Let me now discuss regulatory tailwinds hard deadlines set for 2026."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:28:31",
+                                    "text": "The regulatory environment is no longer a distant tailwind."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:28:35",
+                                    "text": "It's creating binding new terms demand that is actively shaping customer purchasing decision."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:28:41",
+                                    "text": "By September 2026, the EU Cyber Resilient Act mandates security lifecycle documentation for all products with digital elements sold in the European Union."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:28:53",
+                                    "text": "Non-compliant risks."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:28:55",
+                                    "text": "Incurring fines up to $15 million or 2.5% of the global turnover."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:29:01",
+                                    "text": "This has driven urgency among manufacturers and OEMs to reassess the security architecture and ensure long-term compliance."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:29:11",
+                                    "text": "In parallel in the US, the NSA/CNSA 2.0 requires traditional networking equipment to prefer post-quantum algorithms by 2026."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:29:21",
+                                    "text": "This effectively accelerates the replacement cycle for wide range of infrastructure embedded system."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:29:28",
+                                    "text": "Importantly, these are not long-dated policy signals, they are active enforceable deadlines."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:29:35",
+                                    "text": "As a result, we are seeing a clear shift from evaluation to execution in customer engagements."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:29:42",
+                                    "text": "Against this backdrop, CLSKU's unique position."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:29:45",
+                                    "text": "CLSKU is one of the very few companies in the world with certified hardware native solution ready today."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:29:53",
+                                    "text": "This."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:29:54",
+                                    "text": "Give us a meaningful first move advantage as customers move quickly to secure compliance, future-proof solutions."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:30:03",
+                                    "text": "So now moving on the global infrastructure expansion."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:30:06",
+                                    "text": "In 2026, we plan to commence the establishment of two additional custom-designed text and personalization hubs, one in the United States and one in Asia, complementing the Murcia Spain Center and significantly expanding our global footprint."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:30:24",
+                                    "text": "These hubs will not only enhance our operational resilience and proximity to key market, but also will create a distributed sovereign reading infrastructure aligned with evolving geopolitical and cybersecurity requirements."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:30:39",
+                                    "text": "At the same time, we will accelerate the development of the Sealed Quantum Spatial Orbit Cloud, a strategic initiative that reflects a fundamental shift in how digital infrastructure must evolve in the quantum area."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:30:53",
+                                    "text": "As a complement, only yesterday, we launched the new satellite, which is a WiSAT3U already with a post-quantum chip embedded, which is the beginning of this infrastructure."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:31:06",
+                                    "text": "The convergence of quantum technology in a space-based infrastructure."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:31:09",
+                                    "text": "Is no longer optional."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:31:11",
+                                    "text": "It's becoming essential."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:31:13",
+                                    "text": "First, security at the quantum level requires a new infrastructure layer."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:31:17",
+                                    "text": "Terrestrial networks are increasingly vulnerable in a post-quantum world."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:31:23",
+                                    "text": "Space-based systems enable quantum key distribution, QQD, and ultra-secure communications beyond the reach of conventional cyber attack, ensuring that data sovereignty is guaranteed and resilient for government and enterprises."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:31:38",
+                                    "text": "Second."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:31:39",
+                                    "text": "Latency, coverage and independence are critical."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:31:43",
+                                    "text": "A space-based quantum cloud allows computation, secure data exchange and AI processing to occur close to the edge."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:31:52",
+                                    "text": "Anywhere on Earth without reliance on fragmented terrestrial infrastructure."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:31:57",
+                                    "text": "This is particularly important for critical sectors such as defense, finance, energy and smart infrastructure."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:32:04",
+                                    "text": "Third, data sovereignty and geopolitical fragmentation are reshaping the cloud landscape."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:32:11",
+                                    "text": "Nations and regions increasingly require trusted independent infrastructure."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:32:16",
+                                    "text": "So Orbital Quantum Cloud platforms provide a neutral, sovereign and tampered."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:32:22",
+                                    "text": "On layer, enabling countries and organizations to operate securely across border without compromising control over the data."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:32:31",
+                                    "text": "Fourth, scalability on quantum services depend on cloud delivery."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:32:37",
+                                    "text": "Just as a classical cloud computing democratized access to computing power, quantum clouds will be the gateway to quantum capabilities."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:32:46",
+                                    "text": "Integrating these services with satellite infrastructure ensures global accessibility, including in regions."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:32:52",
+                                    "text": "Where terrestrial connectivity is limited or insecure."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:32:56",
+                                    "text": "Finally, space enables true resilience."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:33:00",
+                                    "text": "Orbital infrastructure is inherently more robust against physical disruption, geopolitical conflicts, and centralized points of failure."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:33:10",
+                                    "text": "For quantum companies, this resilience is not just a technical advantage, it is a strategic necessity."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:33:18",
+                                    "text": "Let me now discuss the steps we have taken in building the quantum cloud economy."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:33:22",
+                                    "text": "Throughout the YSAT Quantum Spatial Orbit Cloud, we are positioning ourselves as the intersection of quantum computer, cybersecurity, satellite infrastructure, and AI."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:33:34",
+                                    "text": "This platform will support secure quantum communications, QQD and post-quantum cryptography, distributed quantum computer access via cloud services and infrastructures."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:33:45",
+                                    "text": "Trusted AI processing in a space-based environment and global IoT edge services authentication secured by quantum-resistant technology."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:33:55",
+                                    "text": "In parallel, we will continue discipline investment through the Quantum Fund, supporting innovation and accelerating the commercialization on quantum and post-quantum solutions across our ecosystem."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:34:08",
+                                    "text": "With that context, I will now turn to our recent capital raises, including March 2020. 2026 financing and outline how we are deploying this capital, particularly in support of the U.S. Semiconductor Personalization Center."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:34:25",
+                                    "text": "During March 2026, SEALSQ raised an additional $125 million, bringing our total cash position to approximately $530 million."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:34:36",
+                                    "text": "This capital raise was undertaken with a clear and specific strategic rationale to fund the development of SEALSQ Semiconductor Personalization."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:34:46",
+                                    "text": "Center in the United States, which is a high capital intensive activity."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:34:51",
+                                    "text": "These centers provide localized, high-secure environment, certified to common criteria such as ELA, EL5+, and is specifically designed to customize program and inject cryptographic identities into semiconductor, transforming them into trusted post-quantum resilient devices, compliance with the NSA/CNSA 2.0 framework."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:35:15",
+                                    "text": "These are significant capital investment."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:35:18",
+                                    "text": "Each U.S. center requires approximately $300 million in company investment, reflecting the specialized infrastructure, security accreditation and operational capabilities required to deliver this level of certification, EIL5+ grade cryptographic personalization at the scale."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:35:40",
+                                    "text": "SEALSQ is already developing a comparable center in Murcia, Spain designed to serve the European."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:35:45",
+                                    "text": "And align with the European Union legislation requirement."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:35:50",
+                                    "text": "In addition, we are establishing a center in India in partnership with Kane Semiconductor that just yesterday inaugurated their OSAT, extending our personalization capability into one of the world's fastest-growing semiconductor market."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:36:04",
+                                    "text": "Once operationally, these centers will serve as a dual strategic purpose."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:36:08",
+                                    "text": "First, we'll generate direct revenue from semiconductor personalization center and cryptographic provision services."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:36:15",
+                                    "text": "Representing a meaningful and recruiting contribution to SEALSQ top-line from countries that today we are not able to reach."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:36:24",
+                                    "text": "Second and equally important, they will provide essential physical infrastructure to support the quantum vertical stack the company is developing."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:36:33",
+                                    "text": "Our ultimate vision goes beyond security as a cost."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:36:37",
+                                    "text": "We aim to transform security into a strategic value driver by enabling new services on business model such as secure in-vehicle transaction, electricity exchange between vehicles and grid, authenticated drone delivery, autonomous robotic access control, et cetera."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:36:55",
+                                    "text": "SEALSQ is strongly convinced of the convergence between post-quantum cryptography and quantum technologies."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:37:01",
+                                    "text": "We will continue to build a broader quantum."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:37:03",
+                                    "text": "On the strategy in particularly around our collaboration with EROC for their partnership in quantum based on their line semiconductor technologies are also under active discussion."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:37:16",
+                                    "text": "This include ASIC design, in particular the development of a unique cryo-CMOS capability, as well as the integration of advanced security to support fully secure quantum computer system."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:37:30",
+                                    "text": "Through this approach, SEALSQ has positioned itself at the intersection of secure semiconductor, post-quantum cryptography, and quantum technology, with the ambition to become a clear player in building the next generation of trusted digital infrastructure in the United States."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:37:46",
+                                    "text": "This position, nobody currently in the market has it."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:37:50",
+                                    "text": "I will now turn back to the operator for Q&A section, and I thank you very much for your attention for the moment."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:38:19",
+                                    "text": "(Operator Instructions) Matthew Glinko, Maxim."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewglinko",
+                            "segments": [
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:38:25",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:38:25",
+                                    "text": "Well, thanks for taking my questions and congratulations on the year."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:38:31",
+                                    "text": "Maybe just firstly, on the pipeline for the new Quantum products, I think you might have mentioned you have 10 customers that are in kind of very active stages."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:38:43",
+                                    "text": "I guess with the."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:38:46",
+                                    "text": "With regulations starting to have an impact and teeth maybe in late '26, do you expect the number of customers you're engaging with to increase in that over the course of the year?"
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:38:59",
+                                    "text": "So exiting '26, would we expect to have a significantly greater number of customer engagements on the Quantum products?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlosmoreira",
+                            "segments": [
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:39:08",
+                                    "text": "Hi, Matt."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:39:09",
+                                    "text": "Nice to talk to you again."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:39:10",
+                                    "text": "Yeah, I mean, I think there are several factors that is going to accelerate or sales in QS7001 post-quantum, not only at the silicon level, but also the software level."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:39:23",
+                                    "text": "One of them, as I mentioned during the presentation, is the CNSA 2.0 and their equivalent regulatory framework."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:39:31",
+                                    "text": "And basically, it's saying that companies, especially companies that they are dealing with technology that serves the purpose of."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:39:38",
+                                    "text": "For critical infrastructure needs to be PQC compliant."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:39:41",
+                                    "text": "And this is an important driver because that means that governments around the world are putting that level of urgency."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:39:49",
+                                    "text": "The second one is that we are gradually getting the certifications and they are required."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:39:54",
+                                    "text": "This is a long process."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:39:55",
+                                    "text": "Sometimes people don't understand how long it takes for the laboratories to certify those products."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:40:00",
+                                    "text": "And many companies, they have expressed, as you can see on the $200 million pipeline, they have expressed a strong."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:40:09",
+                                    "text": "Objectives to deploy, but obviously they want to deploy a certified product, especially the companies and organizations and they're working with government defense and critical infrastructure, which is the second driver."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:40:21",
+                                    "text": "And I would say the third driver is the urgency created by the fact that there is now common consensus."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:40:29",
+                                    "text": "That the Q day is actually arriving faster than everybody thought."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:40:34",
+                                    "text": "Remember last year, in January last year, we were still thinking that quantum computers."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:40:39",
+                                    "text": "Will be only able to break RSA, triple deaths in 30 years' time."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:40:45",
+                                    "text": "This was reduced to 10 and now Google announced yesterday that they are actually dividing that by 10."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:40:52",
+                                    "text": "The urgency is actually very large."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:40:55",
+                                    "text": "And sectors like the possibility of breaking Bitcoin, let's say then you break one wallet, imagine the consequences for the entire Bitcoin community if one of those wallets will be compromisable because they have a quantum attack."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:41:07",
+                                    "text": "Now, quantum companies are."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:41:09",
+                                    "text": "Expanding faster, their qubits generation, the company we have invested and the ones that we are in the process of invest, they are already able to generate between 10 and 100 qubits."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:41:22",
+                                    "text": "And some of them, they are predicting to be able to reach the 500 qubits, which is what Google say that it will actually be enough to break cryptocurrencies."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:41:33",
+                                    "text": "So these factors are obviously accelerating the demand on the product in the market."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:41:38",
+                                    "text": "We have our first."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:41:40",
+                                    "text": "First player advantage here, which is obviously hard to replicate it, even for very large companies that they don't necessarily have a PQC chip are now approaching us and say, can we team with you because one public information is lattice semiconductor, right, then they will be teaming with us to be able to offer to their clients."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:42:03",
+                                    "text": "PQC chips."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:42:05",
+                                    "text": "So this obviously, this is a very big entry into the market because Lattice has thousands of customers and they will accelerate the sales of those microchips."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:42:15",
+                                    "text": "So I know that sometimes it looks like this is slow, but actually this is a total different computational architecture."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:42:23",
+                                    "text": "This is not just improving or patching cybersecurity issues."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:42:27",
+                                    "text": "This is actually redesigning the entire infrastructure that requires time and be sure that your product."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:42:33",
+                                    "text": "Is to the level to solve that problem."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewglinko",
+                            "segments": [
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:42:39",
+                                    "text": "Thanks, Carlos."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:42:40",
+                                    "text": "And then I guess my follow-up would be on the personalization centers."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:42:43",
+                                    "text": "It sounds like you're moving forward in the U.S. It sounds like in 2026, but is it reasonable to expect that you'd be making those investments in '26 and maybe generating revenue and sort of opening the centers in '27?"
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:42:57",
+                                    "text": "Or what's a reasonable timeframe to think about for the US Center and then the."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:43:02",
+                                    "text": "The second one that you discussed."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlosmoreira",
+                            "segments": [
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:43:06",
+                                    "text": "Yeah, so you remember, originally, we had the idea to build a personalization center furnace crash from the beginning."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:43:16",
+                                    "text": "And this is obviously a four to five years investment of time and resources."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:43:21",
+                                    "text": "That obviously is a real estate problem, right?"
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:43:23",
+                                    "text": "You have to get the authorization, the land, the building, the contractors."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:43:27",
+                                    "text": "It is a tedious process, especially now with the huge."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:43:31",
+                                    "text": "Demand on data center infrastructure, so it's hard to find the right people to build those infrastructures."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:43:37",
+                                    "text": "So this was the original old thinking, and we will build our own thing."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:43:42",
+                                    "text": "Then we move into a more, I would say, pragmatic and fast thinking, which is let's only."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:43:50",
+                                    "text": "Team with somebody that has already a legacy infrastructure, operational, that they are in the same sector that we are, and they will like to upgrade their existing infrastructure to become a PQC personalization semiconductor center, which is a bit the model we have actually also in Spain."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:44:07",
+                                    "text": "So that reduces the time to market by nearly three years."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:44:11",
+                                    "text": "So that takes only around six months to one year by the time you're operational."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:44:17",
+                                    "text": "That obviously requires buying machines because it's."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:44:20",
+                                    "text": "Big investment, you still need, and this is the reason we raised money is because this was not in our budget, right, to develop a full personalization center within some existing infrastructure."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:44:34",
+                                    "text": "We have several states and they have approached us with incentives to do it in their state."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:44:41",
+                                    "text": "We are now combining this intention to bring us to one of those states with semiconductor company, then they will be operational already in the state and they would like to team with us to do that."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:44:55",
+                                    "text": "So we should be able to announce very soon."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:44:58",
+                                    "text": "I guess before the end of June, we should be able to announce where it's going to be located."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:45:04",
+                                    "text": "And this obviously will have a huge potential for our deployment."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:45:11",
+                                    "text": "That means that the chips will be personalized in the United States."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:45:14",
+                                    "text": "That means that we will be fully CNSA 2.0 compliance because there will be chips that will be verifiable in a localized place."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:45:24",
+                                    "text": "People can see them, can test them, can be assured and all the."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:45:28",
+                                    "text": "Cryptographic keys has been located at the center itself."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:45:32",
+                                    "text": "That will also -- we are still a Swiss-French company."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:45:36",
+                                    "text": "So many of our clients, they are saying, guys, come into the US."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:45:39",
+                                    "text": "If you want to be bigger and grow your revenue."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:45:43",
+                                    "text": "And obviously, that satisfied that requirement."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:45:45",
+                                    "text": "So we are -- we believe that by the end of this year, we should be able to have something very concrete in this area."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewglinko",
+                            "segments": [
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:45:54",
+                                    "text": "Thanks, Carlos."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:45:55",
+                                    "text": "I'll jump back in the queue."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlosmoreira",
+                            "segments": [
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:45:56",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:45:59",
+                                    "text": "Thank you very much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:46:03",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:46:06",
+                                    "text": "(Operator Instructions) We do have a follow-up from Matthew Glinko, Maxim."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewglinko",
+                            "segments": [
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:46:13",
+                                    "text": "Well, thanks for having me back."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:46:29",
+                                    "text": "Carlos, you mentioned some of the intense, demand for land and power resources, coming from the AI industry."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:46:39",
+                                    "text": "I'm curious, with some of the influence that's had on the semiconductor industry, I'm curious if that's having any impact on demand cycles from your customers or pricing or anything around margins that we might expect to hit you in 2026."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlosmoreira",
+                            "segments": [
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:47:00",
+                                    "text": "You mean from the energy sector in particular?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewglinko",
+                            "segments": [
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:47:05",
+                                    "text": "Just broadly, we've seen some things about memory prices being incredibly high, storage prices being high from high demand from AI data center builds."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:47:16",
+                                    "text": "I'm just wondering if that ends up influencing kind of the end."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:47:21",
+                                    "text": "The end customer that you're selling into for your products, if that changes anything about their timelines or sourcing, pricing or anything that ends up impacting you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlosmoreira",
+                            "segments": [
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:47:34",
+                                    "text": "We don't have that information."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:47:37",
+                                    "text": "Obviously, there are different types of semiconductors, right?"
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:47:40",
+                                    "text": "I think the, I mean, there is an interesting debate now that quantum computers."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:47:47",
+                                    "text": "Will actually redesign a bit the current infrastructure because you need less data center space, you need less computer, traditional compute capabilities."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:47:57",
+                                    "text": "And at the end of the day, you need less chips from the memory companies, right?"
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:48:03",
+                                    "text": "As quantum computers have a much powerful processing capability."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:48:09",
+                                    "text": "What we believe is going to happen is that those chips that we are."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:48:15",
+                                    "text": "We are selling, it sells basically first to companies that like smart meters companies, then they want to secure smart meters because they are connecting smart meters to grids and they are now in the process of learning how to tokenize the energy they process through their smart meters."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:48:38",
+                                    "text": "And also the energy then is revert back again to the grid."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:48:44",
+                                    "text": "So this is where we launched Sealcoin, which is a crypto token that basically allows this market to be exchangeable and transactional between devices."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:48:56",
+                                    "text": "So this is something that will have the first client, we announced partnerships with Landis and Gear."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:49:02",
+                                    "text": "Which is already $40 million of lundies and gear meters are already equipped with the software component of it and the future meters will increasingly be PQC compliant, so this is the industries which are booming now and because the current situation with oil and everything related to that is forcing companies."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:49:27",
+                                    "text": "To diversify the energy sources."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:49:30",
+                                    "text": "And at least in Europe, this is becoming very big now."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:49:33",
+                                    "text": "And our technology solves that problem because not only you secure the transaction, you authenticate the meter, you tokenize the energy collected by that meter, let's say, from a solar panel, and you sell that energy to another meter in a peer-to-peer transactional process."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:49:49",
+                                    "text": "So this is an area we see a big expansion for capabilities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewglinko",
+                            "segments": [
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:49:57",
+                                    "text": "All right, thanks for that color."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:50:01",
+                                    "text": "That's it for me."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:50:02",
+                                    "text": "So congrats again and thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlosmoreira",
+                            "segments": [
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:50:06",
+                                    "text": "Thank you very much, Matthew."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:50:28",
+                                    "text": "(Operator Instructions)We've reached the end of our question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:50:29",
+                                    "text": "I'd like to turn the floor back over for any further closing comments."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "carlosmoreira",
+                            "segments": [
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:50:42",
+                                    "text": "So thank you very much, everyone."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:50:46",
+                                    "text": "SEALSQ sees as an extraordinary inflation point."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:50:48",
+                                    "text": "As I mentioned during our presentation, quantum computer is no longer a distant theoretical risk."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:50:54",
+                                    "text": "Major technology companies, government and institutions are converging on timelines that make the quantum threat to encryption near-term reality."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:51:04",
+                                    "text": "Regulators have responded, NISA's standardized post-quantum algorithms, the NSA has issued CNSA 2.0 mandates and the European Union Cyber Resilient Act is creating binding legal obligation."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:51:17",
+                                    "text": "SEALSQ has the product, the certification in process, the pipeline, the partnership, the capital and the strategic vision to lead this transformation."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:51:26",
+                                    "text": "To our employees, I would like to thank for their extraordinary commitment this year to our partners, customers and investors, thank you for your."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:51:35",
+                                    "text": "And continued support."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:51:37",
+                                    "text": "We look forward to updating you throughout the year and we wish you all a secure and prosperous year ahead."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:51:50",
+                                    "text": "This concludes today the call."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:51:52",
+                                    "text": "Thank you very much for your attention."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:51:54",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:51:56",
+                                    "text": "That does conclude today's teleconference webcast."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:51:58",
+                                    "text": "You may disconnect your line at this time and have a wonderful day."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:52:00",
+                                    "text": "We thank you for your participation today."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16708168,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Lindsay Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-02T17:39:05.327000",
+    "Duration": {
+        "StartDateTime": "2026-04-02T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-02T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Lindsay Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LNN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-02T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8335352202",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-02T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "06535AC3-7C1F-43B1-AA85-10F81B0A10B4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-03T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2B52CA79-10F7-49F0-B753-E02BB1F3CC8C"
+    },
+    "Transcript": {
+        "TranscriptId": "7050E173-D7F4-4590-AE9D-C8E40A35148D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

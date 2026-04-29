@@ -1,0 +1,60 @@
+{
+    "EventId": 16694644,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Independent Bank Corp (Michigan) Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T17:57:57.103000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T19:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T19:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Independent Bank Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IBCP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "31911680-2501-4485-8BFC-14C391F23F8C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-21T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5174E4C8-26D6-4F37-A8D2-C7FEACD966CE"
+    },
+    "Transcript": {
+        "TranscriptId": "586A4EDC-73E0-4E89-81B5-25D1D093520A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

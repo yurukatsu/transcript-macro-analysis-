@@ -1,0 +1,64 @@
+{
+    "EventId": 16672882,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Synopsys Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T14:38:03",
+    "Duration": {
+        "StartDateTime": "2026-04-16T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "58E6F218-5FE5-446E-A6AE-C824EFC75480",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Synopsys Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SNPS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1CBD7304-7700-4A7F-AAEE-4CB33BF2BD70"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2F8B0AD8-CDD7-4705-B9C2-426F2F790433"
+    },
+    "Transcript": {
+        "TranscriptId": "C13D2713-4A20-4767-ADA7-4796714FD683",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

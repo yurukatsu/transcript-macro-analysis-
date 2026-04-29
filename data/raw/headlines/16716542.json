@@ -1,0 +1,75 @@
+{
+    "EventId": 16716542,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Keurig Dr Pepper Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T17:25:44.677000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "FF5B2014-7AB9-4635-BE1E-0106D4187E59",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Keurig Dr Pepper Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KDP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8336290615",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "87E00646-FA91-4396-BF57-060960544881"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BCCF0631-1140-48B9-AB6A-6D271267A0A2"
+    },
+    "Transcript": {
+        "TranscriptId": "76A59324-964B-409C-9D76-E0C822C4FA97",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

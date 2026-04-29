@@ -1,0 +1,64 @@
+{
+    "EventId": 16723652,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Cleveland-Cliffs Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-20T15:36:00.150000",
+    "Duration": {
+        "StartDateTime": "2026-04-20T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-20T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "7D577382-5F9C-4E90-8583-D4F3FDB7DD28",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Cleveland-Cliffs Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CLF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-20T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F05677D4-80A9-4E4D-AA64-2EF33E26A03F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-21T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3FF8484B-6C7A-4070-8E7F-64531FB75B66"
+    },
+    "Transcript": {
+        "TranscriptId": "47BFD671-96F1-4644-8358-5F00861ED1A9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16721909,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Boyd Gaming Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T03:40:55.090000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "5FD474C2-4339-401F-8B8E-A293FC677859",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Boyd Gaming Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BYD.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8008368184",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BE852CAE-B617-47AD-9C03-4C122CB33BE7"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FA40A467-443D-4398-89CC-91917E805D47"
+    },
+    "Transcript": {
+        "TranscriptId": "BA458929-BB04-4D22-84F8-2B3384543731",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16708371,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "Charles Schwab Corp Spring Business Update",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T17:35:45.483000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T13:30:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "F9645E97-4A86-41CF-B148-88C51426558C",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Charles Schwab Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SCHW.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "192901F0-382B-4854-A5EE-CC69F363134F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5529E941-1E0B-4A61-B3D1-A7B6FA7D3BF6"
+    },
+    "Transcript": {
+        "TranscriptId": "49B04039-0D98-4D5B-9D18-D3936A7786D2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

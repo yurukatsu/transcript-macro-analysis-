@@ -1,0 +1,60 @@
+{
+    "EventId": 16681182,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Mission Produce Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-10T22:15:07.760000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Mission Produce Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AVO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AAF9AD8B-343B-4C38-AE7B-00B7858DA7F3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-09T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D439365A-2B9A-4460-A8E2-7ADD275852D3"
+    },
+    "Transcript": {
+        "TranscriptId": "86F22E03-B1CF-4F6F-8857-1830C3E003E5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16713339,
+    "EventType": "ConferencePresentations",
+    "Name": "DICK'S Sporting Goods Inc at JPMorgan Retail Round Up",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-08T21:00:52.060000",
+    "Duration": {
+        "StartDateTime": "2026-04-08T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-08T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "3BA61120-6968-4176-A715-47AD54556417",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Dick's Sporting Goods Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DKS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-08T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "93E4414A-6582-45B9-8F63-121635976F89"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-09T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "ACEBADB3-8272-46BF-AAAE-642E9F7C8D05"
+    },
+    "Transcript": {
+        "TranscriptId": "8C5262D7-D3C4-464D-B09D-0576C6B4EAEE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

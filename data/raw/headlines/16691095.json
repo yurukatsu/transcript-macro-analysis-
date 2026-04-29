@@ -1,0 +1,60 @@
+{
+    "EventId": 16691095,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "KKR Real Estate Finance Trust Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-15T20:36:56.480000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "KKR Real Estate Finance Trust Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KREF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "91C75FCF-1FF5-48ED-9E10-FA42D7CBC108"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-14T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E522F3B0-BCD5-4D79-9612-A561DB664219"
+    },
+    "Transcript": {
+        "TranscriptId": "CEB94254-3DF2-4B08-A6BC-6124063F3085",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

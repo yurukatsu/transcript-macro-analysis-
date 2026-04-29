@@ -1,0 +1,75 @@
+{
+    "EventId": 16700883,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Eastgroup Properties Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T21:45:49.723000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "264055FE-2583-4B1A-B522-8E464704F86C",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Eastgroup Properties Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EGP.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8008368184",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1B1A9BB8-EBF0-4868-93A1-3B57E8AA5A4C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C3265D0E-75C4-4E55-9B0A-B389D3301508"
+    },
+    "Transcript": {
+        "TranscriptId": "1F61BC68-371F-48BC-B42A-C94EF668DF8C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

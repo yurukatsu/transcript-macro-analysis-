@@ -1,0 +1,64 @@
+{
+    "EventId": 16583227,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "FedEx Corp To Host Investor Day",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-08T19:55:51.230000",
+    "Duration": {
+        "StartDateTime": "2026-04-08T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-08T16:00:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "FF9EBF7A-349C-4628-A798-03E61DCF1BCB",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "FedEx Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FDX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-08T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F8E3B3CB-05D0-4981-8878-2EA5073507DC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-09T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "24378030-D32C-4D73-B0A1-18EE54CB2F6D"
+    },
+    "Transcript": {
+        "TranscriptId": "69CA760D-EE83-4CCC-8065-309D3A633466",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

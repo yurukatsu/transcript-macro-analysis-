@@ -1,0 +1,64 @@
+{
+    "EventId": 16725412,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Otis Worldwide Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T18:30:51.013000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "E6C649C3-D1B5-4F61-8F04-511592F128F8",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Otis Worldwide Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OTIS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C1D8126C-3142-4746-B944-1403EC4E15FB"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4092FE27-EEAD-428A-8C0A-CA5C9D0C6F3F"
+    },
+    "Transcript": {
+        "TranscriptId": "DDAE8B97-C739-4C8B-ADB8-599604FC344A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

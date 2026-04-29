@@ -1,0 +1,60 @@
+{
+    "EventId": 16694324,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Altimmune Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T16:55:45.687000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Altimmune Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ALT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D71E6739-FB53-4B37-B2D6-8DE53DEB07A9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3AA6F973-DCFC-4C09-90BC-97F0C3356225"
+    },
+    "Transcript": {
+        "TranscriptId": "8F6AF4D3-E8FF-4B00-AD9A-888A4DCA147C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

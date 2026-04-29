@@ -1,0 +1,64 @@
+{
+    "EventId": 16689709,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "SouthState Bank Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-15T16:45:52.943000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "0E9E1541-1143-418A-9189-EC277DA99E8B",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "SouthState Bank Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SSB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "681AA263-3712-4277-AF01-AE7AE7E5B6AC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-15T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DA4B5743-1987-40CC-849B-A191360E5078"
+    },
+    "Transcript": {
+        "TranscriptId": "EF99C563-221C-4E12-8AD5-4E3D1C548D41",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

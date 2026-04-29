@@ -1,0 +1,64 @@
+{
+    "EventId": 16711065,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Pinnacle Financial Partners Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T17:15:44.657000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "1F2F6ABE-568D-445D-A84C-39DBD2834D08",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Pinnacle Financial Partners Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PNFP.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AAD433E6-11B8-4393-A7B5-AC95E0ECCECD"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "05412A54-AB90-47BA-816D-5FC96839A564"
+    },
+    "Transcript": {
+        "TranscriptId": "C8CC7451-BC94-4558-91AF-F542C9FBA6DC",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

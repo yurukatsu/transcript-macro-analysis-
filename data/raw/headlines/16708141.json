@@ -1,0 +1,64 @@
+{
+    "EventId": 16708141,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Nucor Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T09:10:40.473000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "69515258-8118-43EC-AC85-0F42F749E6A6",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Nucor Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NUE.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "98D1557D-83D4-4E70-BBB9-958DC648903D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6615B8F9-6815-4A95-9148-44A185EE5086"
+    },
+    "Transcript": {
+        "TranscriptId": "633FB5F5-E527-46FA-A4EF-BCAA66173949",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

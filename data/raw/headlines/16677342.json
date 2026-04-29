@@ -1,0 +1,64 @@
+{
+    "EventId": 16677342,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 AT&T Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T15:55:40.790000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "BB17E723-057C-454B-A336-0C3A7F40DAFD",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "AT&T Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "T.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1EC65442-B825-4341-9ACC-F39DC9425FBF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4970A9E5-5E58-415A-953C-047F3E63BAAF"
+    },
+    "Transcript": {
+        "TranscriptId": "3C75F79E-9DB6-4EB1-A524-622BD64F88A5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

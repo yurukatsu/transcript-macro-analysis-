@@ -1,0 +1,75 @@
+{
+    "EventId": 16608784,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 East West Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T00:26:03.313000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "17B9E41C-855A-4F43-B3D1-934C9D4E3DAD",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "East West Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EWBC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8775066399",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2C5CDFD1-31A6-43B9-9ADB-B76ACDE8076B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A5CC4B3D-44A7-4244-ABA7-F2D7BBCE50EF"
+    },
+    "Transcript": {
+        "TranscriptId": "8A727784-C19E-447C-9A40-829DD910869C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,59 @@
+{
+    "EventId": 16727780,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 QuoteMedia Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-17T09:08:12",
+    "Duration": {
+        "StartDateTime": "2026-04-08T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-08T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "QuoteMedia Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "QMCI.PK"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-08T17:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8889993182",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-09T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D6E2B71F-11FD-4650-90EA-B3C551D34540"
+    },
+    "Transcript": {
+        "TranscriptId": "0BDF2CFA-C6AB-4A4E-9E3B-3A682D9FA31D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

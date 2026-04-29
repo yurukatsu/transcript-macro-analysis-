@@ -1,0 +1,75 @@
+{
+    "EventId": 16723599,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Ventas Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T00:16:00.620000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "9FC9765B-0459-4D88-97BF-B2C9400635BC",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Ventas Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VTR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883303576",
+        "Password": "7655497",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A27096AA-B07B-4AE5-8E7B-3DC44DF12542"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7321ACA5-6632-4595-A00D-00B4D529FEEE"
+    },
+    "Transcript": {
+        "TranscriptId": "BC421A95-7756-4CF6-8EA2-E15310AD4866",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

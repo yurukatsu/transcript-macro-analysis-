@@ -1,0 +1,60 @@
+{
+    "EventId": 16741314,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Coursera Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T23:52:51.610000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Coursera Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "COUR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "626582B9-9F12-4D35-9C6F-CEDB1D2CDBD6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FBCA3555-BE72-4B9A-8A25-49900A755F50"
+    },
+    "Transcript": {
+        "TranscriptId": "BD543DE6-0DA6-4339-8C99-904D3DEAF54B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

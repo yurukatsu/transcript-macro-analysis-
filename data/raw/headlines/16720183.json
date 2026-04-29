@@ -1,0 +1,75 @@
+{
+    "EventId": 16720183,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Norfolk Southern Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T17:50:43.087000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "72CDEC08-7021-4C1D-AD0F-39D6690BA6A2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Norfolk Southern Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NSC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8008368184",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "83F8697D-1116-4242-B640-D843B84F6C71"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C1C0E221-A460-445D-8AD3-8B42CAAFD72F"
+    },
+    "Transcript": {
+        "TranscriptId": "3DB62660-1003-4E93-80EB-DAA870ED7784",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

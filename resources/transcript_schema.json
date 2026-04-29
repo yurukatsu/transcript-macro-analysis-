@@ -1,0 +1,276 @@
+{
+    "$defs": {
+        "Episode": {
+            "description": "One episode consisting of multiple sections.",
+            "properties": {
+                "sections": {
+                    "items": {
+                        "$ref": "#/$defs/Section"
+                    },
+                    "title": "Sections",
+                    "type": "array"
+                }
+            },
+            "required": [
+                "sections"
+            ],
+            "title": "Episode",
+            "type": "object"
+        },
+        "Section": {
+            "description": "Logical section of the event (e.g. presentation, q-and-a).",
+            "properties": {
+                "type": {
+                    "anyOf": [
+                        {
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "Type"
+                },
+                "name": {
+                    "anyOf": [
+                        {
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "Name"
+                },
+                "turns": {
+                    "items": {
+                        "$ref": "#/$defs/Turn"
+                    },
+                    "title": "Turns",
+                    "type": "array"
+                }
+            },
+            "required": [
+                "turns"
+            ],
+            "title": "Section",
+            "type": "object"
+        },
+        "Speaker": {
+            "description": "Speaker master entity.",
+            "properties": {
+                "id": {
+                    "title": "Id",
+                    "type": "string"
+                },
+                "first_name": {
+                    "anyOf": [
+                        {
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "First Name"
+                },
+                "last_name": {
+                    "anyOf": [
+                        {
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "Last Name"
+                },
+                "company_name": {
+                    "anyOf": [
+                        {
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "Company Name"
+                },
+                "position": {
+                    "anyOf": [
+                        {
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "Position"
+                },
+                "identified": {
+                    "default": false,
+                    "title": "Identified",
+                    "type": "boolean"
+                },
+                "organizer": {
+                    "default": false,
+                    "title": "Organizer",
+                    "type": "boolean"
+                }
+            },
+            "required": [
+                "id"
+            ],
+            "title": "Speaker",
+            "type": "object"
+        },
+        "Transcript": {
+            "description": "Transcript body containing speakers and spoken content.",
+            "properties": {
+                "speakers": {
+                    "additionalProperties": {
+                        "$ref": "#/$defs/Speaker"
+                    },
+                    "title": "Speakers",
+                    "type": "object"
+                },
+                "episode": {
+                    "$ref": "#/$defs/Episode"
+                }
+            },
+            "required": [
+                "speakers",
+                "episode"
+            ],
+            "title": "Transcript",
+            "type": "object"
+        },
+        "Turn": {
+            "description": "One speaker turn consisting of multiple utterance segments.",
+            "properties": {
+                "speaker_id": {
+                    "description": "Speaker reference id",
+                    "title": "Speaker Id",
+                    "type": "string"
+                },
+                "segments": {
+                    "items": {
+                        "$ref": "#/$defs/UtteranceSegment"
+                    },
+                    "title": "Segments",
+                    "type": "array"
+                }
+            },
+            "required": [
+                "speaker_id",
+                "segments"
+            ],
+            "title": "Turn",
+            "type": "object"
+        },
+        "UtteranceSegment": {
+            "description": "A minimal time-aligned utterance chunk.",
+            "properties": {
+                "sync_id": {
+                    "anyOf": [
+                        {
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "Sync Id"
+                },
+                "time": {
+                    "anyOf": [
+                        {
+                            "type": "string"
+                        },
+                        {
+                            "type": "null"
+                        }
+                    ],
+                    "default": null,
+                    "title": "Time"
+                },
+                "text": {
+                    "title": "Text",
+                    "type": "string"
+                }
+            },
+            "required": [
+                "text"
+            ],
+            "title": "UtteranceSegment",
+            "type": "object"
+        }
+    },
+    "description": "Root model for an event transcript.",
+    "properties": {
+        "event_id": {
+            "anyOf": [
+                {
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Event Id"
+        },
+        "last_edited": {
+            "anyOf": [
+                {
+                    "format": "date-time",
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Last Edited"
+        },
+        "version": {
+            "anyOf": [
+                {
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Version"
+        },
+        "notes": {
+            "anyOf": [
+                {
+                    "type": "string"
+                },
+                {
+                    "type": "null"
+                }
+            ],
+            "default": null,
+            "title": "Notes"
+        },
+        "transcript": {
+            "$ref": "#/$defs/Transcript"
+        }
+    },
+    "required": [
+        "transcript"
+    ],
+    "title": "EventTranscript",
+    "type": "object"
+}

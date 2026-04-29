@@ -1,0 +1,75 @@
+{
+    "EventId": 16722718,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Invesco Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T17:35:28.433000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "BB1A37DA-E590-4FE9-8AD4-F1121C4D854C",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Invesco Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IVZ.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8668032143",
+        "Password": "Invesco",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "56897474-3142-4302-B633-EEEC83AC1D42"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "063F7E5B-FDCF-493E-AB93-4AE75632843B"
+    },
+    "Transcript": {
+        "TranscriptId": "3495E3AA-1D85-4127-BED2-55C2B41186DA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

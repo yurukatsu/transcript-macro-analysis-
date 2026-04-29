@@ -1,0 +1,60 @@
+{
+    "EventId": 16741621,
+    "EventType": "MergerAndAcquisitionCallsAndPresentations",
+    "Name": "Brady Corp to Acquire Honeywell International Inc Conference Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T12:02:07",
+    "Duration": {
+        "StartDateTime": "2026-04-20T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-20T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Brady Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BRC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-20T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3409FC50-92BE-441E-A5D7-684627B5FD34"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-21T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "389BC88B-1A92-474D-BE58-9827FDC20694"
+    },
+    "Transcript": {
+        "TranscriptId": "CAF211A3-5327-49A8-A846-24B0915251A7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

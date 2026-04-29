@@ -1,0 +1,71 @@
+{
+    "EventId": 16725296,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Ultra Clean Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T02:25:03.093000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T20:45:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T20:45:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Ultra Clean Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UCTT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T20:45:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8008368184",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T22:45:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FDCE6E07-C43A-4660-9A67-C29DBD1B8038"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T22:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "90CABAB2-081D-47AE-B919-1DE0AAF16473"
+    },
+    "Transcript": {
+        "TranscriptId": "6C7E852A-8B3F-49C0-9DB6-FBD534B232D7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

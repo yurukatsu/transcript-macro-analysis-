@@ -1,0 +1,75 @@
+{
+    "EventId": 16723656,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Franklin Resources Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T20:35:22.273000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "52EA39D5-BADF-4CC2-9443-6E49ED6D2442",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Franklin Resources Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BEN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774070989",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E452B38E-DD3A-42F3-9BD4-A4D2D92C63C5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1FAA9C07-6A0E-454A-8AE7-65186F716A95"
+    },
+    "Transcript": {
+        "TranscriptId": "973E9B98-4AEB-4BA2-AAA7-C01FE68D359E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

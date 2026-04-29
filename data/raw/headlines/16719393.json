@@ -1,0 +1,64 @@
+{
+    "EventId": 16719393,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Coca-Cola Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T18:10:54.143000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "718D344E-A398-4067-9E35-FDEBAADB9051",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Coca-Cola Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KO.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "74513EC0-92A3-4893-80CA-B5EC800A9F30"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DBA90E22-A88D-462C-9BDD-8C70695FBD56"
+    },
+    "Transcript": {
+        "TranscriptId": "2F3574C4-CC92-4A88-8DCE-AE348422D771",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

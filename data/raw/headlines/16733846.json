@@ -1,0 +1,71 @@
+{
+    "EventId": 16733846,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Origin Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T05:35:40.353000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Origin Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OBK.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-9292721574",
+        "Password": "12997",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2A656C6B-8EA0-4CDE-8C38-E83C09FB0F69"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5C372CDD-9B70-40A3-9F90-9D1E76C49186"
+    },
+    "Transcript": {
+        "TranscriptId": "74FD671C-B3D0-48F5-B43F-10000DB54389",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

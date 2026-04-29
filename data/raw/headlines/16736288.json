@@ -1,0 +1,60 @@
+{
+    "EventId": 16736288,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Franklin Electric Co Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T18:47:54.590000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Franklin Electric Co Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FELE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A902410D-73B1-4117-AFF3-64D3D1B05F38"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-06T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5325F8BB-DEE0-4616-BA41-73E30F959C06"
+    },
+    "Transcript": {
+        "TranscriptId": "7953F767-2D7A-4541-AF4D-F8CD55A82798",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16736678,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Rogers Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T00:33:01.640000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Rogers Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ROG.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D024BFE7-6CD5-4919-A913-2AA46B972A39"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1B896D6C-A461-4A0A-8239-C1026597A8E6"
+    },
+    "Transcript": {
+        "TranscriptId": "46AAD5B4-321A-4963-8318-77478C331633",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16619220,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Lincoln Electric Holdings Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-17T15:50:36.327000",
+    "Duration": {
+        "StartDateTime": "2026-04-17T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-17T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "714A6952-07AE-4D00-B6DA-33B8E9A48B67",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Lincoln Electric Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LECO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9D027902-49BD-4776-8C2F-3BF16B553C36"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-17T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C226B5B8-3A69-488A-9E3C-C570B92B6950"
+    },
+    "Transcript": {
+        "TranscriptId": "5B415B6B-840F-4A66-B94D-0AC2D72D12C7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

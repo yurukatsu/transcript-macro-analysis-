@@ -1,0 +1,75 @@
+{
+    "EventId": 16732007,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Incyte Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T17:25:53.500000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "FA28E9E8-500C-4FF3-8B8E-6F4B3E7A0F76",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Incyte Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "INCY.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774073042",
+        "Password": "13759527",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8525A729-AFCF-40BF-9C1D-77C514B0F3E2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-07-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6FB6450F-420F-47D3-9E2F-CB58A43CE6DC"
+    },
+    "Transcript": {
+        "TranscriptId": "D27739DF-6BC3-404B-8F0E-039419D1D3D3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

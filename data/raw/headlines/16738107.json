@@ -1,0 +1,71 @@
+{
+    "EventId": 16738107,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 FST Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T21:36:54.437000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "FST Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KBSX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-6463071963",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5F31885B-91D8-4592-9C81-0EAE5107C6F7"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "453DA2A5-17E4-4E77-ACDD-09A8EC6EA053"
+    },
+    "Transcript": {
+        "TranscriptId": "FC65B57F-E46A-4FEF-A1D4-AA8AAA71CF79",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

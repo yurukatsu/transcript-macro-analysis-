@@ -1,0 +1,71 @@
+{
+    "EventId": 16730729,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 ASGN Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T23:15:56.140000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Everforth Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EFOR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774070792",
+        "Password": "13758708",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CE8C9524-5E12-458B-A7FD-972BD76B0F2B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A4115353-A273-4D2F-9CD2-32B2BD0E3B98"
+    },
+    "Transcript": {
+        "TranscriptId": "E537728F-AC6B-4098-880D-C6F8242D8E86",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

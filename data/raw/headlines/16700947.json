@@ -1,0 +1,64 @@
+{
+    "EventId": 16700947,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Domino's Pizza Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T16:50:49.827000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "82FEFC30-2B42-4EBA-A160-B4A5BF465D94",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Domino's Pizza Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DPZ.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7C7F02B7-E216-443C-AC19-AE14844785A8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-21T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "21DF2F27-346A-4A1F-B85A-733802973927"
+    },
+    "Transcript": {
+        "TranscriptId": "5696B426-3698-4925-94A9-93A09888311A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

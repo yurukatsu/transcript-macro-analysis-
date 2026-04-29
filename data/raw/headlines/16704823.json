@@ -1,0 +1,75 @@
+{
+    "EventId": 16704823,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 BOK Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T20:53:59.633000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "AA75B422-D4D8-452F-96A4-02586F4B7C11",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "BOK Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BOKF.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T17:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "6617678",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "36136BD2-A4A8-4342-B100-BA2AED486717"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E62F35A7-B21C-4E17-A121-164EF404D415"
+    },
+    "Transcript": {
+        "TranscriptId": "F5D860CF-1F11-4CC8-86AC-D73FF3E171CA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

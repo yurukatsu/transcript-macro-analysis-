@@ -1,0 +1,64 @@
+{
+    "EventId": 16721861,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Lockheed Martin Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T18:15:45.613000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "DD28716D-AAAE-4A5E-A499-2296934031A1",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Lockheed Martin Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LMT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BBFF4219-9E5D-4049-BF5D-38DE16992F01"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "01426DFC-826B-43C0-8F84-D8CAEDA07F34"
+    },
+    "Transcript": {
+        "TranscriptId": "B8FB583C-E137-4982-8272-8E99F5A4E2DE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

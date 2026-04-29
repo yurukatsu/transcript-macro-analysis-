@@ -1,0 +1,60 @@
+{
+    "EventId": 16700997,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "UMB Financial Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T16:17:51.737000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "UMB Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UMBF.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "83CB4016-85A0-4001-A34C-3F1FD4DB42C1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "397444ED-357C-42EE-85C1-3CCB529A8B41"
+    },
+    "Transcript": {
+        "TranscriptId": "5C966F91-2DAB-4DFD-86E3-E0FA7EFE3BBF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

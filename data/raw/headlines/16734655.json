@@ -1,0 +1,60 @@
+{
+    "EventId": 16734655,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Coursera Inc Extraordinary Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T11:46:01",
+    "Duration": {
+        "StartDateTime": "2026-04-09T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Coursera Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "COUR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "57C38410-3657-4DB9-B13D-B78ABF93AFD5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-09T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "534117CE-D614-42AF-8E15-D39597F9407E"
+    },
+    "Transcript": {
+        "TranscriptId": "2E385DB1-1266-49DC-B2B6-D5990D573BE4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

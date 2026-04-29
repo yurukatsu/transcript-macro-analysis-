@@ -1,0 +1,75 @@
+{
+    "EventId": 16684390,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Reliance Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T12:05:47.613000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "80F934D7-3EDC-4DD0-A504-4A1BB9B109B4",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Reliance Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774070792",
+        "Password": "13759369",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C2063188-D5EE-4CE7-87D6-BBFEDE53286A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-07-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0943B5EA-8A6C-41F1-822C-A08D9C249199"
+    },
+    "Transcript": {
+        "TranscriptId": "F783D220-98DA-4B45-AC19-9577E1FA4068",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

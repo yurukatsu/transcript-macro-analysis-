@@ -1,0 +1,2590 @@
+{
+    "event_id": "16730774",
+    "last_edited": "2026-04-15T17:55:46Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137095950537\nEvent Name: Morningstar Inc Webinar\nEvent Date: 2026-04-09T16:00:00 UTC\n\nC: Bridget Hughes;Morningstar Inc;Senior Principal, Parent Ratings and Research\nC: Tobias Salinger;Morningstar Inc;Chief Correspondent at Financial Planning\nP: Harry Hartford;Causeway Capital Management LLC;President, Head of Fundamental Research, Fundamental Portfolio Manager\nP: Jerome Schneider;Pacific Investment Management Company LLC;Portfolio Manager\nP: Michelle Black;Capital Group;Portfolio Manager\nP: Daniel Ivascyn;Pacific Investment Management Company LLC;Group Chief Investment Officer, Managing Director, Member of the Investment Leadership Team\n  ",
+    "transcript": {
+        "speakers": {
+            "bridgethughes": {
+                "id": "bridgethughes",
+                "first_name": "Bridget",
+                "last_name": "Hughes",
+                "company_name": "Morningstar Inc",
+                "position": "Senior Principal, Parent Ratings and Research",
+                "identified": true,
+                "organizer": true
+            },
+            "tobiassalinger": {
+                "id": "tobiassalinger",
+                "first_name": "Tobias",
+                "last_name": "Salinger",
+                "company_name": "Morningstar Inc",
+                "position": "Chief Correspondent at Financial Planning",
+                "identified": true,
+                "organizer": true
+            },
+            "harryhartford": {
+                "id": "harryhartford",
+                "first_name": "Harry",
+                "last_name": "Hartford",
+                "company_name": "Causeway Capital Management LLC",
+                "position": "President, Head of Fundamental Research, Fundamental Portfolio Manager",
+                "identified": true,
+                "organizer": false
+            },
+            "jeromeschneider": {
+                "id": "jeromeschneider",
+                "first_name": "Jerome",
+                "last_name": "Schneider",
+                "company_name": "Pacific Investment Management Company LLC",
+                "position": "Portfolio Manager",
+                "identified": true,
+                "organizer": false
+            },
+            "michelleblack": {
+                "id": "michelleblack",
+                "first_name": "Michelle",
+                "last_name": "Black",
+                "company_name": "Capital Group",
+                "position": "Portfolio Manager",
+                "identified": true,
+                "organizer": false
+            },
+            "danielivascyn": {
+                "id": "danielivascyn",
+                "first_name": "Daniel",
+                "last_name": "Ivascyn",
+                "company_name": "Pacific Investment Management Company LLC",
+                "position": "Group Chief Investment Officer, Managing Director, Member of the Investment Leadership Team",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:51",
+                                    "text": "Hello, everyone."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:51",
+                                    "text": "Thanks so much for joining us."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:53",
+                                    "text": "I'm Bridget Hughes, a Senior Principal on the parent team of Morningstar's Manager Research Group, and I'm thrilled to welcome you to the 2026 US Morningstar Awards for Investing Excellence."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:04",
+                                    "text": "This event recognizes portfolio managers and asset management firms that demonstrate outstanding investing skill, a willingness to act with conviction, and strong alignment with investor interests."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:15",
+                                    "text": "These awards reflect the core values we emphasize in manager research every day."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:20",
+                                    "text": "Before we go any further, I'm pleased to introduce my co-host for today's program."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:25",
+                                    "text": "I'm joined by Tobias Salinger, Chief Correspondent at Financial Planning, who will help guide our conversations with today's award winners."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobiassalinger",
+                            "segments": [
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:33",
+                                    "text": "Thanks, Bridget, and hello, everyone."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:35",
+                                    "text": "It's great to be here to recognize these industry standouts."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:40",
+                                    "text": "We're glad to have you with us, Toby."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:42",
+                                    "text": "And a quick programming note before we begin."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:44",
+                                    "text": "Today's webinar is being recorded and will be available on demand after the live event."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:49",
+                                    "text": "All registrants will receive a link to the replay by email."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:53",
+                                    "text": "And with that, let's get started."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobiassalinger",
+                            "segments": [
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:56",
+                                    "text": "So we were talking about this the other day."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:59",
+                                    "text": "Investors today get a firehose of information and product pitches."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:06",
+                                    "text": "They face a daunting mix of expanding product menus and commodified, consolidated fund families."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:14",
+                                    "text": "The technology and other innovation that has increased access to investing tools and cut expense ratios can also make it easier to make a costly mistake that multiplies into an even pricier one."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:28",
+                                    "text": "And an increasing skepticism toward expertise is leaving a lot of previously undisputed facts up for debate."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:38",
+                                    "text": "Now those conditions demand reliable, independent information, and professionals who can point to the evidence and the track records behind their advice."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:48",
+                                    "text": "They can address those valid questions without talking down to people or using a lot of jargon."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:54",
+                                    "text": "And research from Morningstar has been helping advisors, other financial professionals, and investors alike in making sense of portfolio management for more than 40 years."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:06",
+                                    "text": "Today, you'll hear directly from the honorees about what they've learned, what's working in today's market, and where they're focused next."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:15",
+                                    "text": "I'm looking forward to digging into these perspectives and hearing from this year's winners."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:21",
+                                    "text": "Thanks, Toby."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:22",
+                                    "text": "Yesterday we revealed the winners in four key categories: Equity, Fixed Income, Allocation, and Exemplary Stewardship."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:29",
+                                    "text": "These are the managers who rose above the rest by demonstrating not only strong results, but sound process, long-term thinking, and resilience through market shifts."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:38",
+                                    "text": "The purpose of Morningstar's Awards for Investing Excellence is simple but twofold."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:44",
+                                    "text": "First, we want to recognize strong performance in both the most recent year as well as over the longer term."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:50",
+                                    "text": "And second, we want to highlight what we consider to be best practices in asset management."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:55",
+                                    "text": "Toby alluded to this earlier."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:03:57",
+                                    "text": "Morningstar's manager research team has been recognizing excellence in decades, in investing for decades."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:03",
+                                    "text": "The awards have evolved over time, but one thing has been constant."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:07",
+                                    "text": "Our group of dozens of analysts has always been at the heart of the process."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:11",
+                                    "text": "And while performance is important, these awards aren't just a simple return ranking."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:15",
+                                    "text": "Throughout the year, the analysts spend each and every day talking with portfolio managers, investment analysts, and leaders in various roles at asset management firms."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:24",
+                                    "text": "And they sift through all kinds of data and information."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:27",
+                                    "text": "This day job helps them identify managers that have performed as expected given their fund strategy, that have an appreciation for the risks they undertake, and that have otherwise put investor interests first."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:04:38",
+                                    "text": "It's up to the analyst team to propose candidates, narrow the slate to three finalists, and then vote to determine the winners."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:04:45",
+                                    "text": "Analysts drive the process from start to finish."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:04:48",
+                                    "text": "And now let's get to the winners."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:04:50",
+                                    "text": "Our Outstanding Equity Portfolio Managers are Harry Hartford and Sarah Ketterer of Causeway Capital Management."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobiassalinger",
+                            "segments": [
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:04:57",
+                                    "text": "The Outstanding Fixed Income Portfolio Manager is Jerome Schneider of PIMCO."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:04",
+                                    "text": "The Outstanding Allocation Portfolio Manager Award goes to the Capital Group team, including Michelle Black, Samir Mathur, and Wesley Phoa for their work on the firm's multi-asset solutions, including American Funds Target Date funds."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:22",
+                                    "text": "And our Firm-Wide Exemplary Stewardship Award goes to PIMCO."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:25",
+                                    "text": "Congratulations to our 2026 winners."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobiassalinger",
+                            "segments": [
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:05:29",
+                                    "text": "While it's true there is no shortage of awards in the investing world, these awards are especially important in a time when proven success may be more valuable than ever before."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:05:43",
+                                    "text": "We'll have a brief Q&A with each winner, beginning with Morningstar's Outstanding Equity Portfolio Manager."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:05:51",
+                                    "text": "Yes, let's highlight our outstanding equity portfolio managers of the year, Harry Hartford and Sarah Ketterer of Causeway."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:05:58",
+                                    "text": "Harry and Sarah have worked together for more than 30 years, co-founded Causeway in 2001, and have been managing Causeway funds together since."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:07",
+                                    "text": "Today we have Harry Hartford with us."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:09",
+                                    "text": "Welcome Harry, and congratulations to you and Sarah."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harryhartford",
+                            "segments": [
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:13",
+                                    "text": "Good morning, Bridget, and good morning, Tobias."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:17",
+                                    "text": "Thank you for having me this morning."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:06:21",
+                                    "text": "And also, thanks to Morningstar for this recognition and this award."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:06:29",
+                                    "text": "I appreciate that it specifically references myself and Sarah, but I would also like to acknowledge the contribution of the rest of our investment management team, both the quantitative and fundamental portfolio managers and analysts."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:06:49",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:06:49",
+                                    "text": "Thanks, Harry."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:06:50",
+                                    "text": "So you and Sarah and the team have been working together for a long time, and Causeway has always been more globally minded with a focus on international investing."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:07:00",
+                                    "text": "And in fact, for years, you have underweighted the US in your global strategy."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:07:05",
+                                    "text": "What's the rationale behind that stance?"
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:07:07",
+                                    "text": "And maybe more generally, what do you wish more US investors knew about international investing?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harryhartford",
+                            "segments": [
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:07:12",
+                                    "text": "As a value-oriented investment manager, it's primarily one of valuation."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:07:23",
+                                    "text": "I think it's important for all investors to realize that US securities deserve to trade at a premium to non-US securities."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:07:35",
+                                    "text": "The real question is, how big a discount should that be?"
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:07:41",
+                                    "text": "And I think particularly in recent years, that discount has been too wide."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:07:49",
+                                    "text": "What's been underappreciated is the improvement in capital allocation and corporate governance overseas, particularly in Europe."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:08:02",
+                                    "text": "This may come as a surprise to people listening to this, but believe it or not, the EFA Index, which is the index of developed markets, excluding the United States and Canada, in local currency terms has actually outperformed the S&P over the last five years."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:08:25",
+                                    "text": "Yes, admittedly, dollar's strength has knocked some of those returns down to a lower level, but collectively, the index itself has produced a return close to 90% in local currency terms."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:08:41",
+                                    "text": "And what I would like to get across is that there are some really good companies outside of the United States that often trade at significant discounts to their US peers."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:08:54",
+                                    "text": "There's also a very different opportunity set."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:08:59",
+                                    "text": "I'll give you a couple of examples of securities in the portfolio."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:09:04",
+                                    "text": "One security that's not in the portfolio, Rolls-Royce is a competitor with GE."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:09:14",
+                                    "text": "Rolls-Royce trades at a significant discount to GE and has a very, very significant portfolio of engines that go on to wide-bodied aircraft."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:09:28",
+                                    "text": "But they also have a crown jewel or a potential crown jewel in small modular reactors that may be one of the solutions to the power requirements of generative AI."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:09:43",
+                                    "text": "Another example I would use is UniCredit."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:09:45",
+                                    "text": "It's an Italian bank."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:09:48",
+                                    "text": "It's much, much cheaper than JPMorgan Chase."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:09:51",
+                                    "text": "It's got a really good management team, has better capital ratios, and earns a higher return on equity."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:00",
+                                    "text": "And one port stock that's not in the portfolio, in large part due to valuation, but if you want to make advanced computer chips required for generative AI today, there's really only one company you're going to, and that's ASML."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:21",
+                                    "text": "And it's domiciled in The Netherlands."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:10:25",
+                                    "text": "And so you have these opportunities."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:10:28",
+                                    "text": "And in addition to these opportunities at a more compelling valuation, a lot of these businesses have very broad geographic spread with respect to their activities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:10:41",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobiassalinger",
+                            "segments": [
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:10:43",
+                                    "text": "Well, Causeway, since the beginning, 25 years ago plus now, you've used both fundamental and quantitative expertise in your management."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:10:55",
+                                    "text": "In a highly volatile time for stocks, how do you tell the difference between operational problems, true financial distress, and noise at companies around the globe?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harryhartford",
+                            "segments": [
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:09",
+                                    "text": "In the current environment, that's a really interesting question, because we have a lot of volatility."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:11:17",
+                                    "text": "I think a starting point has to be that assuming that the issue that is affecting the company isn't structural, I would say in general, operational problems come as a surprise, both particularly to market participants."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:11:35",
+                                    "text": "And they generally are followed with a sharp decline in the share price."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:11:43",
+                                    "text": "True financial distress is reflected on the balance sheet."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:11:50",
+                                    "text": "It'll be reflected in leverage ratios to the degree that credit ratings are available."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:11:56",
+                                    "text": "It'll be reflected there."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:11:58",
+                                    "text": "And a thing that generally accompanies a company in true financial distress is a lot of volatility in the share price."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:06",
+                                    "text": "It often actually just becomes a warrant on the future of the business."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:12:12",
+                                    "text": "I think that noise actually is the friend of the fundamental investor."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:12:22",
+                                    "text": "I think diligent fundamental research allows you to determine what's really going on and whether the resulting share price valuation really represents an investment opportunity."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:12:36",
+                                    "text": "And in a volatile environment, such as the one we're in now, I believe it's very important to use quantitative tools to build an understanding of the magnitude and the types of risks that you have embedded in a international or global portfolio."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:12:55",
+                                    "text": "And as an example, I would say that if the conflict in Iran is limited in its current duration, and assuming that the supply of oil, gas, and energy byproducts from the Middle East aren't materially impacted, a risk model, I think, can identify portfolio companies best paced to benefit from a short-term interruption."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:22",
+                                    "text": "And similarly, it actually allows you to do the opposite."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:13:26",
+                                    "text": "If the expected outcome is one of a longer conflict and one of greater economic weakness, you can use a risk model to identify where the greatest risks to the portfolio lie as a result."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:13:39",
+                                    "text": "And I would say that to the degree that it is noise, fundamental research should be able to determine that it is noise rather than something structural and ascertain the degree to which the share price reaction is likely to be temporary and what the current valuation is discounting with respect to the future."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobiassalinger",
+                            "segments": [
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:14:06",
+                                    "text": "Very interesting."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:14:09",
+                                    "text": "And with respect to this conflict in Iran, how is it positioning stocks in the US versus those in China?"
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:21",
+                                    "text": "Which ones so far have been more advantaged by this situation?"
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:29",
+                                    "text": "Which ones are in a stronger position and why?"
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:33",
+                                    "text": "And what is the situation like in the Middle East?"
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:14:35",
+                                    "text": "Might change your answer to that question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harryhartford",
+                            "segments": [
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:14:38",
+                                    "text": "Well, I guess some tongue in cheek, it probably depends on which day we're looking at this."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:14:44",
+                                    "text": "But I would say in the short term, US domiciled companies will benefit more than Chinese domiciled companies."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:14:59",
+                                    "text": "In the US, the US is a lower intensity economy."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:15:04",
+                                    "text": "It has less manufacturing capacity, as we all know, but it also has relatively inexpensive energy."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:15:12",
+                                    "text": "And I think that bodes well, at least in the short term."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:15:18",
+                                    "text": "Further out, generative AI, notwithstanding, which I think is a totally different area to focus on, but generative AI aside, China certainly wins the manufacturing race."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:15:38",
+                                    "text": "The scale, lower cost of manufacturing."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:15:43",
+                                    "text": "And I don't want to underestimate the negative consequences of US tariffs and subsequent altered supply chains, but I do think they will adapt."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:15:58",
+                                    "text": "And last but by no means least, I do think we have to acknowledge that the America First policy, both politically and economically, is a very, very important policy."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:16:12",
+                                    "text": "Both politically and economically has long term implications for how others view the US and its role in the world."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:16:17",
+                                    "text": "Thank you, Harry."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:16:19",
+                                    "text": "Thanks so much for your insight and congratulations again."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "harryhartford",
+                            "segments": [
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:16:22",
+                                    "text": "Well, thank you very much, Bridget."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:16:24",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:16:25",
+                                    "text": "Next, we'll bring in our Outstanding Fixed Income Portfolio Manager of the Year, Jerome Schneider of PIMCO."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:16:31",
+                                    "text": "Jerome primarily manages shorter duration strategies, including PIMCO's suite of short-term funds for which he's being recognized today."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:16:38",
+                                    "text": "He is also a manager for low duration and more recently, StocksPLUS, which is a portable alpha strategy."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:16:44",
+                                    "text": "This is the second time he has won this award."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:16:46",
+                                    "text": "The first was in 2015."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:16:48",
+                                    "text": "And congratulations to you and your team at PIMCO, Jerome."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeromeschneider",
+                            "segments": [
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:16:51",
+                                    "text": "Thanks very much, Bridget."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:16:52",
+                                    "text": "Good morning to you and thank you to the entire Morningstar team for their vigilant analysis that goes behind these awards every year."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:17:00",
+                                    "text": "It's appreciated and education that goes behind it is much appreciated by clients."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:17:05",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:17:06",
+                                    "text": "Let's talk about shorter term portfolios, which investors might not consider as complex as some other areas of the market."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:17:13",
+                                    "text": "Would you agree with that opinion?"
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:17:15",
+                                    "text": "And what are some unique challenges when managing liquidity portfolios compared with other areas of the market?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeromeschneider",
+                            "segments": [
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:17:21",
+                                    "text": "Yeah, it's a great question."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:17:23",
+                                    "text": "It's perhaps even a philosophical question at best."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:17:26",
+                                    "text": "What we try to do at PIMCO, especially in the short-term suite, is try to find a balance between a notion of capital preservation for clients and a notion of capital finding ways to earn additional returns above cash and traditional cash means money market funds predominantly while balancing liquidity horizons."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:17:41",
+                                    "text": "And those three things are often at odds with each other as people think to balance risk appetite with current market economics or geopolitical outlooks."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:17:50",
+                                    "text": "It's not as simple as it might seem."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:17:52",
+                                    "text": "And so the simplicity of a short-term portfolio actually comes in the portfolio construction, having options to navigate the different landscapes that we've had over the past 50 years at PIMCO."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:18:03",
+                                    "text": "But for a very long time, and even what I would note today is the environment today is very different than last time we had this conversation back in 2015."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:18:11",
+                                    "text": "And those opportunity sets are very different as such."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:18:14",
+                                    "text": "So the need to adapt to those changing landscapes through active management, portfolio, liquidity, understanding the client needs, those are all very different, have to be recalibrated consistently with the environment we are in."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobiassalinger",
+                            "segments": [
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:18:29",
+                                    "text": "Makes sense."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:18:31",
+                                    "text": "Well, and short-term bonds are generally considered more appealing in inflationary environments."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:18:39",
+                                    "text": "With inflation remaining such a big concern hanging over the economy, how can bonds help investors protect their purchasing power?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeromeschneider",
+                            "segments": [
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:18:49",
+                                    "text": "Yeah, Toby, it's a great question."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:18:52",
+                                    "text": "And one of the things that sort of has fallen off the radar for many years, especially when we were back in the zero rate environment was the notion of capital preservation, not just in the nominal sense, but in the real sense, the inflation adjusted sense."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:19:05",
+                                    "text": "And the PPP, the purchasing power protection of being in a portfolio that is somewhat mindful that or at least has some opportunity sets which allow you to earn a higher nominal yield to avoid erosion of capital's purchasing power is at the top of mind."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:19:22",
+                                    "text": "And we are clearly seeing that as evident in this environment with geopolitical risks and inflationary expectations, at least in the near term, percolating higher."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:19:31",
+                                    "text": "Those are factors that we have the ability at PIMCO and specifically in the short-term strategies to help navigate, help to close that gap."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:19:39",
+                                    "text": "And it's predominantly driven by the opportunity sets to outperform the nominal rates that you might find in traditional liquidity segments like money market funds or even owning treasury bills."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:19:49",
+                                    "text": "It's a different environment today where treasury bills are offering perhaps even a negative real return and negative inflation adjusted."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:19:56",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:19:56",
+                                    "text": "We're as only a few years ago, we were enamored with treasury bills with a T-bill and chill environment."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:20:01",
+                                    "text": "And that was one where we had high interest rates and relatively high real rates, at least at the very, very front end of the interest rate curve."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:20:09",
+                                    "text": "It's changed a bit today."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:20:10",
+                                    "text": "Clearly, we're focused on inflation in the near term since with energy prices moving higher."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:20:15",
+                                    "text": "But those should be at the top of mind for all types of investors."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:20:19",
+                                    "text": "Whether you're a corporate investor or a CFO looking to deploy capital and building a manufacturing plant a few years from now, the purchasing power protection and looking to what the value of that dollar to put to work in the next few years should be top of mind."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:20:34",
+                                    "text": "At the same time, the purchasing power of $1 for a retiree in a few years should also be top of mind."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:20:39",
+                                    "text": "It might be worth $0.95 or even less in just a few years, as opposed to a par $1 purchasing power."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:20:47",
+                                    "text": "So these are somewhat old premises which are being recrafted in today's modern environment where we have different levers of risk expressing themselves."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:20:57",
+                                    "text": "These short-term strategies evidently explicitly bring together degrees which create a diversified portfolio of income, which is acknowledging those opportunity sets without necessarily reaching down the credit spectrum for additional risk."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:21:13",
+                                    "text": "In doing so, we're able to capture liquidity premiums, spreads that are high in quality, including agency mortgages and asset-backed securities, which help create a portfolio which brings you closer, if not necessarily outperform, the real hurdles, the inflation adjusted hurdles of having cash sitting on the sidelines."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:21:30",
+                                    "text": "So these are one aspect to where that active management approach is, where we have the deep resources to maneuver across the different landscapes of asset classes, including corporate bonds, short-dated commercial paper, asset-backed securities, as I mentioned, and thinking about structuring a portfolio that has more resilient outcomes, both from inflation, but also rate outcomes if unforeseen rate increases or decreases happen."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:21:53",
+                                    "text": "So in that regard, those are factors which, as a cash investor or as a more defensive fixed income investor, should be top of mind in terms of how you navigate that."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:22:03",
+                                    "text": "So going back to Bridget's initial comment about simplicity in these portfolios, the outcome might appear simplistic, but the variables which are at risk for clients, even in cash, should be fully acknowledged."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:22:16",
+                                    "text": "And the way you effectively combat that is having degrees of freedom in active management, even in a cash strategy, which is there for those rainy days."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobiassalinger",
+                            "segments": [
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:22:26",
+                                    "text": "Well, that's fascinating."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:22:27",
+                                    "text": "And I had not heard that term T-bill and chill before."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:22:32",
+                                    "text": "I really like that."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:22:34",
+                                    "text": "But we've got some economic barometers coming out this week."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:22:42",
+                                    "text": "What, if anything, were the biggest takeaways to you from the Fed Open Markets Committee, minutes for March release yesterday and, of course, the core PCE price index release this morning?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeromeschneider",
+                            "segments": [
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:22:55",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:22:56",
+                                    "text": "Let me sort of caveat this part of the conversation, Toby, by saying one thing."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:23:00",
+                                    "text": "Two factors which distinguish PIMCO in general are our macroeconomic forecast and the deep resources and innovation that comes with those."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:23:09",
+                                    "text": "And you'll hear more about that from our CIO, Dan Ivascyn, in a few minutes."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:23:13",
+                                    "text": "But at the same time, bringing those together in a mindset which our investment committees and our portfolio committees meet routinely to digest that day-to-day information is important, but not necessarily the only outcome for portfolio success."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:23:29",
+                                    "text": "And really what we're trying to do is construct portfolios for different risks, both left-tail risks and right-tail risks, and that they digest this information in real time but have the ability to react."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:23:40",
+                                    "text": "So while it would be great to have a crystal ball that says, hey, the Federal Reserve is going to cut rates to this level at this point in time or knowing where exactly inflation is going to lie at this point in time, what we're doing is building resilient portfolios which take these into factor and construction and adjust the portfolios as we see opportunity sets evolve over those points in time."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:24:02",
+                                    "text": "Undoubtedly, the Federal Reserve is top of mind, and undoubtedly, inflation is top of mind."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:24:05",
+                                    "text": "And so when you read the Federal Reserve minutes from this last meeting, it should be of no surprise that the Fed is not necessarily looking for a decisive amount of cuts any time in the near future as they weigh the balances of growth outlooks and inflationary outlooks."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:24:18",
+                                    "text": "And while at PIMCO, we believe that there's a likelihood of a rate cut later this year and early, early 2027, the reality is that those rate cuts have clearly evaporated as the focus has moved from a growth concern and moving to a very low neutral rate to one where inflation, at least in the near term, remains a focus and perhaps a more balanced discussion around the tables of the committee meetings at the Eccles building."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:24:44",
+                                    "text": "From that perspective, the Fed minister simply highlighted that more two-handed, two-way, two-handed economy, so to speak, discussion that was going on."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:24:53",
+                                    "text": "And when you get into the minutia of the inflation data today with the PCE and the CPI tomorrow, these are important factors highlighting that at least in the near term, inflationary expectations or inflationary data and pressures through the energy channels are moving higher."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:25:08",
+                                    "text": "But the real question and one that we're heavily debating at PIMCO, including in our short-term proposals, what does that outlook look like in the medium term?"
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:25:15",
+                                    "text": "And how did those higher inflation expectations adjust to consumers or adjust consumer behaviors, animal spirits, or even at that factor, the growth outlook for the longer term?"
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:25:26",
+                                    "text": "And so the tipping point, if you will, or at least a conversation starter as we get later this year for the Fed is what does the growth outlook look like?"
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:25:34",
+                                    "text": "And that might be the thing that elicits at least a perspective rate cut later this year as we stand."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:25:39",
+                                    "text": "From our perspective, though, at least in the near term, inflation, core inflation, core PCE inflation hovering around 3% is something that should be expected as it comes through as the inflationary pressures and the energy prices and the geopolitical risks come through the equation."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:25:55",
+                                    "text": "It's something, and I guess to circle back to the original point, Toby, it's exactly why clients who want to be on the more defensive side should think about cash allocations slightly outside of that traditional cash means of money market funds."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:26:08",
+                                    "text": "And even earning 7,500 basis points or more helps to close that gap, if not outperform those inflationary pressures that they're encountering in the near term and make sure that they and helps to make sure that they protect that purchasing power of that cash sitting on the sidelines or those fixed income investments."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:26:25",
+                                    "text": "I just have one last quick question and a little bit of a pivot."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:26:32",
+                                    "text": "I know like Harry and Sarah, you also work with a team on your strategies."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:26:37",
+                                    "text": "How are you and your team finding ways to get better?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeromeschneider",
+                            "segments": [
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:26:41",
+                                    "text": "Yeah, it's a great point."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:26:43",
+                                    "text": "And we consistently have a variety of ways we do that."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:26:46",
+                                    "text": "Top one is consistent innovation."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:26:48",
+                                    "text": "And on one hand, the financial economy and even portfolio management has evolved over the past 50 years."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:26:56",
+                                    "text": "And PIMCO has been at the forefront of creating that innovation through quantitative approaches, using risk analytics approaches to help show blind spots and tail risk."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:27:05",
+                                    "text": "We're also doing it in the mindset of how we formally think and address our strategy meetings from a psychological standpoint and bringing those blind spots to light as we create an investment process."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:27:17",
+                                    "text": "That's one aspect."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:27:18",
+                                    "text": "And the other aspect is we just have a culture of innovation."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:27:21",
+                                    "text": "We're not afraid to try new things."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:27:23",
+                                    "text": "We're not afraid to challenge new things and open-minded to that in our investment committees and even within our short-term portfolio management team, where even my most junior portfolio managers are able to voice their opinions and bring to light things that they find of concern."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:27:38",
+                                    "text": "It becomes educational, not only for the entire team, but for myself."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:27:41",
+                                    "text": "And although I've been doing this more than 30 years at this point in time, the constant innovation is what you want to have because every economic cycle, every geopolitical risk, every variable that could affect a portfolio consistently is a challenge."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:27:54",
+                                    "text": "Formally at PIMCO, we have an innovation prize, which is incredibly exciting as we get to highlight teams of people, if not individuals at various points in time, about things we could do better from portfolio management to analytics to quantitative approaches."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:28:07",
+                                    "text": "Obviously, some of that has to do with more things specific to financial portfolio management including thinking about tokenization and those realms."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:28:18",
+                                    "text": "Obviously, AI is a hot topic and how we think about utilizing that in portfolio management and resources and research."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:28:24",
+                                    "text": "Those are all factors which create additional positive pressures, positive momentum, and how we evolve our portfolio management at PIMCO."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:28:32",
+                                    "text": "So I love getting in every morning and seeing what's new."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:28:38",
+                                    "text": "And the markets are one aspect, but it's been an incredible journey to have such great partners, both in the short-term portfolio management team at PIMCO over the years, but also the broader team, which I've learned a wealth of knowledge from and our teams have too."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:28:51",
+                                    "text": "So it's a consistent, creative dialog which leads to that positive impulse."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:28:56",
+                                    "text": "That sounds good."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:28:57",
+                                    "text": "Thanks so much, Jerome, for joining us."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:28:59",
+                                    "text": "And again, congratulations to you and the team."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeromeschneider",
+                            "segments": [
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:29:01",
+                                    "text": "Our team appreciates it very much."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:29:02",
+                                    "text": "Thank you very much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:29:04",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:29:05",
+                                    "text": "Now we'll spotlight our outstanding allocation portfolio managers of the year, Capital Group's Michelle Black, Samir Mathur, and Wesley Phoa, who work together across multi-asset solutions, including target date and model portfolios."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:29:18",
+                                    "text": "Michelle Black is joining us today."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:29:20",
+                                    "text": "Hello, Michelle, and congratulations to you, Samir, and Wesley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michelleblack",
+                            "segments": [
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:29:24",
+                                    "text": "Hi, Bridget."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:29:25",
+                                    "text": "I'm delighted to be here."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:29:26",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:29:27",
+                                    "text": "As I've heard from the other portfolio managers, I do want to also acknowledge that on behalf of Samir and Wesley, this is really a recognition of the tremendous work of the Capital Solutions Group, and that is our multi-asset research team that has grown to 25 people strong over the years and really helps to support the decisions of the solutions committee."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:29:47",
+                                    "text": "So really appreciate being here."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:29:49",
+                                    "text": "It's an honor."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:29:50",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:29:51",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:29:52",
+                                    "text": "Can we start with the classic stocks and bonds balance each other out story?"
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:29:56",
+                                    "text": "It's had some rough chapters lately."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:29:58",
+                                    "text": "So what does a truly resilient portfolio look like when that relation stops holding?"
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:30:03",
+                                    "text": "Or what have you learned the last few years about diversification and has any of that surprised you?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michelleblack",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:30:10",
+                                    "text": "Right."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:30:11",
+                                    "text": "Well, I think that's an excellent question to start us off today, because as you mentioned, for a long time, we really got used to stocks providing that ballast against equity market declines."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:30:22",
+                                    "text": "But recently, as you noted, we've been reminded that the stock bond relationship really is conditional."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:30:27",
+                                    "text": "And we saw that when inflation returned around, and I'd say after COVID."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:30:33",
+                                    "text": "It was really a reminder that stocks and bonds don't always balance each other out."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:30:37",
+                                    "text": "Historically, when changes in inflation have been volatile or increasing, and it's accompanied by slowing economic growth, we found that the correlation of stocks and bonds has also increased."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:30:50",
+                                    "text": "And thus, investment portfolios like a traditional 60-40 may be less diversified."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:30:55",
+                                    "text": "And this hadn't really occurred in the prior two decades."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:30:58",
+                                    "text": "I'd say, Bridget, that the biggest surprise was just how fast correlation shifted and how the standard sources of equity diversification didn't work."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:31:08",
+                                    "text": "So once we saw that inflation had re-emerged, our long-held assumptions changed quickly."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:31:14",
+                                    "text": "Our work at Capital really highlighted that dividend-paying equities, as well as portfolios with active flexibility, whether it's adjusting duration within our fixed-income portfolios, or reallocating across fixed-income sectors, and or I'd say tilting equity exposure by region and style, proved to be more resilient."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:31:36",
+                                    "text": "So diversification still works, but it needs to be broader, dynamic, and designed for multiple market environments."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:31:44",
+                                    "text": "I'd say, fun fact, in 2022, when both equity and fixed income were down in double digits, it was actually a US equity-focused fund, American Mutual, within our target date series that held up the best in our target date vintages near and around retirement."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:32:03",
+                                    "text": "Its focus on high-quality dividend-paying companies with strong balance sheets proved to be a powerful source of capital preservation when traditional fixed income stumbled."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:32:15",
+                                    "text": "So I'd say a truly resilient portfolio diversifies the underlying economic drivers, not just asset classes, to be durable across a range of market and economic environments."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:32:27",
+                                    "text": "So at Capital, we allocate exposures across multiple return sources, really depending on the objectives that we're looking to accomplish."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:32:36",
+                                    "text": "So for example, we'll often combine diversified equity styles, like maybe growth for capital appreciation, along with income-oriented equities, which can be more defensive, or use flexible fixed-income strategies across duration, credit, and sectors, as I mentioned earlier, and then pair them with more focused bond strategies for either income or capital preservation, depending on the primary investment objectives that we're trying to accomplish."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:33:06",
+                                    "text": "Yeah, that makes sense."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:33:07",
+                                    "text": "It's nice to have multiple levers to pull."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michelleblack",
+                            "segments": [
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:33:10",
+                                    "text": "That's right."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobiassalinger",
+                            "segments": [
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:33:11",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:33:11",
+                                    "text": "And in keeping with the theme around diversification, why and how did you increase the target date fund series exposure to emerging markets in recent years, and how are you viewing those opportunities and risks moving forward?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michelleblack",
+                            "segments": [
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:33:29",
+                                    "text": "Hi, Toby."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:33:30",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:33:31",
+                                    "text": "So our investor persona research showed that retirement contributions, in fact, were lower in the early years of investors' careers due to lower salary growth than what we had previously assumed, which, all else being equal, really increases the importance of capital appreciation in the accumulation phase."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:33:51",
+                                    "text": "Now, at the same time, both emerging markets' equity and debt were attractive from an expected return and volatility standpoint."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:34:00",
+                                    "text": "Emerging markets' local debt, in particular, has gone through a long period of maturation, credit quality has improved, and it's become more diversified across countries, each with their own country-specific fundamentals and a large opportunity set."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:34:17",
+                                    "text": "So we felt that it could act as a return diversifier in addition to being a source of income, of course."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:34:23",
+                                    "text": "So together, these findings really supported a greater role for emerging markets as a source of long-term growth and diversification in our portfolios and in the target date series, especially in the further dated vintages."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:34:37",
+                                    "text": "So our goal was really to position these vintages to work harder and make up for these lower relative contributions."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:34:46",
+                                    "text": "So in 2024, we modestly increased our emerging markets' equity exposure by raising allocations to our New World Strategy and added dedicated emerging markets' debt exposure by introducing our Emerging Markets Bond Fund, which invests across local and hard currency debt."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:35:05",
+                                    "text": "And I should note, Toby, that our New World Strategy invests in companies that have material exposure from emerging market countries, even if they're domiciled in the developed market."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:35:16",
+                                    "text": "So the strategy's volatility really has tended to be lower than that of the MSCI Emerging Markets Index."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:35:23",
+                                    "text": "Now, we see emerging markets as really a broad opportunity set driven by structural growth, improving balance sheets, and differentiated country and company fundamentals."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:35:33",
+                                    "text": "But we also recognize that it has meaningful dispersion and volatility."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:35:38",
+                                    "text": "And because of this, Capital really favors active, flexible approaches across both emerging markets' equity and debt."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:35:46",
+                                    "text": "And I'd say finally, going forward, emerging markets continues to have an important role for growth and diversification sized appropriately within the glide path."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobiassalinger",
+                            "segments": [
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:35:57",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:35:58",
+                                    "text": "And that will be very interesting to watch moving forward."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:36:02",
+                                    "text": "Getting back to US stocks, the S&P and the Dow are both up by double digits over the past 12 months, but still, as of just a few seconds ago, down for the year to date, despite some recent rallies."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:36:20",
+                                    "text": "To what extent has this volatility affected the Target Date Funds' US stock exposure?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michelleblack",
+                            "segments": [
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:36:27",
+                                    "text": "Right."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:36:28",
+                                    "text": "Well, despite the sharp market swings that you mentioned, volatility hasn't really driven any top-down shifts in the series US equity exposure."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:36:38",
+                                    "text": "So we do believe that it's difficult to consistently be able to time markets correctly."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:36:43",
+                                    "text": "So our target date solutions committee really sets the strategic asset allocation targets and ranges, and we leave the tactical decisions to the underlying funds and managers' bottom-up convictions."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:36:57",
+                                    "text": "And this underlying flexibility, I should mention, is really one of the core tenets in managing our glide path, and we prioritize different dimensions of flexibility depending on the objectives that we're trying to accomplish across the various vintages."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:37:12",
+                                    "text": "But that said, volatility really has been used opportunistically at the underlying manager level."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:37:19",
+                                    "text": "So our flexible global equity strategies have been gradually trimming US equity exposure since early 2024, and in fact, by about 1.3% in Q1 2026 alone, while selectively adding to non-US opportunities where fundamentals and valuations have been more attractive."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:37:41",
+                                    "text": "So this has included increased exposure to emerging markets in Europe in 2025, and incremental additions to companies in Japan, Brazil, Denmark, and even France in Q1."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:37:53",
+                                    "text": "So as a result of this, non-US equities represented 32% of equities in the 2070 vintage, and 27% of equities in the 2025 vintage at quarter end."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:38:06",
+                                    "text": "But again, it is important to note that these adjustments really reflect the bottom-up flexibility."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:38:12",
+                                    "text": "Instead of really reactive market timing, and the managers in our underlying building blocks can lean into that volatility, which is nice, planting the seeds during selloffs and harvesting gains as valuations become extended."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobiassalinger",
+                            "segments": [
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:38:30",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:38:32",
+                                    "text": "Michelle, in January, Capital Group added the word income to its older target date vintages."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:38:37",
+                                    "text": "What prompted that, and how can your target date funds be used to generate income for people nearing or in retirement?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michelleblack",
+                            "segments": [
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:38:45",
+                                    "text": "That's right, Bridget, in January, we renamed the 2010 through 2025 vintages to include the word income."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:38:53",
+                                    "text": "And this change was really prompted by the recognition that participants are increasingly remaining invested in their target date fund after retirement and use it as a spending vehicle."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:39:05",
+                                    "text": "So the updated naming really more clearly reflects the fund's post-retirement objective, shifting from wealth accumulation to generating and supporting retirement income."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:39:17",
+                                    "text": "And I'd say that as participants age, the glide path not only increases exposure to fixed income, but it changes the character of that fixed income and equities to support higher spending needs in early retirement, provide inflation protection when needed the most, and support income needs in mid to late retirement."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:39:39",
+                                    "text": "So we use equity income strategies, which include dividend paying and dividend growing stocks more as you get near and into later retirement, along with more flexible core fixed income, where again, underlying managers can adjust their duration and credit tilts, if you will."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:39:58",
+                                    "text": "This glide path within a glide path approach is really designed to help support sustainable withdrawals."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:40:04",
+                                    "text": "Manage sequence of returns risk and balance income needs with growth to address potential inflation and spending shots, along with longer life expectancies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:40:16",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:40:16",
+                                    "text": "So not only a name change, but also a little bit of an adjustment in how the portfolio is managed."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michelleblack",
+                            "segments": [
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:40:22",
+                                    "text": "Yeah, actually, we haven't really changed the way that the portfolio is being managed, other than the fact that we are really trying to focus on having more durable levers that one can pull to help with those inflation and spending shocks that we find in mid retirement really can hit investors and participants the worst."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:40:45",
+                                    "text": "So it's always been positioned from a flexibility standpoint and that glide path within a glide path approach."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:40:51",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:40:52",
+                                    "text": "Thanks."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:40:52",
+                                    "text": "Well, thank you, Michelle."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:40:53",
+                                    "text": "And once again, congratulations to you and the team."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michelleblack",
+                            "segments": [
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:40:56",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:40:59",
+                                    "text": "Okay, finally, let's talk about my personal favorite being a part of the parent team, our Exemplary Stewardship Award."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:41:05",
+                                    "text": "This year, we're recognizing PIMCO's and we're happy to welcome PIMCO CIO Dan Ivascyn."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:41:09",
+                                    "text": "Congratulations, Dan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielivascyn",
+                            "segments": [
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:41:11",
+                                    "text": "Thank you very much."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:41:12",
+                                    "text": "It's an honor to receive this award."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:41:15",
+                                    "text": "This is an award for exemplary stewardship."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:41:19",
+                                    "text": "So what do you view as the key things you need to do as an asset manager to be an excellent steward and fiduciary for your clients?"
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:41:26",
+                                    "text": "And what do you view as the things you really need to watch out for in making sure that your firm acts in client's best interest?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielivascyn",
+                            "segments": [
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:41:34",
+                                    "text": "Yeah, sure."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:41:35",
+                                    "text": "It's fairly simple."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:41:36",
+                                    "text": "And again, I do want to give credit to Bill Gross, our Founder, who instilled this across the firm from the very beginning that ultimately, it's all about client outcomes."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:41:47",
+                                    "text": "If client outcomes are positive over time, our firm will do just fine."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:41:52",
+                                    "text": "So I think it's important to instill that mindset across the organization."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:41:56",
+                                    "text": "It's been easy for me."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:41:57",
+                                    "text": "I've been an advisor for a number of years."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:42:01",
+                                    "text": "I've been a mentor to a number of clients."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:42:04",
+                                    "text": "I've been in a position simply needing to maintain and ideally enhance that culture."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:42:05",
+                                    "text": "I can say the same for Manny Roman on the client servicing side of our business."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:42:08",
+                                    "text": "So trying to keep it simple, keep it pure with that ongoing focus."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:42:14",
+                                    "text": "How do you maintain it?"
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:42:16",
+                                    "text": "It's a challenge."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:42:17",
+                                    "text": "One relates to being aware of the value proposition."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:42:22",
+                                    "text": "Can we add value to clients across our suite of product offerings?"
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:42:27",
+                                    "text": "You can look backwards, of course, and determine that through returns relative to passive alternatives or other cohort groups."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:42:35",
+                                    "text": "But it's always a little bit more challenging to look forward and try to ensure that you can continue to do that on an ongoing basis."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:42:42",
+                                    "text": "We have regular reviews across all areas of our business and attempt to do that as best as we can."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:42:48",
+                                    "text": "And I think that's super important and a particularly important point to make today given just how rapidly changing the world is that we operate in today."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:43:00",
+                                    "text": "The final two points I'll mention real quickly."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:43:03",
+                                    "text": "One, at PIMCO, since, again, the very beginning, to launch new products, you needed to get approval from the portfolio management team."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:43:11",
+                                    "text": "We have a strong sense of partnership across the organization, but it's not just about what we can sell."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:43:17",
+                                    "text": "Again, it goes back to this idea of the longer-term value proposition."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:43:21",
+                                    "text": "Then last but not least, the commitment to change."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:43:26",
+                                    "text": "Across our platform, there are going to be areas where we're not meeting client expectations."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:43:30",
+                                    "text": "I think it's inevitable across a broad, diversified platform like ours."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:43:35",
+                                    "text": "But you need to have the commitment to change."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:43:37",
+                                    "text": "And change sometimes can lead to negative, shorter-term business consequences."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:43:42",
+                                    "text": "But our clients do rely on us to change, to evolve."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:43:47",
+                                    "text": "And that could be people, process, additional resources."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:43:50",
+                                    "text": "So again, that's always been instilled in us, again, from the very beginning, from our founder, and something that we try to do today as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:44:00",
+                                    "text": "Yeah, that sounds good."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:44:01",
+                                    "text": "And just a quick follow-up."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:44:02",
+                                    "text": "I mean, just with the competitive nature of this industry, it seems to be getting more and more new players are coming in."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:44:10",
+                                    "text": "I think that, that North Star is certainly something that investors would be smart to look for."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobiassalinger",
+                            "segments": [
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:44:20",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:44:21",
+                                    "text": "And in thinking about this rapidly changing environment that you mentioned, Dan, the past year has seen some mixed signals, to say the least, when it comes to private credit instruments."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:44:35",
+                                    "text": "How does PIMCO view the risks in that $1.8 trillion asset class?"
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:44:40",
+                                    "text": "And how is the firm approaching private investments in general now?"
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:44:45",
+                                    "text": "How should investors think about private credit or other private investments in their portfolios?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielivascyn",
+                            "segments": [
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:44:51",
+                                    "text": "Yeah, thanks."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:44:51",
+                                    "text": "Great question."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:44:52",
+                                    "text": "And it's a complicated topic."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:44:54",
+                                    "text": "But let me just try to make just a few points."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:44:59",
+                                    "text": "One, in general, when you're investing, you want to get paid to give up liquidity, and you want to get paid to take on more economic sensitivity or get paid for investments that have more overall credit risk."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:45:12",
+                                    "text": "And private credit, in theory, provides you incremental return for giving up liquidity."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:45:19",
+                                    "text": "And in a good portion of that overall private credit opportunity set, it typically requires additional compensation because, for the most part, you're lending to lower quality borrowers."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:45:30",
+                                    "text": "So our view of private credit is simply that we've had an incredible period for equity market and credit returns since the global financial crisis."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:45:39",
+                                    "text": "This is an area of the market that's grown, and it's probably grown too quickly."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:45:43",
+                                    "text": "I don't think it should be overly controversial to say that underwriting standards have weakened, credit metrics have deteriorated."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:45:51",
+                                    "text": "And it's not just private credit."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:45:52",
+                                    "text": "We can make the same points about the leveraged loan space or the broadly syndicated loan space that's grown quite significantly as well."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:46:00",
+                                    "text": "So what you're seeing over the course of the last several quarters are a couple of things."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:46:06",
+                                    "text": "One, you're seeing significant disruption coming from this exciting new technology, artificial intelligence."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:46:13",
+                                    "text": "And now you're beginning to see the potential for some slowing of the global economy because of the very unfortunate situation in the Middle East."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:46:21",
+                                    "text": "When that occurs, losses go up, prices adjust, and they go lower, which is exactly what's gone on in the public markets."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:46:29",
+                                    "text": "Yet because of certain pricing conventions on the private side, those marks have been sticky."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:46:34",
+                                    "text": "And you have a situation now where investors in many of those strategies are doing what institutional allocators do, which is sell high and look to buy other things that are lower in price."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:46:44",
+                                    "text": "It's going to take a few quarters to resolve this issue."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:46:47",
+                                    "text": "You're going to need some convergence."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:46:48",
+                                    "text": "And when you get that convergence, at least from a liquidity perspective, things should stabilize."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:46:53",
+                                    "text": "But I think the bottom line for lower quality, less liquid instruments is that spreads converged, underwriting had deteriorated, and now, we're going to be in a period over the next few years where losses are elevated."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:47:06",
+                                    "text": "It doesn't have to be catastrophic."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:47:09",
+                                    "text": "We don't think this is a significant systemic issue."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:47:13",
+                                    "text": "We think it's just going to lead to a little bit of disappointment relative to the very high yields and low loss environment that investors have operated in over much of the last decade or even 10 to 15-year period."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:47:25",
+                                    "text": "Yeah, thanks for that."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:47:26",
+                                    "text": "It's definitely a hot topic these days."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:47:29",
+                                    "text": "Just more generally, when you look at the breadth of PIMCO's offering, you do a lot of different things."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:47:34",
+                                    "text": "How do you think investors should put together their fixed income portfolio allocation?"
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:47:39",
+                                    "text": "What do you think investors need to understand about the role that fixed income plays or that it can play?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielivascyn",
+                            "segments": [
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:47:46",
+                                    "text": "You know what?"
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:47:47",
+                                    "text": "First of all, it's not super complicated."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:47:50",
+                                    "text": "With fixed income, if you invest over a five-ish year time horizon, you typically at least earn your yield."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:47:58",
+                                    "text": "And then if you can take advantage of a changing opportunity set, if you can make some asset allocation decisions along the way that add some incremental return, you could further enhance that yield."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:48:09",
+                                    "text": "And today, when you look at absolute yields, they're very attractive in historical context."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:48:14",
+                                    "text": "They're very attractive versus equities."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:48:17",
+                                    "text": "And even more importantly, the US isn't the only game in town anymore."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:48:21",
+                                    "text": "We had negative yields across Europe, Japan, other parts of the opportunity set for many years."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:48:27",
+                                    "text": "But when you look at the global investment environment today, yields are attractive all around the global opportunity set."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:48:34",
+                                    "text": "In some cases, you have countries with better underlying fiscal fundamentals than the United States offering an incremental yield pickup."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:48:42",
+                                    "text": "Other areas of the world are offering just very attractive opportunities associated with their economies being in very, very different parts of their overall economic cycles."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:48:52",
+                                    "text": "So we think, to answer your question specifically, investors should look to be active and look to leverage a global opportunity set."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:49:00",
+                                    "text": "And when you leverage a global opportunity set, you don't always have to do it by being exposed significantly to currencies outside of the United States."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:49:08",
+                                    "text": "So I think having a flexible mindset, having a broad, open mindset towards investments outside the United States, then finally back to private credit."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:49:17",
+                                    "text": "I may come across as a bit more negative than I meant to be on private credit in the sense that, yeah, there are challenges from prior underwriting."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:49:25",
+                                    "text": "Yes, there's going to be disappointment in returns in certain vehicles."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:49:28",
+                                    "text": "But even for clients that could give up some liquidity, there are going to be some attractive opportunities over the coming several quarters to give up some liquidity in exchange for attractive returns."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:49:40",
+                                    "text": "So the bottom line, diversification, global opportunity set, active mindset towards that overall allocation."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:49:47",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:49:48",
+                                    "text": "Just pivoting a little bit, PIMCO is home to some of the most talented fixed income investors."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:49:53",
+                                    "text": "What do you think attracts them to the firm and how does PIMCO develop them once they're there?"
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:49:58",
+                                    "text": "And maybe you could describe a day in the life or note some cultural hallmarks that keep PIMCO ahead of the pack."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielivascyn",
+                            "segments": [
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:50:04",
+                                    "text": "Yeah, sure."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:50:05",
+                                    "text": "Jerome touched on this."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:50:06",
+                                    "text": "As you know, we've had some strong personalities at PIMCO throughout the years, probably even a few today."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:50:13",
+                                    "text": "But as Bill Gross always said, investing is a team sport."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:50:18",
+                                    "text": "And we have a very, very strong collaborative mindset."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:50:21",
+                                    "text": "We get everyone together every year as part of our secular forum, which is coming up in a few weeks to create some structure around collaboration."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:50:29",
+                                    "text": "Then also, we have a mindset where we're still out on the trading floor every day."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:50:35",
+                                    "text": "It's even more quiet at PIMCO today than it was in the old days because most of the activity now happens on computers instead of telephones."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:50:41",
+                                    "text": "But even the most senior portfolio managers at the firm spend the vast majority of their day out on the desk with summer interns, junior traders, very, very close to the overall markets."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:50:53",
+                                    "text": "Jerome Schneider, for example, and congratulations, Jerome and team, for that great honor as well."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:50:59",
+                                    "text": "I don't even know if Jerome has an office."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:51:01",
+                                    "text": "He's out there on the floor, again, embedded in the overall investment process."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:51:07",
+                                    "text": "And I think people are excited about that."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:51:08",
+                                    "text": "I do think that investors get excited about a platform that is almost solely focused on client outcomes."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:51:16",
+                                    "text": "We're a little rough around the edges, but we have what I think is a constructive, competitive environment."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:51:22",
+                                    "text": "But there is a sense of common goal, a sense of collaboration."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:51:26",
+                                    "text": "And I'll tell you, every day I come in and I'm amazed at what I learn from my very impressive colleagues across the firm."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:51:34",
+                                    "text": "It's true across the industry as well, but we have just such talented, young employees, employees that are grasping this new technology that's so important in terms of investment outcomes relative to some of the old-timers like myself."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:51:46",
+                                    "text": "So I do think we continue to be a firm that feels small, feels flat relative to the size of the AUM that we manage on behalf of clients."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:51:58",
+                                    "text": "And again, very, very strong focus on performance and pretty strong alignment of incentives with end clients as well, which of course is quite important."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:52:07",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:52:07",
+                                    "text": "Well, thank you so much, Dan, for your insights and congratulations to you and everyone at PIMCO."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielivascyn",
+                            "segments": [
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:52:13",
+                                    "text": "Thank you very much."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:52:14",
+                                    "text": "Appreciate it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bridgethughes",
+                            "segments": [
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:52:16",
+                                    "text": "And that brings us to the end of today's program."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:52:18",
+                                    "text": "Thank you for spending time with us to celebrate the 2026 US Morningstar Awards for Investing Excellence."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:52:24",
+                                    "text": "We really do appreciate your interest in Morningstar's research and analysis."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:52:29",
+                                    "text": "And as a reminder, this presentation has been recorded and will be circulated shortly."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tobiassalinger",
+                            "segments": [
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:52:35",
+                                    "text": "Thank you, Bridget, and congratulations again to the winners."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:52:38",
+                                    "text": "Thank you to everyone who tuned in for the announcement and to hear from them."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:52:43",
+                                    "text": "Have a great day."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:52:44",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

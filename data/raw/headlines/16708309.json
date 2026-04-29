@@ -1,0 +1,64 @@
+{
+    "EventId": 16708309,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Delta Air Lines Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-08T18:45:50.110000",
+    "Duration": {
+        "StartDateTime": "2026-04-08T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-08T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "A13ADADE-578A-4028-99C0-1B073BB6FA3E",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Delta Air Lines Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DAL.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-08T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2243CF2F-8965-4259-8122-0BD00F64F12F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-09T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BC0D30FB-1AC5-4C16-8E17-599A6B787E9F"
+    },
+    "Transcript": {
+        "TranscriptId": "555903CD-830E-40F6-A129-5A6454B293D5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

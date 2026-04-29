@@ -1,0 +1,60 @@
+{
+    "EventId": 16701109,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "JELD-WEN Holding Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T13:32:46.367000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "JELD-WEN Holding Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "JELD.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A178BDC8-F13A-47AF-854D-DD70314B6CC3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B54FA4D1-3B7D-4C78-B189-2458E4222B91"
+    },
+    "Transcript": {
+        "TranscriptId": "011DF1E8-9916-42C9-B6CB-FAFEE923AAAA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

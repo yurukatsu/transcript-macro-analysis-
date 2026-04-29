@@ -1,0 +1,64 @@
+{
+    "EventId": 16706902,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Williams Companies Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T22:17:58.347000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T19:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T19:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "2CB780E3-0D2A-4103-9251-6BCEE9ACB693",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Williams Companies Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WMB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A7C05F74-083C-460B-AC98-31A97F8B93A7"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "553C55E2-E5BC-41F3-BB32-A6DE36227E72"
+    },
+    "Transcript": {
+        "TranscriptId": "F3E795EB-E476-406E-B335-613AFCF87444",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

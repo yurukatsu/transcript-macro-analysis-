@@ -1,0 +1,60 @@
+{
+    "EventId": 16737628,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Goosehead Insurance Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T03:07:00.020000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Goosehead Insurance Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GSHD.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BD538278-5D40-46EB-A162-BF9C8763C5AF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "21A64508-4554-4A6E-911A-8535B7E8C56A"
+    },
+    "Transcript": {
+        "TranscriptId": "FDDEF758-058E-4D8D-9B28-0E4860EAF281",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

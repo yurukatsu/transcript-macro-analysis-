@@ -1,0 +1,60 @@
+{
+    "EventId": 16724483,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2026 Apogee Enterprises Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T20:26:11.583000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Apogee Enterprises Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "APOG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "929DA844-C6E1-4F81-A20A-93A4E4CCA00D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3943AD59-EC85-4412-BB02-9101116F1AF8"
+    },
+    "Transcript": {
+        "TranscriptId": "B170B09D-EC6B-4B1B-A829-BC7C57F3E332",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

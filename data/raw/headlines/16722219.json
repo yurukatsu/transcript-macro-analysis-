@@ -1,0 +1,64 @@
+{
+    "EventId": 16722219,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Caesars Entertainment Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T00:01:02",
+    "Duration": {
+        "StartDateTime": "2026-04-28T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "CF1A701B-BDEF-49DA-8751-0A51C7E6FB99",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Caesars Entertainment Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CZR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EB039795-6047-4B0D-9E82-D73B6098E365"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-07-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "97064EC0-AD3E-49A9-BE6F-FB96F7800122"
+    },
+    "Transcript": {
+        "TranscriptId": "35D1EA61-26CA-43B3-91B1-C790F93F350A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

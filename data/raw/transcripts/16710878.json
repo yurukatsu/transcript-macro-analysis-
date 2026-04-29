@@ -1,0 +1,2896 @@
+{
+    "event_id": "16710878",
+    "last_edited": "2026-04-23T00:02:30Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139532495447\nEvent Name: Q1 2026 CSX Corp Earnings Call\nEvent Date: 2026-04-22T20:30:00 UTC\n\nP: Operator;;\nC: Matthew Korn;CSX Corp;Head, Investor Relations\nC: Stephen Angel;CSX Corp;President, Chief Executive Officer, Director\nC: Michael Cory;CSX Corp;Chief Operating Officer, Executive Vice President\nC: Kevin Boone;CSX Corp;Chief Financial Officer, Executive Vice President\nC: Maryclare Kenney;CSX Corp;Senior Vice President, Chief Commercial Officer\nP: Christian Wetherbee;Wells Fargo Securities LLC;Equity Analyst\nP: Ken Hoexter;Bofa Merrill Lynch Asset Holdings Inc;Analyst\nP: Stephanie Moore;Jefferies LLC;Analyst\nP: Scott Group;Wolfe Research LLC;Analyst\nP: Brian Ossenbeck;JPMorgan Chase & Co;Analyst\nP: Brandon Oglenski;Barclays Services Corp;Analyst\nP: Thomas Wadewitz;UBS AG;Equity Analyst\nP: Ariel Rosa;Citi Infrastructure Investments LLC;Analyst\nP: Richa Harnain;Deutsche Bank AG;Analyst\nP: Jonathan Chappell;Evercore Inc;Analyst\nP: Jason Seidl;Cowen and Company LLC;Analyst\nP: Walter Spracklin;RBC Capital Markets Inc;Analyst\nP: Ravi Shanker;Morgan Stanley & Co Ltd;Equity Analyst\nP: David Vernon;Sanford C Bernstein & Co LLC;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "matthewkorn": {
+                "id": "matthewkorn",
+                "first_name": "Matthew",
+                "last_name": "Korn",
+                "company_name": "CSX Corp",
+                "position": "Head, Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "stephenangel": {
+                "id": "stephenangel",
+                "first_name": "Stephen",
+                "last_name": "Angel",
+                "company_name": "CSX Corp",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "michaelcory": {
+                "id": "michaelcory",
+                "first_name": "Michael",
+                "last_name": "Cory",
+                "company_name": "CSX Corp",
+                "position": "Chief Operating Officer, Executive Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "kevinboone": {
+                "id": "kevinboone",
+                "first_name": "Kevin",
+                "last_name": "Boone",
+                "company_name": "CSX Corp",
+                "position": "Chief Financial Officer, Executive Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "maryclarekenney": {
+                "id": "maryclarekenney",
+                "first_name": "Maryclare",
+                "last_name": "Kenney",
+                "company_name": "CSX Corp",
+                "position": "Senior Vice President, Chief Commercial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "christianwetherbee": {
+                "id": "christianwetherbee",
+                "first_name": "Christian",
+                "last_name": "Wetherbee",
+                "company_name": "Wells Fargo Securities LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "kenhoexter": {
+                "id": "kenhoexter",
+                "first_name": "Ken",
+                "last_name": "Hoexter",
+                "company_name": "Bofa Merrill Lynch Asset Holdings Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "stephaniemoore": {
+                "id": "stephaniemoore",
+                "first_name": "Stephanie",
+                "last_name": "Moore",
+                "company_name": "Jefferies LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "scottgroup": {
+                "id": "scottgroup",
+                "first_name": "Scott",
+                "last_name": "Group",
+                "company_name": "Wolfe Research LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "brianossenbeck": {
+                "id": "brianossenbeck",
+                "first_name": "Brian",
+                "last_name": "Ossenbeck",
+                "company_name": "JPMorgan Chase & Co",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "brandonoglenski": {
+                "id": "brandonoglenski",
+                "first_name": "Brandon",
+                "last_name": "Oglenski",
+                "company_name": "Barclays Services Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "thomaswadewitz": {
+                "id": "thomaswadewitz",
+                "first_name": "Thomas",
+                "last_name": "Wadewitz",
+                "company_name": "UBS AG",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "arielrosa": {
+                "id": "arielrosa",
+                "first_name": "Ariel",
+                "last_name": "Rosa",
+                "company_name": "Citi Infrastructure Investments LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "richaharnain": {
+                "id": "richaharnain",
+                "first_name": "Richa",
+                "last_name": "Harnain",
+                "company_name": "Deutsche Bank AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jonathanchappell": {
+                "id": "jonathanchappell",
+                "first_name": "Jonathan",
+                "last_name": "Chappell",
+                "company_name": "Evercore Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jasonseidl": {
+                "id": "jasonseidl",
+                "first_name": "Jason",
+                "last_name": "Seidl",
+                "company_name": "Cowen and Company LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "walterspracklin": {
+                "id": "walterspracklin",
+                "first_name": "Walter",
+                "last_name": "Spracklin",
+                "company_name": "RBC Capital Markets Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "ravishanker": {
+                "id": "ravishanker",
+                "first_name": "Ravi",
+                "last_name": "Shanker",
+                "company_name": "Morgan Stanley & Co Ltd",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "davidvernon": {
+                "id": "davidvernon",
+                "first_name": "David",
+                "last_name": "Vernon",
+                "company_name": "Sanford C Bernstein & Co LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:28",
+                                    "text": "Ladies and gentlemen, thank you for standing by."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:31",
+                                    "text": "My name is Abby, and I will be your conference operator today."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:34",
+                                    "text": "At this time, I would like to welcome everyone to the CSX Corporation first quarter 2026 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:42",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:42",
+                                    "text": "And I would now like to turn the conference over to Matthew Korn, Head of Investor Relations and Corporate Communications."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:07",
+                                    "text": "You may begin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewkorn",
+                            "segments": [
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:10",
+                                    "text": "Thank you, Abby."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:11",
+                                    "text": "Good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:12",
+                                    "text": "We're very pleased to have you join our first quarter 2026 earnings call."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:17",
+                                    "text": "Joining me from the CSX leadership team are Steve Angel, President and Chief Executive Officer; Mike Cory, EVP and Chief Operating Officer; Kevin Boone, EVP and Chief Financial Officer; and Maryclare Kenney, Senior Vice President and Chief Commercial Officer."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:31",
+                                    "text": "In the presentation that accompanies this call, which is available on our website, you will find slides with our forward-looking and our non-GAAP disclosures."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:38",
+                                    "text": "We encourage you to review them."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:40",
+                                    "text": "With that said, I'm very happy to turn the call over to Mr. Steve Angel."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephenangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:46",
+                                    "text": "Good afternoon and thank you for joining our call."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:51",
+                                    "text": "I'm pleased with the strong start to the year that our rail rotors have delivered."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:56",
+                                    "text": "We made great strides in safety and managed through weather challenges."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:03",
+                                    "text": "And we advanced our efforts to improve efficiency and streamline our cost structure."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:08",
+                                    "text": "The progress we've made can be seen clearly in our quarterly results."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:15",
+                                    "text": "Volume and revenue grew year-over-year, while operating expense moved substantially lower, which led to significant margin expansion and EPS growth."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:26",
+                                    "text": "Solid earnings and continued capital discipline helped drive higher free cash flow."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:33",
+                                    "text": "Altogether, this represents an encouraging first step toward our goal of best-in-class performance."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:41",
+                                    "text": "At the same time, we recognize that we're still early in this process and market conditions remain uncertain."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:50",
+                                    "text": "As Maryclare will discuss conflict in the Middle East and rising energy prices are creating opportunities for some of our customers, but this has also added to broader concerns about inflationary pressure and potential effects on consumer sentiment."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:11",
+                                    "text": "What remains constant is our focus on execution."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:15",
+                                    "text": "Our team is responding to customer needs by expanding our service offerings, improving transit times, and converting freight from truck to rail."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:29",
+                                    "text": "We're also moving forward on a wide range of cost initiatives as we push to develop the productivity muscle required to sustain performance over the long term."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:42",
+                                    "text": "I'll now pass along to Mike Cory to cover our safety and operational highlights."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcory",
+                            "segments": [
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:49",
+                                    "text": "Thank you, Steve."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:50",
+                                    "text": "Slide 5 shows highlights for our safety and operational performance."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:56",
+                                    "text": "Every class performance starts with safety, and we've made good progress in the first quarter."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:02",
+                                    "text": "Our FRA injury rate improved by 13% compared to last year, and that's with a 9% reduction in people hours, and our train accident rate improved by over 30%."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:13",
+                                    "text": "Operating safely benefits our employees and our customers, and it allows us to run a more fluid efficient network."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:20",
+                                    "text": "We remain committed to developing a culture at CSX, where effective risk awareness, and safe operating practices are consistent across our organization."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:30",
+                                    "text": "Operationally, we successfully managed through the severe winter storms that covered most of the Midwestern and Northeastern United States through the quarter."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:38",
+                                    "text": "Our key metrics compare favorably to last year when closures due to that Blue Ridge reconstruction and the Howard Street Tunnel project impacted our resilience."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:49",
+                                    "text": "Train speed, dwell, cars online, all improved on a year-over-year basis."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:54",
+                                    "text": "We also delivered record first quarter fuel efficiency of 0.97 gallons per 1,000 gross ton miles and achieved a 0.93 gallons per 1,000 GTMs in March, our best performance since 2021."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:09",
+                                    "text": "Performance at our intermodal terminals has been very good even as we've absorbed substantial new volume."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:15",
+                                    "text": "For example, the team at Fairburn in Atlanta handled a 15% increase in intermodal lips with our expanded domestic business in the Southeast, while maintaining service our customers can count on."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:28",
+                                    "text": "As well, the team has been very effective in finding and eliminating inefficiencies."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:33",
+                                    "text": "Our engineering and network groups have been improving productivity substantially through more efficient use of work blocks and better overall coordination with our transportation groups."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:43",
+                                    "text": "We've seen double-digit efficiency improvement in rail and tie installation to start the year through disciplined curfew execution."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:52",
+                                    "text": "I'm extremely proud of this team and what we've accomplished and there's so much more that we're working toward."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:57",
+                                    "text": "We've got great momentum, and our goal is to build on these successes as we progress through the rest of the year."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:03",
+                                    "text": "With that, I'll turn it over to Kevin for financial results for the quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinboone",
+                            "segments": [
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:08",
+                                    "text": "Thank you, Mike, and good afternoon."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:10",
+                                    "text": "As we -- as both Mike and Steve noted, 2026 is off to a strong start."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:15",
+                                    "text": "Volume and revenue are up while costs are lower across the company."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:06:19",
+                                    "text": "These results reflect significant work in partnership through out CSX to drive efficiencies in nearly every part of the business while maintaining our commitments to safety and customer service."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:31",
+                                    "text": "Total revenue increased 2% on 3% volume growth as pricing gains and higher fuel recovery were offset by business mix impacts."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:43",
+                                    "text": "Total expenses fell by 6% from the steps taken to improve our cost structure and improve network fluidity."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:51",
+                                    "text": "As a result, operating income increased 20% with earnings per share up 26%."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:57",
+                                    "text": "Turning to the next slide."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:59",
+                                    "text": "Total first quarter expense decreased by $153 million compared to the prior year."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:07:05",
+                                    "text": "The variance includes over $100 million of year-over-year efficiency savings plus other benefits from real estate and the lapping of network disruption costs, partly offset by inflation and higher fuel prices."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:19",
+                                    "text": "Labor costs were 1% lower as a 5% reduction in headcount, paired with a $10 million reduction in overtime expense offset inflation."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:07:30",
+                                    "text": "PS&O savings were broad-based, benefiting from increased accountability for discretionary costs, eliminating wasteful spend, and improved asset utilization."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:07:42",
+                                    "text": "As an example, CSX's vehicle fleet is 7% smaller relative to the end of 2024, including opportunities we found to turn in costly equipment rentals that will reduce both operating expense and capital spend."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:07:57",
+                                    "text": "We will continue to press on these costs at the individual asset level and new tools will support accountability and address unsafe and inefficient driving practices."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:09",
+                                    "text": "We are bringing cost control to the front lines of the organization and educating our leaders on costs beyond their own budget."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:16",
+                                    "text": "As Mike mentioned, our engineering group has found ways to drive efficiency, including less use of overtime labor, which will reduce capital spend this year."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:27",
+                                    "text": "Along the same lines, we are improving visibility of freight car hire expense."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:31",
+                                    "text": "So our field leaders can support the network center and managing the cost pool of over $1 million of spend per day."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:38",
+                                    "text": "While fuel expense was a headwind in the quarter when higher diesel prices, we delivered a record first quarter fuel efficiency and remain focused on reducing both locomotive and non-locomotive fuel spend."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:52",
+                                    "text": "As we move into the second quarter, we do expect some non-seasonal expense from incentive compensation, timing of contractual locomotive costs, including overhauls, and advisory costs related to industry consolidation."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:06",
+                                    "text": "As Steve noted, we are focused on creating a sustainable efficiency process that provides our leaders with tools and data visibility, while empowering these same leaders to take action."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:17",
+                                    "text": "We are not lacking opportunity to continue to improve as we look forward to the years ahead."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:24",
+                                    "text": "With that, I'll turn it over to Maryclare to review revenue results."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "maryclarekenney",
+                            "segments": [
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:28",
+                                    "text": "Thank you, Kevin, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:30",
+                                    "text": "Our business performed well in the first quarter due to the great work of the commercial team and our strong partnership with the operations group."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:39",
+                                    "text": "Early on, cold weather and storms weighed on shipments in certain markets, but our network was resilient."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:45",
+                                    "text": "We stayed connected with our customers and finished March with momentum supported by new business, reliable service, and favorable trends in select markets."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:09:58",
+                                    "text": "We've had a good start to the year, and we see several positive indicators entering spring."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:04",
+                                    "text": "Looking forward, we remain nimble and customer-focused while executing on initiatives to expand our network reach, improve our customers' experience, and drive profitable growth."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:18",
+                                    "text": "Slide 10 covers first quarter volume and revenue performance."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:22",
+                                    "text": "Overall, total volume was up 3% in the quarter, while revenue was up 2%."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:28",
+                                    "text": "Business mix impacts led to a 1% decline in total revenue per unit."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:10:34",
+                                    "text": "In merchandise, volume was flat year-over-year, while revenue and RPU grew 2%."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:10:40",
+                                    "text": "Same-store pricing was in line with our expectations, though total merchandise revenue per unit was impacted by mix."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:49",
+                                    "text": "Looking at some of the individual markets, minerals growth led merchandise, up 4% in volume, supported by cement and salt shipments."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:59",
+                                    "text": "Chemicals was supported by higher frac sand shipments as data center demand drives natural gas production and strength in plastics as domestic producers benefited from overseas supply chain disruptions."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:11:14",
+                                    "text": "Fertilizers saw gains as phosphate exports out of the Bone Valley improved."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:20",
+                                    "text": "On the other hand, forest products continued to drag with volume down 9%."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:26",
+                                    "text": "We are facing difficult comps as we cycle closures that occurred in 2025, while demand remains impacted by weak housing."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:35",
+                                    "text": "One emerging positive here is that shippers are looking more to rail conversion as they weigh the impacts of higher fuel and trucking costs."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:45",
+                                    "text": "Intermodal was strong this quarter, with revenue up 5% on a 6% increase in volume."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:52",
+                                    "text": "New business with key customers benefited us in both international and domestic markets."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:11:58",
+                                    "text": "Mix was also a factor with RPU down 1% as we saw substantial growth in our inland ports business, which tends to be shorter length of haul."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:12:09",
+                                    "text": "Finally, revenue for our coal business declined 1% on 1% lower volume with domestic tonnage slightly up and export slightly down."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:12:18",
+                                    "text": "Utility coal demand remains high and strong operational performance in March supported customer restocking, but export shipments were impacted by cold weather that temporarily reduced loadings."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:31",
+                                    "text": "Sequentially, global met coal benchmarks remained largely flat, but coal RPU benefited from a favorable mix of Southern utility deliveries."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:43",
+                                    "text": "Slide 11 covers highlights of our market expectations for the rest of 2026."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:49",
+                                    "text": "Starting with merchandise, we see near-term opportunities in chemicals as domestic plastic producers have a stable supply of feedstocks and look to capitalize on global supply imbalances."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:13:04",
+                                    "text": "Commodities like aggregates, cement, and construction steel remain in high demand for infrastructure projects."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:13:12",
+                                    "text": "Our metals business should also benefit from the ramp-up of new facilities we serve."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:18",
+                                    "text": "Housing affordability remains a real headwind, particularly with our Forest Products business, where we've seen additional closures year-to-date."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:13:27",
+                                    "text": "Automotive continues to be pressured by lower production and the extended retooling of a major plant on our network."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:13:35",
+                                    "text": "Our Intermodal business has good momentum with tighter trucking supply and higher diesel prices creating tailwinds for freight conversions."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:44",
+                                    "text": "Customers are also responding well to new faster service options."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:13:50",
+                                    "text": "We continue to look for ways to enhance service on both traditional intermodal lanes and new offerings."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:13:56",
+                                    "text": "We are completing the final infrastructure improvements on the former Meridian & Bigbee Railroad, and we will soon be launching improved service with CPKC on our SMX product."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:14:06",
+                                    "text": "SMX provides truck competitive transit between major markets in the Southeast, with Dallas and Mexico and recent investments will enhance both speed and efficiency."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:14:17",
+                                    "text": "Additionally, the final infrastructure improvements around the Howard Street Tunnel clearances are nearing completion."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:24",
+                                    "text": "When complete, we will shave a day off our East-West transit and will connect markets in the Southeast with the markets in the Northeast more efficiently than ever before."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:35",
+                                    "text": "Our international performance has been strong against challenging year-ago comps."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:40",
+                                    "text": "The energy cost inflation poses risk to consumer demand and imports."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:14:46",
+                                    "text": "Export coal should see the benefits of reopened mines."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:14:50",
+                                    "text": "Power demand remains strong, supporting domestic utility volumes."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:14:56",
+                                    "text": "We do have two facilities on our network now scheduled to shut down in the second quarter, but client life extensions prevent potential upside."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:15:05",
+                                    "text": "Global met prices remain relatively stable, and we expect that to persist amid challenged global steel demand."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:15:15",
+                                    "text": "On the next slide, I'll provide an update on our industrial development program."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:15:20",
+                                    "text": "Our team is positioning CSX Rail as a compelling solution for new and expanding manufacturing facilities."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:15:28",
+                                    "text": "Our pipeline of approximately 600 active projects remain strong. 21 projects went into service over the first quarter alone, which should contribute an estimated 33,000 annual carloads at full ramp."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:15:44",
+                                    "text": "For the full year, we expect approximately 100 projects to enter service."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:15:48",
+                                    "text": "This is a very strong year with multiple facilities coming online that were approved three- to four years ago."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:15:56",
+                                    "text": "For context, these 100 projects are expected to contribute roughly 50% more volume at full ramp than last year's 85 projects combined."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:16:06",
+                                    "text": "The map on this slide gives detail on our Q1 projects and service, including highlights for three key projects."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:16:14",
+                                    "text": "We worked with Keystone Terminal, a bulk commodity terminal in Jacksonville, Florida to develop a new rail extension enabling synthetic gypsum shipments to move on our network."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:16:25",
+                                    "text": "Martin Marietta expanded a rail-served aggregate loading facility in Green Coast Springs, Florida with new rail infrastructure."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:16:33",
+                                    "text": "With strong demand in this market, this facility is expected to reach full ramp by the end of 2Q."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:16:40",
+                                    "text": "We also supported Diamond Pet Foods with a multistate site search that settled in Indiana."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:16:46",
+                                    "text": "Our team worked with the company to develop a complete track design that was incorporated into their site plan."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:16:54",
+                                    "text": "I'm proud of the depth of work across our sales, marketing, and industrial development team as they continue to build the strong customer and community relationships that underpin our growth efforts."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:17:08",
+                                    "text": "With that, I'll pass it back to Steve."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephenangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:17:12",
+                                    "text": "Thank you, Maryclare."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:17:13",
+                                    "text": "Now we'll review our updated guidance for 2026 on slide 14."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:17:21",
+                                    "text": "Our revenue performance was in line with our expectations and showed favorable trends as the quarter progressed."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:17:28",
+                                    "text": "We remain encouraged by the opportunities ahead for the balance of the year."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:17:33",
+                                    "text": "The change to our top line outlook is largely driven by higher-than-expected energy prices, particularly diesel, which will begin to lift fuel-related revenue starting in the second quarter."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:17:48",
+                                    "text": "Including fuel and assuming diesel prices follow the forward curve as of this week, we now expect full year revenue growth in the mid-single digits versus low single digits previously."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:18:02",
+                                    "text": "As you know, higher fuel increases our revenue and expand our expenses, which can pressure reported margin."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:18:11",
+                                    "text": "That said, we are pleased with our cost performance year-to-date, and as Kevin described, we have a broad range of productivity efforts underway that position us well for next year and beyond."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:18:26",
+                                    "text": "As a result, we will anticipate year-over-year operating margin expansion of 200 basis points to 300 basis points, but we now expect results to trend toward the high end of that range."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:18:40",
+                                    "text": "We still expect total 2026 capital spending to be below $2.4 billion, and we now anticipate free cash flow to grow by more than 60% compared to 2025."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:18:55",
+                                    "text": "In closing, I want to thank everyone at CSX for their contributions to a successful quarter."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:19:01",
+                                    "text": "We remain focused on our goals and are confident in our ability to continue this momentum through 2026 and beyond."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:19:10",
+                                    "text": "And with that, Matthew, we will open it up for questions."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "matthewkorn",
+                            "segments": [
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:19:15",
+                                    "text": "Thank you, Steve."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:19:15",
+                                    "text": "We will now proceed with a question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:19:18",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:19:18",
+                                    "text": "Abby, with that, we're ready to begin."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:19:22",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:19:22",
+                                    "text": "Chris Wetherbee, Wells Fargo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christianwetherbee",
+                            "segments": [
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:19:24",
+                                    "text": "I guess just looking at the guidance here, maybe we'll start where you guys wrapped up."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:20:06",
+                                    "text": "And by our math, fuel sort of adds about 100 basis points to the operating ratio or takes away 100 basis points from the operating margin as we think out through the rest of the year."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:20:18",
+                                    "text": "And so to maintain it and then obviously biased towards the high end is a good outcome."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:20:23",
+                                    "text": "I was hoping maybe you could sort of outline some of the productivity opportunities that you've uncovered maybe could put some numbers around it, that would be great."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:20:31",
+                                    "text": "But also sort of what's left to come, I guess, as the year progresses and how we should be thinking about that sort of upper end of the 200 basis points to 300 basis point range as we go through the next several quarters?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinboone",
+                            "segments": [
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:20:43",
+                                    "text": "Yes, Chris, thank you."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:20:45",
+                                    "text": "Obviously, very, very happy with the start to the year."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:20:49",
+                                    "text": "When we convened in the fourth quarter and came up with a plan, that plan consisted of over a hundred different initiatives."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:20:56",
+                                    "text": "And obviously, that's a lot of work by a lot of different people throughout the organization coming together and driving that progress."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:21:03",
+                                    "text": "And quite frankly, I think a lot of the things that we knew were there, we happened -- the team delivered maybe even more quickly than we thought they would."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:21:12",
+                                    "text": "And so you're seeing that in the first quarter results here."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:21:15",
+                                    "text": "I think your math around the fuel surcharge is relatively directionally correct."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:21:21",
+                                    "text": "Obviously, a lot of uncertainty of where fuel will end up through the rest of the year."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:21:26",
+                                    "text": "But when you look at the initiatives, clearly, you saw a lot of progress on the PS&O line item, and that's a lot of work everywhere."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:21:35",
+                                    "text": "I talked about vehicles."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:21:38",
+                                    "text": "When you look at energy costs, that is one that we're really talking a lot about internally of not only locomotive fuel but fuel related to vehicles and other areas, utilities."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:21:50",
+                                    "text": "Utility spend is a big part of our spend as well."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:21:53",
+                                    "text": "So I would say energy over the next few months is going to be in the crosshairs of everything we're trying to do to, we try to drive efficiencies, vehicle spend, as I mentioned, but the list goes on and on, and we continue to develop that."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:22:08",
+                                    "text": "What our progress has done, it's given us the opportunity to now think about 2027 and starting to build that pipeline."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:22:14",
+                                    "text": "So I'm excited about that progress."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:22:16",
+                                    "text": "I can't thank Mike and his team enough for all their work."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:22:20",
+                                    "text": "It's been a group effort to go after it."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:22:22",
+                                    "text": "And I expect us to continue down this path."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:22:26",
+                                    "text": "We got to hold on to these initiatives."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:22:29",
+                                    "text": "So that will be the big focus as we continue through the year is delivering on the plan that we set forth in the fourth quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:22:40",
+                                    "text": "Ken Hoexter, Bank of America."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kenhoexter",
+                            "segments": [
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:22:46",
+                                    "text": "Really great to hear and great job on the cost side and the progress there, exciting to watch the potential."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:22:52",
+                                    "text": "The -- if we think about, Maryclare, the service, the Howard Street Tunnel, Port of Baltimore project, maybe just talk about timing and scalability of when the double stacking is going to be fully launched and loaded?"
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:23:06",
+                                    "text": "And then how quickly can we see it, right?"
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:23:08",
+                                    "text": "Because you're already posting kind of mid-single-digit growth now."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:23:12",
+                                    "text": "What can the system handle?"
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:23:13",
+                                    "text": "And how quick can we see that volume ramp up?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "maryclarekenney",
+                            "segments": [
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:23:19",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:23:19",
+                                    "text": "Good afternoon."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:23:21",
+                                    "text": "So I'd say on the Howard Street Tunnel."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:23:22",
+                                    "text": "We talked a little bit about it before, but really excited about this project."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:23:25",
+                                    "text": "It's been a long time coming and the operating team really did a phenomenal job last year getting the work on our end completed."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:23:32",
+                                    "text": "The last bridge should be complete in the next week or so, and then we will have double stack access."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:23:40",
+                                    "text": "We talked about it before, there's a couple of things that unlocks for us."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:23:43",
+                                    "text": "One, it's additional capacity and efficiency on the East-West corridor."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:23:49",
+                                    "text": "So you think about going from Western US to Baltimore, vice versa, even Chicago to and from Baltimore."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:23:57",
+                                    "text": "It essentially doubles our capacity there, and it's also going to take about a day out of our current transit."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:24:02",
+                                    "text": "So we're really excited about that."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:24:04",
+                                    "text": "It also grants us the efficiency on the I-95 corridor."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:24:08",
+                                    "text": "So we have really fast service, great service from Florida up into New Jersey and Baltimore."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:24:14",
+                                    "text": "Once again, we'll have double the capacity there."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:24:17",
+                                    "text": "And so we're excited to unlock that."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:24:19",
+                                    "text": "But the third kind of component here is it allows us to efficiently serve markets that we really [cut] it before."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:24:26",
+                                    "text": "And so we're adding connection points when you think about places like Atlanta up into the Northeast and when I say Northeast, New Jersey, Chambersburg, Philadelphia, places like that."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:24:37",
+                                    "text": "And so that is newer service that we have not traditionally offered because we couldn't be efficient with that in the past."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:24:44",
+                                    "text": "And so that will take some time to build."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:24:47",
+                                    "text": "We've been talking to our channel partners and shippers for a while about this."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:24:51",
+                                    "text": "They're very excited about it."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:24:53",
+                                    "text": "We're coming to the tail end of this year's bid season, but we're seeing some traction, and that will continue to build over the course of the next year or so."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:25:02",
+                                    "text": "From my past experience, I'd tell you, new services typically takes a couple of good seasons to really see it get to kind of full ramp."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:25:16",
+                                    "text": "Stephanie Moore, Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephaniemoore",
+                            "segments": [
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:25:21",
+                                    "text": "I wanted to maybe touch on what you're seeing from an overall macro and freight environment."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:25:28",
+                                    "text": "I believe your guidance, at least the prior guidance did not assume any kind of macro recovery."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:25:33",
+                                    "text": "I'm assuming the current revenue guidance also doesn't assume any macro recovery."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:25:38",
+                                    "text": "Just wanted to get your sense on what you're seeing in the market, the level of conservatism with that underlying assumption."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "maryclarekenney",
+                            "segments": [
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:25:47",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:25:48",
+                                    "text": "I'll get a little update on the markets."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:25:49",
+                                    "text": "I talked about some in the prepared remarks."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:25:51",
+                                    "text": "But I'd say as we came into this year and we talked about back in January, we saw opportunities in a few markets, but we also saw broader headwinds with industrial production."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:26:02",
+                                    "text": "And so kind of base lining what we said in January, we talked about areas around infrastructure investment, we still felt very positive about."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:26:11",
+                                    "text": "So you think about aggregate side of the business."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:26:13",
+                                    "text": "You think about metals that go into construction."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:26:16",
+                                    "text": "So pipe, plate, rebar, those areas we felt good about."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:26:21",
+                                    "text": "And then we felt good about our domestic intermodal business as well with truck conversion opportunity and new services that we had launched."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:26:29",
+                                    "text": "We said on the other side, though, a lot of our business is tied to housing and automotive."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:26:34",
+                                    "text": "And those markets have been pretty bleak."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:26:36",
+                                    "text": "I would say, as we sit here today, we haven't really seen improvement in either of those areas."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:26:40",
+                                    "text": "And so auto production still right now is forecast to be down about 2% this year."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:26:46",
+                                    "text": "We've mentioned a few times, we have a large plant on our network that is down for the year for retooling."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:26:51",
+                                    "text": "And so that's another headwind for us."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:26:53",
+                                    "text": "And when you think about the housing side, it's an affordability issue."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:26:57",
+                                    "text": "Interest rates are still high, and they've bounced back up a little bit after everything that's happened in the Middle East."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:27:03",
+                                    "text": "And so those are still headwinds."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:27:06",
+                                    "text": "Additionally, in our Forest Products business, we talked last year quite a bit about the fact that we had taken paper and pulp mill closures that we have to overlap, and we won't really surpass those until later this year."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:27:18",
+                                    "text": "So those elements from the beginning of this year haven't changed."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:27:22",
+                                    "text": "I would tell you what I would say, we have seen a bit of a difference in is one, with the conflict in the Middle East."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:27:30",
+                                    "text": "We saw improvement at the tail end of last quarter and into the beginning of this quarter in the plastics business."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:27:35",
+                                    "text": "And so feedstocks, domestic producers have opportunity, I think, here."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:27:42",
+                                    "text": "We're not sure how long that will last, but that has been a more positive upside than what we expected coming into this year when we originally had seen global oversupply in that area."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:27:53",
+                                    "text": "The second area I'd mention is with higher fuel prices, that does increase the value proposition of rail."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:28:00",
+                                    "text": "And so I'd say we're more optimistic today than what we were in January in terms of truck conversion opportunities probably primarily in our domestic intermodal business, but some other areas to like our Forest Products segment."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:28:17",
+                                    "text": "Scott Group, Wolfe Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "scottgroup",
+                            "segments": [
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:28:24",
+                                    "text": "So -- I don't know, Steve or Kevin, we've seen just such massive inflation in that PS&O line in the last four years."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:28:33",
+                                    "text": "And I guess, you just touched on it a bit earlier, but like seeing some good progress in the first quarter on lowering that?"
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:28:40",
+                                    "text": "Like is this a good -- the $660 million, is this a good run rate, or is there more opportunity to go on sort of fixing this PS&O line?"
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:28:51",
+                                    "text": "And then maybe if I can, just like near term, there's just a lot of noise."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:28:54",
+                                    "text": "We had a gain in Q1."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:28:56",
+                                    "text": "We've got fuel moving around."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:28:57",
+                                    "text": "Any thoughts on how to think about sort of sequential margin improvement in Q1 to Q2?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinboone",
+                            "segments": [
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:29:07",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:29:07",
+                                    "text": "The PS&O makes up -- there's a lot of different things that are in there."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:29:13",
+                                    "text": "And I would say, Steve would say we're never done there."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:29:18",
+                                    "text": "I have the procurement team continues to push our vendors for value, and that's going to continue here in earnest."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:29:28",
+                                    "text": "But it's -- as I mentioned before, there are a lot of different components."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:29:33",
+                                    "text": "It was an area that we definitely -- and the team definitely saw a lot of areas for improvement."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:29:39",
+                                    "text": "In terms of the sustainability of this, we're going to continue to go after."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:29:42",
+                                    "text": "And as I mentioned earlier, Mike and team, along with the finance team and others, we're already pivoting to 2027 and looking at all the cost line items and seeing where there's opportunities."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:29:54",
+                                    "text": "And so there's absolutely more to come on that."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:29:57",
+                                    "text": "We're going to layer it in and be very, very thoughtful on how that -- and how we think about those costs."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:30:02",
+                                    "text": "But those are things that we'll continue to identify here."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:30:06",
+                                    "text": "Looking at second quarter, I mentioned some of the things within PS&O that, obviously, we won't have the real estate gain that occurred in the first quarter of $44 million."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:30:16",
+                                    "text": "Didn't mention the overhauls on the engine side, that will be a little bit higher than what we saw in the first quarter."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:30:23",
+                                    "text": "Transaction cost, related costs that I mentioned."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:30:27",
+                                    "text": "I would also say fuel at the higher levels for the second quarter, which we anticipate being higher than what they were on average for the first quarter will, by default, have some pressure on the margin side of those things, too, just given where fuel prices are today."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:30:44",
+                                    "text": "But as I mentioned, too, that only motivates the team to go after those costs and drive more efficiency in those areas."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:30:51",
+                                    "text": "So I do think the focus right now is to deliver the plan that we laid out here in the fourth quarter and make sure that the team and everybody is being held accountable to that and then starting to build the pipeline for the years ahead and making sure we have visibility to continue the cost efforts going forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:31:21",
+                                    "text": "Brian Ossenbeck, JPMorgan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianossenbeck",
+                            "segments": [
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:31:22",
+                                    "text": "Maybe just one quick follow-up for Kevin to start."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:31:24",
+                                    "text": "The gain on sale."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:31:26",
+                                    "text": "I know this can be lumpy."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:31:27",
+                                    "text": "Is that sort of what you expected coming into the year in terms of a run rate for the rest of the quarters?"
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:31:34",
+                                    "text": "And how should we be thinking about that in the back half of the year, I guess, since you said it's not going to occur into 2Q."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:31:40",
+                                    "text": "And this is a broader question for Mike."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:31:42",
+                                    "text": "Obviously, a lot of productivity gains are starting to come through."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:31:45",
+                                    "text": "So maybe the dwell time being a little bit elevated and some of these terminals that we're looking at doesn't have as much of an impact as we might thing from the outside looking in."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:31:54",
+                                    "text": "But I want to get your perspective because while there's easier comps year-over-year and is still improving out of tough weather, some of the areas are up quite a bit in terms of the dwell time."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:32:04",
+                                    "text": "So I don't know if that's mix perspective, is that reworking some of the yard and the systems, but I would like to hear your thoughts more on that point in particular."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinboone",
+                            "segments": [
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:32:15",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:32:16",
+                                    "text": "I will take care of the real estate."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:32:18",
+                                    "text": "I think we did anticipate this coming into the year, the $44 million."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:32:22",
+                                    "text": "I wouldn't expect -- there's nothing in the plan or the forecast or anything of this size, the remainder of the year."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:32:28",
+                                    "text": "We always have some small things that that come through and Christina and her team do a great job of identifying those things, but nothing as material to this point."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:32:37",
+                                    "text": "There's always things out there and whether we're able to convert them and pull them forward, we'll see."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:32:42",
+                                    "text": "But not currently in the plan for this year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcory",
+                            "segments": [
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:32:47",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:32:47",
+                                    "text": "Thanks for the question, Brian."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:32:49",
+                                    "text": "As Kevin talked about before, our productivity initiatives are really broad-based, and they're across all operations."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:32:56",
+                                    "text": "And really, the overall focus is on waste cutting overhead and especially improving our capital efficiency."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:33:04",
+                                    "text": "So we've been really disciplined with our work teams, our engineering work teams, start times and the full completion of their allotted time."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:33:12",
+                                    "text": "And just as an example, this year, we've been close to 100% on our curfews, the track outages this year versus I'd say, 70%, 60% the last preceding years."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:33:23",
+                                    "text": "In some cases, we don't get the work done, and that's a safety liability and then the overall cost is tremendous."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:33:30",
+                                    "text": "So in some cases, to get this work done this year, we've impacted our train and yard plans because we're installing new methods of performing the work."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:33:39",
+                                    "text": "So closing down the line or a portion of the yard for 24 hours and working continuously has caused some rerouting of trains and traffic, and it has caused delay."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:33:48",
+                                    "text": "Now that's not a design, but it's more so a learning opportunity at this point to gain that efficiency to see if we can do it."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:33:55",
+                                    "text": "And the plan going forward is to build the right plan about -- around the work that we're doing and the things we're learning from."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:34:01",
+                                    "text": "So the focus in the last 30- to 45 days on these efficiency opportunities is really starting to show us where not -- only do we have to dig in and improve, but it's also showing us places that we need to maybe do some capital work."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:34:16",
+                                    "text": "And so some examples that we were actually in progress of doing but our yard in Cincinnati, we're completing power switches this year, and we've started to begin the work in Nashville in the same way."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:34:27",
+                                    "text": "We've identified that work on sidings over some of our busy southern corridors to increase activity."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:34:35",
+                                    "text": "Our focus is always on improving those operating metrics."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:34:38",
+                                    "text": "And as much as we're deeply engaged on safety and service, we're just driving equally as hard on the internal metrics, but we're trying different things to create overall productivity."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:34:49",
+                                    "text": "And I'm very well -- very aware of the dwell and the train speed, and that is a huge focus for us, and we'll bring that back in line."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:34:56",
+                                    "text": "But we're not going to stop trying to get smarter and better in how we deploy all our costs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:35:11",
+                                    "text": "Brandon Oglenski, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brandonoglenski",
+                            "segments": [
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:35:14",
+                                    "text": "Steve, you're another quarter into the job here, and I know you and the team have aspirations here to drive higher return on invested capital."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:35:21",
+                                    "text": "I guess this question is a little bit open ended, but I'd like to get your input on it."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:35:25",
+                                    "text": "As you look at it today to drive a higher ROIC in the future, is it really like asset productivity, is it improved business mix or pricing, cost efficiencies or all of the above?"
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:35:36",
+                                    "text": "I mean I would love to get some direction on that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephenangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:35:43",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:35:43",
+                                    "text": "So as you know, you got a numerator and a denominator in return on invested capital."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:35:50",
+                                    "text": "And I've had a lot of experience with this over the years."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:35:56",
+                                    "text": "The best way to drive return on invested capital is to drive the numerator."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:36:00",
+                                    "text": "And that's improving our operating margins, our operating margin performance, growing operating income, that's the top line."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:36:11",
+                                    "text": "And you've seen our guidance for the year."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:36:15",
+                                    "text": "You've heard both Kevin and Mike talk about the fact that we're working on 2027 productivity initiatives as well as executing during 2026."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:36:29",
+                                    "text": "And that, to me, is really the secret to driving that top line to make sure that we build that productivity muscle so that we can count on that contribution year in, year out."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:36:42",
+                                    "text": "And then on the capital, the denominator side, it is being more prudent in terms of how we spend capital."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:36:49",
+                                    "text": "Certainly, that has an impact."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:36:52",
+                                    "text": "We have Mike talked about how we are performing our engineering work in concert with transportation so that we're much more efficient and effective in terms of how we execute some of these significant projects."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:37:08",
+                                    "text": "I would say we were in a kind of in a mode where we had lots of projects going on simultaneously, not really making the progress we needed and bringing them to conclusion and by working more in a block mode, we're able to execute large projects more quickly, more efficiently, spend less dollars, and get the benefit of that investment."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:37:31",
+                                    "text": "So that's just one example of what we're doing on the capital side."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:37:35",
+                                    "text": "Kevin is heavily involved in managing the capital funding process."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:37:43",
+                                    "text": "We look at every project now."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:37:45",
+                                    "text": "Everyone has to stand on its own."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:37:47",
+                                    "text": "We follow them individually."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:37:49",
+                                    "text": "We're going to make sure we're executing the way we need to execute."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:37:54",
+                                    "text": "And then really longer term, when you look at capital spend, I think predictive analytics can play a major role in terms of making sure that we focus our capital spend certainly in the infrastructure side."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:38:11",
+                                    "text": "And we can focus the capital spend, and we can prioritize that spend based on what's needed, not necessarily what we think we need to do from a maintenance standpoint, but what the analytics and the data tells us, we need to prioritize in terms of our spend."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:38:27",
+                                    "text": "And as we move down that path, as we do a better job with that, I would expect that our overall capital spend would be lower year-over-year because we're spending the money on the right things as opposed to what we believe, based on our experience, we need to spend the money."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:38:44",
+                                    "text": "So all that's kind of a long answer to say that that's how I think about return on invested capital."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:38:50",
+                                    "text": "We've said we want to be best-in-class and a lot of metrics, that's one of them."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:38:56",
+                                    "text": "And the way to do that is continue to drive that numerator North, grow our earnings year-over-year, manage our capital spend very effectively, and that's how we'll do it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:39:11",
+                                    "text": "Tom Wadewitz, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomaswadewitz",
+                            "segments": [
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:39:18",
+                                    "text": "I wanted to ask a bit about on the pricing side."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:39:23",
+                                    "text": "There's been a pretty substantial and rapid tightening in the spot market in truck, and I think contract rates going up quite a bit, too."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:39:33",
+                                    "text": "For Maryclare or broader, how do you -- how should we think about the time lag between that?"
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:39:39",
+                                    "text": "Is there that way you could see in intermodal or merchandise in pricing?"
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:39:44",
+                                    "text": "Is there some of that that can benefit you in second half, or is this really like it's great to see, but we should expect more pricing in '27."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:39:53",
+                                    "text": "And then I guess maybe just within the quarter, are you seeing any kind of change in underlying pricing in merchandise."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:39:58",
+                                    "text": "I know you talked about mix being a headwind, but just like is that kind of similar to what it's been or any change there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "maryclarekenney",
+                            "segments": [
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:40:06",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:40:06",
+                                    "text": "Thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:40:07",
+                                    "text": "So we talked about pricing last quarter as well."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:40:10",
+                                    "text": "And I'd say it's an area I looked at as I came into this role."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:40:15",
+                                    "text": "And I think we've said before that we expect on a same-store sales basis pricing to be better this year than what we saw last year."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:40:24",
+                                    "text": "We deliver an important service product for our customer, and it's important that we ensure that we're pricing appropriately and getting the value for the service that we deliver."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:40:34",
+                                    "text": "I'd say it's a look at merchandise pricing over the course of this year."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:40:38",
+                                    "text": "Discretionary pricing, what we can touch has been solid, and that will benefit us as we get later into this year and certainly into next year."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:40:48",
+                                    "text": "We've mentioned before, of our total book, it's only 50-or-so percent that we can touch on any given year."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:40:55",
+                                    "text": "And so we can't at any given time."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:40:56",
+                                    "text": "So we can't touch everything at the same time."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:40:59",
+                                    "text": "And so there is a lag effect."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:41:01",
+                                    "text": "I'd say as you think about the intermodal side of the business, we continue to focus on price there just as we do in other markets."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:41:09",
+                                    "text": "But it is different than other segments."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:41:11",
+                                    "text": "And for example, when you think about international intermodal, it's pretty heavily concentrated."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:41:18",
+                                    "text": "It's primarily contracted under long-term deals, and it's not really highly correlated to changes in the truck market."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:41:24",
+                                    "text": "And so that's a little bit of a different area for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:41:29",
+                                    "text": "Ari Rosa, Citigroup."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "arielrosa",
+                            "segments": [
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:41:37",
+                                    "text": "Congrats on some strong results here."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:41:40",
+                                    "text": "Steve, I'm curious, just an update on the M&A situation."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:41:45",
+                                    "text": "Last year, we heard a lot of concern that a TransCon merger could leave CSX at a competitive advantage, or I'm sorry, a competitive disadvantage."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:41:54",
+                                    "text": "Clearly, a lot of good progress going on."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:41:57",
+                                    "text": "But as we step back and think about kind of what the business looks like a year from now, two years from now, three years from now, to what extent is that a concern?"
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:42:06",
+                                    "text": "What steps are you taking to kind of position the business for that?"
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:42:09",
+                                    "text": "Maryclare talked about the kind of build in the intermodal business that opened up by the Howard Street Tunnel and some of the opportunities there."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:42:19",
+                                    "text": "Just give us your updated thoughts on kind of where vulnerabilities might lie, and how CSX is kind of positioned for that future if it does unfold?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephenangel",
+                            "segments": [
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:42:34",
+                                    "text": "Number one is doing what we're doing today and continuing to execute at a high level in the base business."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:42:40",
+                                    "text": "Maryclare talked about some of the growth opportunities that we have, of which there are quite a few."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:42:45",
+                                    "text": "Obviously, there's uncertainties out there in the market and so forth."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:42:48",
+                                    "text": "But we feel pretty good about our growth opportunities."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:42:51",
+                                    "text": "We feel pretty good about how we're operating our focus on capital, et cetera, et cetera."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:42:56",
+                                    "text": "So a lot of things are going positively in that light."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:42:59",
+                                    "text": "The way I think about the merger, and again, you've heard me say this before, it's a long process."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:43:08",
+                                    "text": "The one I was involved with took three years from beginning to end."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:43:12",
+                                    "text": "So a lot of time is going to lapse between now and some conclusion whatever that is."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:43:18",
+                                    "text": "I would look at any industry consolidation and say that if you're in that industry, there's going to be some challenges you got to go manage."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:43:29",
+                                    "text": "There's going to be some opportunities to capitalize on."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:43:32",
+                                    "text": "And I suspect if this merger goes through, we'll see both."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:43:37",
+                                    "text": "But it's going to take a good bit of time."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:43:39",
+                                    "text": "We don't know what the end result is going to be."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:43:42",
+                                    "text": "I think in the interim, we're just going to focus on execution and make sure that whatever happens down the road, we'll be going into that situation from a position of strength."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:43:53",
+                                    "text": "And that's always been my philosophy, and that's where we'll be."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:44:00",
+                                    "text": "Richa Harnain, Deutsche Bank."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richaharnain",
+                            "segments": [
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:44:06",
+                                    "text": "So I wanted to ask about the 21 projects that are expected to contribute."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:44:12",
+                                    "text": "I think Maryclare, you said 33,000 in annual carloads at full ramp."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:44:17",
+                                    "text": "When do you expect to get to full ramp?"
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:44:19",
+                                    "text": "And if you have a total of 100 projects expected for the year, will the incremental 80 or so have the same impact as the 21?"
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:44:27",
+                                    "text": "I mean at that contribution level, we could get to very strong carload growth implied on an annual basis."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:44:32",
+                                    "text": "So I just wanted to make sure I wasn't missing anything understanding the cadence of that."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:44:37",
+                                    "text": "If you can drill into that, that would be great."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "maryclarekenney",
+                            "segments": [
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:44:41",
+                                    "text": "Yes, thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:44:42",
+                                    "text": "I'd say every project is a little bit different, right?"
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:44:44",
+                                    "text": "And so when we talk about the 21 projects that are across multiple different business units, and when I think about our industrial development efforts last year or what we've seen this year, what we've got in the future pipeline, they vary."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:44:58",
+                                    "text": "There are some larger projects."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:44:59",
+                                    "text": "Last year, we talked about an auto plant that came online that over time once it gets up to full ramp will be pretty sizable."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:45:07",
+                                    "text": "It started out with one vehicle."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:45:09",
+                                    "text": "And so it will take time for that to ring them."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:45:12",
+                                    "text": "We also have other projects when you think about some of our areas where it's a few thousand carloads, right?"
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:45:18",
+                                    "text": "It's smaller in scale, smaller on revenue."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:45:21",
+                                    "text": "And so the good thing about this is it's a pretty diverse pipeline, and we're excited about that."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:45:26",
+                                    "text": "It's not heavily correlated or concentrated in one particular area."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:45:30",
+                                    "text": "And so as we think about changes in the market, that gives us a benefit as we think about the future."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:45:36",
+                                    "text": "So we're excited about it."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:45:38",
+                                    "text": "I'd say that's probably all we're going to get from a guidance perspective at this point on ID, but we're certainly excited about the pipeline that we see, and it's an area that we'll continue to develop as we go forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:45:51",
+                                    "text": "Jonathan Chappell, Evercore ISI."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jonathanchappell",
+                            "segments": [
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:46:00",
+                                    "text": "Maryclare, the one segment we probably haven't touched on from a pricing or yield perspective is coal, up about 3% sequentially."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:46:09",
+                                    "text": "That's the first time in several years, basically flat year-over-year, also the first time since '22."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:46:15",
+                                    "text": "Is this a function of some of the index headwinds finally easing?"
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:46:20",
+                                    "text": "Is it a mix benefit?"
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:46:22",
+                                    "text": "Is it sort of commodity price volatility kind of helped coal maybe vis-a-vis oil and a long way of getting to, is this kind of the start of a recovery, or when you think about coal RPU for the rest of this year, think about 1Q and extrapolate that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "maryclarekenney",
+                            "segments": [
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:46:42",
+                                    "text": "Yes, thank you."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:46:43",
+                                    "text": "So I'd say, we talked about on our last call the fact that on the export coal side, last year, we saw the benchmarks come down throughout the course of the year."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:46:53",
+                                    "text": "So by the time we got to -- in the fourth quarter, they were pretty substantially lower than where they started in January of the year."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:47:01",
+                                    "text": "What I'd say is what I've seen from fourth quarter into first quarter of this year is the primary benchmark that we're tied to on the high-vol side, it's been relatively stable."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:47:13",
+                                    "text": "So we had probably the biggest year-over-year impact in the first quarter."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:47:19",
+                                    "text": "And as we saw those benchmark prices come down last year, that gap will close some if benchmarks stay where they are today, which is our current expectation, and what's kind of in our forward thoughts."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:47:31",
+                                    "text": "I would say on the domestic side of the business, we do see good demand out there."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:47:38",
+                                    "text": "So there's strong demand for power, data centers, and continued investment in that infrastructure is going to continue to pull on the power."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:47:48",
+                                    "text": "So we feel good about domestic demand."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:47:52",
+                                    "text": "We've mentioned before, there's a couple utilities on our network that are planned to close this quarter."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:47:59",
+                                    "text": "But with the power demand that's out there right now, we expect there could be some extensions associated with those."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:48:05",
+                                    "text": "And so how we see domestic overall market strong, but in terms of impact for us, part of it will be determined on whether or not we see these closures come about or we see the extensions on those facilities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:48:19",
+                                    "text": "Jason Seidl, TD Cowen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jasonseidl",
+                            "segments": [
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:48:22",
+                                    "text": "Questions for Mike."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:48:23",
+                                    "text": "Mike, we have the bridges opening up here to enable you guys to run double stack, and you've made some changes on freight flows around Chicago."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:48:39",
+                                    "text": "What else is sort of on track for the remainder of the year that will help productivity and obviously push margins?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcory",
+                            "segments": [
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:48:49",
+                                    "text": "Thanks, Jason."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:48:50",
+                                    "text": "Well, in Chicago, just to clarify, we're just streamlining our service by really running direct from origin points in CSX, to our connecting carriers, and belt lines for processing to other carriers."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:49:03",
+                                    "text": "We've always used bell carriers to forward traffic, and now we're combining all the traffic that comes from outside of Chicago, through Chicago with the Bell carrier."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:49:12",
+                                    "text": "It just reduces handlings, reduces time on all the traffic and on the reverse, it works the same way."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:49:19",
+                                    "text": "So across the rest of the network, what we're really looking at, as I said earlier, is a cross-section of productivity initiatives, and we've got some really good teamwork going on."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:49:30",
+                                    "text": "Our engineering group is delivering quite a bit of efficiency that we see extrapolating out through the year, and they're working extremely good with our network group."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:49:39",
+                                    "text": "So Casey Albright, Doug Ryhorchuk are really driving."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:49:44",
+                                    "text": "We learn more efficiencies every day, Jason, I'll put it that way."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:49:48",
+                                    "text": "The things that we don't know or what we're going after."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:49:51",
+                                    "text": "And on the intermodal side, really speeding up to Maryclare's earlier points about offering faster service lean, getting that new business, we're going to be putting expansion into our Atlanta Terminal -- Fairburn in Atlanta."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:50:05",
+                                    "text": "Kerry Kroger and the team, driving some good results there."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:50:10",
+                                    "text": "Look, we're looking for as much productivity in terms of reducing handlings, speeding up traffic and getting rid of these inefficiencies that have been inside of all of operations, not just through dwell and train speed, but there's a lot more that's out there that's within the entire group that we're going after."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:50:29",
+                                    "text": "Walter Spracklin, RBC Capital."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "walterspracklin",
+                            "segments": [
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:50:38",
+                                    "text": "So Maryclare, just a question for you."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:50:39",
+                                    "text": "I noticed that obviously, you touched on the on the pipeline of projects that you have in the works."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:50:47",
+                                    "text": "And I'm just trying to separate what you would get in terms of growth from company-specific projects in total versus what you're seeing in terms of pressure in the macro."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:51:02",
+                                    "text": "Obviously, the net is that you're guiding for flat."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:51:05",
+                                    "text": "Just curious if that's plus 2 on projects, minus 2 on macro, or something less or more than that."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:51:14",
+                                    "text": "Again, just trying to isolate for your company-specific growth so that hopefully, when the market improves, and we see some macro improvement, we can layer your company-specific opportunities on top of that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "maryclarekenney",
+                            "segments": [
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:51:30",
+                                    "text": "Yes, thank you."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:51:31",
+                                    "text": "So I would say, we told you about the projects that we've got in the pipeline."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:51:37",
+                                    "text": "When I think about where we've been, we've added good strong business over the course of the last several years through ID, and we expect that to continue."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:51:50",
+                                    "text": "I think we've received questions over time around with broader macro forces that impacted industrial development."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:51:57",
+                                    "text": "And what I'd say on our side is our pipeline has continued to remain strong."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:52:03",
+                                    "text": "We have seen in a few areas where projects have ramped a little bit slower than what we originally expected due to the macro economy."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:52:12",
+                                    "text": "I think what we have to take into account here and without kind of getting into specifics of one versus the other, we had closures that impacted our network last year as well."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:52:21",
+                                    "text": "And so that was primarily concentrated, and we talked about those in the pulp and paper mill side of the business as some of our customers were driving efficiency within their own business."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:52:32",
+                                    "text": "But still net of that, we see incremental opportunity with ID."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:52:36",
+                                    "text": "And so I can't project the full future in terms of will we see something else happen this year in the matter of a closure, but for right now, we think this is certainly a net positive for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:52:53",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:52:53",
+                                    "text": "Ravi Shanker, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ravishanker",
+                            "segments": [
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:53:05",
+                                    "text": "Just a two-parter for Kevin."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:53:07",
+                                    "text": "I think you highlighted some cost headwinds in your commentary, incentive comp and a couple of other things."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:53:13",
+                                    "text": "Can you just give us a little more color there on quantity and timing of those items?"
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:53:19",
+                                    "text": "And also, you guys have said a couple of times that you're pivoting to 2027 and the productivity actions."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:53:26",
+                                    "text": "Can you just unpack that a little bit more?"
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:53:28",
+                                    "text": "Kind of is that because the 2026 cake gets pretty much baked and kind of any incremental gains that are going to come in '27, or is it because the nature of those actions are more long term?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinboone",
+                            "segments": [
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:53:43",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:53:45",
+                                    "text": "Well, first, just kind of unpacking the second quarter commentary."
+                                },
+                                {
+                                    "sync_id": "L452",
+                                    "time": "00:53:50",
+                                    "text": "The things I would like to point out, again, the engine overhaul is that we pointed out some additional costs with obviously, transaction cost."
+                                },
+                                {
+                                    "sync_id": "L453",
+                                    "time": "00:54:02",
+                                    "text": "And then I did highlight that on the fuel side, with the higher fuel price, you'll see some of that flow through from the margin profile."
+                                },
+                                {
+                                    "sync_id": "L454",
+                                    "time": "00:54:10",
+                                    "text": "And so outside of that, probably not going to be a little bit more specific."
+                                },
+                                {
+                                    "sync_id": "L455",
+                                    "time": "00:54:13",
+                                    "text": "But I would say probably from a PS&O perspective, on a sequential basis, not the normal seasonality that you would see there based on some of those items I discussed."
+                                },
+                                {
+                                    "sync_id": "L456",
+                                    "time": "00:54:25",
+                                    "text": "Why I'm talking about, and why the team is talking about the efforts around 2027 is, yes, we do have a plan in place for '26."
+                                },
+                                {
+                                    "sync_id": "L457",
+                                    "time": "00:54:37",
+                                    "text": "Are we going to hopefully find things?"
+                                },
+                                {
+                                    "sync_id": "L458",
+                                    "time": "00:54:39",
+                                    "text": "As Mike said, he's finding things all the time."
+                                },
+                                {
+                                    "sync_id": "L459",
+                                    "time": "00:54:41",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L460",
+                                    "time": "00:54:42",
+                                    "text": "What we want to do is create a muscle, as Steve said, in the cadence of continuous improvement."
+                                },
+                                {
+                                    "sync_id": "L461",
+                                    "time": "00:54:48",
+                                    "text": "And so obviously, those things that we want to do in 2027, we got to start now and have a plan together by the middle of the year, so we can execute on that."
+                                },
+                                {
+                                    "sync_id": "L462",
+                                    "time": "00:54:57",
+                                    "text": "And obviously build momentum, and we talk about exit rates in any given year, and we want to build an exit rate in the '26 and in '27 to make sure we're delivering on year-over-year improvement consistently."
+                                },
+                                {
+                                    "sync_id": "L463",
+                                    "time": "00:55:10",
+                                    "text": "And so that's going to be something that the team is focused on for the remainder of this quarter and going into next year."
+                                },
+                                {
+                                    "sync_id": "L464",
+                                    "time": "00:55:16",
+                                    "text": "And obviously, the 100-plus initiatives that we have for this year, we got to make sure we stay on track and continue to add to those as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L465",
+                                    "time": "00:55:34",
+                                    "text": "David Vernon, Bernstein."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidvernon",
+                            "segments": [
+                                {
+                                    "sync_id": "L466",
+                                    "time": "00:55:36",
+                                    "text": "So if we think about the framework for the guidance, the 5% top line, obviously, or including fuel, I'm just wondering if you're also getting a little bit more optimistic or less optimistic on the volume side."
+                                },
+                                {
+                                    "sync_id": "L467",
+                                    "time": "00:55:46",
+                                    "text": "And as I say a disaggregation between sort of price and quantity in the updated guidance."
+                                },
+                                {
+                                    "sync_id": "L468",
+                                    "time": "00:55:51",
+                                    "text": "And then Mike, when you look at the headcount of the staffing level you're at right now, are you at a level where you feel comfortable being able to handle sort of low single-digit growth, or are we going to be needing to kind of refill the talent pool a little bit?"
+                                },
+                                {
+                                    "sync_id": "L469",
+                                    "time": "00:56:06",
+                                    "text": "I'm just wondering how you're thinking about head count underlying the guidance that you gave us today?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinboone",
+                            "segments": [
+                                {
+                                    "sync_id": "L470",
+                                    "time": "00:56:15",
+                                    "text": "On the revenue side, I think Maryclare and both Steve kind of highlighted that the majority of our upward pressure on our guidance in terms of the revenue or upside that we talked about, it's largely around the fuel side of things and energy costs, but those are impacting positively some markets."
+                                },
+                                {
+                                    "sync_id": "L471",
+                                    "time": "00:56:34",
+                                    "text": "Certainly, there's a lot of moving parts to the economy right now."
+                                },
+                                {
+                                    "sync_id": "L472",
+                                    "time": "00:56:38",
+                                    "text": "We're watching that."
+                                },
+                                {
+                                    "sync_id": "L473",
+                                    "time": "00:56:39",
+                                    "text": "But Maryclare to touch on that we exited the first quarter positively."
+                                },
+                                {
+                                    "sync_id": "L474",
+                                    "time": "00:56:44",
+                                    "text": "And we'll see if that continues."
+                                },
+                                {
+                                    "sync_id": "L475",
+                                    "time": "00:56:46",
+                                    "text": "We're hopeful that continues."
+                                },
+                                {
+                                    "sync_id": "L476",
+                                    "time": "00:56:47",
+                                    "text": "And some of that, a small amount of that has been embedded in our forward guidance, and then I'll to it over to Mike."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcory",
+                            "segments": [
+                                {
+                                    "sync_id": "L477",
+                                    "time": "00:56:55",
+                                    "text": "Yes, David."
+                                },
+                                {
+                                    "sync_id": "L478",
+                                    "time": "00:56:56",
+                                    "text": "Look, we feel comfortable right now with our crude headcount levels."
+                                },
+                                {
+                                    "sync_id": "L479",
+                                    "time": "00:56:59",
+                                    "text": "We may see an uptick in in the T&E labor in Q2 to Q3, where we see generally a little bit of higher volume and some peak vacation time."
+                                },
+                                {
+                                    "sync_id": "L480",
+                                    "time": "00:57:08",
+                                    "text": "But we're going to continue to carefully manage our attrition levels."
+                                },
+                                {
+                                    "sync_id": "L481",
+                                    "time": "00:57:12",
+                                    "text": "And we're always looking for ways to be effective and productive with our workforce, but we're staying very close with Maryclare and her team to ensure we're hiring for volume where we need it."
+                                },
+                                {
+                                    "sync_id": "L482",
+                                    "time": "00:57:20",
+                                    "text": "So we're comfortable right now though."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L483",
+                                    "time": "00:57:25",
+                                    "text": "And ladies and gentlemen, that concludes our question-and-answer session as well as today's call."
+                                },
+                                {
+                                    "sync_id": "L484",
+                                    "time": "00:57:31",
+                                    "text": "We thank you for your participation, and you may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

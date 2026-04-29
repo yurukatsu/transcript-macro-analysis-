@@ -1,0 +1,64 @@
+{
+    "EventId": 16699491,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Charter Communications Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T18:30:56.693000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "4023663F-D3E3-47B1-9EA4-D5F63B6A3844",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Charter Communications Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CHTR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0801877B-E884-4F77-B324-E67C26A4078D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1561833A-0E9E-423C-ABF5-FF6B618ED846"
+    },
+    "Transcript": {
+        "TranscriptId": "56AB0BAD-6DB3-4C92-B987-6A6A4C8DC3FF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

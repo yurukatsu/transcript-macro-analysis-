@@ -1,0 +1,60 @@
+{
+    "EventId": 16735281,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Jewett-Cameron Trading Company Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-13T23:14:44.683000",
+    "Duration": {
+        "StartDateTime": "2026-04-13T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-13T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Jewett-Cameron Trading Company Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "JCTC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-13T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5840C258-BCD6-446E-A052-CDC0D0F7CC73"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B026117D-A161-48A2-B24A-F15F9FBE9E8B"
+    },
+    "Transcript": {
+        "TranscriptId": "EC01CB05-FB30-4B35-AAB6-956E3FC27F10",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

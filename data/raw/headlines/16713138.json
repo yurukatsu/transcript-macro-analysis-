@@ -1,0 +1,71 @@
+{
+    "EventId": 16713138,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Cheche Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-02T14:43:02.277000",
+    "Duration": {
+        "StartDateTime": "2026-04-02T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-02T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Cheche Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CCG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-02T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883468982",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-02T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EA2ECDD9-6903-439C-A50F-495E5E5130E5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-03T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "48011B08-9EDD-4628-B2B5-0351172A65B0"
+    },
+    "Transcript": {
+        "TranscriptId": "B91192F4-14AD-42E4-98E4-610805C923ED",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

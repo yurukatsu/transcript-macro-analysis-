@@ -1,0 +1,71 @@
+{
+    "EventId": 16704899,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Innovative Food Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-02T00:18:19.023000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T20:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T20:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Innovative Food Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IVFH.PK"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T20:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-3052241968",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T22:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CB0096ED-F992-453E-9E9A-4FFE26F8E574"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-01T20:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AC2B552D-0750-44B0-A7B6-119E88ABFF51"
+    },
+    "Transcript": {
+        "TranscriptId": "DF36D5C4-6EB6-4E8C-B78F-A5F8DDD45F6D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16720362,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Intel Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T00:55:52.077000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "7C6056AD-4F8F-496D-AFE4-4EDD390A7BEF",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Intel Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "INTC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D837B547-FCA5-4935-A624-6FB15B1310F5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5B8589D5-B92F-4D64-8A5B-E3D573099B98"
+    },
+    "Transcript": {
+        "TranscriptId": "F9CD009C-F087-44CC-B6EF-32A6A4612E1A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

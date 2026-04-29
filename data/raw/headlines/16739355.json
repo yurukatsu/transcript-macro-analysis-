@@ -1,0 +1,71 @@
+{
+    "EventId": 16739355,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Opera Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T17:58:53.767000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Opera Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OPRA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002676316",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0883A16E-B9AA-4F0E-BEDF-271A776B3914"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "80CD267A-2106-4A16-8E6F-FBE57FD37832"
+    },
+    "Transcript": {
+        "TranscriptId": "26169A0E-9A35-4F6E-BB9A-9A3D0B349291",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

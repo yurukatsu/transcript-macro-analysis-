@@ -1,0 +1,75 @@
+{
+    "EventId": 16672976,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Wells Fargo & Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-25T13:52:29.573000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "94F0E867-F7DE-4261-BC99-5300A89E34B2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Wells Fargo & Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WFC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8886739782",
+        "Password": "8320644#",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "64337ED8-585C-4900-8394-4E8DE6BC3981"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-15T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A33B8F14-FA5E-4624-86E5-860DCDB1AC66"
+    },
+    "Transcript": {
+        "TranscriptId": "CD251066-E199-4557-AE21-F415DB73BBB1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

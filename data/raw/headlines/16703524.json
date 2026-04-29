@@ -1,0 +1,60 @@
+{
+    "EventId": 16703524,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Bank of Hawaii Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T20:02:11.460000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T18:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T18:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bank of Hawaii Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BOH.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T18:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T20:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "664DE887-7381-42C1-BB79-D7593ACC14CA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "52F68D99-83A4-4633-9EAD-2CB0210708A1"
+    },
+    "Transcript": {
+        "TranscriptId": "2ECA7F9B-207C-472D-9125-ABDF1EA75FA8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

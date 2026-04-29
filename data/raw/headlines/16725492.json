@@ -1,0 +1,71 @@
+{
+    "EventId": 16725492,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Flexsteel Industries Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T15:07:53.880000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Flexsteel Industries Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FLXS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8338161123",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "552A4BBF-FFA7-4DF0-A3D0-13D680B79C75"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "54246BC5-13D3-4DCF-BC42-795E47478F67"
+    },
+    "Transcript": {
+        "TranscriptId": "6F1869A1-6A06-4D21-BBEE-ECA95D141B2C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

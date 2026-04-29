@@ -1,0 +1,64 @@
+{
+    "EventId": 16720304,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Bank Ozk Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T19:45:22.393000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "EA82CB1D-64ED-4B50-AF8A-D7C3C2FBCEEB",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Bank Ozk",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OZK.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "74DA8835-9C37-46E7-9AEC-49C35A318351"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C462F506-3C5C-4D7D-B4DD-9DA163D2EA86"
+    },
+    "Transcript": {
+        "TranscriptId": "FC69CF6F-5B67-4042-B0DB-2CED8CD4D72C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

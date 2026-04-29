@@ -1,0 +1,71 @@
+{
+    "EventId": 16725665,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 SmartFinancial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-20T17:26:02.080000",
+    "Duration": {
+        "StartDateTime": "2026-04-20T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-20T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "SmartFinancial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SMBK.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-20T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "156265",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-20T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "94AB2DBE-8544-46F8-B468-5E623A16752C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-21T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3899658E-06D2-43D8-8DAF-423EC10CD94E"
+    },
+    "Transcript": {
+        "TranscriptId": "B8251C64-3C80-44AC-A9A3-9EB9CEBAF15F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

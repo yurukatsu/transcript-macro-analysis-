@@ -1,0 +1,60 @@
+{
+    "EventId": 16673402,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Select Medical Holdings Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T17:46:15.280000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Select Medical Holdings Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SEM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FCFBB210-7222-49B5-AC0E-7D2327C04924"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E2CBAE78-E0AE-48FD-B7F8-2D8C0D4B48C4"
+    },
+    "Transcript": {
+        "TranscriptId": "3013F8ED-B6FD-4472-84EA-7FF86417CF1B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

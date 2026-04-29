@@ -1,0 +1,64 @@
+{
+    "EventId": 16719395,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 RTX Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T20:46:01.280000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "D2B259BF-6827-4808-9703-934E60141B11",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Rtx Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RTX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1CCCA5D6-A4C6-425C-AF76-7361A9270BC4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E06C315F-069E-460A-9D56-2643F746B010"
+    },
+    "Transcript": {
+        "TranscriptId": "645F58DD-366D-4E24-A993-874D11B68FBD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

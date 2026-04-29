@@ -1,0 +1,64 @@
+{
+    "EventId": 16713387,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Adobe Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T14:10:41.650000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "B8A09B97-12A1-4E55-B07A-31B83ACC364A",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Adobe Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ADBE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "604EC651-7D72-4FDD-BF1E-857E1F1453B2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-15T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BD47A14E-254E-4939-B200-A840CC135939"
+    },
+    "Transcript": {
+        "TranscriptId": "6DAAD6EF-DE79-41B6-918A-0598780FC426",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

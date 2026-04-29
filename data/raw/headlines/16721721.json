@@ -1,0 +1,71 @@
+{
+    "EventId": 16721721,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 New Horizon Aircraft Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-14T16:07:00.930000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "New Horizon Aircraft Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HOVR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062 ",
+        "Password": "835351",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6D6E635A-B223-4F1C-A02B-1A79D393586E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-15T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6AB66809-0AE9-49DD-A9BD-75EE7FD1F2C8"
+    },
+    "Transcript": {
+        "TranscriptId": "AA412761-0806-45CE-B9B7-F0BDBA48F208",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

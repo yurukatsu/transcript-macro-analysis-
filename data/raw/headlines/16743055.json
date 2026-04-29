@@ -1,0 +1,71 @@
+{
+    "EventId": 16743055,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Amber International Holding Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T15:33:21.127000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Amber International Holding Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AMBR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8445393703",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0DB25082-D875-4F71-957F-889CBA301F06"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5D62AE12-D88A-4A47-8CE9-03CE8EA9507E"
+    },
+    "Transcript": {
+        "TranscriptId": "563D93B4-8A5C-4045-B2FD-E55201D4177F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

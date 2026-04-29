@@ -1,0 +1,75 @@
+{
+    "EventId": 16730930,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Travel + Leisure Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T15:20:18.307000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "EBFBF85E-5B04-4668-AF0F-1844642DAC11",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Travel + Leisure Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TNL.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8777334794",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "916F6813-0157-45D8-BCDB-9220536D0856"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-07-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1435D74E-B4D1-423C-811A-28F5BA29D952"
+    },
+    "Transcript": {
+        "TranscriptId": "16746208-03A0-4D43-98D8-63F5B0C2F329",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

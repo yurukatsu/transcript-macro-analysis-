@@ -1,0 +1,75 @@
+{
+    "EventId": 16512659,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Ryder System Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T18:42:47.260000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "4B0514EC-8971-4DE3-8C93-CC5F6A2E9769",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Ryder System Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "R.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8003306710",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D307D707-0F38-46A1-98C7-6FE30FEA954D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EADCC864-0FAA-4C97-8CF0-E06A3A0E3F64"
+    },
+    "Transcript": {
+        "TranscriptId": "F9569304-713A-476D-93A4-149E1F33935F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

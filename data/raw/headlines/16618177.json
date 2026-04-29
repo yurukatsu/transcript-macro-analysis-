@@ -1,0 +1,71 @@
+{
+    "EventId": 16618177,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Sensient Technologies Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-26T22:41:36.077000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Sensient Technologies Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SXT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8444923726",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F99D1C9B-D560-4255-9EC1-79429AE16F86"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9107B927-DFD3-42E7-8D93-5C8667168CED"
+    },
+    "Transcript": {
+        "TranscriptId": "92B925EA-9EE1-4EB1-A94B-39CE5CE46A70",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

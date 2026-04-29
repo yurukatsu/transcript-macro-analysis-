@@ -1,0 +1,60 @@
+{
+    "EventId": 16701006,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Stock Yards Bancorp Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T20:55:42.127000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Stock Yards Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SYBT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4B51B88D-5471-4CC4-85F2-55762AC6343A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "96682F32-6C16-4199-A161-F338408FAF6E"
+    },
+    "Transcript": {
+        "TranscriptId": "0476C6DB-8FB0-4DE1-A81C-1C40D3B82551",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

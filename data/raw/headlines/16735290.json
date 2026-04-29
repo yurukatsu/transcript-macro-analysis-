@@ -1,0 +1,71 @@
+{
+    "EventId": 16735290,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Varonis Systems Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T00:00:30.633000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Varonis Systems Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VRNS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774259470",
+        "Password": "13759886",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "866ACA06-0E60-4067-9537-A413001084DA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1A2C4979-6120-47B7-BE7C-B5936E774988"
+    },
+    "Transcript": {
+        "TranscriptId": "D80D7C30-9A92-42F5-916C-6877ACB10C51",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

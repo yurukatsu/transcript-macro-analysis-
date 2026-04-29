@@ -1,0 +1,71 @@
+{
+    "EventId": 16709708,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Cloudastructure Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-01T19:55:45.613000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Cloudastructure Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CSAI.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-9735280011",
+        "Password": "708707",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E9A95F88-B4BD-47AF-98C0-30CC61CAA782"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4296546F-92D9-4C78-A179-20F0B3FA6690"
+    },
+    "Transcript": {
+        "TranscriptId": "5C6125FD-D664-41B0-8992-EA526CD7B033",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

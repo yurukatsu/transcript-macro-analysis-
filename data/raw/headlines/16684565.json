@@ -1,0 +1,75 @@
+{
+    "EventId": 16684565,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Molina Healthcare Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T14:45:41.990000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "DE803420-5FF1-46DE-8CF5-41A8BBE058D4",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Molina Healthcare Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MOH.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8778830383",
+        "Password": "4352622",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3C4C8D7B-896B-4B60-9736-700C39AE4603"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E70149AF-D052-4B2B-B8D6-F88078C37816"
+    },
+    "Transcript": {
+        "TranscriptId": "8A07A55C-9EA8-4C62-8523-BC720EFCC075",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

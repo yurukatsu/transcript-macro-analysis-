@@ -1,0 +1,60 @@
+{
+    "EventId": 16671647,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Fuelcell Energy Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-03T20:24:00.040000",
+    "Duration": {
+        "StartDateTime": "2026-04-02T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-02T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Fuelcell Energy Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FCEL.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-02T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C083D60D-7458-45E3-A328-160FC18833AC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "00992E53-C520-43D4-A07A-0BB25817EE0C"
+    },
+    "Transcript": {
+        "TranscriptId": "683C3861-396A-4DDA-9493-D4D93161670E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

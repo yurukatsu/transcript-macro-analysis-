@@ -1,0 +1,64 @@
+{
+    "EventId": 16705134,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "VICI Properties Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T15:55:52.783000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "F7FD081B-D3CF-4AFE-A48F-BFCFF24D3EFD",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "VICI Properties Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VICI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "92A9EBB8-8FA2-4454-8157-1B8E278D4819"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6597BC67-A1CC-4054-B30A-A05C6F2B2B0C"
+    },
+    "Transcript": {
+        "TranscriptId": "3AEBC62D-40DE-4482-A677-730217816E74",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16683699,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "EQT Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-14T15:00:29.987000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "DC10634C-FA6F-46CE-9E3D-49F3C56881C1",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "EQT Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EQT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2F923F59-CEF4-41EB-8131-1E909DB30FAD"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-14T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FA8E9D0E-074C-4C6C-B328-0AC26C5EAFCB"
+    },
+    "Transcript": {
+        "TranscriptId": "F71717D6-4733-48C6-9260-CEF52CFF356B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

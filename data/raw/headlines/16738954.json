@@ -1,0 +1,71 @@
+{
+    "EventId": 16738954,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Ladder Capital Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T17:47:44.990000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Ladder Capital Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LADR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774074018 ",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F0B26D5D-CDA3-456E-80C6-E2B0A0FDA44E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "223B2C0A-44E4-4223-A9C9-DA1ABFB206B9"
+    },
+    "Transcript": {
+        "TranscriptId": "C5DF6FA4-12A5-4660-AEA2-94D5F30783A1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

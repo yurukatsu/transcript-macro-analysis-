@@ -1,0 +1,75 @@
+{
+    "EventId": 16688562,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Johnson & Johnson Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-15T20:40:56.387000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "46410FBF-4564-4FC8-9F91-C47DD7D4BB02",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Johnson & Johnson",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "JNJ.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8778693847",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A552FDC8-18C4-4106-BEB1-44B9BF048339"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-15T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "28FA16CD-0D3F-43F5-83BC-105C5219B154"
+    },
+    "Transcript": {
+        "TranscriptId": "0BFB0282-9975-4B84-AD5F-284B2BE6BAEB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

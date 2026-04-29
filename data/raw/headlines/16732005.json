@@ -1,0 +1,64 @@
+{
+    "EventId": 16732005,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 American Airlines Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T17:00:44.410000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "8CA88592-5E26-485B-9AA8-193622EC963A",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "American Airlines Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AAL.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "47FDAB67-E7AF-42CE-8F91-4EED0ECC0B92"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9AB40833-4DF9-4289-800C-234DBBE7D766"
+    },
+    "Transcript": {
+        "TranscriptId": "1A6BDEAE-887D-4D4B-952C-0CDEA8EE918A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

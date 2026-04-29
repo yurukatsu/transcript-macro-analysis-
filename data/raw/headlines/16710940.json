@@ -1,0 +1,64 @@
+{
+    "EventId": 16710940,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Corning Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T16:20:51.933000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "9F9C3573-AA29-4104-8310-2306B15DE2EE",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Corning Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GLW.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "80CCEF7A-3F35-46D3-8869-03AC0F57F175"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "67CBA290-A76C-429E-81C2-C7F4B5A0420E"
+    },
+    "Transcript": {
+        "TranscriptId": "8EE69377-C63F-4AB4-AC75-0EE451DCB999",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

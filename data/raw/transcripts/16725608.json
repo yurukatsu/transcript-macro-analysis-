@@ -1,0 +1,1040 @@
+{
+    "event_id": "16725608",
+    "last_edited": "2026-04-27T23:40:28Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138833137785\nEvent Name: Q1 2026 Rambus Inc Earnings Call\nEvent Date: 2026-04-27T21:00:00 UTC\n\nP: Operator;;\nC: John Allen;Rambus Inc;Interim Chief Financial Officer, Vice President\nC: Luc Seraphin;Rambus Inc;President, Chief Executive Officer, Director\nP: Kevin Garrigan;Jefferies LLC;Equity Analyst\nP: Tristan Gerra;Robert W. Baird & Co Inc;Analyst\nP: Aaron Rakers;Wells Fargo Securities LLC;Analyst\nP: Gary Mobley;Loop Capital Markets LLC;Analyst\nP: Sebastien Naji;William Blair Capital Partners;Equity Analyst\nP: Kevin Cassidy;Rosenblatt Securities Inc;Analyst\nP: Unidentified Participant;;\nP: Mark Lipacis;Evercore Inc;Equity Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "johnallen": {
+                "id": "johnallen",
+                "first_name": "John",
+                "last_name": "Allen",
+                "company_name": "Rambus Inc",
+                "position": "Interim Chief Financial Officer, Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "lucseraphin": {
+                "id": "lucseraphin",
+                "first_name": "Luc",
+                "last_name": "Seraphin",
+                "company_name": "Rambus Inc",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "kevingarrigan": {
+                "id": "kevingarrigan",
+                "first_name": "Kevin",
+                "last_name": "Garrigan",
+                "company_name": "Jefferies LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "tristangerra": {
+                "id": "tristangerra",
+                "first_name": "Tristan",
+                "last_name": "Gerra",
+                "company_name": "Robert W. Baird & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "aaronrakers": {
+                "id": "aaronrakers",
+                "first_name": "Aaron",
+                "last_name": "Rakers",
+                "company_name": "Wells Fargo Securities LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "garymobley": {
+                "id": "garymobley",
+                "first_name": "Gary",
+                "last_name": "Mobley",
+                "company_name": "Loop Capital Markets LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "sebastiennaji": {
+                "id": "sebastiennaji",
+                "first_name": "Sebastien",
+                "last_name": "Naji",
+                "company_name": "William Blair Capital Partners",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "kevincassidy": {
+                "id": "kevincassidy",
+                "first_name": "Kevin",
+                "last_name": "Cassidy",
+                "company_name": "Rosenblatt Securities Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": "Unidentified",
+                "last_name": "Participant",
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            },
+            "marklipacis": {
+                "id": "marklipacis",
+                "first_name": "Mark",
+                "last_name": "Lipacis",
+                "company_name": "Evercore Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Welcome to the Rambus first quarter fiscal year 2026 earnings conference call. (Operator Instructions) As a reminder, this conference call is being recorded."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I would now like to turn the conference over to John Allen, Interim Chief Financial Officer. You may begin your conference."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnallen",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, operator, and welcome to the Rambus first quarter 2026 results conference call. I am John Allen, Interim Chief Financial Officer at Rambus. And on the call with me today is Luc Seraphin, our CEO."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The press release for the results that we will be discussing today has been filed with the SEC on Form 8-K. We are webcasting this call along with the slides that we will reference during portions of today's call. A replay of this call can be accessed on our website beginning today at 5:00 PM Pacific Time."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our discussion today will contain forward-looking statements, including our expectations regarding projected financial results, financial prospects, market growth, demand for our solutions, other market factors, including reflections of the geopolitical and macroeconomic environment, and the effects of ASC 606 and reported revenue, among other items."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "These statements are subject to risks and uncertainties that may be discussed during this call and are more fully described in the documents we file with the SEC, including our 8-Ks, 10-Qs and 10-Ks. These forward-looking statements may differ materially from our actual results, and we are under no obligation to update these statements."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In an effort to provide greater clarity in the financials, we are using both GAAP and non-GAAP financial presentations in both our press release and on this call. A reconciliation of these non-GAAP financials to the most directly comparable GAAP measures has been included in our press release, in our slide presentation, and on our website at rambus.com on the Investor Relations page under Financial Releases."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In addition, we will continue to provide operational metrics such as licensing billings to give our investors better insight into our operational performance. The order of our call today will be as follows. Luc will start with an overview of the business. I will discuss our financial results, and then we will end with Q&A."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I will now turn the call over to Luc to provide an overview of the quarter. Luc?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Good afternoon, everyone, and thank you for joining us. We opened 2026 with a strong first quarter, meeting our financial targets and broadening our portfolio to address the accelerating demands of AI. The quarter reflects solid momentum as we execute against our roadmap to support long-term profitable growth for the company. This is an exciting time for Rambus, and we are well positioned to capitalize on the market trends in the data center and AI."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "For decades, we have developed foundational technologies and solutions across a wide range of memory and interconnects. Data heritage positions us well as systems become more diverse, memory-dependent, and performance-driven. To give more context, there are several market and technology trends playing out across the data center and AI that continue to work in our favor."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As AI adoption accelerates and Inference use cases expand, workloads are becoming more persistent and context-rich, and performance is increasingly defined by how efficiently data can be stored, accessed, moved, and secure."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "To support these workloads, AI infrastructure is becoming more complex and is heterogeneous, combining a mix of traditional and AI server platforms to support orchestration, data management, and real-time execution at scale. At the same time, the expansion of Inference and particularly agentic AI with continuous reasoning and multi-step workflows is driving more always-on activity and placing even greater demands on memory capacity, bandwidth, latency and power efficiency."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Together, these trends are driving new memory and connectivity architectures to support purpose-built solutions across a wider range of use cases and form factors. This increases our opportunities for richer chip content and broader adoption of our industry-leading IP, reinforcing our position for sustainable long-term growth."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now let me turn to our quarterly results, starting with our chip business. Our performance reflects strong execution and ongoing leadership in our core DDR5 RCD chips. We delivered product revenue of $88 million in Q1, in line with our guidance and up 15% year-over-year. Looking ahead, we expect to deliver a double-digit product revenue growth in the second quarter."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We continue to see increasing customer adoption of new products and remain well positioned to support the ramp of next-generation platforms as they enter the market."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We continue to execute on our strategy of delivering comprehensive, industry-leading chip solutions to address growing customer and market requirements. As I mentioned in my opening remarks, we recently expanded our product portfolio with the introduction of our chipset for JEDEC-standard LP-DDR5X SOCAMM2 modules, building on the same signal and power integrity expertise we have applied across multiple generations of DDR."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This chipset is the first offering in our roadmap of LPDDR-based server module solutions and includes new voltage regulators as well as the SPD Hub to support reliable, power-efficient server-pass operation. As part of that roadmap, we are actively working with industry partners on the definition and development of LPDDR6-based SOCAMM2 solutions, which would offer a natural upgrade path for future generation AI platforms."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As AI server architecture is diversified to address varying performance, power efficiency, and form factor requirements, some platforms are now leveraging LPDDR-based memory. While LP memory offers attractive power characteristics, it was originally designed for mobile environments with very short signal paths and tight power margins, making reliable deployment in server systems inherently challenging."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The SOCAMM2 addresses these limitations through a compact CPU-proximate module architecture with optimized signal routing and localized power management to enable LPDDR modules to operate in server environments. The Rambus SOCAMM2 chipset enables power-efficient, reliable operation of up to 9.6 gigabit per second in a compact module form factor."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As LP-based server modules scale to higher speeds and bandwidth in future generations, they will require increasingly sophisticated interface power and control functionality. This progression is similar to what we have seen in DDR-based server modules and reinforces our opportunity to extend our roadmap of high-value chip content across memory types in the future."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As I mentioned previously, the ongoing expansion of AI is driving demand for a broader range of memory types and form factor. To meet these needs, we continue to build on our leadership solutions in DDR5, including chipsets for RDIMM and MRDIMM and selectively expand our roadmap of novel solutions as they begin to play a complementary role in heterogeneous systems."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With active engagement across customers and ecosystem partners, we are helping shape next-generation server modules, reinforcing the opportunities for richer chip content and sustained growth."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Turning now to Silicon IP, we saw strong customer traction in the first quarter with continued design wins at Tier 1 companies and growing engagement across our portfolio. We remain focused on delivering industry-leading premium IP that enables differentiated solutions for AI in the data center, including accelerators and networking chips across a wide range of architectures."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "There's increasing momentum for custom silicon in AI, especially among hyperscalers, as they tailor hardware to their own software stacks and deployment needs, optimizing for performance, power efficiency, and total cost at scale. This is driving an accelerating pace of design and expanding demand for value-added IP to support memory bandwidth, advanced connectivity, and security."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "During the quarter, we saw growing traction for our value-added PCIe Retirement Switch IP to support increasingly complex AI systems across scale-up and scale-out environments. We also expanded our memory IP portfolio with the introduction of the industry's fastest HBM4E controller, setting a new benchmark for AI accelerator memory throughput."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In addition, we launched a new network security engine designed for ultra-ethernet to protect distributed AI clusters. All of these IP offerings are in great demand and further strengthen our position as a critical enabler of next-generation compute and connectivity solutions for AI infrastructure."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In summary, we executed well in the first quarter. We delivered solid results and expanded our offerings for both chips and IP to extend our leadership in our core markets. As we look ahead, Rambus is well-positioned to capitalize on the megatrends in data center and AI. Our sustained technology leadership, disciplined execution, and increasing traction across our portfolio of leadership products will continue to fuel our results."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With that, we expect strong growth in 2026, and I'm confident in our long-term trajectory. As always, I want to thank our customers, partners, and employees for their continued trust and support."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now, I turn the call over to John to work through the financials. John?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnallen",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, Luc. I'd like to begin with a summary of our financial results for the first quarter on slide 3. We delivered first quarter revenue and earnings in line with our guidance with solid contributions from each of our diversified businesses. We also continued our strong track record of cash generation. This performance reflects the continued strength in our business model. Our strong balance sheet and disciplined capital allocation enable us to invest in growth initiatives while returning value to shareholders."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Let me now provide you a summary of our non-GAAP income statement on slide 5. Revenue for the first quarter was $180.2 million, which was in line with our expectations. Royalty revenue was $69.6 million, while licensing billings were $70.8 million. The difference between licensing billings and royalty revenue mainly relates to timing as we do not always recognize revenue in the same quarter as we bill our customers."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Product revenue was $88 million, representing 15% year-over-year growth, driven by continued strength in DDR5 products and ramping new project contributions. Contract and other revenue was $22.6 million, consisting predominantly of Silicon IP. As a reminder, only a portion of our Silicon IP revenue is reflected in contract and other revenue, and the remaining portion is reported in royalty revenue, as well as in licensing billings."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Total operating costs, including cost of goods sold for the quarter were $104.6 million. Operating expenses of $69.9 million were up sequentially due to seasonal payroll-related taxes in connection with equity investing. Interest and other income for the quarter was $6.9 million. Using an assumed flat tax rate of 16% for non-GAAP pre-tax income, non-GAAP net income for the quarter was $69.3 million."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now, let me turn to the balance sheet details on slide 6. We ended the quarter with cash, cash equivalents, and marketable securities totaling $786 million, up $24 million from Q4 2025 with strong operating cash of $83 million, partially offset by $38 million in taxes paid on equity vesting and $17 million in capital expenditures."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We increased our inventory balance by $14 million during the quarter and expect to continue building inventory strategically in the second quarter. Our strong balance sheet gives us the flexibility to increase inventory, to support our product revenue growth, and manage through potential supply chain constraints. First quarter depreciation expense was $8.5 million. Free cash flow in the quarter was $66.3 million."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Let me now review our non-GAAP outlook for the second quarter on slide 7. As a reminder, the forward-looking guidance reflects our best estimates at this time, and our actual results could differ materially from what I'm about to review."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In addition to the non-GAAP financial outlook under ASC 606, we also provide information on the licensing billings, which has been operational metric that reflects amounts invoiced to our licensing customers during the period adjusted for certain differences."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We expect revenue in the second quarter to be between $192 million and $198 million. We expect product revenue to be between $95 million and $101 million, a sequential increase of 11% at the midpoint of guidance. We expect royalty revenue to be between $72 million and $78 million and licensing billings between $76 million and $82 million."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We expect Q2 non-GAAP total operating costs, which includes cost of sales, to be between $114 million and $110 million. We expect Q2 capital expenditures to be approximately $14 million. Non-GAAP operating results for the second quarter are expected to be between a profit of $78 million and $88 million."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "For non-GAAP interest and other income and expense, we expect $7 million of interest income. We expect non-GAAP tax expenses to be between $13.6 million and $15.2 million in Q2. We expect Q2 share count to be 110 million diluted shares outstanding. Overall, we anticipate Q2 non-GAAP earnings per share to range between $0.65 and $0.73."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Let me finish with a summary on slide 8. In closing, we delivered solid results in line with our objectives, driving ongoing profitability and cash generation. Our diversified portfolio remains a core strength, with each of the businesses contributing meaningfully to our performance."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our patent licensing business continues to deliver consistent, predictable performance, supported by the long-term agreements we have in place. Our Silicon IP business is well positioned, driven by critical interconnect and security technologies, addressing the accelerating demand for AI solutions. Our product business grew 15% year-over-year and is poised for sequential growth in the second quarter. We remain focused on delivering long-term shareholder value with year-over-year revenue growth in 2026."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Before I open the call up to Q&A, I would like to thank our employees for their continued teamwork and execution."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With that, I'll turn the call back to our operator to begin Q&A. Can we have our first question?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Kevin Garrigan, Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevingarrigan",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Can you just help us think about your product revenue into the June quarter? So last quarter, you discussed the low double-digit revenue impact from a one-time OSAT issue. And I think we may have been expecting a larger sequential increase for June just kind of given the strong -- how strong demand has been. So can you just walk us through the drivers for the June quarter product revenue, and why the recovery might be a little bit more measured?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, Kevin. Yes, sure. So the first thing I would say is that the issue that we had talked about in the prior call is behind us. Everything is being resolved, and it's a question now for us to restabilize the supply chain, which we are doing, and we see a normalization of that supply chain. So it is behind us."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And the revenue for Q2 is guided at 11% over Q1. So that's the right trajectory. And we continue to expect to grow sequentially after that in an environment where our footprint continues to be very strong. I mentioned in earlier call that it was an older generation of DDR5. If the market is transitioning from Gen 2 to Gen 3, which is a good catalyst for us."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So I would say we met or we guide to double-digit in the second quarter. We met what we said we would meet on the operational strain in Q1, and we will continue to grow sequentially quarters after that. We don't see any issue with the demand, and we don't see any more issues with the quality issue that we had in Q1. So we feel quite confident for the rest of the year as the market moves from Gen 2 to Gen 3."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevingarrigan",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. Great. And then just as a follow-up on your LPDDR5 SOCAMM2 server module chipset, when would you expect to start seeing revenue from this chipset? And what kind of milestones should we watch to gauge traction."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I would see this as having a very good strategic impact at this point in time. The financial impact in the short run this year is going to be very minimal, just because the volumes are very small for this type of solutions. As a reminder, it only addresses a very small portion of the AI workloads. The volumes are small, the content is small as well. But strategically, I wouldn't put it in the model for 2026, but it's strategically very, very important because there is a trend to look at LPDDR in the server environment in the long run."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "LPDDR still has issues to address the server requirements, but it also has traction. It has benefits. So we see this as a stepping stone for us. It builds on the fact that over the last few years, we have developed our product line as chipset. So we have the whole chipset for the SOCAMM2."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We have our own teams for power management development, and these are the two new chips that we are proposing for this solution. So we see this as a stepping stone. It allows us to engage with us with other AI players in the industry. And we are working on next generation as well. But I don't think that the financial impact is going to be significant this year, just given the volumes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Tristan Gerra, Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tristangerra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "A quarter ago, you highlighted shortages and sounded a little bit maybe not cautious, but muted on the growth opportunity, and you provided a fairly muted data center unit forecast. How are shortages for component potentially impacting your revenue this year? What are you seeing that's different now than a quarter ago?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And given the outlook for DRAM to remain very tight next year, how should we look at your product revenue growth? And specifically, your RCD growth with -- excluding the new product layers that will be adding on to that from a year-over-year growth standpoint? So in other words, would you expect the same type of growth next year, year-over-year versus this year?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And I understand you're not guiding for next year but just wanted to get a bit more color on what you see in the market that potentially could constrain on your growth. And clearly, that's an issue for a lot of other companies as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. Thank you, Tristan. First of all, let me say a few words about the demand. We do see demand continue to grow for standard servers, which is good for us with agentic AI in particular. We expect the server market to grow faster this year than last year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We model it at low double-digit growth because despite the excitement around AI, there's also a large portion of the server market that is not AI-related. But we do see demand growing on the service side, which is really a good catalyst for us. But as we said last quarter, we're watching the situation with supply, especially on the back end. Certainly, since last quarter, the situation has not improved. We're working with our suppliers."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But the lead times are long. And there is tension on the back end. So we take this into account when we forecast our business. This is one factor. The other factor that affects or that comes into play when we forecast is the timing of launch of new platforms in the market."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As you know, it's been the case in the past for us, the launch of our new products depends on the launch of new platforms in the market, and that's the dependency that we have. So we don't see the situation as materially different than what we saw in Q1. But from a supply standpoint, things have not improved. And really expect the supply situation to be tight going into 2027 as well when we talk to industry players."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tristangerra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. That's useful. And then as my follow-up question. Any additional color on the MRDIMM opportunity? I know you've talked in the past about some very neutral shipments late this year. Specifically, within fencing. Any additional color as to where it could be in terms of revenue in '27?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I think you've talked in the past about your expectation that you probably fully realize that $600 million SAM for MRDIMM by '28. So what should we be looking at for next year kind of in between? And what's really driving that? What's going to be driving the demand? Is it going to be mostly influencing? And any additional color you may have beyond what you've said in the past on customer interest for this technology, and where it's going to ramp?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, Tristan. First, we continue to make progress in the launch of these products and the interaction with our customers on this MRDIMM. We're excited by the opportunity. For the reasons we've always talked about larger capacity, larger bandwidth in the same ecosystem, so the adoption is easier. The main, I would say, factor affecting the ramp of our MRDIMM is going to be the timing of the launch of the platforms from Intel and AMD in particular, where they do have this capability attached in the next-generation platform."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So we continue to see the ramp starting in 2027 in earnest and a SAM at this point in time, which we still value at about $600 million. As I keep saying, the SAM once the products are in the market and we get feedback and the market gives us feedback, we're going to have a much better view of that SAM. But at this point in time, this is the right number to keep in mind."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Aaron Rakers, Wells Fargo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "aaronrakers",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I guess kind of just building off that last question first. When you kind of think about the $600 million incremental opportunity around MRDIMM, I can appreciate that there's a lot of unknown variables at this point. But I'm just curious as you rolled up that expectation, what assumption are you making in terms of attach rate on AMD Venice and Diamond Rapids at this point? And how might that evolve?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I mean, I would assume that you're being rather conservative on that attach rate at this point? And then also on that, how do you see CSL starting to play out?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "At this point in time, we modeled a lower attach rate. As I said, until -- in my experience, until the product is in the market, it's hard to make those models more significant. There are a lot of variables coming into play. As we just said, the most important one is the timing of rollout of these platforms in the market."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "There's also the whole situation with DRAM pricing and the prices of modules and how our customers' customers are going to make the decisions between the combination of modules they want to have in the current memory cycle environment. So we model, I would say, a conservative percentage for MRDIMM at this point in time. But ramp will start when the platforms ramp in the market, and that's when we're going to have a better view."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "aaronrakers",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And any thoughts on CSL?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Oh, sorry, I missed the second part of your question, sorry, Aaron. CSL, we do have very good traction on our IP business. We are not planning to launch a semiconductor product at this point in time. We do have this on our shelves, if you wish, as we designed one a couple of years ago. But we do see the -- with agentic AI, we do see demand for standard DIMMs and MRDIMMs as being the main benefactors of that. And that's where we will continue to focus our attention."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "aaronrakers",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. And then final -- one final quick one. When you guys talk about the opportunity to grow sequentially in product revenue into the back half of the calendar year, I'm curious if you were asked about seasonality in the second half versus first half, if there's anything that changes your views maybe relative to the last couple of years on -- I think you've seen some decent growth second half versus first half."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. Thanks, Aaron. That's a good observation. We actually do see second half shaping out slightly different than the first half, better growth in the second half. A lot of times it had to do with the launch of new platforms. They typically beat the market if they are on time in the second half of the year, and that's where you have more products there."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But even if you look at the first half of this year at the midpoint of our guidance in Q2, and you look at the first half of last year, we're still growing close to 18%. So the first half, despite our issue in Q1 is still much higher than the first half of last year. And we believe the second half is going to show growth. We do see some seasonality. And typically, our second half is stronger than our first half."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Gary Mobley, Loop Capital."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "garymobley",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "If I take the sum of your license billing in your contract and other revenue in the first half of this year for the results in the guide and compare that to the same period last year, it looks like you're generating some abnormally strong growth. Is that due to any sort of variance in the patent licensing? Or should I take this to mean that your Silicon IP business might actually be running north of $150 million annually right now?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So thanks, Gary. We can see some quarter-to-quarter variations in these two categories just for the nature of the business. I would say that underlying this, we see very good traction on our Silicon IP business. Actually, AI has an impact on our Silicon IP business, which is also very positive as people who develop custom solutions for AI by looking for new interfaces and new security solutions like the ones I mentioned in the prepared remarks."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So we do have very good traction on the Silicon IP business, and we continue to expect this business to grow 10% to 15% a year based on that. Our other business, our patent licensing business, it can also be changing from quarter-to-quarter. We do renew agreements on a regular basis. And sometimes, these agreements are structured in different ways, depending on the customers and what they want to do. So we have some strong quarters, some quarters that are not too good."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But on average, this business continues to be stable at $200 million, $220 million. So I would say I would not pay too much attention on the quarterly split on these revenues. But the fundamentals are really, really good. What I would add to this is, if you look at our patent licensing business, our Silicon IP business or our product business, they all benefit from what's happening in the memory subsystem area."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "They all benefit from AI and the move from AI to AI Inference. So -- and that gives strength to our results. And when we have a challenge like we had last quarter on the product line, then we have these two other product lines also that that allow us to meet our numbers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "garymobley",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. Just my follow-up one to ask about CPU roles in AI optimized servers. I think there's been a lot more noise recently indicating a higher ratio of CPUs to GPUs in AI-optimized servers driven by genetic workloads. And you sort of hinted to that."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "To put this into a question, I'm curious if we moved to a point in time where we might see a 1:1 ratio CPU to GPU. Does this alter your view on the growth rate of your SAM for your product revenue or the size of it?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So we are excited with where the market is evolving with agentic AI and Inference. If you look at the types of architectures, software architectures, hardware architectures that Inference requires then you clearly see that the ratio between CPUs and GPUs and is changing in favor of CPUs. So overall, that's a very good thing for us. It's just coming from the nature of what Inferences or what agentic AI is. So that's a good thing for us."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Is it going to be a one-on-one? Very difficult to say at this point in time. Everyone is trying to optimize now the memory subsystems. Everyone is trying to use HBM, where it's really good, huge LPDDR, where it's really good, and use DDR and MRDIMMs where it's really good. And I would say that DDR and MRDIMMs will continue to be the workforce of these Inference AI solutions."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But the fact that all of these systems starts to coexist, HBM, DDR, LPDDR, is really good. They all try to resolve a different part of the AI workload and this plays to our strengths because this is what we've been doing forever at Rambus. But I would say that the move to AI Inference and the move to agentic AI will change the ratio in favor of CPUs. And that's good for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sebastian Naji, William Blair."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sebastiennaji",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Maybe my first question, I wanted to ask about the new SOCAMM products that you announced last week. Could you maybe just comment on what Rambus' dollar content looks like for each SOCAMM module? Just across the different voltage regulators and the SPD Hub, any unit economics you can give us?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Given the current competitive environment, let's stay away from giving pricing on these things. But I would say that the content on a SOCAMM from the standpoint of Rambus, we have three voltage regulators and an SPD Hub. So the content is minimum. This is what I was saying earlier on one of the questions. I do believe that this is strategically important for us because in the long run, LPDDR may play a larger role, especially in next-generation LPDDR solutions in the data center. But from a content standpoint, it stays minimal and the volume stays minimal. I will leave it there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sebastiennaji",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. That's fair. And maybe just turning back to the RDIMMs. Could we get an update on the progress you're seeing with companion chips how much revenue came from those companion chips in Q1? And then maybe just relatedly, how important is it for your silicon customers that they have all of these DIMM components bundled together coming from one provider versus having to put these together from different providers?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. Thank you. John, go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnallen",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sure. The newer product, Sebastien, they're contributing low double-digit percent of our total product revenue during the first quarter. We would expect it to be roughly the same in the second quarter as we see some growth in the overall revenue contribution from that part of our business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. And what I would add to this is that we -- this is steady growth quarter-over-quarter. You saw this in 2025, every quarter. we had a slightly higher percentage. We continue to do that. And we expect to continue to do that for the second half of the year with this. And we expect maybe to exit the year at mid-double digit of product revenues on -- coming from our new chips."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So to your other question, it is becoming more and more important for customers to have the whole ship set from one supplier, especially as the performance requirements increase. And the reason has to do with interoperability, making sure that all of these chips on a module well together at very, very high speed and very, very harsh environment is becoming more and more difficult to achieve. And that's why our customers request us to have the whole solution and to help them go through these generational changes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Kevin Cassidy, Rosenblatt Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevincassidy",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The -- during the quarter, as you're building inventory, were there any orders that you had to leave on the table that you weren't able to book because you didn't have the inventory there, may be some upside surprise?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "No. We've not been in that situation, but there are a few market dynamics that we have to anticipate. One is, as I said earlier, we do see supply tightening, especially on the back end. So we want to make sure that we have -- if that situation continues, we have enough supply to supply our customers. The second thing that is happening is that the SaaS transitions between generation."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And you remember, we were talking about Generation 1 moving to Generation 2. We indicated in the last call, that Generation 3 is ramping very, very fast. So we want to make sure that on this new generation of products, we also have enough inventory because the ramps on the customer side can be quite steep, and we just don't want to miss them."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevincassidy",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. I understand it. And maybe even when you're using your balance sheet to build more inventory, when Intel reported, they said they even were able to ship some previously written down inventory. It seems like the demand for CPU is so strong and also DRAM that maybe older generations are -- will get a little bit of a revival. Is that anything possible? Or -- it sounds like you're saying everything shifting to Gen 3 very quickly."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But from a demand standpoint, it's certainly the bulk of the demand for DDR products is shifting to Gen 3. But what you're describing in terms of using inventory of all products to serve demand is something that we continuously do and look at. That's part of our inventory management processes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Mehdi Hosseini, SGI."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This is [Bastian] filling in for Mehdi. My first question is on LPDDR SOCAMM2 chipset. Would you mind clarifying the content of the chipset? It seems that the solution consists of one SPD and three voltage regulators. Do you expect to add any PMIC content there? And what does the pricing look like of the SPD and voltage regulator relative to the DDR DIMM, and I have a follow-up."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sure. So yes, on the SOCAMM solution, we have one SPD hub and two types of voltage regulators, three voltage regulators in total, the two types. One 12-amp regulator and two 3-amp regulators. So that's the content. So as I said, the content is minimal."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "You're talking about PMIC. There's no power management IC per se. That function is done by the voltage regulators that in this generation of product. But the way -- that's why we say it's very strategic for us. The way we look at this is that when LPDDR 6 is available, that LP memory will offer even more speed and even more power capabilities, then it will require possibly more complex chips for power management, and we will work on those."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And one can imagine as well that as the market evolves in the longer run, the market will probably need as well as the equivalent of our CDs in the long run. And this fall exactly in our strategy, and that's why I'm talking about the stepping stone. We want to make sure that we are early in these new technologies. They do not cannibalize the old technology. They are complementary to them."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And in the long run, they have the potential to grow quite nicely, and they build on strengths that we have, which has to do with signal integrity and power integrity. Now in the short run, for the SOCAMM2 and LPDDR5X, as I said, the volumes and the dollar content is going to be very low, but that's a very interesting and strategic stepping-stone for us in that area."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "That's really helpful. And I guess my second question is on DDR5. How should we think about the timing of the ramp of Gen 4 and Gen 5 as they go to higher volume manufacturing?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So Gen 4 is going to start to ramp this year, but Gen 4 is kind of a niche generation, if you wish. It doesn't have the same traction as Gen 1, Gen 2, Gen 3, or Gen 5. I think everyone is now waiting for Gen 5. We're going to start shipping products that correspond to Gen 5 towards the end of the year. But just like for the MRDIMM, Gen 5 is completely dependent on the timing of the ramps of the next-generation platform of Intel and AMD."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This is where they're going to be adopted. And that's why we do see the initial volumes this year but the bulk of the volume just like for MRD is going to start in 2027."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Mark Lipacis, Evercore ISI."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklipacis",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Question on the DIMM attach rate. Is it different for CPUs used to perform orchestration and agentic AI versus CPUs used in standard servers versus CPUs that might be put next to the GPUs and the XPUs and the custom ASICs? Should we think about the attach rates differently for these?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "It's a very good question. Very difficult question also, Mark. I would say that the way we look at it is if you look at Inference and agentic AI the functions that have to be performed by these standard CPUs are closer to standard CPUs. I think the highest attach rate that you would find is really close to the GPUs, HBN platforms. That's where you have the heaviest load, if you wish, for the CPUs."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So that's how, at this point in time, I would compare it. I would say, if you take a DGX box with GPUs and then HBM, the CPU there are the CPUs that use the most memory in terms of capacity and bandwidth. I would say that when you go to Inference, then it's probably a little less, but it's difficult for us at this in time to model that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklipacis",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sorry, I guess my phone dropped. I don't know if my question came through. But Luc, I was wondering is -- should we think about the DIMM attach rate differently for CPUs that would be used in orchestration for agentic AI versus CPUs used in standard servers versus CPUs that are used for inferencing that get put next to the GPUs and the ASIC and the XPUs. Is there a different density there for the DIMMs?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So it's a very good question, Mark, but a very difficult question to answer. I would say the way we look at it at this point in time is that the highest of memory capacity and bandwidth really resides close to the GPUs and this GPU HBM clusters, if you wish. That's where you have the most need for very high capacity and very high bandwidth, which, on average, could be higher than what we found in Inference and other solutions. But we have not modeled that at this point in time. It's hard to model."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But we do see in aggregate the fact that Inference is being added to training as a very good traction for the use of standard beams or MRDIMMs in general. The attach rate is difficult to model at this point in time."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklipacis",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got you. Okay. That's fair enough. And then the tightness in the back end that you're noticing is this -- do you know or can you explain what the cause of that is? Is that because of the idea that a lot of the back end happens in Southeast Asia, and they procure a lot of energy from the Mid-East?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Is that it, or is it capacity? Is it more like just the whole industry is in a great recovery time and the capacities utilization rates are really ticking up? Do you have a sense of the cause of the tightness in the back end?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "There's a couple of reasons. One is the demand, especially in the data center, has become very high recently. So there's increased demand there. And the second reason is that a lot of semiconductor suppliers have moved their back-end supply chains away from China to other countries in Asia, and that has put a strain on the total capacity of these back-end suppliers. So it's the combination of the two."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We've not seen an effect yet, not yet of the war. There are discussions about some basic elements like gas that are going to be affected. But we don't see this yet. The main reason at this point in time is increased demand, especially in the data center, combined with semiconductor companies moving their supply chains outside of China."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklipacis",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. That's really helpful. And the last question, if I may. As you think about your market share in this year, you of the view that you are a share gainer or you keep share flattish or down? Like what is your view on your ability to gain share?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. So we continue to gain share, '24 to '25. We were -- we exited '25, we had met 40% share. There's no indication that we are not going to continue on that trajectory. This year, the market is really at a high level, transitioning from Gen 2 to Gen 3. And our footprint in Gen 3 is really, really good as well."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So there's no sign of any erosion of the share. If we add the other components, then we'll grow faster than market because we add content as well to what do we ship to the market. So again, we're very pleased with where we were in 2025. As you know, Mark, we tend to talk share on a yearly basis. They can fluctuate from quarter-to-quarter, but we don't see any sign of erosion of our share going into 2026."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "At this time, there are no further questions. This concludes the question-and-answer session. I would now like to turn the conference back over to the company."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucseraphin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, everyone, who has joined us today for your continued interest and time. We look forward to speaking with you again soon. Have a good day."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you. This now concludes today's conference."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

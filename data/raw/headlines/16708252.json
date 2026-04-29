@@ -1,0 +1,75 @@
+{
+    "EventId": 16708252,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Quest Diagnostics Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T16:20:24.783000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "CD798F59-EBC1-434B-8DAB-890274412722",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Quest Diagnostics Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DGX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8884550391",
+        "Password": "7895081",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "80AABBE0-76D9-47D9-9259-F60F2F024BF0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8C3F6001-93E1-467F-A29B-2F4CBD47A22F"
+    },
+    "Transcript": {
+        "TranscriptId": "59BAEFD9-45A1-4B4A-A611-692216FC4505",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16727155,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 F5 Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T00:24:00.647000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "DB63E02C-9AF5-41DA-B4A6-4C9A6D879FE9",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "F5 Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FFIV.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885964144",
+        "Password": "6076834",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2A69E256-E7F1-4A3C-A98A-23EAE57F5AE9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "747B2803-BB9C-4A7B-83A0-F65DE0210681"
+    },
+    "Transcript": {
+        "TranscriptId": "4D3FA525-409C-4C2B-8A89-F76497D90EDD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

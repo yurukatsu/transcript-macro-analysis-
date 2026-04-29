@@ -1,0 +1,60 @@
+{
+    "EventId": 16704743,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Univest Financial Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T01:47:52.903000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T15:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T15:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Univest Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UVSP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T17:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4840C955-EE37-44D7-8F9A-DFE4779261B4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T17:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C0C6FAD3-6F39-4A3C-8020-89CEF9A060FC"
+    },
+    "Transcript": {
+        "TranscriptId": "D4B03556-1DD7-4847-B7C7-75F14579CBFA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

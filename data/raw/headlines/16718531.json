@@ -1,0 +1,75 @@
+{
+    "EventId": 16718531,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 AGNC Investment Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T19:48:59.897000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "81A90727-0684-4856-9F03-AE38805DE27F",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "AGNC Investment Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AGNC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8773005922",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E4554AAE-E8C5-4A83-8730-AD4C72BCEB84"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1F6662AC-9330-4E7A-AAA6-DA5DDAE62C53"
+    },
+    "Transcript": {
+        "TranscriptId": "1CA49DAD-BE98-4CE4-970F-4D00DB8974CE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

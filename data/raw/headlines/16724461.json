@@ -1,0 +1,60 @@
+{
+    "EventId": 16724461,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Banzai International Inc Extraordinary Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T23:11:59.627000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Banzai International Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BNZI.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E41815F7-5132-4862-BBB4-07B8C425ED65"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C9B2E885-3CCE-4008-A4AD-2CE8BF6D5212"
+    },
+    "Transcript": {
+        "TranscriptId": "FDB95010-F4E0-47FB-8773-239CA2FE42D3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

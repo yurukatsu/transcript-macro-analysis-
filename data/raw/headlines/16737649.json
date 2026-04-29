@@ -1,0 +1,71 @@
+{
+    "EventId": 16737649,
+    "EventType": "MergerAndAcquisitionCallsAndPresentations",
+    "Name": "Stereotaxis Inc to Acquire Robocath Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T07:53:06.703000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Stereotaxis Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "STXS.A"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "4382524",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "92F0F101-76DF-4C2F-BF2E-63BE5211B831"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "444A168C-7992-4A45-BDFC-741956AF49BC"
+    },
+    "Transcript": {
+        "TranscriptId": "BADE07A9-0DF4-4BE8-93C6-B6D64CB73980",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16703179,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Owens Corning Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-14T13:55:28.370000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "BE38D9FF-2172-4AB2-8541-062CE535B226",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Owens Corning",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "11C20F3A-F5D5-4962-A972-898CE700071A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-14T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2D412DFB-56FA-4683-A5A5-62E8EC49D529"
+    },
+    "Transcript": {
+        "TranscriptId": "DDD228A8-D56F-4420-A2F5-16A0E1D141E0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16683711,
+    "EventType": "ConferencePresentations",
+    "Name": "Walmart Inc at JPMorgan Retail Round Up",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-14T06:20:51.757000",
+    "Duration": {
+        "StartDateTime": "2026-04-08T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-08T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "87AE3880-4C78-48F6-90A4-B356FB6C0025",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Walmart Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WMT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-08T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4EC61B86-43BF-4D27-81E6-E824401DAD38"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-09T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "79E88723-D92C-4259-B168-CDF2562EC063"
+    },
+    "Transcript": {
+        "TranscriptId": "014D1EDE-18AE-4FFC-96C5-802E83152AB1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

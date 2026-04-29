@@ -1,0 +1,60 @@
+{
+    "EventId": 16727839,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 LendingClub Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T00:16:04.290000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "LendingClub Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E1103C90-7A34-401A-9E35-FE47AF75DE06"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "19CF9535-CD86-427B-9C56-9DB429389ADE"
+    },
+    "Transcript": {
+        "TranscriptId": "27C43440-0672-46B1-A8D8-053EAEE09084",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

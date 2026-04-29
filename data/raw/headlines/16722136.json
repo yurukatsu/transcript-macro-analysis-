@@ -1,0 +1,71 @@
+{
+    "EventId": 16722136,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2026 Mind Technology Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-26T09:26:54.093000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Mind Technology Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MIND.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-4129020030",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5B424B7E-44CD-469E-A179-A4A68CB6C940"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-07-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B8E4C329-BDF1-4ACF-BECC-2063093E6DCA"
+    },
+    "Transcript": {
+        "TranscriptId": "D68FD744-82A1-4328-9BC5-9C1F8FA34921",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

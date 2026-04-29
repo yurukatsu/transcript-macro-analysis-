@@ -1,0 +1,71 @@
+{
+    "EventId": 16736302,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Senstar Technologies Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T01:35:52.787000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Senstar Technologies Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SNT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774079716",
+        "Password": "13759945",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "41C70347-FE81-44EA-91B5-E4D0A6679E0D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-07T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2E076A7A-6544-43B9-8665-79703465FE70"
+    },
+    "Transcript": {
+        "TranscriptId": "999E2801-4D4E-4B9A-A384-22CFA22D02A9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

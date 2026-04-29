@@ -1,0 +1,75 @@
+{
+    "EventId": 16715367,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 General Motors Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T16:00:55.040000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "3327C1CD-5257-49BD-8916-9289AAC96C57",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "General Motors Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8008579821",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FCF0EB2E-DBE6-46C5-980A-95DA689CA0D0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "75430F27-0F0C-43C9-8A6F-9AA726CE9AE4"
+    },
+    "Transcript": {
+        "TranscriptId": "F69725D1-0132-427A-8924-914B8BD2886C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

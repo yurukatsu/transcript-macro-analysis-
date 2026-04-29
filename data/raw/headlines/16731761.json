@@ -1,0 +1,75 @@
+{
+    "EventId": 16731761,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 WEX Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T19:11:46.497000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "F7AE40C1-8335-41BC-9BA2-024B831D94D2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "WEX Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WEX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885964144",
+        "Password": "2902800",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0BDD1FC7-56E8-4514-B266-89BE3E77DE32"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "251CE0EC-078B-4753-A5C5-51BE39FDF012"
+    },
+    "Transcript": {
+        "TranscriptId": "2AF60358-950B-461F-863E-A0B1015B80BE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16712118,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Farmers & Merchants Bancorp Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T01:14:04.027000",
+    "Duration": {
+        "StartDateTime": "2026-04-20T17:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-20T17:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Farmers & Merchants Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FMAO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T17:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-20T19:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C56F0FAE-0A90-469D-9EE4-6ED731E8110C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T19:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-20T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0AD472CC-63FF-4A08-9D24-13A03EEA275F"
+    },
+    "Transcript": {
+        "TranscriptId": "478088A7-81C7-417F-A8BD-25DE9B43B804",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

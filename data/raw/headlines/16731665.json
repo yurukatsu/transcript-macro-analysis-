@@ -1,0 +1,71 @@
+{
+    "EventId": 16731665,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Enterprise Financial Services Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T01:35:52.720000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Enterprise Financial Services Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EFSC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885003691",
+        "Password": "78356",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1FC677EF-0F7C-41F4-921C-2374B56E9B09"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0AB42704-0741-4CA7-80AB-66277BD8DD45"
+    },
+    "Transcript": {
+        "TranscriptId": "E1DB482B-0DD0-42BC-AA6A-FB360114F59B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

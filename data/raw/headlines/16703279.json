@@ -1,0 +1,64 @@
+{
+    "EventId": 16703279,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Netflix Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T09:45:44.867000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T20:45:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T20:45:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "DF76EDFF-B5B2-4051-BE16-FAAB6CAE1E71",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Netflix Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NFLX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T20:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T22:45:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4825F771-D80E-4190-99F3-D867C81965EA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T22:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1EBF0770-279F-44CB-851B-2580FE1EEB83"
+    },
+    "Transcript": {
+        "TranscriptId": "08BF8011-5E77-4041-984E-1F76687EF220",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

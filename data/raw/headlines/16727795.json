@@ -1,0 +1,60 @@
+{
+    "EventId": 16727795,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 First Western Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T18:00:57.173000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "First Western Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MYFW.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9891F91E-2F35-4D3B-B49D-B9A26FC32B4F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4AA8EEAF-8E0D-418E-BE86-CEBAB63ACD36"
+    },
+    "Transcript": {
+        "TranscriptId": "4BFFDB50-173B-4D8B-BEC3-3C2670F042A7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

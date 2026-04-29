@@ -1,0 +1,64 @@
+{
+    "EventId": 16727794,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Smithfield Foods Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T17:20:57.400000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "AC28701C-7887-4B2B-B38E-0101AD894C40",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Smithfield Foods Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SFD.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "821E1572-61BF-43AB-B0C7-8646997CB842"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "23CD72C9-7952-4520-A832-FF77309536D4"
+    },
+    "Transcript": {
+        "TranscriptId": "8453AA34-F613-4F56-A2C9-02F1F547A1C3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

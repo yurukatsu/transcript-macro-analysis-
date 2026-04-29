@@ -1,0 +1,75 @@
+{
+    "EventId": 16735286,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Public Storage Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T19:20:24.970000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "DDBA0377-AC83-4072-BCF2-054CE128D912",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Public Storage",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PSA.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774079039",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "08C99F5E-D58F-4A9E-B324-56F0F801C4A9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "39367B93-3E58-4467-93B1-D1733C62C531"
+    },
+    "Transcript": {
+        "TranscriptId": "F9DA1627-ED07-45E2-9DB6-EC131B03278D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

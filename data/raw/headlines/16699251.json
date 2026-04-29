@@ -1,0 +1,64 @@
+{
+    "EventId": 16699251,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Johnson & Johnson Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T16:05:43.383000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "864BB56A-F214-4607-925C-402FD2D7F36F",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Johnson & Johnson",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "JNJ.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4E300CA4-610E-4250-AFC3-322E24BC8D6A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7368F7B1-462F-4B49-9FD1-27963D631DE8"
+    },
+    "Transcript": {
+        "TranscriptId": "E5BDD1FB-8C6C-415B-80BD-B7DFF04A4DD8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

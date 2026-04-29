@@ -1,0 +1,64 @@
+{
+    "EventId": 16719214,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Columbia Banking System Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T23:55:52.680000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "4DBCA4BD-B996-47A8-936F-DC21F03B1A3E",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Columbia Banking System Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "COLB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A6A1FFB7-8DA6-4DE8-8E23-563148BEAC8A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EAE2E972-65F5-48AD-9815-7446456FA33B"
+    },
+    "Transcript": {
+        "TranscriptId": "B8F49B98-F9B0-4D79-AE42-EEB772921C20",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

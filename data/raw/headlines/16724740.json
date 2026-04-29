@@ -1,0 +1,60 @@
+{
+    "EventId": 16724740,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Bank of Hawaii Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-20T21:18:05.953000",
+    "Duration": {
+        "StartDateTime": "2026-04-20T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-20T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bank of Hawaii Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BOH.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-20T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F7ADA12E-E198-4178-8929-AA415A1600E9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-21T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5C281C29-7F80-4C25-B435-9F9A827852B6"
+    },
+    "Transcript": {
+        "TranscriptId": "E68F90BF-6CAC-4E8E-8495-2382AAECB719",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

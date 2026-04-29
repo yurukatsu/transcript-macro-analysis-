@@ -1,0 +1,60 @@
+{
+    "EventId": 16723396,
+    "EventType": "ConferencePresentations",
+    "Name": "Academy Sports and Outdoors Inc at JPMorgan Retail Round Up",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T13:35:41.970000",
+    "Duration": {
+        "StartDateTime": "2026-04-08T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-08T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Academy Sports and Outdoors Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ASO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-08T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A7EC0594-038D-4F51-B8C9-9D02647173A1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-09T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7FA4F02D-E360-46AD-880E-508EE7A8363D"
+    },
+    "Transcript": {
+        "TranscriptId": "CFA3541B-6CFB-42B1-8E17-EB03E18897E5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

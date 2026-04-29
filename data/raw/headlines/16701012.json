@@ -1,0 +1,75 @@
+{
+    "EventId": 16701012,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Dover Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T17:55:47.490000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "DABF65F3-35EB-4233-A982-E330ABC2DAEA",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Dover Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DOV.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002259448",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "464F3B56-D251-482D-BAF5-8971B8D16B9B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-07-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6D4C5C4C-EB84-45E4-A3CB-62AA0B89B41E"
+    },
+    "Transcript": {
+        "TranscriptId": "F55DC575-085F-4F88-87ED-F1B7843B2394",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

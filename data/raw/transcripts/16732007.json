@@ -1,0 +1,1631 @@
+{
+    "event_id": "16732007",
+    "last_edited": "2026-04-28T17:09:11Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137748584241\nEvent Name: Q1 2026 Incyte Corp Earnings Call\nEvent Date: 2026-04-28T12:00:00 UTC\n\nP: Operator;;\nC: Alexis Smith;Incyte Corp;Vice President, Head of Investor Relations\nC: Bill Meury;Incyte Corp;President, Chief Executive Officer, Director\nC: Pablo Cagnoni;Incyte Corp;President - Research and Development\nC: Thomas Tray;Incyte Corp;Vice President - Finance and Chief Accounting Officer, (Principal Accounting Officer), Principal Financial Officer\nC: Mohamed Issa;Incyte Corp;Executive Vice President, Head - US Oncology\nP: Tazeen Ahmad;Bofa Merrill Lynch Asset Holdings Inc;Analyst\nP: James Shin;Deutsche Bank AG;Research Analyst\nP: Stephen Willey;Stifel Nicolaus & Company Inc;Equity Analyst\nP: Etzer Darout;Barclays Services Corp;Equity Analyst\nP: Ashwani Verma;UBS AG;Analyst\nP: Michael Schmidt;Guggenheim Securities LLC;Analyst\nP: Matt Phipps;William Blair Capital Partners;Analyst\nP: Judah Frommer;Morgan Stanley;Analyst\nP: Ren Benjamin;Citizens;Analyst\nP: Unidentified Participant;;\nP: Srikripa Devarakonda;Truist Securities;Analyst\nP: Brian Abrahams;RBC Capital Markets Inc;Managing Director\nP: Jessica Fye;JPMorgan Chase & Co;Analyst\nP: Derek Archila;Wells Fargo Securities LLC;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "alexissmith": {
+                "id": "alexissmith",
+                "first_name": "Alexis",
+                "last_name": "Smith",
+                "company_name": "Incyte Corp",
+                "position": "Vice President, Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "billmeury": {
+                "id": "billmeury",
+                "first_name": "Bill",
+                "last_name": "Meury",
+                "company_name": "Incyte Corp",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "pablocagnoni": {
+                "id": "pablocagnoni",
+                "first_name": "Pablo",
+                "last_name": "Cagnoni",
+                "company_name": "Incyte Corp",
+                "position": "President - Research and Development",
+                "identified": true,
+                "organizer": true
+            },
+            "thomastray": {
+                "id": "thomastray",
+                "first_name": "Thomas",
+                "last_name": "Tray",
+                "company_name": "Incyte Corp",
+                "position": "Vice President - Finance and Chief Accounting Officer, (Principal Accounting Officer), Principal Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "mohamedissa": {
+                "id": "mohamedissa",
+                "first_name": "Mohamed",
+                "last_name": "Issa",
+                "company_name": "Incyte Corp",
+                "position": "Executive Vice President, Head - US Oncology",
+                "identified": true,
+                "organizer": true
+            },
+            "tazeenahmad": {
+                "id": "tazeenahmad",
+                "first_name": "Tazeen",
+                "last_name": "Ahmad",
+                "company_name": "Bofa Merrill Lynch Asset Holdings Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jamesshin": {
+                "id": "jamesshin",
+                "first_name": "James",
+                "last_name": "Shin",
+                "company_name": "Deutsche Bank AG",
+                "position": "Research Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "stephenwilley": {
+                "id": "stephenwilley",
+                "first_name": "Stephen",
+                "last_name": "Willey",
+                "company_name": "Stifel Nicolaus & Company Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "etzerdarout": {
+                "id": "etzerdarout",
+                "first_name": "Etzer",
+                "last_name": "Darout",
+                "company_name": "Barclays Services Corp",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "ashwaniverma": {
+                "id": "ashwaniverma",
+                "first_name": "Ashwani",
+                "last_name": "Verma",
+                "company_name": "UBS AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelschmidt": {
+                "id": "michaelschmidt",
+                "first_name": "Michael",
+                "last_name": "Schmidt",
+                "company_name": "Guggenheim Securities LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "mattphipps": {
+                "id": "mattphipps",
+                "first_name": "Matt",
+                "last_name": "Phipps",
+                "company_name": "William Blair Capital Partners",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "judahfrommer": {
+                "id": "judahfrommer",
+                "first_name": "Judah",
+                "last_name": "Frommer",
+                "company_name": "Morgan Stanley",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "renbenjamin": {
+                "id": "renbenjamin",
+                "first_name": "Ren",
+                "last_name": "Benjamin",
+                "company_name": "Citizens",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": "Unidentified",
+                "last_name": "Participant",
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            },
+            "srikripadevarakonda": {
+                "id": "srikripadevarakonda",
+                "first_name": "Srikripa",
+                "last_name": "Devarakonda",
+                "company_name": "Truist Securities",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "brianabrahams": {
+                "id": "brianabrahams",
+                "first_name": "Brian",
+                "last_name": "Abrahams",
+                "company_name": "RBC Capital Markets Inc",
+                "position": "Managing Director",
+                "identified": true,
+                "organizer": false
+            },
+            "jessicafye": {
+                "id": "jessicafye",
+                "first_name": "Jessica",
+                "last_name": "Fye",
+                "company_name": "JPMorgan Chase & Co",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "derekarchila": {
+                "id": "derekarchila",
+                "first_name": "Derek",
+                "last_name": "Archila",
+                "company_name": "Wells Fargo Securities LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Greetings, and welcome to the Incyte first quarter 2026 earnings conference call and webcast. (Operator Instructions) As a reminder, this conference is being recorded. (Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "It’s now my pleasure to turn the call over to Alexis Smith, Vice President, Head of Investor Relations. Please go ahead, Alexis."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexissmith",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you. Good morning. Welcome to Incyte’s first quarter 2026 earnings conference call. Before we begin, I encourage everyone to go to the investors section of our website to find the press release, related financial tables, and slides that follow today’s discussion."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "On today’s call, I am joined by Bill, Pablo, and Tom, who will deliver our prepared remarks. Stephen, Dave, and Mohammed will also be available for the Q&A portion of today’s call. I would like to point out that we will be making forward-looking statements which are based on our current expectations and beliefs. These statements are subject to certain risks and uncertainties and, our actual results may differ materially. I encourage you to consult the risk factors discussed in our SEC filings for additional detail."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I will now hand the call over to Bill."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "billmeury",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, Alexis, and good morning, everyone. We're off to a strong start in 2026 with net sales up 20% year-over-year, driven by strong demand across our entire portfolio. In parallel, we advanced the pipeline with key regulatory and clinical milestones."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We view '26 as a year of strategic progress as we transition Incyte beyond a single cornerstone product toward a high-quality, growth-oriented portfolio across hematology, oncology and immunology."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This progress will come from multiple sources, the continued organic growth from our commercial portfolio, the execution of life cycle launches of key brands, the advancement of a broad increasingly late-stage pipeline and a focused approach to business development."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The sequencing and pace of execution here matters as these efforts are intended to lay the foundation for a future beyond Jakafi. During the quarter, the FDA accepted our regulatory application for povorcitinib in patients with moderate to severe HS."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The application was submitted ahead of schedule and is supported by a robust high-quality data set across both pre- and post-biologic patient populations."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "If approved, we believe povo should be a significant growth driver for Incyte as the first FDA-approved oral anti-inflammatory treatment for HS, a disease which affects more than 300,000 people in the United States."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We also remain on track for several regulatory decisions this year, including Jakafi XR, which has the potential to generate meaningful sales and serve as an important sales bridge and Opzelura for moderate atopic dermatitis in Europe, a key future growth opportunity for the brand and our international business."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Finally, we expect global submissions from Monjuvi in the first-line DLBCL in the first half of the year with approval and launch anticipated in early 2027. Across the pipeline, we continue to advance novel compounds that support our broader transition to a hem/onc I&I company."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The pipeline reflects a deliberate balance of risk and reward, combining programs with the potential for outsized returns alongside opportunities that can deliver incremental but highly reliable growth. This work is backed by an experienced clinical development and clinical operations team and consistent execution across trials."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In hematology, we had a positive end of phase meeting with the FDA in the first quarter and are on track to initiate our Phase 3 study in evaluating our mutant CALR antibody 989 in previously treated CALR positive patients with ET by midyear."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This represents an important step as we continue to build a portfolio of molecularly targeted therapies, which Pablo will discuss in more detail shortly. In oncology, we now have four pivotal trials underway across colorectal, ovarian and pancreatic cancers, including the recent initiation of our G12D program in first-line pancreatic cancer earlier this month."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "These programs target areas of significant unmet need and represent meaningful long-term growth opportunities for the company. In immunology, we are advancing registration programs in mild to moderate HS for Opzelura and moderate to severe HS, vitiligo and PN for povorcitinib."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In addition to the regulatory acceptance for povo and HS mentioned earlier, today, we announced positive results from both Phase 3 registration studies in adults with nonsegmental vitiligo. These results will support a regulatory application in nonsegmental vitiligo expected in the first half of 2027."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Over time, we believe the I&I portfolio at Incyte has the potential to become a significant contributor to the business, representing approximately 1/3 of total revenue by 2030. Finally, I want to take a moment to talk about management. At this stage of the company, our results depend largely on the strength of our management team."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Experience, judgment, decision-making and the ability to execute strategic plans. With that context, we have made several executive appointments. This morning, we announced the appointment of Suky Upadhyay as Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Suky brings deep experience leading large finance organizations, most recently Zimmer Biomet and Bristol-Myers Squibb. We also announced the appointment of Pablo Cagnoni as President, Incyte and Global Head of Research and Development; and Steven Stein as Executive Vice President and Chief Medical Officer and Head of Late-stage Development."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Additionally, Mohamed Issa was appointed as Executive Vice President and Head of US Commercial, coinciding with the integration of our US commercial operations into a single organization. Mohamed is an experienced executive with a track record of new product launch planning and operations."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The new structure is intended to establish consistent standards and enterprise-level capabilities across analytics, market access, sales operations and patient services, creating a launch-ready organization in 2026."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "These capabilities can be leveraged across the portfolio to maximize the return on our commercial investments. Taken together, these appointments give us the management experience and operational oversight for the next phase of the company."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now turning to the quarter. Total revenue in the first quarter of '26 was $1.27 billion, up 21% over prior year. Net sales in the first quarter totaled $1.1 billion, representing 20% growth year-over-year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sales increased for every marketed product, both in the United States and internationally, and was driven by strong prescription and volume demand across the portfolio. Jakafi sales in the first quarter were $758 million, up 7% year-over-year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Prescription demand increased 6% with broad-based growth across all indications, MF, PV and GVHD. New patient starts remain strong. The prescriber base is stable and a formulary coverage is broad, providing an important foundation for the Jakafi XR launch."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We anticipate the approval and launch of XR in the middle of the year. Our immediate focus will be on securing adequate formulary coverage for XR over the next 12 months post launch. We estimate that XR can achieve 10% to 30% of Jakafi's business by 2029."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We'll provide more insights on the launch in future quarters. Sales for our core business, excluding Jakafi, were up 63% year-over-year, with contributions across hematology, oncology and immunology."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This business will be supported by four new product launches over the next 12 months including Jakafi XR, Opzelura for moderate AD dermatitis in Europe, Monjuvi in first-line DLBCL and povorcitinib in HS."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As we've discussed, our core business ex Jakafi has the potential to approach $3 billion to $4 billion by 2030, reflecting the strength of the portfolio and continued execution. It is becoming an increasingly important part of how we transition the company for long-term growth."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Opzelura continues to be the largest single contributor to the core business ex Jakafi with sales of $143 million, up 20% versus prior year. In the US, sales were $106 million, an increase of 12% versus the first quarter of '25."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The underlying prescription demand for this business is strong, up 17% year-over-year, which is supported by the continued adoption of nonsteroidal topical therapies. Internationally, growth remains robust in vitiligo where we see strong uptake across markets."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In the first quarter, sales totaled $37 million, up 56% year-over-year. Internationally, growth remains robust in Vitiligo, where we see strong uptake across markets. As a reminder, Opzelura is under review by European regulators for moderate AD, and we expect approval and launch in the second half of the year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The moderate AD indication has the potential to contribute meaningfully to top line revenue beginning later this year. For full year '26, we anticipate that roughly 80% of revenue will come from the US and 20% from international markets."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In Hematology and Oncology, net sales grew 116% to $204 million. Niktimvo, Monjuvi and Zynyz were the largest contributors to growth in the quarter. Niktimvo has now entered its second year following its launch in the first quarter of '25."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Net sales were $55 million in the first quarter of '26, reflecting a strong consistent new patient start profile and solid persistency. We've built a broad growing prescriber base with virtually every BMT center in the United States using Niktimvo with all becoming repeat customers."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Within 12 months, Niktimvo has captured 32% of the third line plus market. Finally, formulary and payer coverage remains strong for the brand."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Monjuvi sales were $49 million in the first quarter, up 67% year-over-year. Growth was primarily driven by uptake in follicular lymphoma following approvals in the US and international markets. Looking ahead, the potential US approval in first-line DLBCL represents an incremental growth opportunity starting in 2027."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Finally, Zynyz sales were $41 million in the first quarter with rapid and robust adoption in SCAC. Now I'll turn the call over to Pablo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pablocagnoni",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, Bill, and good morning, everyone. We have made strong progress year-to-date across our hematology, oncology and immunology franchises, delivering key regulatory and clinical accomplishments."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Turning to hematology. We achieved several important milestones for 989, our mutant CALR monoclonal antibody, where pivotal development efforts continue to advance. Most notably, this includes the positive end-of-phase meeting with the FDA in the first quarter."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As a result, we're on track to initiate the Phase 3 study evaluating 989 in patients with previously treated essential thrombocythemia midyear, a key inflection point for this program. Our JAK2 V617F inhibitor program, 058, continues to progress."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "During the first quarter, we initiated our Phase 1 dose escalation study evaluating the ASD formulation of 058 in MPN patients with a JAK2 mutation."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Preliminary data in a modest number of patients anticipated by year-end, which we expect will provide early evidence of clinical efficacy as well as an increased understanding of the viability of the ASD formulation for future development efforts."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In parallel, we're progressing our next-generation compounds through preclinical studies. We remain confident in the underlying thesis that the inhibition of V617F will lead to positive clinical outcomes in patients with MPNs that harbor this mutation."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Lastly, in addition to the previously announced positive top line data for tafasitamab in first-line DLBCL, we plan to present the full data set during a featured oral presentation at the upcoming ASCO Annual Meeting in June."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This data supports global regulatory submissions for tafasitamab in first-line DLBCL with approval and launch anticipated early next year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Turning to oncology. During the quarter, Zynyz was approved by the European Commission for patients who previously untreated squamous cell anal carcinoma, adding a second indication for Zynyz in Europe."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In our pipeline, this month, we initiated a Phase 3 study evaluating our KRAS G12D inhibitor, 734 in combination with chemotherapy in first-line pancreatic ductal adenocarcinoma or PDAC patients."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This marks a significant step for the program as it enters late-stage development in a setting with substantial medical need. Finally, in immunology, we have made meaningful regulatory and clinical progress advancing our late-stage portfolio."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Notably, this includes the new drug application acceptance by the FDA for povorcitinib in moderate to severe hidradenitis suppurativa as well as the positive results of our Phase 3 registrational program evaluating povorcitinib in patients with nonsegmental vitiligo."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I will now turn to 989. In the first quarter, we had a positive end of face meeting with the FDA on the development program in ET."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The Phase 3 trial will evaluate 989 compared to best available therapy in both type 1 and nontype 1 mutant CALR positive patients with ET who are resistant or intolerant to at least one prior cytoreductive therapy."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The trial will utilize a flexible dosing schedule starting with 750 milligrams IV every two weeks, with a single dose escalation option built in to allow for appropriate optimization based on early platelet response. The primary endpoint is durable complete hematologic response or DCHR at week 24."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The reduction of mutant CALR VAF from baseline will be evaluated as a key secondary input in the trial, further underscoring the unique mutation-specific and potentially disease modifying profile of 989."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We're encouraged by a dialogue with the FDA and have a clear and executable path towards forward Incyte second-line ET with a Phase 3 study on track to initiate midyear. In parallel to ET, we're progressing our development efforts in myelofibrosis, or MF, where we are evaluating 989 as the first and second line treatment option."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Data from our ongoing Phase 1 program will be shared throughout the year. We remain on track to initiate a Phase 3 trial evaluating 989 as a second-line treatment in mutant CALR policy patients with MF in the second half of 2026, pending alignment with the FDA in the middle of the year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The Phase 1 cohort evaluating 989 as a single agent and in combination with ruxolitinib in patients with previously untreated MF is enrolling well."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Finally, we initiated and completed a Phase 1 study evaluating a subcutaneous formulation of 989 in healthy volunteers, supporting our strategy to expand utility and improve convenience for patients. These results enable the initiation of a Phase 1 study in mutant CALR positive patients in the second quarter."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I will now turn to our oncology portfolio. Starting with 734, a KRAS G12D inhibitor, which is emerging as a very important pipeline opportunity for Incyte. The Phase 3 trial evaluating 734 in combination with standard of care chemotherapy, gemcitabine plus nab-paclitaxel or modified FOLFIRINOX in first-line PDAC is underway."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "More than 200,000 patients are diagnosed with PDAC with G12D being the most common driver mutation impacting 40% of patients. Today, there are no molecular targeted therapies for patients with pancreatic cancer and chemotherapy has been the foundation of care for decades."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "What we believe is particularly important is the combination profile of 734 with standard of care chemotherapy."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "To date, 734 has demonstrated a manageable tolerability profile we combined with either gemcitabine plus nab-paclitaxel or modified FOLFIRINOX without compromising chemotherapy dose intensity."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Given how PDAC is treated in practice, especially in the first-line setting, that ability to combine effectively with both full dose chemotherapy regimens is critical. This is reflected in our Phase 3 development program."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our maturing Phase 1 data reinforces our conviction in this opportunity, which we view as increasingly derisked. We plan to share efficacy and safety data from the Phase 1 study in combination with modified FOLFIRINOX and gem/nab in first-line PDAC patients in the second half of the year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The distinguishing feature of our development approach is the scale and depth of our Phase 1 clinical program where roughly 400 patients have been treated with 734 across PDAC, colorectal, non-small cell lung and other 12D mutated cancers."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This has allowed us to build a robust and comprehensive understanding of both clinical activity, safety and tolerability across tumor types and treatment settings, which is informing our development efforts."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With a strong early clinical foundation and Phase 3 development now underway, our focus remains on execution as we advance this program that has the potential to become the first KRAS G12D specific inhibitor approved in first-line PDAC."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In parallel, we continue to evaluate expansion opportunities in additional G12D-driven tumors, and we plan to share more about our efforts later this year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Oncology portfolio has reached an important inflection point with each of our core programs now in registrational development and actively enrolling patients. Pivotal efforts for A90, a TGF-beta receptor two by PD-1 bispecific are underway."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The Phase 3 trial evaluating A90 in combination with FOLFIRINOX bevacizumab in first-line MSS colorectal cancer patients is ongoing. In the second half of the year, we anticipate sharing additional data from the Phase 1 study in combination with FOLFIRINOX, in first-line colorectal patients as well as a combination with bevacizumab in previously treated patients with colorectal cancer."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "667, our CDK2 inhibitors in pivotal development in patients with platinum-resistant ovarian cancer Cyclin E1 over expression, a biomarker-defined population with significant medical need."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The MAESTRO clinical program consists of three studies, two ongoing trials, a Phase 2 single arm study and a Phase 3 versus investigator's choice chemotherapy and a planned Phase 3 study in the first-line maintenance setting, which we expect to initiate in the second half of 2026."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Finally, in immunology, we have made significant progress advancing our late-stage development efforts for povorcitinib, our oral JAK1 small molecule inhibitor. This includes the NDA acceptance in HS and as announced today, the positive results from our Phase 2/III registrational program in nonsegmental vitiligo."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In HS, last month, at the American Academy of Dermatology Annual Meeting, we presented late-breaking 54 week data from our Phase 3 STOP-HS program, which reinforced both the durability and the breadth of response associated with long-term povorcitinib treatment."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "mContinuous improvements in clinical outcomes were observed at week 54 and with up to 71% and 57% of patients achieving HiSCR50 and HiSCR75 respectively."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Further, up to 29% of patients achieved HiSCR100, the most stringent end point in HS which represents a 100% reduction in abscess and inflammatory nodules count with no increase in draining tunnels. Up to 20% of patients achieved complete clearance of draining tunnels and nodules at week 54."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Clinically meaningful improvements in skin pain, fatigue and quality of life measures, outcomes that are highly relevant to patients and clinicians managing this chronic disease were also observed."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Finally, from a safety perspective, both 45 and 75 milligram doses were generally well tolerated throughout the study, supporting the profile for chronic use in HS."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This data supports the potential for povorcitinib to deliver symptom control and durable disease improvement in patients with moderate to severe HS, both before and after biologic therapy."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With the regulatory application accepted, we look forward to working with the FDA towards a potential approval and launch in early 2027. Today, we also announced positive results from our Phase 3 program evaluating povorcitinib in adults with nonsegmental vitiligo."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our Phase 3 program is evaluating the efficacy, safety and tolerability of povorcitinib compared to placebo in patients with nonsegmental vitiligo across two identical Phase 3 studies, STOP-V1 and STOP-V2 for 52 weeks."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The program enrolled over 900 patients including 456 patients who received a 30 milligram dose of povorcitinib."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In both trials, povorcitinib achieved the primary endpoint of greater than or equal to 75% reduction in facial vitiligo area scoring index, F-VASI, from baseline to week 52, demonstrating statistically significant and clinically meaningful reductions in facial vitiligo compared to placebo."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Statistically significant improvements were also observed in key secondary endpoint measures including total vitiligo scoring index 50 or T-VASI 50 at week 52. The 30 milligram dose of povorcitinib was well tolerated."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The overall safety profile for 52 weeks is consistent with prior studies with no new safety signals observed. Across both studies, rates of treatment-emergent adverse events of special interest were low between 2% and 3% and similar between the povorcitinib and placebo treatment groups."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "There were no major adverse cardiovascular events. Only one TEAE of VTE was observed in the povorcitinib treatment group in a patient with multiple confounding risk factors, including smoking history, high BMI and intercurrent pneumonia."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "These results provide a clear and compelling path towards registration planned for the first half of 2027 and underscore the opportunity to add an oral alternative treatment for patients with vitiligo to our portfolio. We plan to share additional data from the trials in the second half of 2026."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Povorcitinib continues to produce compelling data in immune-mediated dermatological conditions. We have seen success in translating early Phase 2 findings into larger registrational programs with now four post Phase 3 trials across HS and vitiligo."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As we look ahead, we expect data from our third indication for prurigo nodularis by end of year. In addition to povorcitinib, we are evaluating Opzelura in a Phase 3 registrational program for the treatment of mild to moderate HS with top line results expected end of year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "If positive, this result would support a supplemental new drug application in 2027. And if approved, Opzelura would provide the first topical treatment option for patients with HS."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our JAK/ANKO franchise is well positioned to provide topical to oral solutions across mild to severe immune-mediated dermatological conditions, and we look forward to providing more updates this year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "To close, we have a catalyst-rich year ahead with multiple late-stage data readouts, regulatory milestones and pivotal trial initiations across our three core franchises, underscoring the breadth, depth and maturity of our pipeline."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With that, I'll turn it over to Tom for a financial update on the quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomastray",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thanks, Pablo. As Bill mentioned earlier, our total revenues and net sales for the first quarter were $1.27 billion and $1.10 billion, respectively, increasing 21% and 20% from the prior year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our GAAP R&D expenses were $516 million for the quarter, increasing 18% from the prior year, driven by continued investment in our late-stage development assets including our mutant CALR, G12D and CDK 2 programs."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Moving to SG&A. GAAP SG&A expenses were $328 million for the quarter, increasing 1% year-over-year. Ongoing operating expenses for the first quarter of 2026 increased 14% year-over-year compared to a 19% increase in ongoing revenues during the same period, leading to a continued increase in operating leverage and margins."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We reaffirm our full year 2026 total net sales, R&D and SG&A operating expense guidance. Total net sales guidance for the full year 2026 is $4.77 billion to $4.94 billion representing a 10% to 13% increase from the prior year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This includes net sales expectations for Jakafi of $3.22 billion to $3.27 billion, Opzelura of $750 million the $790 million and hematology and oncology products of $800 million to $880 million."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Total GAAP R&D and SG&A operating expenses are expected to be $3.495 billion to $3.675 billion for the full year. Finally, we anticipate cost of sales to remain relatively stable, representing approximately 9% of net sales. I'll now turn the call back over to Bill."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "billmeury",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thanks, Tom. In closing, we’re off to a strong start to the year. Our core business continues to deliver durable growth. Our pipeline is advancing with multiple catalysts ahead. We’ve strengthened our leadership team to support the next phase of execution."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As we look ahead, we see 2026 as a year of execution with multiple inflection points across the business that we believe will further strengthen both our near-term performance and long-term growth trajectory."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With that, I’ll turn the call over to the operator for Q&A."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "(Operator Instructions) Tazeen Ahmad, Bank of America."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tazeenahmad",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Congrats on the positive data for POVO for non-segmental vitiligo. I wanted to ask what your thoughts are as you prepared the next steps. How do you see this coexisting with Opzelura in the commercial space? You know, what’s been your experience with marketing this indication so far? Do you think that each of these drugs could be appealing for a different segment of vitiligo? Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "billmeury",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah, thanks for the question, Tazeen. I’ll make a few comments and then ask Mohamed Issa, our US Commercial Head, to also expand on how we’re thinking about vitiligo. I think there’s a real opportunity here with the FDA approvals of oral treatments to essentially unlock the vitiligo market in the same way that, you know, advanced systemic therapies unlocked AD and psoriasis. I think that these approvals will create awareness that vitiligo is a chronic inflammatory disorder, and I think that is important for everybody that’s going to be in the vitiligo market. This is definitely about medicalizing the condition. Frankly, I think Incyte does have an advantage in that we have a topical to oral solution."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "There is a natural sequencing that sets up in the vitiligo market, and we’re able to cover sort of the waterfront with both Opzelura as well as with povorcitinib. And that’s ultimately going to be, I think, the key to success here. We have the advantage of incumbency. We have direct ties to the providers. We know how they think about this condition. We understand the education that’s required to increase the treatment rate. And we of course, have interactions with payers on this front too. And so I think it’s going to be an important contributor to POVO being one of the three indications that we’re pursuing right now."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Mohamed, do you have anything to add?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mohamedissa",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "No, really well said, Bill. Look, you know, maybe just some context to the indications. We have, obviously reason to believe there’s 1.5 million people living with vitiligo in the US, and only 20%to 30% seek treatment, like Bill mentioned. A good portion of those patients, about 35% of them, have a BSA less than 5. Those are going to be really good patient segments for Opzelura. You even have a patient segment between 5 and 10 BSA. That’s also a target patient population for Opzelura. Then for patients with BSA greater than 10"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Where systemic therapy is most likely, we estimate that total addressable market to be about $1.5 billion to $2 billion, which gives povorcitinib a great opportunity to address that need as well. Like Bill mentioned, having a topical to oral continuum for vitiligo and even HS if both products get approved, puts us in a really unique position as Incyte to satisfy that patient journey from the beginning all the way to advanced treatment."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "James Shin, Deutsche Bank"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesshin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hey, good morning, guys. Appreciate all the color on 989. I just wanted to check in. Will 989 EHA update be mostly a check-the-box kind of update, or will there be some new wrinkles to glean? Just if I could sneak one in, I don’t know if Suki’s on the call, Bill, I know you guys mentioned previously having expense discipline, what changes, if any, will Suki bring? Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "billmeury",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Great, James. You snuck in a second question, so there may be a penalty after the call. I’ll let Pablo answer the first question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pablocagnoni",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you for the question. The update at EHA, it’s going to be pretty substantial. We have continued to enroll in the studies, we have longer follow-up, and we have continued to deepen our translational understanding of the effects of 989 in patients with both ET and MF. You should expect continued growth in number of patients."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In ET, we’ll have approximately 100 patients enrolled, and we’ll report data in those. For MF, in terms of the second line, we’ll have about 45 patients, single agent and about 15 to16 patients in combination with ruxolitinib. I think, first of all, the data has continued to evolve well. We think the durability is an important point. We think the continued tolerability of 989 in this patient population is very important."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We do think that continue to see how the translational part of the story continues to evolve with clear evidence of disease eradication, disease modification by 989 in patients with MPN is very important. You should expect to see a lot more of that at EHA."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "billmeury",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah. As it relates to Suki, look, he has extensive experience at both large and small companies. We have a very strong finance department at the company. He’s going to focus on the things that a CFO needs to focus on, both strategically and operationally. You want to make sure that your budget planning process is efficient and sharp. You want to make sure that capital allocation decisions are made intelligently. There’s of course a role in terms of setting up the right systems so that we can scale the company and, you know, we’re really glad to have him. Thanks, James."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Stephen Willey, Stifel."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephenwilley",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah, good morning. Thanks for taking the question. I guess congrats on securing the 24 week DCHR endpoint in the pivotal ET trial."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Just wondering if you can provide some more detail around the mechanics of dose escalation, just in terms of the platelet response criteria that will be used to trigger that, and then just how that works from a timing perspective."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Just as a follow-up, just given some of the flexibility here that you were given from the agency around the ET endpoint, just curious how you think this now kind of reads into your ability to secure additional flexibility from the agency in the pivotal second line MF trial. Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mohamedissa",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Go ahead, Pablo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pablocagnoni",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Certainly. Let me start with your last point there, because I think it’s very important. We had a very constructive set of interactions with FDA. We’re very, very happy how these conversations are going. I think they recognize how 989 is a fundamentally different way to treat patients with MPN."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "It’s truly not only a molecular targeted therapy, but has the potential for disease modification, and that needs to be contemplated as we implement Phase 3 trials and as we select endpoint for this Phase 3 trials."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In terms of the conversations on MF, we believe, as you alluded to, that this will allow us to have a conversation with FDA about defining endpoints in MF that truly reflect the effects of 989 in terms of normalizing hematopoiesis, which we think it’s a critical difference compared with existing therapies for patients with MF."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We’ll provide more updates on this later in the year, but we think that dialogue is going to be very constructive as it was in ET. In terms of your specific question about ET, if you remember the data we presented last year, with 989 dose in patients with ET is a very rapid normalization in platelet count."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "That happens very soon after the first dose, and by the end of the first cycle, in about a month, most of the patients that will normalize platelets have done so."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We believe that an early dose escalation at that point for patients that are not early responders is the right approach here to take into account the heterogeneity that we see sometimes in their responses. We believe that by this, we’ll be able to cover patients with all kinds of mutations and have a treatment effect across the board in patients with ET."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Etzer Darout from Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "etzerdarout",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Great. Thanks for taking the question and for today’s earnings update. We noticed the updated guidance for Ruxolitinib and Niktimvo, now in the second half versus early 2027 for first-line GVHD."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Maybe if you could talk about your expectation for that study and given sort of the move up in timelines, potential to maybe accelerate the pivotal program in combo with Rux. Thanks.m"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "billmeury",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I want to make sure your question is related to Niktimvo and the Phase 3 study with Jakafi."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "etzerdarout",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah, the move in the second now versus early 2027 that you had previously guided to."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "billmeury",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Oh, go ahead, Pablo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pablocagnoni",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Let me take that. The study, the randomized Phase 2 study combining Niktimvo with rux and comparing that with rux and steroids accrued very quickly, well ahead of schedule."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As a result of that, we will have data before the end of this year, and that will help us define the rest of the regulatory strategy to bring Niktimvo to first-line chronic graft-versus-host disease patients."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Ashwani Verma from UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ashwaniverma",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hey, guys. Good morning. Thanks for taking our question. Just on 989, trying to understand the implications of this flexible dose escalation in ET pivotal trial design for the MF indication. I mean, how do you think that plays out?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Like, could this be a challenge if you have to titrate patients and some don’t get the benefit of the efficacy unless you get the 2,500 mg dose? Especially like how would that be relevant if you’re pursuing the first-line MF indication? Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pablocagnoni",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "When you look at the data that we presented, twice last year, a substantial percentage of patients with ET respond by normalizing platelet count at doses well below the dose escalation of 2,500."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Based on that, we think that a starting dose of 750 milligrams IV every other week is the right way to start because a lot of the patients would normalize platelet count with that, and that alone will support achieving the primary endpoint of the study, which is durable complete hematologic response at 24 weeks."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "There’s a percentage of patients, like it tends to happen with like targeted therapies, that are less sensitive to 989, and for those patients, we thought one step up to 2,500 should cover the efficacy in that patient population."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We basically designed the study to try to cover the heterogeneity in this population. We believe that the early dose escalation step is the right way to do it."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We believe that the rapid effect of 989 normalizing platelets in patients that will do so, will allow us to very quickly make that determination. Obviously, as I mentioned at the beginning, we had a very constructive discussion with FDA, and we reached an agreement on this."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Michael Schmidt from Guggenheim."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelschmidt",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hey, good morning. Thanks for taking my question. I had one on 734, the KRAS G12D program, nice to see the chemo combo study now up and running in PDAC."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Pablo, just curious how you think about, either potentially pursuing other registration opportunities in PDAC perhaps with investigational therapies such as pan-RAS inhibitors. How do you think about addressing other tumor types such as lung and colorectal cancers? Thanks so much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pablocagnoni",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you for the question, Michael. First of all, let me just say we are very pleased how this data, the data are evolving. We’ll have an update for all of you later in the year, the combination with chemotherapy, which we showed the tolerability early this year at the ASCO GI meeting."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But now the response rate data is coming in, and we’ll have that as well as more durability data later in the year. We’re very pleased with the progress of this program, and the implementation of the Phase 3 pivotal trial in the first line."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In parallel with that, we’ve done a lot of work in other contexts. First of all, in pancreatic cancer, we have a strong interest in adjuvant, we’re trying to decide the right design there."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "You’ll hear more about that in the second half of the year. We’re also then combination with Erbitux. We’re doing one of the really important advantages of 734 in this competitive landscape is the absence of rash."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The combination with EGFR inhibitors is key, and it will be key, we believe, to develop these therapies in colorectal cancer. You’ll hear more about that later in the year, which could be both in combination with Erbitux alone or Erbitux plus chemotherapy in different lines of therapy in colorectal cancer."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Finally, we have enrolled a cohort of patients with non-small cell lung cancer. We’ll have data on that in the second half of the year. All this gives you an idea how we’re going to potentially expand this program later in the year, and we’ll give you a comprehensive update when we present the updated data."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Matt Phipps from William Blair."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mattphipps",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Good morning. Thanks for taking my question. I’ll follow up on 1734. Just wanted to confirm that all studies have resumed enrollment following that temporary pause a month or so ago to review those pneumonitis events. I guess, is a history of pneumonitis gonna be an exclusion criteria for DAWN-303 Phase 2 study? Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pablocagnoni",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So let me recap on what happened here because it's important to have clarity. We had the event of pneumonitis. We reported, we did a full program review that encounter 4 cases of pneumonitis in more than 350 patients treated."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Importantly, three of those patients were receiving 734 in combination with chemotherapy. And two of the patients had concurrent infections. And an in-depth review of the data concluded there was no signal that about the incidence of 734 producing pneumonitis in these patients."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But it's very important to remember. Now the Phase 3 study was never put in pause. What we did is in order to amend consent forms and investigator brochure, Europe, it's an administrative reason, they put enrollment on hold in the Phase 1 study."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So that, those have been amended now. It will reopen. Nothing ever stopped in the US. We have continued to enroll patients. The implementation of the Phase 3 study continues apace without any interruptions."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Judah Frommer from Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "judahfrommer",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Just curious on Opzelura. If you could comment on competition, within the nonsteroidal topical market. Is that still a growing pie? Are you fighting for share just within the market kind of ex steroids?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And then just curious on, in terms of the long-term guide for Opzelura doubling, how important is it to have povo approved in those indications for those multiple tools within the tool bag for those indications?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "billmeury",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes, Judah, thanks for the question. I'll start with the second question that you asked and then double back on the first. When you think about this business over the next five years, there's essentially three components to growth."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And I do believe Opzelura has the potential to grow it, let's call it, a 10% to 15% CAGR over this period of time. First component is organic growth, which is what you're talking about, continued penetration of the AD and vitiligo markets."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The second component of growth is the launch of the HS indication for Opzelura and mild to moderate HS. And then there's the launch of Opzelura in Europe for atopic dermatitis, which could throw off $200 million to $300 million in incremental sales."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And it doesn't require any heroic math to forecast at Opzelura can approach $1 billion, let's call it $1.3 billion roughly by 2030. Now as it relates to competition in the United States, I'm not so much focused on these modest market share shifts that you can see between products on a monthly basis."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "A few points here. In the first quarter, our share of new patient starts in the United States was 46%. And new patient starts, as you know, our NBRx is sort of the future, it's growth. TRx is tell you a lot about the base in the past."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But when you're really monitoring and managing a business, you're focused on that NBRx number. NBRx volume or new patient start volume in the first quarter was up over 30% year-over-year and was at a higher rate than the market."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And we had 2 to 4 times more new patient starts in the first quarter than any of the other branded topicals. I think the real key here, and this is true for us as well as anybody else that has a topical is that the use TCIs of is starting to moderate, and there is a shift from TCIs and steroids to these nonsteroidal branded topicals."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And you see that month-to-month and quarter-to-quarter. I think the benefit we have is Opzelura is superior in terms of skin clearance and itch relief relative to a TCI. And it is a better long-term option than steroid."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I think the product is set up perfectly over the next five years, and we're in a very, very strong position, and you have the benefit of operating in a market where there's a real tailwind, and that is the move away from steroids and TCIs."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I think that probably covers it. I think as it relates to Povo, I think that's upside. The fact that we are able in both vitiligo and in potentially HS to offer a complete treatment solution topical to oral, that's how I think about it. Thanks for the question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Ren Benjamin from Citizens."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "renbenjamin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Congrats on the quarter. My question is on 058 in the Phase 1 with the new ASD formulation. Can you talk to us a little bit more about how we should be evaluating those results?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And when we see it in the second half, what you're looking for and how we view this and will the deal you made with Prelude and that molecule for which you have an option. When do you guys ultimately make a decision between the two and how?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pablocagnoni",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you for the question. So as I mentioned during my prepared remarks, we are now in the clinic with the new formulation, and we're going to have an update for you before the end of the year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "What we would love to see here is that with the new formulation, if we achieve the right exposures that our preclinical data predicted were necessary to see an effect that then we will be able to confirm our conviction that inhibiting VC617F in this way with pseudokinase inhibitor, will deliver positive clinical outcomes of patients with MPNs."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So that's basically the goal of the program for this year to deliver enough exposures with the new formulation to achieve concentrations that will hit the target hard enough to show clinical outcomes that matter."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now when it comes to Prelude, we see that as a next-generation program potentially for us. We have internal next-generation programs, and we have an external next generation program, which is a Prelude 1. That's a time-based option."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We'll have to make a decision at some point in time. And that data will be compared with the data from our internal programs as well as the data from the LEAD 058, and then we'll make a decision which once we move forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Mitchell Kapoor from HC Wainwright."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This is Yan Zhang on for Mitchell Kapoor. Congratulations again on the data. I was curious about povorcitinib in HP. So where do you expect to be earliest uptake to take place?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Would you say in biologic naive patients post biologic failures or patients with specific disease features such as like draining tunnels pain or a high inflammatory burden?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "billmeury",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes, Mitchell, thanks for the, or excuse me, Yan thanks for the question. I'll make a few comments and then Mohamed will add. First of all, I would just step back and say that I think the HS market is tailor-made for an oral. This market is set up for sequencing oral to injectables. And that's something that's been missing."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Think about all the value that's been ascribed to orals in the obesity market and povo has the potential to be the first oral anti-inflammatory. We expect to have a broad label, both in the pre and post-biologic setting, which I think is a real advantage. 70% of our clinical data is in prebiologic patients."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As it relates to early uptake, you certainly could envision that patients who are on a biologic right now, one of the 17s are TNF who have active disease or aren't achieving pain relief or have some injection fatigue could be an early source of utilization."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And if you think about the size of the biologic market, there's a range out there in terms of the estimates, it's 50,000 to 75,000 patients. If povorcitinib was to get 10% of 50,000 on an annualized basis, you'd have a couple of hundred million dollars in revenue."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But I think the most important point here is we expect that we will capture patients at two distinct inflection points after an antibiotic before a biologic. And then after a biologic, whether it's a 17 or TNF alpha."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And Mohamed right now is working on preparing that launch. So it is completely wired for success. Mohamed, do you want to add anything?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mohamedissa",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. Look, I mean, HS, as we know, is a large and growing market and has a significant unmet need. The disease is debilitating. It's characterized by chronic pain, drainage and flares and obviously, highly heterogeneous, right, with multiple cytokines."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So when you think about the market, as Bill just described in terms of its size, 300,000 patients in the US, 200,000 actively seeking treatment and yet only 50,000 of them are in advanced therapy."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So povo is positioned to address this market as the first and only oral treatment with biologic-like efficacy across all of the treatment parameters that are quite debilitating and by competing, like Bill mentioned, in both the pre and post-biologic setting, povo has the potential to be somewhere between $500 million to $1 billion in peak sales."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And I think at launch, you can expect an opportunity to capture patients on both sides of that inflection point."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Srikripa Devarakonda from Truist."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srikripadevarakonda",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And congrats on the most recent clinical data as well with povo. I have a question on the rux mutant CALR combo with the first-line data that is expected year-end. Can you remind us of data that suggests any synergistic benefit?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And given how well ka is entrenched in the myelofibrosis market, if CALR mutant patients are doing well on Jakafi, where do you envision mutant CALR fitting, like is it a combo? Is it, could it be a switch add-on?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pablocagnoni",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you for the question. So let me offer a couple of points. So let's start with the first part of your question about synergy. Preclinically, we saw additive to synergistic effects combining 989 with Jakafi and CALR mutated models."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And I think what's important to remember is, first of all, Jakafi as well as it works and as important as a step forward, it has been in patients with MPNs as particularly in CALR mutated patients, very little, if any, disease modification potential. It controls the symptoms, some of the symptoms of the disease."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Obviously, it leads to spleen responses. All those effects are much less in patients with CALR mutations. In fact, if you look at the control arms of the COMFORT study or the MANIFEST study, the SVR35 and Jakafi in CALR-mutated patients is approximately 20%. That's in previously untreated patients."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So obviously, there's a need for something better for CALR mutated patients even in first-line MF. The second part of the question is Jakafi does have a package, which is obviously produces a fair amount of anemia and thrombocytopenia."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So what we're looking to do with 989 is fundamentally different. We're looking to restore normal hematopoesis. We're looking to eliminate malignant megakaryocytes from the bone marrow."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We're looking to eliminate CD34 positive mutant CALR positive cells from peripheral blood. And as a result of that shift back to normal hematopoiesis, which as we've seen already, translates into improvements in anemia as well as spleen responses and symptom improvement."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So when we put this whole package together, we'll show you the data by the end of the year in a larger group of first-line patients, we will have for you a regulatory strategy for 989 in first-line MF. But we think that the effect of 989 and Jakafi are fundamentally different in this patient population."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Brian Abrahams from RBC Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianabrahams",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sounds like you've made a lot of progress with the 989 subcu form, having completed the healthy volunteer study. So I guess I was wondering if you could maybe tell us about the observations there."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And then the scope and dose range that you're going to be testing in this ongoing Phase 1 study in patients and whether that in and of itself could potentially be bridging or whether you'll need integration of the subcu form into the Phase 3?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "billmeury",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thanks for the question, Brian. Pablo?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pablocagnoni",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So the data from the healthy volunteer study, as I mentioned in my remarks, has allowed us now to move very quickly into patients. We're going to test a very broad range of doses."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Let me just assure you that they will cover all the potential doses that we're using in Phase 3 in ET and that we could conceivably use in Phase 3 in patients with MF. So we will have that covered. In terms of implementing this in Phase 3 studies, this is a question of timing, Brian."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Speed is really important here. We need to bring this medicine to market for patients with ET and MF as quickly as possible. We will not slow down the AD study."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We're probably not going to slow down the second-line MF study to incorporate the subcu, and we'll have a bridging strategy at the back end, our goal is to incorporate a subcu formulation in the first line MF study. And right now, the plan allows us to do that. We'll provide an update on both before the end of the year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Jessica Fye from Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jessicafye",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I had another one on 989. I was hoping you could touch on the potential translatability of the ET design to MF as it relates to starting dose."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And I guess really more specifically the potential for an up-titration approach particularly in the context of a potential six month primary endpoint where we're presumably going to be looking at SVR35 and TSS50 versus looking for an early platelet response like in ET?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pablocagnoni",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you for the question, Jess. So the journey in MF is just a little bit earlier. We need to spend a little bit more time with FDA discussing the design of the second-line MF study. So I'm going to be a little bit let's open about answering the question in detail."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now I think that the fact that we have an agreement on the potential for, the potential on the step-up escalation in ET certainly can build, we can build the framework around that in MF."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I think the more important thing in MF to be honest, is to have a constructive dialogue with the agency on the primary endpoint of the study, which we intend to do and for which we have a lot of supporting data."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As I mentioned in an answer to a previous question, 989 is a fundamentally different type of medicine for patients with MF. This is about normalizing hematopoiesis not just a nonspecific inhibition of JAK that leads to some symptom improvement and spleen response."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "It's about normalizing hematopoiesis. We think that needs to be contemplated into the primary endpoint for the study in MF, and we intend to have that conversation with FDA."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Conceivably, we could have the same to address the heterogeneity across the population, we could have a dose escalation step as well. In this case, it could take a little bit longer, but we'll have that conversation with the FDA as at the right time."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "billmeury",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thanks, Jess. Congratulations on the move to Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Derek Archila from Wells Fargo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "derekarchila",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Congrats on the progress. This one is for Pablo. If you frame the setup for EHA and the update there earlier, but I guess, is the expectation we should see deepening responses in these MF cohorts at the update I just wanted to reconcile the eradication comment that you made."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "pablocagnoni",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So it's always, look, we will have data that continues to show the effect of 989 as a disease-modifying therapy. And that consistently will show that we can continue to eliminate, dramatically reduce in some patients close to eliminate the malignant population of megakaryocytes in the bone marrow and in peripheral blood. And you should see more of the translational data at EHA."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We reached the end of our question-and-answer session. Ladies and gentlemen, that does conclude today's teleconference and webcast. You may disconnect your lines at this time, and have a wonderful day. We thank you for your participation today."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

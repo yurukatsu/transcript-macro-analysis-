@@ -1,0 +1,60 @@
+{
+    "EventId": 16727126,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "Autolus Therapeutics PLC Investor Event",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T00:01:54.947000",
+    "Duration": {
+        "StartDateTime": "2026-04-08T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-08T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Autolus Therapeutics PLC",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AUTL.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-08T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "838A6623-6FF1-469B-AAE8-5DED12FA5B88"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-09T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EBF0ED54-B3D6-4140-9F8E-BB0147E19A62"
+    },
+    "Transcript": {
+        "TranscriptId": "8A577A93-029B-4266-8AFF-031686F0F7DC",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

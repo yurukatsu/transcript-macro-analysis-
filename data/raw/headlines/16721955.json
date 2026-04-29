@@ -1,0 +1,75 @@
+{
+    "EventId": 16721955,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 ServiceNow Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T00:17:57.750000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "CEEAD642-C2C0-489C-AA2E-A8621AD40FD7",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "ServiceNow Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NOW.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883302455",
+        "Password": "8135305",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "37C8E467-C770-42F1-A5F3-09740CBA60F6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "431AC3CB-6B80-4F86-9C84-C691DD1F0BC9"
+    },
+    "Transcript": {
+        "TranscriptId": "0633FEC4-9E22-4714-8ED1-5BB9043FD805",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

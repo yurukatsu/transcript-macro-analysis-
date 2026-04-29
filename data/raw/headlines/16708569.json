@@ -1,0 +1,75 @@
+{
+    "EventId": 16708569,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2026 Carmax Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-14T18:20:32.370000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "3BE61238-8C00-4186-A766-B40D23C64E5B",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Carmax Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KMX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002259448",
+        "Password": "3171396",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AE2CAB8A-A0D9-4C02-87F8-3676B6EF2779"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-06-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "487401BE-E931-4D47-AB9E-C08E06DD019B"
+    },
+    "Transcript": {
+        "TranscriptId": "9539CB6C-2911-4972-B1F5-CE8011BF255B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

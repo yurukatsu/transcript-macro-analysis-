@@ -1,0 +1,71 @@
+{
+    "EventId": 16737890,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Galaxy Digital Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T18:44:54.487000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Galaxy Digital Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GLXY.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8445122921",
+        "Password": "18446",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AFEAE39A-214A-4655-83F5-FFAC05549556"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-06-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "53834A5B-300C-44CD-83E7-3EC66F20760D"
+    },
+    "Transcript": {
+        "TranscriptId": "338195AA-088B-4866-A089-ABED23A648D0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

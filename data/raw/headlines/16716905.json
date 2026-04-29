@@ -1,0 +1,60 @@
+{
+    "EventId": 16716905,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Gaia Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T01:38:52.883000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Gaia Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GAIA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8C2858F8-A11B-44FD-B412-9717244367C7"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AA55D762-4F8D-4D09-8FF3-BE1EA88EFC8B"
+    },
+    "Transcript": {
+        "TranscriptId": "5A51D8FA-53A4-40F3-9A05-B164872E4864",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

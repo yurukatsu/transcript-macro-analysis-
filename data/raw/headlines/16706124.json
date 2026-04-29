@@ -1,0 +1,60 @@
+{
+    "EventId": 16706124,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "OptimumBank Holdings Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T16:25:52.060000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "OptimumBank Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OPHC.A"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "40105167-D9DE-44EB-9071-0C6648BA06EA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "045F84F0-9FAC-42C0-9FEE-452C0C9F31B5"
+    },
+    "Transcript": {
+        "TranscriptId": "28BA7B8C-EA46-4FFE-A61F-29D483E66A69",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

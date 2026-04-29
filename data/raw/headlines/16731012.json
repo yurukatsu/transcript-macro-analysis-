@@ -1,0 +1,75 @@
+{
+    "EventId": 16731012,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Western Alliance Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T22:25:43.463000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "DA33622B-3875-4892-9271-167E3077A44F",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Western Alliance Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WAL.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885964144",
+        "Password": "9350603",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DAE1346E-801F-458F-BAF3-FC094F25C019"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "36D3F7B2-9134-46AD-AA21-FF9062A91D00"
+    },
+    "Transcript": {
+        "TranscriptId": "07CA9AFB-C58E-4CC0-9680-83DC9CB4A837",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16745235,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "Amneal Pharmaceuticals Inc Investor Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T23:19:44.350000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Amneal Pharmaceuticals Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AMRX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C5C9A8C6-DDDA-429B-8B9C-DB49CBD75303"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "10DC1E4E-B1A1-40B6-AE30-19E966993176"
+    },
+    "Transcript": {
+        "TranscriptId": "6038BE71-5E16-4544-A5BF-11B018DF686B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

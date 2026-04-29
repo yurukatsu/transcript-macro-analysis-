@@ -1,0 +1,71 @@
+{
+    "EventId": 16700727,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Meritage Homes Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T22:40:49.883000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Meritage Homes Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MTH.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8004457795",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A850CD96-2800-4BF0-B75A-0134242EE8B7"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "58461EE9-3EF5-41A7-904B-C3B7275E1DE1"
+    },
+    "Transcript": {
+        "TranscriptId": "D23877E3-70B7-4918-8270-93076B4831A4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

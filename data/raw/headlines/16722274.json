@@ -1,0 +1,71 @@
+{
+    "EventId": 16722274,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Netstreit Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T18:21:57.150000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Netstreit Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NTST.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774516152",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8F308F4A-40FF-41BC-9D8A-017C4F693C4C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1A34687B-51BC-4F16-901D-FD5C2AF2A969"
+    },
+    "Transcript": {
+        "TranscriptId": "C18B6006-31FE-42F5-85CE-2D681CD6FA9D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

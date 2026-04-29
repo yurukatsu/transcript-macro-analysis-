@@ -1,0 +1,71 @@
+{
+    "EventId": 16716087,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 United Community Banks Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T17:04:55.613000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "United Community Banks Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UCB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8446761337",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B2C16BA3-DD04-4878-9E78-CCC736918676"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "663D957F-0614-4EE0-9D01-EC52A0FE694F"
+    },
+    "Transcript": {
+        "TranscriptId": "D321995A-3823-4D66-BF4D-940917A5FA7D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

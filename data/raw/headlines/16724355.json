@@ -1,0 +1,71 @@
+{
+    "EventId": 16724355,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Banc of California Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T21:13:16",
+    "Duration": {
+        "StartDateTime": "2026-04-23T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Banc of California Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BANC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T17:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883176003 ",
+        "Password": "5670833",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4C6ADD62-E457-4DF6-BA0F-317B1EAD12E7"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T06:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "496CD38E-09AA-4F02-8F2A-47F6385DC2FB"
+    },
+    "Transcript": {
+        "TranscriptId": "A1C74E1A-7801-4A84-B042-00E4C0DFB1E7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

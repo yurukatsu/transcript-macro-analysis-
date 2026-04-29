@@ -1,0 +1,71 @@
+{
+    "EventId": 16742160,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "Inhibrx Biosciences Inc to Discuss Clinical Update on Ozekibart ",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T23:34:02.283000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Inhibrx Biosciences Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "INBX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8888803330",
+        "Password": "9536529",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E003FDD6-D248-4914-A3B1-502E6678C56C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-06-21T06:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AFA6582F-6E06-4C9C-A1D9-06F4667EF217"
+    },
+    "Transcript": {
+        "TranscriptId": "BF133336-F9EB-4E6F-8B31-D62128188B59",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

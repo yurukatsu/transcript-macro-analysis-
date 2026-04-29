@@ -1,0 +1,60 @@
+{
+    "EventId": 16706258,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Sharplink Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-10T21:58:07.170000",
+    "Duration": {
+        "StartDateTime": "2026-04-10T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-10T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Sharplink Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SBET.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-10T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-10T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CA9FBF5C-3574-4E72-A78D-23478544532D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-10T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-10T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AD8AD89D-BD11-4AAF-8A2B-F32BCAE79F75"
+    },
+    "Transcript": {
+        "TranscriptId": "7EE743B6-9438-43BB-BFB1-267BCAB8436D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,2373 @@
+{
+    "event_id": "16745068",
+    "last_edited": "2026-04-27T06:00:20Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138578697858\nEvent Name: Q2 Holdings Inc Investor Briefing\nEvent Date: 2026-04-22T01:00:00 UTC\n\nC: Josh Yankovich;Q2 Holdings Inc;IR Contact Officer\nC: Adam Blue;Q2 Holdings Inc;Executive Vice President & Chief Technology Officer\nC: Himagiri Mukkamala;Q2 Holdings Inc;Chief Operating Officer\n  ",
+    "transcript": {
+        "speakers": {
+            "joshyankovich": {
+                "id": "joshyankovich",
+                "first_name": "Josh",
+                "last_name": "Yankovich",
+                "company_name": "Q2 Holdings Inc",
+                "position": "IR Contact Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "adamblue": {
+                "id": "adamblue",
+                "first_name": "Adam",
+                "last_name": "Blue",
+                "company_name": "Q2 Holdings Inc",
+                "position": "Executive Vice President & Chief Technology Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "himagirimukkamala": {
+                "id": "himagirimukkamala",
+                "first_name": "Himagiri",
+                "last_name": "Mukkamala",
+                "company_name": "Q2 Holdings Inc",
+                "position": "Chief Operating Officer",
+                "identified": true,
+                "organizer": true
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:01",
+                                    "text": "Hello, and thank you all for joining us."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:08",
+                                    "text": "I'm Josh Yankovich, Vice President of Investor Relations and FP&A at Q2."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:12",
+                                    "text": "A brief note before we begin today's call."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:14",
+                                    "text": "Some of the comments today may include forward-looking statements that are subject to risks, uncertainties and assumptions, which could change."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:21",
+                                    "text": "Should any of these risks materialize or should our assumptions prove to be incorrect, actual company results or outcomes could differ materially from these forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:29",
+                                    "text": "A description of risks, uncertainties and assumptions and other factors that could affect our financial results or outcomes is included in our SEC filings."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:36",
+                                    "text": "Except as required by law, we do not undertake any responsibility to update these forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:41",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:42",
+                                    "text": "Today, I'm excited to host Adam Blue, our Chief Technology Officer; and Hima Mukkamala, our Chief Operating Officer."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:00:48",
+                                    "text": "We've organized today's session as an AI-focused deep dive covering Q2's strategic position, how Adam and Hima think about AI as an opportunity and the technical and architectural advantages that differentiate us in financial services."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:00:59",
+                                    "text": "This is a conversation we wanted to have for investors heading into earnings dedicated entirely to questions on AI."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:04",
+                                    "text": "So with that, let's go ahead and get started."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:07",
+                                    "text": "So, Adam, we'll start with you."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:09",
+                                    "text": "Every software company is being asked about what AI means for their business right now."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:12",
+                                    "text": "I'd like to start with the opportunity side from a strategic perspective, what is the opportunity set that you see available to us at Q2?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamblue",
+                            "segments": [
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:20",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:21",
+                                    "text": "I think the opportunity is fantastic."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:01:24",
+                                    "text": "Throughout Q2's 20-year history, we have been a partner to banks and credit unions, when technology evolved and shifted to help them take advantage of that technology to be competitive within their base, in their market and with the largest money center banks."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:01:40",
+                                    "text": "So when you have a real technology shock like the availability of generative AI and all of the attendant changes that have come as a result over the last two, three, four years of everyone getting their heads around it, that actually increases our value to the financial institutions that we serve because we have built a platform and deploy it with them that deeply understands what they do every day to operate the digital channel and their bank generally."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:09",
+                                    "text": "And that platform represents a substantial site of embedded value, deep understanding and context that we can now leverage using AI to go faster and do more and accelerate and amplify the things we've been literally talking about for years."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:25",
+                                    "text": "And so as an opportunity, I think it is 100% aligned with our existing business model."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:32",
+                                    "text": "We're not really a SaaS provider that delivers a SaaS application that people sign up for and use and then can easily move to another application."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:40",
+                                    "text": "We have some characteristics of our business that are very SaaS-led."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:44",
+                                    "text": "But at the end of the day, we are operating a complex multi-tiered platform with a wide variety of crucial integration points in an Internet-facing completely open Wild West kind of environment, and we are helping banks and credit unions assemble that set of technology units in the face of market challenges to maximize how they go to market and how they compete."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:09",
+                                    "text": "And so anything that arises from a technology perspective that raises the bar for everybody is really, really valuable to us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:19",
+                                    "text": "I think it makes a lot of sense."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:20",
+                                    "text": "Hima, anything you would add to that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "himagirimukkamala",
+                            "segments": [
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:23",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:23",
+                                    "text": "It is an exciting time what the technology is enabling us to do not only for us, but also for the customers."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:31",
+                                    "text": "Like Adam described, context is the pillar, it's the advantage and AI is the amplifier."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:38",
+                                    "text": "So that's the strategy that we use, that we continue to build on."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:03:43",
+                                    "text": "Like, an example of it is we have announced a new product called Q2 Code."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:03:47",
+                                    "text": "It lets bank developers build customization on top of the platform that is driven by using AI agents and AI assistant."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:03:57",
+                                    "text": "So to do that, they have the context of their business, they have the context of how their rest of the application looks like, but then constrained within our security controls, our compliance, all of that infrastructure baked in to create this runtime that is secure."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:14",
+                                    "text": "So they're not starting from zero with AI."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:16",
+                                    "text": "This is a continuation of the journey they've been on."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:19",
+                                    "text": "We are seeing this internally how our velocity is getting accelerated."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:25",
+                                    "text": "When a customer comes to us and says we need to deploy some capability in 90 days, we can now say, yes, we can deliver that."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:04:34",
+                                    "text": "We have Q2 Code."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:04:35",
+                                    "text": "We have the infrastructure that's in place that's been there for a long time."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:04:40",
+                                    "text": "So the organizations that rely on us, our customers, they can move fast."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:04:45",
+                                    "text": "But more essentially, they can sit in compliance with the rest of the environment as they go through this shift cycle."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:04:53",
+                                    "text": "So that's what we're building towards."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:04:55",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:04:56",
+                                    "text": "I think a little bit later, we'll come back to some of the cool things that we're doing internally and dig into that."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:00",
+                                    "text": "But Hima, maybe I'll start with you on another kind of question we get from investors a lot, which is maybe it's a good opportunity for us to talk through another theme, which is understanding where Q2 sits in the architecture of banking and why our position is advantageous."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:05:14",
+                                    "text": "So maybe Hima, we'll start with you about the integration, orchestration layer and why that is important with the application of AI."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "himagirimukkamala",
+                            "segments": [
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:05:22",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:05:23",
+                                    "text": "I think I want to continue on what Adam said, right, which is Q2's digital banking is not a thin layer that is just visualizing a bunch of core data, right?"
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:05:34",
+                                    "text": "As he said, we sit in all the customer conversation, customer workflows that are happening within a digital banking."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:05:43",
+                                    "text": "And we do this with a multi-tiered architecture, and that is where we sit, right?"
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:05:49",
+                                    "text": "As Adam said, there's a lot of complexity in the cores, how they operate, what are the nuances to it."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:05:54",
+                                    "text": "So it's a rich integration layer that's needed to make that happen."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:05:58",
+                                    "text": "But we need to orchestrate all the actions that the financial institutions or the end users take."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:06:05",
+                                    "text": "And that orchestration is pretty complex in terms of wires, ACH and money movement as a good example of what it takes."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:06:13",
+                                    "text": "And then finally, visualizing all of those."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:06:15",
+                                    "text": "So the point I'm trying to make is we are not a thin veneer that is just taking a bunch of data and just showing that data without not having a context to it."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:06:25",
+                                    "text": "So an example of this is the bank will come to us and say, oh, we're thinking of changing our core system."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:06:32",
+                                    "text": "And you would think, oh, why are they coming to us?"
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:06:36",
+                                    "text": "Because they are not just thinking of the core system, but they're thinking of the whole infrastructure when they're thinking about the core."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:06:44",
+                                    "text": "And what we get out of that is what we hear and what the customers are saying is, before we do anything with that changing the core, thinking about what is needed to change the core, we need to make sure this rich integration, orchestration context system is ready for it, right?"
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:07:02",
+                                    "text": "And so that they're putting a lot of emphasis on this architecture, the system at the top because that's where the customers live."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:07:10",
+                                    "text": "So this digital layer has become like the key product."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:07:15",
+                                    "text": "They're trying to protect first before they think of core migration."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:07:20",
+                                    "text": "This is not a layer they're willing to change."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:07:21",
+                                    "text": "They'll come to us and say, we want to change core."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:07:23",
+                                    "text": "So how would you accommodate that versus coming at it digital changing versus core changing."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:07:32",
+                                    "text": "So that's something which we hear a lot."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:07:35",
+                                    "text": "And this is a continuation or a direct result of how much context and operational integration that Q2 is into this financial institutions operating model."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:07:47",
+                                    "text": "So we are not just integrated into the core, we are a fundamental system that helps the financial institutions operate."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:07:57",
+                                    "text": "We are embedded into how they think about risk, compliance."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:08:00",
+                                    "text": "And yes, Adam, anything you would add?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamblue",
+                            "segments": [
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:08:04",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:08:05",
+                                    "text": "I think your notion about system of context is really powerful here, Hima."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:08:09",
+                                    "text": "The other thing I would point out is the digital channel is where the orchestration occurs."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:08:13",
+                                    "text": "It's also effectively the system of orchestration."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:08:16",
+                                    "text": "So when I log into digital banking, I'm going to see data from the core, data from the bill pay provider, data from Zelle, data from SavvyMoney to tell me what my credit score is."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:08:27",
+                                    "text": "And then the digital banking layer also knows when I log in, what I do when I log in, what my preferences are, which accounts I like to see in what order, what my nicknames on those accounts are."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:08:37",
+                                    "text": "None of these things are downstream in these other products."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:08:41",
+                                    "text": "And so the experiential data and the expressed preference data for the end user, whether it's retail, commercial, treasury, all of that is up at the digital channel."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:08:50",
+                                    "text": "And so what digital banking looks like is comprised of this integration of data from -- in a typical implementation, 25 to 35 distinct sources."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:09:02",
+                                    "text": "And then the orchestration of, okay, when I do a payment, say, I got to make sure that there's enough money in the source account."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:09:10",
+                                    "text": "If it's a prefunded payment, I execute the transfer from this Q2 platform, make sure the funds are there when the payment clears from the Fed."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:09:17",
+                                    "text": "I'm checking entitlements."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:09:18",
+                                    "text": "I'm making sure that there are security check."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:09:20",
+                                    "text": "All of these things interoperate in a way that is really, really valuable and very, very complex."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:09:26",
+                                    "text": "So there's an integration layer that provides that system under which we can bring that data together."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:09:32",
+                                    "text": "There's a context layer that maps all of it in a reasonable way."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:09:36",
+                                    "text": "And then there's an orchestration layer that really does what the end user wants without them having to know what's happening underneath."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:09:44",
+                                    "text": "All of that plumbing is kind of invisible, which -- because we're very good at it."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:09:48",
+                                    "text": "But the invisibility of that plumbing is where a lot of the value is."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:09:52",
+                                    "text": "So our (inaudible) architecture, I think, is more vertical inside the bank than a lot of people realize."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:09:58",
+                                    "text": "And we're performing a lot more orchestration, a lot more context creation than is apparent probably from what you see in digital banking."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:10:06",
+                                    "text": "Great insight from both of you on that."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:10:08",
+                                    "text": "And maybe we'll kind of segue that topic into another one that we have been hearing from investors around kind of a buy versus build dynamic."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:10:14",
+                                    "text": "So a lot of questions from software investors is AI-assisted coding is making pushing out code easier than ever."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:10:22",
+                                    "text": "How do we think about, like, our banks and our customers building things that we have built for them but doing it themselves internally."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:10:27",
+                                    "text": "Adam, I'll start with you."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:10:28",
+                                    "text": "Is that something that you're seeing?"
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:10:29",
+                                    "text": "Or how do you think that will continue to play out over the future?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamblue",
+                            "segments": [
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:10:33",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:10:33",
+                                    "text": "I think it's really interesting."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:10:36",
+                                    "text": "Financial institutions like to build things, but they don't want to do the boring stuff."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:10:40",
+                                    "text": "You know what I mean?"
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:10:41",
+                                    "text": "Like if you had $6 million burning a hole in your pocket, you could probably go buy a really good condition used citation."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:10:50",
+                                    "text": "But are you going to fly it?"
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:10:52",
+                                    "text": "You're going to maintain the engines yourself?"
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:10:53",
+                                    "text": "You do the telemetry?"
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:10:54",
+                                    "text": "You can do your own air traffic control?"
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:10:56",
+                                    "text": "You're going to put gas in it?"
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:10:57",
+                                    "text": "And so owning the code that delivers that channel and taking care of it, maintaining it, extending it, adding capabilities, that is not fun times for anybody."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:11:10",
+                                    "text": "And so when I think about our customers and buy versus build, what I tell them all the time is, let us do all the boring stuff."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:11:17",
+                                    "text": "Let us do the hard stuff."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:11:18",
+                                    "text": "Let us do all the Cloudflare integrations to make sure that it's secure."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:11:21",
+                                    "text": "Let us deal with your regulators and correct coding practices and all those pieces."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:11:27",
+                                    "text": "Let us deal with SDLC and engineers and product managers and all that stuff."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:11:32",
+                                    "text": "You take Q2 Code in the SDK, you just build the fun parts."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:11:36",
+                                    "text": "And the SDK is so powerful because it sits on top of an abstraction of their core and the data from bill pay and the data from payments and the data from integrations and security data."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:11:46",
+                                    "text": "So every line of code you write or better yet have the AI write for you, it represents 10 or 20 or 30 lines of code in the underlying API infrastructure."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:11:56",
+                                    "text": "So I guess a financial institution might wake up one day and say, let's just build our own digital banking channel."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:12:03",
+                                    "text": "What I can tell you is, unless they're committed to putting together the level of talent you have in a Tier 1 digital banking organization, even if they do build it, they will be so far behind what the current state-of-the-art is by the time they finish the initial build, they will literally never catch up because we're going to start building features and extending the platform and extending the infrastructure at the accelerated velocity that AI enables."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:12:28",
+                                    "text": "And so we are already hitting the ground running."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:12:31",
+                                    "text": "And frankly, when I talk to financial institutions, they're coming off of other platforms from other participants in the market where you have everything you wanted, you just had to build everything you needed, and they want the exact opposite."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:12:44",
+                                    "text": "They don't want to have to build anything they need."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:12:47",
+                                    "text": "They want to build only the small pieces that they want on top of an extensible platform."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:12:51",
+                                    "text": "So I think the AI revolution, if you will, and Q2 Code let us lean more into, hey, you guys build the fun stuff that really addresses your use case in your market and let us build the other 95% of the application because that, I think, is where they want to land."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:13:10",
+                                    "text": "Hima, anything you'd add before we go to the next question?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "himagirimukkamala",
+                            "segments": [
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:13:13",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:13:13",
+                                    "text": "I mean, Adam referred to this, right?"
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:13:16",
+                                    "text": "Vibe coding, Agentic assistant coding, whatever you want to call it, that is where the market is headed, software as a space, but Vibe operating is not something people really think about or know what it takes to go build 24/7, something happens."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:13:36",
+                                    "text": "Someone wakes up middle of the night, 2 a.m. That's what the structure and the operating model is what Q2 brings."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:13:43",
+                                    "text": "The reason why this question of buy versus build comes because are we able to move fast enough to meet their needs from their customers?"
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:13:53",
+                                    "text": "And that's where AI, that's where Q2 Code, that's where our SDK Innovation Studio, either us directly or through our partners are enabling them to move faster and do the real business value outcomes, fun stuff, as Adam said it, and leave the other things, we are moving fast in terms of how we're releasing products in the market, how we enable customers to build those customizations or new capabilities that reflects their business."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:14:26",
+                                    "text": "So that is where the whole notion of core versus context."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:14:29",
+                                    "text": "We want the banks to focus on their core, which is running a bank and build the fun stuff on top of the platform, while we go leverage AI, expose AI, I think that's the key, right?"
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:14:41",
+                                    "text": "Not only us leveraging it, but exposing it to them through the tools which we have so that they can build fast themselves on top of the platform."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:14:51",
+                                    "text": "That's great."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:14:51",
+                                    "text": "And maybe that kind of dovetails into the next question I have with Hima, I'll start with you."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:14:55",
+                                    "text": "When we talk to investors about the AI work underway, some of which we already shared publicly on some of our most recent earnings calls, what are some of the real tangible things that you're seeing out there today?"
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:15:05",
+                                    "text": "And what are some of the advantages that you might see in the future going forward?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "himagirimukkamala",
+                            "segments": [
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:15:12",
+                                    "text": "One of the most sort of big decisions we had to make was we don't have a separate AI team."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:15:20",
+                                    "text": "To make AI successful for us as an organization, we did some early POCs."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:15:27",
+                                    "text": "There's so much changing, but we made it a fundamental part of how we do our work today, right?"
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:15:33",
+                                    "text": "And that has been a critical part of changing how an engineer thinks about it, a marketeer thinks about it or an implementation person thinks about it."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:15:44",
+                                    "text": "And so that is forcing all of us to think and including me, I'm sure Adam does this, too, each of us are thinking what agents are we going to use to do what we need to do every day."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:15:55",
+                                    "text": "More than 80% of our engineers use a spectrum of AI assisted to agent it to complete orchestration to build the software that they do every day."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:16:09",
+                                    "text": "And it's not just about writing code faster as we have folks like Adam and I and others who build software, there's a lot more after the software is written, which in terms of pull request reviews."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:16:26",
+                                    "text": "That's what you do to merge the code and validation from a quality standpoint, ensuring that there are no vulnerabilities in the code, doing performance testing."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:16:36",
+                                    "text": "All of these are important in how software gets written and shipped, right?"
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:16:41",
+                                    "text": "People focus too much on how the code is written, right, in this day of age."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:16:46",
+                                    "text": "So concretely, we are using AI to shrink code review cycles."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:16:52",
+                                    "text": "We are using AI to add unit testing and functional testing so that we find more issues before the customers find those issues."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:17:01",
+                                    "text": "That helps us to ship product with fewer regressions and fewer problems."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:17:05",
+                                    "text": "And the amount of optimization or the amount of efficiency that we are getting out of all of this."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:17:13",
+                                    "text": "I don't think we have a single number today because it's still early in the stage."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:17:17",
+                                    "text": "So we're still yet to arrive at that stable state, but every signal points to us getting a lot more out of that."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:17:26",
+                                    "text": "We are not only using that internally."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:17:28",
+                                    "text": "Adam and I talked about Q2 Code, which is a product that we ship to our end customers, developers and the banks or our partners can use to build on top of the platform."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:17:41",
+                                    "text": "We built that using AI, right?"
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:17:43",
+                                    "text": "AI tools being built using AI."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:17:46",
+                                    "text": "And so the other sort of big shift in how we think about it is if you heard about the 2-pizza teams."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:17:54",
+                                    "text": "Now the teams are even much smaller because orchestrating the AI agents to write code all the way from thinking about requirements to writing the code to testing is done by half the size of the team."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:18:08",
+                                    "text": "And so that is also a big shift of how we are thinking about removing these transfer of information in the old days versus an AI Pod approach to go deliver that product, right?"
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:18:21",
+                                    "text": "So a lot of exciting work happening both internally and how we are shipping these products."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:18:27",
+                                    "text": "We are shipping code in production with Q2 Code and Q2 Assistant that we have early adopters."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:18:33",
+                                    "text": "So it is not, like I said, proof of concepts."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:18:36",
+                                    "text": "This is built into how we do work today and how we are shipping products."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:18:42",
+                                    "text": "Adam, would you add anything?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamblue",
+                            "segments": [
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:18:44",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:18:44",
+                                    "text": "Just one thing."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:18:45",
+                                    "text": "So I had a chance to interact with a customer that had been using Q2 Assistant, which is our back office-facing agent that helps our customers use the back-office tools in our product. more efficiently."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:19:00",
+                                    "text": "And they identified three or four tasks around responding to secure messages, around resetting passwords, around managing entitlements where they were seeing substantial, I mean, greater than 50% increases in the efficiency of performing the task."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:19:15",
+                                    "text": "That is a substantial improvement."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:19:18",
+                                    "text": "So we're very early with that."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:19:20",
+                                    "text": "But the fascinating thing for me is people will try anything with that text box that you type to the agent in."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:19:27",
+                                    "text": "And so the great thing is we're also finding out what they want to do, right, organically instead of them telling us by just watching."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:19:35",
+                                    "text": "So the dynamic of the interaction with the agent because people have different expectations than a traditional piece of software is really changing the way we do product management and product engineering in a way that's interesting."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:19:46",
+                                    "text": "And I'm excited to see some of the outcome."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:19:49",
+                                    "text": "And we know that if we can reduce the amount of time it takes to manage the platform, that's time that a financial institution can invest back into selling products, taking care of customers, securing their enterprise."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:20:01",
+                                    "text": "That's clear value that we can get revenue for and that makes us more valuable to our customer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:20:09",
+                                    "text": "Makes a ton of sense."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:20:09",
+                                    "text": "And Adam, as we -- a lot of questions we get from investors around like what does the future state Agentic world look like where they're running workflows, making decisions, executing transactions."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:20:19",
+                                    "text": "Where does Q2 sit in that deployment of Agentic workflows within banking?"
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:20:25",
+                                    "text": "Do they sit above our platform?"
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:20:26",
+                                    "text": "Are they through it?"
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:20:27",
+                                    "text": "Does that distinction even matter?"
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:20:29",
+                                    "text": "What are your thoughts on that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamblue",
+                            "segments": [
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:20:31",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:20:31",
+                                    "text": "I think it's early, but here's the way I see it shaking out."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:20:35",
+                                    "text": "The fundamental problem to some extent, with an Agentic world is that you have to trust the agent in order to allow it to behave autonomously."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:20:43",
+                                    "text": "And if you're not willing to give the agent some level of autonomy, the agent is not nearly as useful because you're just directing the task, right?"
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:20:52",
+                                    "text": "I don't want to marionette where I have to grab the crossbar and pull the strings all the time."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:20:58",
+                                    "text": "I want a homunculus where I give it a task and it goes up to perform the task and then it comes back and tells me that it's done."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:21:04",
+                                    "text": "So if you set aside old world literary analogies for a moment, when you think about this agentically, I want to consume the services of an agent from a place that I trust. and I trust my financial institution."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:21:21",
+                                    "text": "And so given a choice in consuming Agentic technology around my finances with access to my bank account and my key financial data, it feels natural that an end user would strongly prefer to get one that sits behind the same guarantees that they get from their bank or credit union."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:21:40",
+                                    "text": "And so when you talk about observability, explainability, repeatability and guarantee, LLM technology and AI, part of its value is that it is stochastic."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:21:51",
+                                    "text": "It is nondeterministic."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:21:52",
+                                    "text": "It's part of the charm of it."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:21:56",
+                                    "text": "Part of his drawback is that it's stochastic and semi random."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:21:59",
+                                    "text": "And so I want to know who I'm going to call."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:22:02",
+                                    "text": "I want to know where the building is full of people that will help me if the agent doesn't do what I need the agent to do."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:22:07",
+                                    "text": "So I think our financial institutions have an extraordinary advantage in saying, why don't you let us bring Agentic technology to you behind a TrustedLogin in a secured location."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:22:18",
+                                    "text": "Is this the way that the world will shake out?"
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:22:20",
+                                    "text": "If I knew the answer to that, then I guess I retire and just prognosticate on things."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:22:26",
+                                    "text": "But it seems very reasonable that we can work with our financial institution and construct a message within the adoption of Agentic technology around finance is tied to the financial institution behind their login and associated with their brand and that trust."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:22:42",
+                                    "text": "Because when I look at what's missing in all of this, whether it's with OpenClaw or Cursor or some of the other things, CloudBook, whatever they rename that thing to, it's trust, right?"
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:22:55",
+                                    "text": "It's already difficult when you just go on the Internet to trust the images that you see, the text that's being written, the dialogue that happens."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:23:02",
+                                    "text": "And so I think for people to adopt Agentic technology and finance, it's very attractive for them to adopt it through their financial institution because it helps solve the trust issue in a substantive way."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:23:13",
+                                    "text": "That's where we see things sitting today."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:23:16",
+                                    "text": "That's great."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:23:17",
+                                    "text": "Hima, any thoughts from your end?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "himagirimukkamala",
+                            "segments": [
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:23:19",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:23:20",
+                                    "text": "It is -- my perspective is agents are going to be so permeated throughout the organization."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:23:31",
+                                    "text": "To Adam's point, how do you -- how do they operate?"
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:23:35",
+                                    "text": "I think you have to start naming agents soon."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:23:38",
+                                    "text": "How do they operate within these trusted environments, whether they are coding agents, whether they are CSR or customer service agents or whether they are fraud agents, all of those agents have to operate in a trusted environment, merging this nondeterministic way the LLMs operate and merging that to the guardrails we put on it."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:24:05",
+                                    "text": "And the guardrails we put on it are coming at major areas, right?"
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:24:08",
+                                    "text": "That's where the context that we talked about."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:24:11",
+                                    "text": "The context can come in through the workflows."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:24:13",
+                                    "text": "The context can also come through how we deploy the LLMs."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:24:16",
+                                    "text": "Maybe Adam can touch on it later."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:24:18",
+                                    "text": "We add a lot of system context to what we want the LLMs to do when the agents are running, and it could be the coding agent or could be the CSR agent."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:24:28",
+                                    "text": "We're adding a lot of determinism so that when the bank CIO says, let's hope it works is not acceptable, right?"
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:24:37",
+                                    "text": "We want to make sure it works and it works as expected through quality, through evals on validating that we need to ensure when we test it in our environment, it performs as it is expected."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:24:53",
+                                    "text": "So when these agents are deployed within a bank, it automatically gets all the security controls, the identity framework I talked about, all the compliance validation, transparency of decision-making, audit trails and the infrastructure that comes with it, right, the scale because what everyone -- a lot of folks forget is scale is a big part of how -- what we manage, right, with 27 million end users and growing every day, our infrastructure today scales."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:25:27",
+                                    "text": "And then as agents are doing the work of some of the back office or agents are coming in to talk to the digital banking APIs like Adam talked about, it has to scale based on the load that's coming from these agents."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:25:42",
+                                    "text": "So all of this has to come in together from a technology standpoint that enables agents to run within the infrastructure around the infrastructure calling into our APIs or the digital banking or the fraud or the pricing APIs."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:25:59",
+                                    "text": "The value is the bank's engineering team don't have to build any of this, right?"
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:26:05",
+                                    "text": "That comes from the existing infrastructure, whether it's running through our latest incarnation in the cloud that we have finished over the last couple of years."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:26:15",
+                                    "text": "But then the agent and the bank can focus on deciding what is the logic, what is the context that the agent should work on, what are the conditions that they want to put."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:26:25",
+                                    "text": "And we do know that not all banks, financial institutions, credit unions want to operate with the same context, right?"
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:26:33",
+                                    "text": "So one of the things about it is it's not just one agent that has one shape, right?"
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:26:38",
+                                    "text": "We've got to give the capability to these financial institutions to create the right agent that works for them, that is unique to their financial institutions operating controls."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:26:49",
+                                    "text": "We handle everything underneath that definition of the right policies, the right context so that they can focus on their outcomes."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:26:58",
+                                    "text": "And so we're pretty much taking what we've been doing and expanding that infrastructure to the Agentic layer."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:27:07",
+                                    "text": "That's how I think about our role in deploying these -- how the financial institutions are deploying agents."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:27:15",
+                                    "text": "That's great insight from both of you."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:27:18",
+                                    "text": "I want to shift gears a little bit and just talk about kind of Q2 as a player in financial services relative to other names that we see in the space."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:27:25",
+                                    "text": "So Hima, I'll start with you on this one where a question that kind of comes up consistently is what keeps either a larger tech company or even a smaller one from entering this space and kind of displacing us or challenging our right to win?"
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:27:40",
+                                    "text": "What gives us the right to continue to win and why might that be durable?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "himagirimukkamala",
+                            "segments": [
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:27:45",
+                                    "text": "When someone says, why can't a small company, and I think I got this from Adam, why can't a small start-up do what rewrite digital banking?"
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:27:55",
+                                    "text": "We can do the same."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:27:57",
+                                    "text": "We do it all the time."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:27:59",
+                                    "text": "When we think about new features, new products, when we have to redesign something, clear up the tech debt, we do that, right?"
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:28:07",
+                                    "text": "We decide to rewrite the code or we redesign an existing code or fix it."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:28:14",
+                                    "text": "What -- where that code runs, I think that is where I see the advantage."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:28:22",
+                                    "text": "I'll give you an example of what happened 6 weeks back when a complete region in AWS failed."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:28:31",
+                                    "text": "And we were probably one of the very few enterprise software ISVs that AWS has that were able to be up and running because we do have very strong active, active multi-region architecture."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:28:45",
+                                    "text": "That's an investment we make."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:28:47",
+                                    "text": "That is an investment we continue to look at from an operational standpoint to ensure that when we are deploying software, when we are testing software, it works uniformly across multiple regions and it scales, right?"
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:29:01",
+                                    "text": "That is something."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:29:02",
+                                    "text": "It takes a lot of investment."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:29:04",
+                                    "text": "It takes a lot of collaboration with our partners like Cloudflare and AWS so that those environments are scaling and protected."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:29:13",
+                                    "text": "In addition, over the last 25 years or so, we have been subjecting this environment to regulatory pressure, FFIEC testing, OCC, FDIC, any regulator that looks at our stack and goes through all the validation that we are complying with that, right?"
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:29:33",
+                                    "text": "So that's something that not -- that doesn't happen in a matter of a day or a year or so, 25 years."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:29:39",
+                                    "text": "We've been continuing to strengthen our posture and positioning and that infrastructure is what we offer compared to a nimble startup that is building the software."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:29:51",
+                                    "text": "As we talked about in the beginning of the conversation, building the software is probably 10% to 20% of what the end-to-end value is."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:30:01",
+                                    "text": "It is the complete operational environment is what is hard to put up."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:30:07",
+                                    "text": "Incident response, right?"
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:30:09",
+                                    "text": "A lot of the organization within the engineering and the cloud team are on call 24/7, so that if something happens, we have broad enough coverage globally to ensure that any time of the day, night a problem happens, we are responding to it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:30:28",
+                                    "text": "Adam, any thoughts from you?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamblue",
+                            "segments": [
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:30:30",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:30:30",
+                                    "text": "I think about it sort of economically, right?"
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:30:33",
+                                    "text": "If it takes 2 things to make a product and one of them just got a whole lot cheaper, it means the value of the other thing just went way up."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:30:42",
+                                    "text": "So if you can generate code much less expensively, that's great."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:30:46",
+                                    "text": "And if everyone can generate code much less expensively, then that means design, discretion, operations, observability, architecture, all those things are now more valuable because the other thing is substantially less scarce."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:30:59",
+                                    "text": "Like I saw a Lakers game the other day."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:31:02",
+                                    "text": "If you went and you dropped the hoops from 10 feet to 7 feet, I could dunk."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:31:09",
+                                    "text": "That doesn't mean I can go out there and compete in pro basketball because the hoops just got dropped for everybody."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:31:14",
+                                    "text": "So there's a lot more to it than just generate 100 lines of code, generate 1,000 lines of code."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:31:20",
+                                    "text": "There's even a lot more to it than the coding and the deployment or the construction of products."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:31:25",
+                                    "text": "So I think it's fantastic, these AI changes."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:31:28",
+                                    "text": "I'm kind of grateful that the AI revolution came for engineering and coding first because I think Q2 is really well poised to take advantage of it."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:31:39",
+                                    "text": "I think that it's going to move to other parts of the business and other parts of the industry."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:31:42",
+                                    "text": "But economically, as (inaudible) that really are the transformation of information from one symbol set to another set become commoditized and automated, every other part of the process becomes more valuable."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:31:56",
+                                    "text": "And so the question is not like do you have access to this thing?"
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:32:01",
+                                    "text": "Like we all get access to the tools."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:32:02",
+                                    "text": "You just -- you download it, you pay for your tokens, you do your work."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:32:06",
+                                    "text": "The question is, from a competitive perspective, do you have a culture?"
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:32:11",
+                                    "text": "Do you have the hunger to actually continue to progress?"
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:32:14",
+                                    "text": "Can you attract the kind of talent, some of which, frankly, is entry-level younger talent that can take advantage of these tools."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:32:20",
+                                    "text": "That will be the difference."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:32:22",
+                                    "text": "And then there's something -- and it's not real quantifiable, but I'm going to put it out here anyway."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:32:27",
+                                    "text": "If you don't know what kind of company you are and what your value is and what your mission is, when you take away this thing that used to be very difficult and you make it easy, you don't -- you really don't know what kind of company you are."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:32:39",
+                                    "text": "I think the companies that have a good sense of what their value is, who their customers are, what the mission is, what the culture is, those are the ones that will come through the AI transition the most effectively because they have an embedded capability for continuous learning, continuous improvement and a cultural hunger for getting better."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:32:57",
+                                    "text": "Lacking those things, I think AI is a tough thing for a company to adopt."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:33:04",
+                                    "text": "And maybe one final kind of follow-on from a competitive standpoint."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:33:08",
+                                    "text": "As we think about some of the names that we've been competing with for the last 20 years and these kind of established banking infrastructure players, in an AI-driven world, how does Q2 look to stay ahead against them specifically?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamblue",
+                            "segments": [
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:33:22",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:33:23",
+                                    "text": "So part of it is talent becomes more important."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:33:29",
+                                    "text": "Taste and discretion become more important."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:33:31",
+                                    "text": "And I don't need to name names, but go look at legacy infrastructure players."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:33:36",
+                                    "text": "Go look at the big payments companies that are also in digital banking technology."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:33:41",
+                                    "text": "Go look at some of the subscale entrants that are struggling to put together enough revenue to get some level of accretiveness in their growth path."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:33:50",
+                                    "text": "They are all in a very challenged space, in my opinion."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:33:53",
+                                    "text": "We have challenges as well."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:33:55",
+                                    "text": "We have challenges culturally because we've got to get people to understand their value is not the thing that they used to do that the AI can do now, whatever it is, writing code, closing books, putting in journal entries, evaluating source code, doing code reviews, that wasn't really ever the real value of the job."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:34:14",
+                                    "text": "The value is their ownership of the end-to-end delivery of value to the customer."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:34:20",
+                                    "text": "And as it gets easier to perform the (inaudible) automatable tasks, their ability to be imaginative, their ability to think differently."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:34:30",
+                                    "text": "I used to have the crutch when I didn't want to think very hard about how I would deliver a feature to a customer to say, what's going to be really hard to code it that way?"
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:34:38",
+                                    "text": "So we're going to code it this other way."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:34:39",
+                                    "text": "The customer would say, okay, well, that makes sense."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:34:41",
+                                    "text": "Now coding things is not the challenge anymore, right?"
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:34:45",
+                                    "text": "The challenge is how much can you imagine?"
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:34:47",
+                                    "text": "How much discretion can you apply?"
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:34:49",
+                                    "text": "How much domain expertise do you have about what the right way to solve a business problem is."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:34:54",
+                                    "text": "And so that's really exciting, but it's also kind of challenging because in the absence of the constraint, many of the ways that we limited ourselves in the way we drove the business and delivered value have gone away."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:35:08",
+                                    "text": "The more of that we can tear down and the more of that we can pursue, it's very exciting."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:35:13",
+                                    "text": "And so I was talking to our Chief Legal Counsel, right?"
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:35:17",
+                                    "text": "And I said, during that time, I asked you how many of our contracts had language like this?"
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:35:22",
+                                    "text": "And he said, I don't know, but some of them, and I don't know which ones."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:35:25",
+                                    "text": "That's now a 12-minute prompt and probably a couple of thousand tokens, whatever, to solve that answer."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:35:32",
+                                    "text": "And so you can ask a question and get an answer more rapidly."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:35:36",
+                                    "text": "You can get better data for better decision-making."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:35:38",
+                                    "text": "And so we can strip away a lot of this ad hoc, rule of thumb kind of culturally embedded decisions, and we can replace them with real interrogation of data that previously would have been just too expensive to do."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:35:51",
+                                    "text": "I think Q2 is in a better position to do that because of our culture and the way we interact with our customers than the legacy, the infrastructure incumbents."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:36:00",
+                                    "text": "And I think to some extent, even if you look out at new market entrants, whether they be massive or tiny, their need to acquire the domain expertise around the space because banking is a simple business, I think hamstrings them to some extent."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:36:17",
+                                    "text": "And I'm not saying they can't make progress."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:36:19",
+                                    "text": "I'm just saying that the addition of AI to us means we can continue to outrun them."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:36:25",
+                                    "text": "Hima, any thoughts from your end?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "himagirimukkamala",
+                            "segments": [
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:36:29",
+                                    "text": "No, I think to reiterate what Adam has said, it's something which -- I think the market is sort of changing so fast."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:36:41",
+                                    "text": "It's hard for every financial institution to keep up with all the changes."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:36:46",
+                                    "text": "They're looking for a partner who's enabling them to go solve that versus having to run with all the changes."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:36:53",
+                                    "text": "And that's something which is the value we offer going back to the talent and the approach we have within the organization."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:37:03",
+                                    "text": "And so that's something which we are enabling them and helping them."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:37:06",
+                                    "text": "So, yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:37:07",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:37:08",
+                                    "text": "I think maybe that kind of brings me to my last question, too, which is from investors, we get talking about like the sectors and markets that we serve, specifically as a software company and they've been curious about this."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:37:18",
+                                    "text": "So banks may have been viewed as being slower to adopt new technology in prior cycles and regulatory compliance, legal risk, board scrutiny, all the things that we've been talking about."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:37:30",
+                                    "text": "Maybe Hima, I'll start with you."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:37:31",
+                                    "text": "How do you actually move customers forward on that AI adoption?"
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:37:35",
+                                    "text": "And what does SaaS actually mean to banks and credit unions?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "himagirimukkamala",
+                            "segments": [
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:37:39",
+                                    "text": "I have an interesting perspective given I've been here 2.5 years and came in when we were kicking off the cloud transformation and the kind of conversations I would have in terms of a little bit of friction, a little bit of concern in terms of putting that particular financial institution in the cloud earlier than the others."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:38:05",
+                                    "text": "And so it's interesting 2.5 years later, what I'm seeing in the market, it is very different."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:38:15",
+                                    "text": "They're not resisting it."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:38:17",
+                                    "text": "They're asking for it."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:38:18",
+                                    "text": "I'll give you an example."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:38:20",
+                                    "text": "We are shipping a new fraud product called user activity monitoring."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:38:26",
+                                    "text": "And it has -- it's based on a bunch of detectors that tell if the user who's claiming to be a valid user operating within digital banking and working with the financial institution, they come back and say, hey, can you add this new detector that is using volume of a transaction, right?"
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:38:50",
+                                    "text": "We may not have had it."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:38:52",
+                                    "text": "And they're willing to work with us, knowing that we use ML and LLMs to go build those detectors to quickly add a detector for that particular signal and push it back to them, right?"
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:39:06",
+                                    "text": "I wouldn't have had this conversation 2.5 years back when they would be worried about how we are able to do that."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:39:15",
+                                    "text": "And so with all my conversation, it should not -- it is no longer should we do AI, right?"
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:39:22",
+                                    "text": "It is about how do we do this in a very safe, compliant and doesn't expose them -- the biggest things the financial institutions are worried about is exposing themselves to customer trust, customer experience and regulatory risk, right?"
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:39:41",
+                                    "text": "At the end of the day, we want to make sure that customer experience, customer trust, along with the regulatory risk doesn't take a next level."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:39:50",
+                                    "text": "And so with those guardrails, they're saying, I want to move, what's the framework to move that."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:39:58",
+                                    "text": "As we all are, Matt and our conversations are all about what are we doing with AI, how are we using AI to help our customers and their end customers solve better problems and how do we do that safely."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:40:17",
+                                    "text": "I think the leadership, the CIOs, the business leaders, other banks and the financial institutions are also being asked the same questions by their leadership, by their Board."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:40:28",
+                                    "text": "So I think the market is a little different right now given this is a big tectonic shift that's happening in the industry, right?"
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:40:36",
+                                    "text": "It is like the Internet wave of the '90s where it's not optional."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:40:41",
+                                    "text": "It is about I want to do it, how do I do this with a trusted partner who I'm comfortable with, who gives me that tools that continue to operate in the same environment."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:40:54",
+                                    "text": "And so they want to work with someone who understand all the risk constraints, who understand all the market requirements from our regulations, compliance and who knows how to scale infrastructure, right?"
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:41:09",
+                                    "text": "That's something which is continues to be important in terms of what they're looking for versus don't make me the first user of AI, like Adam said, right, some of the early feedback that we're getting from our early adopters on the AI Q2 Assistant is incredible."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:41:27",
+                                    "text": "They're seeing the value that comes from it."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:41:31",
+                                    "text": "And so I think they sort of slowly moving from the exploratory stage to now thinking about, okay, how can I get ahead of the other banks?"
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:41:44",
+                                    "text": "That is one of the other things, other financial institutions, banks or credit unions."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:41:49",
+                                    "text": "That's one of the things they are also realizing is how do I make this a competitive differentiation versus trying to use that as a defensive strategy."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:42:00",
+                                    "text": "So that changes the conversation we are having because that puts a sort of a time constraint or urgency from a timing standpoint."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:42:11",
+                                    "text": "We're going to do this."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:42:13",
+                                    "text": "How can we do this in 90 days?"
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:42:15",
+                                    "text": "That's the kind of conversations we're having with early adopters versus come back and talk to me in two years, right?"
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:42:22",
+                                    "text": "That's a fundamental shift I'm seeing because I think a lot of it is driven by their own work that they're doing outside of digital banking to leverage AI because AI is pretty permeating across every part of the organization, and they're seeing the value of it versus maybe cloud was a different story, right?"
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:42:42",
+                                    "text": "And so that is sort of giving us that more aggressive partnership with these financial institutions to go deploy Agentic solutions in their back office, in their coding environments."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:42:59",
+                                    "text": "And so I still think of this happening in different cohorts, like any other adoption curve, we are in the first 20%."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:43:09",
+                                    "text": "I would have thought the first 20% would have been a longer time spectrum, but that is the difference that I'm seeing now, which is that first 20% wants to do it now, wants to do the number of early financial institutions signing up for early adopters is pretty high."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:43:27",
+                                    "text": "I wouldn't have expected this even six months back when we were thinking of these new products that are Agentic in nature, whether it's Q2 Assistant or our fraud products or Q2 Code."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:43:39",
+                                    "text": "I have a feeling that next 60% as they start seeing their peers in other industries, and we do this a lot, right, because we have a large customer base."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:43:51",
+                                    "text": "We're always talking to them in our QBR, CBRs, giving them updates on how their peers are doing in other markets."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:43:59",
+                                    "text": "They're going to come pretty quickly and say, okay, I want to go deploy that."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:44:03",
+                                    "text": "And that's something which will be a good problem to have for us because our passion comes from seeing a lot of these products being used a lot in the larger market."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:44:16",
+                                    "text": "And so I would segment the market as the first 20%, and then we'll go to the next 60%, and it will happen pretty quickly as early adopters succeed."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:44:28",
+                                    "text": "But I feel like we are in the cusp of late early adopters, early next 60%."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:44:36",
+                                    "text": "Adam, that's what I'm seeing."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:44:37",
+                                    "text": "What are you seeing?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamblue",
+                            "segments": [
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:44:39",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:44:40",
+                                    "text": "I'm getting questions through folks I talk to banks that are coming from their Board, like they said, my Board is wearing me out about what are we doing about AI?"
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:44:50",
+                                    "text": "What are we doing about stablecoin?"
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:44:52",
+                                    "text": "What are we doing about tokenized deposit?"
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:44:54",
+                                    "text": "What are we doing about quantum computing?"
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:44:56",
+                                    "text": "These are Board-level conversations now."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:44:58",
+                                    "text": "Three, five years ago, the boards were not asking about technology topic."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:45:02",
+                                    "text": "One of the advantages of the enormous hype cycle around AI has been -- that it provides you with air cover to talk about why it's important."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:45:10",
+                                    "text": "It's in the news every single day."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:45:12",
+                                    "text": "I mean it's an extraordinary part of the news cycle that has not moved or shifted."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:45:17",
+                                    "text": "And so we know that our banks and credit unions are generally on the acquiring side of merger and acquisition, partially because we have a great product, it makes it easy for them to do so and partially because we tend to win the customers that are more aggressive and they want to grow and they want to use technology to do it."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:45:32",
+                                    "text": "But when somebody says to me, I was talking to a Board member and they want to know if you guys can provide us an MCP interface to the back end, so we can build our own AI tooling against your platform, that's not a conversation I anticipated in 2026."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:45:46",
+                                    "text": "But I'm super excited that's happening because I love to work on those things and talk about that stuff."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:45:51",
+                                    "text": "So for 20 years, at least that I've been at Q2, this story has been about we can give you the technology that makes you competitive with the larger bank and whether they're a little bigger than you or way bigger than you."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:46:06",
+                                    "text": "We can take away some of the disadvantages you feel like you have, so you can lean on your advantages about being in the community, being specialized, being in a niche."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:46:15",
+                                    "text": "That has become more true and not less true."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:46:18",
+                                    "text": "When the mobile phone came out, I thought it was one of the most fantastic things ever because I don't know if you noticed, but Bank of America and Bank of Waxahachie, they get the same screen size."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:46:28",
+                                    "text": "They're the same on the mobile phone."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:46:30",
+                                    "text": "There is no reason that the experience can't be as compelling."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:46:33",
+                                    "text": "AI, I think, further accelerates that trend, right?"
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:46:37",
+                                    "text": "There is no reason for a small financial institution, I'm talking about $2 billion, $5 billion, $10 billion, not to have the same level of technology as a $250 billion super regional or even approaching the same technology level as"
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:46:51",
+                                    "text": "[Chase]."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:46:51",
+                                    "text": "And I might argue, in a post-AI world, because of their size and some of their nimbleness, I think you could see some of these smaller financial institutions using technology to really carve back some market share from some of the largest banks or some of the big mid-tier banks because they can move faster because they're not hung up by committee and because they -- to some extent, they don't compete with each other nearly as much as they compete with the folks outside of our customer base."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:47:20",
+                                    "text": "So it puts us in a really interesting position to be able to work with them on this stuff."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:47:24",
+                                    "text": "And man, I'll tell you, they are hungry for it."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:47:26",
+                                    "text": "We have -- I have conversations today on every one of these topics with a $2 billion bank in from East Texas."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:47:33",
+                                    "text": "And so it's top of mind."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:47:35",
+                                    "text": "Awesome."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:47:36",
+                                    "text": "Well, I appreciate both your time today, and I think investors and analysts are going to find this content really valuable."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:47:41",
+                                    "text": "Before we close out, maybe I'll give you both one more chance to share any final thoughts that you have."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:47:45",
+                                    "text": "And Hima, I'll start with you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "himagirimukkamala",
+                            "segments": [
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:47:47",
+                                    "text": "I want to leave with what Adam said, right?"
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:47:51",
+                                    "text": "This is AI as a technology is enabling everyone to be a technologist."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:48:01",
+                                    "text": "It's enabling everyone to move as fast as someone with a lot of investment."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:48:07",
+                                    "text": "And our job at Q2 is to give -- help them move as fast as or even faster than the person sitting next to them or an institution that is even larger than them."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:48:21",
+                                    "text": "I'm super excited about the journey that not only we are taking, but what we can enable our partners, customers."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:48:28",
+                                    "text": "So it's great times to be here."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamblue",
+                            "segments": [
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:48:32",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:48:33",
+                                    "text": "We're really privileged at Q2 to have the roster of customers we have who are so critical in building our business, in trusting us and in providing us with kind of a North Star for executing the mission."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:48:46",
+                                    "text": "AI as an enabling factor to allow us to go faster for them, and it's just tremendously exciting."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:48:53",
+                                    "text": "I tell people all the time, when I was nine years old, if you'd ask me what I wanted to be when I grew up, I probably would not have said I'd like to be the CTO of roughly trending towards $1 billion revenue software company that works with banks to try and make community banking really great for everybody in the US."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:49:10",
+                                    "text": "And looking back on it now, I cannot imagine having chosen anything that would be more fulfilling."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:49:16",
+                                    "text": "And so as each of these technology waves has come, the Internet, mobile, microservices, cloud, AI and AI probably is as big as all the rest of them combined."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:49:27",
+                                    "text": "It's just an extraordinary opportunity to reinvent and rethink the way you apply understanding business problems, creating value through solving those business problems and then working with people that you actually care about to try and do something meaningful."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:49:42",
+                                    "text": "And I think that resonates with us and our customer base."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:49:45",
+                                    "text": "And I think that's where we get a lot of our loyalty, and it's where we get a lot of our forward momentum in the space."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshyankovich",
+                            "segments": [
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:49:51",
+                                    "text": "Awesome."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:49:52",
+                                    "text": "Well, with that, we'll go ahead and close it out."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:49:53",
+                                    "text": "So once again, thank you both for the time."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:49:55",
+                                    "text": "I really appreciate you both taking time today."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:49:57",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "himagirimukkamala",
+                            "segments": [
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:49:58",
+                                    "text": "Thanks, Josh."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "adamblue",
+                            "segments": [
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:49:59",
+                                    "text": "Thanks, Josh."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:50:00",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

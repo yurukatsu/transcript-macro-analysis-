@@ -1,0 +1,64 @@
+{
+    "EventId": 16711837,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Ameriprise Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T05:20:26.910000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "5DC85D4D-BD52-4B59-8F9C-115DD1F7C19B",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Ameriprise Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AMP.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "08CF09DA-25C2-45C6-A1D9-FCF0EE9B58C8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "866C4CCB-F04C-470F-9956-438EA511A659"
+    },
+    "Transcript": {
+        "TranscriptId": "9C857820-E805-44C2-AD8F-C69911267A25",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

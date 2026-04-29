@@ -1,0 +1,71 @@
+{
+    "EventId": 16708456,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Applied Digital Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T03:20:59.690000",
+    "Duration": {
+        "StartDateTime": "2026-04-08T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-08T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Applied Digital Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "APLD.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-08T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "1664159",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-08T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D72B88EF-B04A-4F6B-8863-2F9FB7ADADAB"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-09T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8E02E252-C283-4AA2-97EF-95C44F44BC8F"
+    },
+    "Transcript": {
+        "TranscriptId": "AE34EEB7-3A6B-426B-A4B1-7CDB3273DAD7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

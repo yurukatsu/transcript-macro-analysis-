@@ -1,0 +1,71 @@
+{
+    "EventId": 16720361,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Dynex Capital Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-20T16:00:30.590000",
+    "Duration": {
+        "StartDateTime": "2026-04-20T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-20T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Dynex Capital Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-20T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8003306710",
+        "Password": "1563213",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-20T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "65952E44-2563-4270-B20C-720EDBB21EE6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-21T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "22231A93-391F-48D0-A938-40C6B826C177"
+    },
+    "Transcript": {
+        "TranscriptId": "9DF4A74B-278B-4FD0-B14F-E5E1CE8BDD38",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16725334,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Kforce Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T23:42:33.457000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Kforce Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KFRC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "39F1D833-0EBA-4932-98A7-7375EE2DA288"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F79BD6BE-4F57-408A-A255-C58AF19D1FD4"
+    },
+    "Transcript": {
+        "TranscriptId": "53FF314F-16F2-46A4-91C8-B3BD661B0E8B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

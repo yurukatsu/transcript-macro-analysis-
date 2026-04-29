@@ -1,0 +1,64 @@
+{
+    "EventId": 16706155,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "AutoNation Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T19:45:26.973000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "749EAAFB-4116-4E6F-9445-0370F5DB3FF2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "AutoNation Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A106CE27-B7B2-4762-87DC-CB64870F3EB2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8548EB63-0403-4549-9B12-5AB21B0F9597"
+    },
+    "Transcript": {
+        "TranscriptId": "A64A0728-6FA7-45A8-93E3-BE840120520A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16704568,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Drilling Tools International Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T01:23:01.643000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Drilling Tools International Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DTI.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "175C7789-6452-47B5-BD67-4B9492B0B4BB"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "66B51E14-B83D-48CE-8323-4302272D0CC6"
+    },
+    "Transcript": {
+        "TranscriptId": "EA531617-1F43-45C9-ADFB-09E53E80C461",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

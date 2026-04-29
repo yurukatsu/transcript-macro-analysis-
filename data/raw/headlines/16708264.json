@@ -1,0 +1,71 @@
+{
+    "EventId": 16708264,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Simply Good Foods Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T18:41:41.700000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Simply Good Foods Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SMPL.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774070792",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D8236152-0964-400D-BCBC-76E372DCECAF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "733247EC-B885-4274-8941-0387569A00B9"
+    },
+    "Transcript": {
+        "TranscriptId": "C98CCFA8-413F-4732-ADC1-356F91E73CDA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16731669,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Pathward Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T15:26:47.703000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Pathward Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CASH.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334615787 ",
+        "Password": "222526753",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "28C3D6BE-E589-4938-A56A-5D0D9960BE31"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "29365AEE-2604-4385-A0C8-A57A4124D9AB"
+    },
+    "Transcript": {
+        "TranscriptId": "AB368937-F7F3-47EA-AD44-F76B2E742E11",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

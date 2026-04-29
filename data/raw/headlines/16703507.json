@@ -1,0 +1,64 @@
+{
+    "EventId": 16703507,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "HCA Healthcare Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T20:45:48.257000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T19:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T19:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "58F499F2-D1CF-4FF3-8700-A94D26CA92BE",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "HCA Healthcare Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HCA.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "404CDEFE-9AAB-4935-9237-D3A51290B713"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6E0804A1-A21F-479C-AB30-45A09E4784A1"
+    },
+    "Transcript": {
+        "TranscriptId": "2F0BBB39-EB5A-4AE9-88E6-D30F27ED6573",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

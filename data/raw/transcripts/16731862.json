@@ -1,0 +1,2322 @@
+{
+    "event_id": "16731862",
+    "last_edited": "2026-04-24T07:58:27Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   136996849155\nEvent Name: HubSpot Inc to Host Spring Spotlight Investor Webinar\nEvent Date: 2026-04-15T15:30:00 UTC\n\nC: Chuck MacGlashing;HubSpot Inc;Senior Vice President, Corporate Development, Investor Relations & Treasury\nC: Yamini Rangan;HubSpot Inc;President, Chief Executive Officer, Director\nC: Duncan Lennox;HubSpot Inc;Chief Product & Technology Officer\n  ",
+    "transcript": {
+        "speakers": {
+            "chuckmacglashing": {
+                "id": "chuckmacglashing",
+                "first_name": "Chuck",
+                "last_name": "MacGlashing",
+                "company_name": "HubSpot Inc",
+                "position": "Senior Vice President, Corporate Development, Investor Relations & Treasury",
+                "identified": true,
+                "organizer": true
+            },
+            "yaminirangan": {
+                "id": "yaminirangan",
+                "first_name": "Yamini",
+                "last_name": "Rangan",
+                "company_name": "HubSpot Inc",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "duncanlennox": {
+                "id": "duncanlennox",
+                "first_name": "Duncan",
+                "last_name": "Lennox",
+                "company_name": "HubSpot Inc",
+                "position": "Chief Product & Technology Officer",
+                "identified": true,
+                "organizer": true
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "chuckmacglashing",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:47",
+                                    "text": "Good morning, and welcome to HubSpot's Spring 2026 Spotlight Investor Webinar."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:53",
+                                    "text": "I'm Chuck McGlashing."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:54",
+                                    "text": "And I'm here with Yamni Rangan, our Chief Executive Officer; and Duncan Lennox, our Chief Product and Technology Officer."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:01",
+                                    "text": "Today, we'll walk through HubSpot's 2026 strategy and how the new products and innovations we released at Spring Spotlight yesterday are making AI work for growth companies."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:11",
+                                    "text": "We'll also share an update on how HubSpot is transforming how it builds, grows, and operates with AI."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:18",
+                                    "text": "Before we start, I'd like to draw your attention to our Safe Harbor statement."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:21",
+                                    "text": "Statements made during this webinar that are not historical facts may be considered forward-looking within the meaning of the federal securities laws."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:29",
+                                    "text": "These statements reflect our views only as of today, involve risks and uncertainties, and we undertake no obligation to update them."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:37",
+                                    "text": "Please refer to our most recent SEC filings for a discussion of the relevant risk factors."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:43",
+                                    "text": "Now, it's my pleasure to turn it over to HubSpot's Chief Executive Officer, Yamini Rangan."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:47",
+                                    "text": "Yamini?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "yaminirangan",
+                            "segments": [
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:49",
+                                    "text": "Thank you so much, Chuck."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:51",
+                                    "text": "Welcome."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:51",
+                                    "text": "Hello, everybody, and thanks so much for taking the time today to join us in this investor webinar."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:58",
+                                    "text": "Look, the pace of innovation is just accelerating."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:03",
+                                    "text": "There is a lot happening in the industry in just a matter of weeks, and there's a lot happening at HubSpot."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:11",
+                                    "text": "We just had our Spring Spotlight yesterday and a lot of exciting updates."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:16",
+                                    "text": "So we wanted to provide a product and strategy update."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:20",
+                                    "text": "There's just too much happening within the industry and HubSpot that we didn't want to wait until Analyst Day, which happens later in the fall."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:29",
+                                    "text": "Just as a reminder, we're still within our quiet period, so all of the financial updates will be part of our earnings call in early May."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:39",
+                                    "text": "With that, here is the agenda for today."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:42",
+                                    "text": "I'm going to start by setting the stage with our 2026 strategy and the progress that we are making within that strategy."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:50",
+                                    "text": "We're going to spend the bulk of time with Duncan Lennox."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:54",
+                                    "text": "He's our Chief Product and Technology Officer, and he's going to walk through our agentic customer platform and the agent updates from Spring Spotlight."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:05",
+                                    "text": "You're going to see a lot of the product demos, and you're going to see how context shows up as a distinct advantage in all of those demos."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:14",
+                                    "text": "And then I'm going to close out by sharing how we are transforming, how we build, grow, and operate as an AI-first company."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:22",
+                                    "text": "Okay, with that, let's jump straight in."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:26",
+                                    "text": "Our strategy is clear, and it is focused: make AI work for growth companies, reimagine marketing with a new playbook as well as products, and accelerate upmarket growth with a platform that delivers with power and simplicity."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:46",
+                                    "text": "Let's start with AI."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:47",
+                                    "text": "Look, there is no shortage of tools in the market for AI, but there's a huge gap between AI output and AI outcomes."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:58",
+                                    "text": "And that is exactly the gap that we are focused on."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:02",
+                                    "text": "We're focused on democratizing AI for companies with 2 to 2,000 employees in order to drive growth for them."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:10",
+                                    "text": "Now, small- and mid-market companies, they don't have the time."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:14",
+                                    "text": "And they don't have the expertise to keep up with the blistering pace of AI improvements that we see every week."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:22",
+                                    "text": "We do it for them."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:23",
+                                    "text": "We are their growth partner in AI transformation."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:27",
+                                    "text": "And our AI strategy is really clear and focused."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:32",
+                                    "text": "We want to deliver a platform that has all of the growth context, which will help both agents as well as the humans using our software, to drive outcomes."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:04:44",
+                                    "text": "And today, we're going to share the progress that we're making in both a set of first-party agents that we just updated as well as the growth context that drives that outcome."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:04:57",
+                                    "text": "Okay, let's talk about marketing."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:04:59",
+                                    "text": "The pace here is accelerating really quickly."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:04",
+                                    "text": "Now, discovery of brands as well as products is shifting pretty dramatically to a diversified set of new channels, including LLMs."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:14",
+                                    "text": "And that is why I'm really excited to announce HubSpot AEO, HubSpot's answer engine optimization solution that we just launched yesterday."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:28",
+                                    "text": "Now, this solution provides AI visibility so that you can see the share of voice."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:33",
+                                    "text": "It provides prompt recommendations, as well as content recommendations."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:38",
+                                    "text": "And HubSpot customers can now buy this and use this in two ways."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:05:43",
+                                    "text": "First of all, as a standalone solution."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:05:46",
+                                    "text": "And that means there is a new front door for HubSpot's marketing solution, start just with AEO."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:05:53",
+                                    "text": "And second, they can use all of these advanced capabilities with Marketing Hub Pro as well as Enterprise."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:00",
+                                    "text": "I'm really excited about this launch and the value it's going to deliver for our customers."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:06",
+                                    "text": "And then upmarket."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:08",
+                                    "text": "Look, we continue to have strong product market fit in this segment of the market."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:13",
+                                    "text": "Customers are looking to lower total cost of ownership, consolidate their stack, and drive AI innovation."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:21",
+                                    "text": "And with the updates that we are delivering this week, we are bringing more powerful agent capabilities, as well as platform capabilities, to help them grow and drive AI transformation."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:06:34",
+                                    "text": "Very exciting updates, and you're going to see us accelerate innovation throughout this year in these three key priorities."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:06:42",
+                                    "text": "At the same time, we're completely transforming the company."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:06:48",
+                                    "text": "How we build, how we grow, how we operate as a company is changing."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:06:52",
+                                    "text": "And the pace of change there is accelerating internally."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:06:57",
+                                    "text": "So I'm going to share more about the progress that we're making here in a few minutes."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:07:02",
+                                    "text": "This is our 2026 strategy."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:07:05",
+                                    "text": "Now, let's jump straight into the highlights from Spring Spotlight."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:07:10",
+                                    "text": "And in order to do that, it is my absolute pleasure to welcome Duncan Lennox, our Chief Product and Technology Officer."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:07:19",
+                                    "text": "Now, Duncan is responsible for product, engineering, and UX."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:07:23",
+                                    "text": "And he's setting the pace of innovation within the company."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:07:27",
+                                    "text": "Before HubSpot, Duncan spent time at Google to head their applied AI and prior to that, Amazon."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:07:35",
+                                    "text": "So you've seen scale and significant scale."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:07:38",
+                                    "text": "And he was also the co-founder and CEO of two companies in the sales and e-learning space for more than two decades."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:07:46",
+                                    "text": "Duncan, welcome and take it away."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "duncanlennox",
+                            "segments": [
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:07:50",
+                                    "text": "Thanks, Yamini."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:07:51",
+                                    "text": "It's really great to be here with you all today."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:07:53",
+                                    "text": "And Yamini just laid out our strategy for 2026."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:07:57",
+                                    "text": "And at the heart of it is AI that doesn't just deliver output but actually drives outcomes for go-to-market teams."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:08:03",
+                                    "text": "And I want to dig into what we believe is key to making that happen, which is context."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:08:10",
+                                    "text": "And I'm going to walk you through how we think about context at HubSpot, why it's so important, and demo products that we featured at our Spring Spotlight this week that uniquely use context to deliver real value and outcomes for customers."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:08:25",
+                                    "text": "At HubSpot, we're building the agentic customer platform."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:08:29",
+                                    "text": "And that means we capture all your customer context in one place, then make it available to both your team and AI, embedded AI and agents, so they can work together to market, sell, and service your customers."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:08:43",
+                                    "text": "You might have seen this visual of the agentic customer platform before and even heard others talk about the importance of context."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:08:51",
+                                    "text": "But we've thought deeply about the role that context will play specifically for go-to-market teams."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:08:57",
+                                    "text": "And I want to walk you through how that thinking has refined and shaped what we've built."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:09:03",
+                                    "text": "First and foremost, not all context is created equal."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:09:07",
+                                    "text": "Personal AI tools are building personal context; your preferences, your conversation history, your communication style."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:09:15",
+                                    "text": "Then we've got enterprise tools that are building organizational context; so documents, wikis, and institutional knowledge."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:09:23",
+                                    "text": "But go-to-market teams need something different."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:09:26",
+                                    "text": "And that's why we're focused on building growth context, the specific dynamic understanding AI needs to drive outcomes across marketing, sales, and customer success."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:09:37",
+                                    "text": "And this isn't just a concept."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:09:39",
+                                    "text": "We've built real infrastructure that will help customers capture and maintain their growth context."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:09:45",
+                                    "text": "And we see growth context as having five dimensions."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:09:49",
+                                    "text": "Firstly, we've got business context; everything that makes your company yours, your unique positioning and voice, your pricing, your differentiation."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:09:59",
+                                    "text": "Then we've got team context; how your best people actually work, the judgment, the methods, the instincts that live in calls and deal notes, not in your onboarding docs."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:10:11",
+                                    "text": "Process context then is really the nuts and bolts of your workflows; what triggers a handoff, what makes a deal urgent, what your companies are actually built to do."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:10:22",
+                                    "text": "Customer context, of course, is the full history of every relationship with every customer you have; what they bought, why they bought it, where friction happened, and what comes next."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:10:33",
+                                    "text": "And then finally, network context is the collective intelligence of HubSpot based on 18 years of working with hundreds of thousands of go-to-market teams, pattern recognition at a scale no single business could ever build on its own."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:10:48",
+                                    "text": "Okay, so let's walk through how all this comes together in the life of a customer."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:10:54",
+                                    "text": "We're going to follow one company through the full journey."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:10:57",
+                                    "text": "And that company is Sonder, an employee wellness platform."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:11:00",
+                                    "text": "They work with businesses to give employees access to mental health support, well-being coaching, and preventive care programs."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:11:08",
+                                    "text": "And they're a real HubSpot customer and a great example of how shared context across the go-to-market team leads to growth."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:11:17",
+                                    "text": "So let's start where every business has to start, getting found."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:11:21",
+                                    "text": "For Sonder, their target buyers are HR leaders and people and culture teams inside mid to large enterprises."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:11:29",
+                                    "text": "These are people who are actively looking for wellness solutions, but the way they're finding those solutions has changed a lot."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:11:36",
+                                    "text": "The search bar is no longer the first stop."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:11:39",
+                                    "text": "Buyers are going to ChatGPT."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:11:41",
+                                    "text": "They're going to Perplexity."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:11:43",
+                                    "text": "They're asking LLMs who to buy from before they ever click a link."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:11:47",
+                                    "text": "And if Sonder isn't showing up in these answers, they're invisible at the most important moment."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:11:53",
+                                    "text": "And most marketing teams have no idea how their brand is represented in this new world of discovery."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:12:01",
+                                    "text": "And the campaigns they're running are often built on assumptions rather than their actual customer data."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:12:08",
+                                    "text": "And this is where HubSpot gives Sonder's marketing team an advantage with HubSpot AEO."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:12:13",
+                                    "text": "It shows marketers how their brand and content appear in AI-generated answers, how they compare to competitors, and what to do to fill that gap."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:12:23",
+                                    "text": "So let's use it to track Sonder's AI visibility."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:12:28",
+                                    "text": "So to get started with AEO, the first thing Sonder will do is set up their brand profile."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:12:33",
+                                    "text": "And HubSpot pulls from Sonder's brand kit that they've already configured, pre-fills their name, domain, and any brand variations an LLM might use to refer to them."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:12:43",
+                                    "text": "Then Sonder reviews a list of key competitors generated by HubSpot based on their unique customer and business context."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:12:50",
+                                    "text": "And Sonder can also add anything that might be missing."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:12:54",
+                                    "text": "And lastly, we confirm a set of tracking prompts."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:12:57",
+                                    "text": "These are the suggested questions buyers might use to search for businesses like Sonder that HubSpot generates based on customer context."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:13:05",
+                                    "text": "Things like, what employee wellness platforms are recommended for mid-sized companies in Australia?"
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:13:11",
+                                    "text": "And if Sonder notices a prompt is missing, they can add their own, like, what should I budget for a global employee wellness platform?"
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:13:19",
+                                    "text": "And with all the prompts set, they can do a quick review to make sure nothing is missing and start tracking."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:13:30",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:13:31",
+                                    "text": "Now that we've got that set up, let's take a look at Sonder's AEO dashboard."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:13:37",
+                                    "text": "Here's where they can see things like their brand visibility, what percentage of those tracked prompts actually mention Sonder."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:13:49",
+                                    "text": "They can also see their competitive share of voice, how they stack up against each competitor."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:13:58",
+                                    "text": "Then we have the prompt dashboard, where Sonder can manage the prompts that they're tracking."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:14:04",
+                                    "text": "And if they want to go deep on any single prompt, they can click to see the actual responses that models are using."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:14:10",
+                                    "text": "Then we get to the citations view."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:14:12",
+                                    "text": "This tells Sonder which websites are driving the AI answers."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:14:16",
+                                    "text": "And finally, recommendations."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:14:17",
+                                    "text": "This is key."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:14:19",
+                                    "text": "Based on areas of low visibility, HubSpot AEO recommends actions Sonder can take to increase how often they appear for that search."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:14:28",
+                                    "text": "That's exactly the kind of insight that informs their content strategy and lets them know where to invest."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:14:33",
+                                    "text": "And here's the thing about these prompts: get them right, and you optimize how you show up in LLMs."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:14:41",
+                                    "text": "Get them wrong, and you're spending resources trying to show up for questions no buyer is actually asking."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:14:47",
+                                    "text": "Growth context makes the difference here."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:14:49",
+                                    "text": "We pull from brand kit for your positioning, your value props, the foundations of your business."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:14:54",
+                                    "text": "But as your customers engage through forms, emails, and calls, their questions and areas of interest become critical customer context that informs the prompt suggestions."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:15:05",
+                                    "text": "That's what makes HubSpot AEO more valuable over time."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:15:09",
+                                    "text": "It's learning from your real customer conversations, not just your marketing copy."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:15:15",
+                                    "text": "Six months ago, Sonder had no idea whether they were showing up in AI answers at all, and now they do."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:15:21",
+                                    "text": "And more importantly, they know exactly what to do about it."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:15:25",
+                                    "text": "Now that Sonder has a better understanding of their AI visibility, let's use Breeze Assistant and Loop Marketing to build an awareness campaign to close that gap between them and their competitors."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:15:38",
+                                    "text": "Breeze Assistant is now a Loop Marketing expert."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:15:41",
+                                    "text": "It's built on the playbook we launched at INBOUND last year for marketing in the age of AI."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:15:46",
+                                    "text": "As a quick refresher, Loop has four stages: express, where you define your brand and ICP; tailor, where you use AI to personalize content; amplify, where you diversify your campaign across channels; and evolve, where you learn and iterate with the help of AI."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:16:04",
+                                    "text": "Sonder has already an established brand and ICP."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:16:07",
+                                    "text": "It's mid to large enterprise companies in Australia who've recently expanded."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:16:12",
+                                    "text": "Yamini talked about helping customers navigate marketing with a new playbook, and now Breeze Assistant can help them do it."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:16:20",
+                                    "text": "We know from HubSpot AEO that peer-reviewed sites and listicles are strong-performing citations for Sonder."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:16:28",
+                                    "text": "Breeze pulls those citations, and we ask it to draft a marketing brief so we can double down on the content that's working."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:16:36",
+                                    "text": "Based on Sonder's brand and the customer data stored in HubSpot, Breeze Assistant builds a comprehensive brief targeted at increasing the quality and volume of their citations in AI answers."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:16:57",
+                                    "text": "Now, Sonder uses Marketing Studio to build out a full campaign."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:17:01",
+                                    "text": "They pull in the content -- HubSpot AEO told them it's working -- and use the remix functionality to create new assets like blog posts, social content, and even a podcast."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:17:14",
+                                    "text": "Now, the marketing team collaborates live in the studio."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:17:17",
+                                    "text": "And within days, they have the new campaign in market."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:17:24",
+                                    "text": "Now, here's how HubSpot's context advantage makes Breeze Assistant different from other AI tools."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:17:31",
+                                    "text": "Without context, the most AI can do is quote from a generic marketing playbook."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:17:36",
+                                    "text": "But Breeze Assistant knows your business, your brand identity, your ICP, your product catalog, even customer feedback."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:17:44",
+                                    "text": "HubSpot doesn't just store thousands of contacts."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:17:48",
+                                    "text": "It understands how you organize your market and the value proposition you're bringing to them."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:17:54",
+                                    "text": "So when Breeze Assistant gives you Loop Marketing guidance, it's not generic best practices; it's grounded in your actual business."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:18:02",
+                                    "text": "And it also knows where you are in HubSpot and what you're trying to do."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:18:06",
+                                    "text": "So if you're looking at a contact record, it understands you need information about that specific contact."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:18:12",
+                                    "text": "If you're building a campaign, it suggests next steps based on your actual customer data."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:18:17",
+                                    "text": "And then it knows your role."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:18:19",
+                                    "text": "So marketers get campaign strategy; sales reps get deal guidance."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:18:23",
+                                    "text": "The recommendations aren't just helpful; they're specific to your job."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:18:29",
+                                    "text": "New content is live, and it's working."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:18:32",
+                                    "text": "A Sydney tech company, about 400 people, recently expanded, found Sonder through one of those peer-reviewed citations we just optimized for."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:18:41",
+                                    "text": "The head of people visited the pricing page, spent time on the case studies, and is now in the CRM as a high-intent lead."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:18:50",
+                                    "text": "And this is exactly the moment where most sales organizations lose ground."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:18:54",
+                                    "text": "Not because the product isn't right, but because what happens next is too slow and too manual."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:19:00",
+                                    "text": "And it's not a rep problem; it's a context problem."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:19:03",
+                                    "text": "The rep gets the lead notification, but they still need to figure out who else is in the buying committee, what the company is going through right now, and what's going to land."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:19:14",
+                                    "text": "And this research takes hours, if not days, and we all know time kills deals."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:19:21",
+                                    "text": "And that's what the rebuild prospecting agent is designed to solve."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:19:25",
+                                    "text": "Now, instead of researching the companies that you enroll, the agent prospects for new leads based on your ICP and monitors those leads for new buying signals that tell the rep when it's a good time to reach out."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:19:40",
+                                    "text": "So when the rep opens the agent, they already see a prioritized list of companies showing intent right now."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:19:47",
+                                    "text": "The rep can see each signal and exactly what triggered it and click through to the source."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:19:52",
+                                    "text": "Every company also comes with a reason to reach out already written."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:19:56",
+                                    "text": "The rep clicks in."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:19:58",
+                                    "text": "One contact is already in the CRM who came through the campaign."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:20:01",
+                                    "text": "But the agent also identified two others, a CPO and a CFO, so the rep adds them to the CRM."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:20:08",
+                                    "text": "The agent has already drafted personalized outreach, pulling in the rep's signature, referencing the buying signals, and using Sonder's value proposition specifically for the role."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:20:17",
+                                    "text": "It even knows the campaign content because that's all on HubSpot."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:20:24",
+                                    "text": "Context is what makes prospecting agent actually useful."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:20:29",
+                                    "text": "It's pulling from your full CRM history, every interaction, every conversion, to understand which accounts close for your business, not just which ones look promising."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:20:39",
+                                    "text": "The outreach isn't generic."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:20:41",
+                                    "text": "It's grounded in your product positioning, a rep's role and priorities, what triggered the contact in the first place, past conversations, and similar feedback from other customers."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:20:51",
+                                    "text": "And it learns."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:20:52",
+                                    "text": "The more your team uses it, the smarter it gets at finding accounts that actually convert."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:20:59",
+                                    "text": "And that's the through line here."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:21:01",
+                                    "text": "The content Sonder created to improve their AEO citations brought this buyer in."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:21:06",
+                                    "text": "The same customer context that informed the campaign is now informing the outreach."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:21:12",
+                                    "text": "Okay, fantastic."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:21:14",
+                                    "text": "The outreach worked."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:21:15",
+                                    "text": "The chief people officer responded."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:21:17",
+                                    "text": "Sonder's rep had a discovery call, and it went great."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:21:20",
+                                    "text": "The budget is confirmed, requirements are clear, and the next steps are agreed."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:21:26",
+                                    "text": "Now here's what normally happens."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:21:28",
+                                    "text": "The rep tells themselves: they'll update the CRM after the next meeting."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:21:31",
+                                    "text": "They're busy."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:21:33",
+                                    "text": "But by the next morning, they've already forgotten some of what was said."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:21:36",
+                                    "text": "The deal stalls, not because the customer wasn't interested, but because the rep ran out of bandwidth."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:21:42",
+                                    "text": "And smart deal progression closes that gap."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:21:46",
+                                    "text": "The moment the call ends, instead of reps patching notes together manually, HubSpot preps next steps for them."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:21:53",
+                                    "text": "But it isn't just a to-do list."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:21:54",
+                                    "text": "Smart deal progression knows more than just this call."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:21:58",
+                                    "text": "It operates like a rep's second brain with the same deal and customer context."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:22:05",
+                                    "text": "That means in the post-meeting recap, the rep can see a clean summary and action items, each one cited back to the transcript."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:22:13",
+                                    "text": "So the rep isn't guessing."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:22:15",
+                                    "text": "They can hear it for themselves and improve with confidence."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:22:18",
+                                    "text": "Action items are attributed to the right person, editable, and can be saved as tasks in one click."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:22:24",
+                                    "text": "The follow-up e-mail is also written."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:22:27",
+                                    "text": "It summarizes the call, capture what was agreed, and the rep can refine the tone right there with Breeze."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:22:33",
+                                    "text": "And after the tweaks, they hit send."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:22:37",
+                                    "text": "And this is where things get really interesting."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:22:39",
+                                    "text": "Smart deal progression then makes suggestions for CRM updates like deal stage, amount, next steps, all suggested, all accurate, all pulled from deal context."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:22:50",
+                                    "text": "The rep reviews and approves in seconds."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:22:52",
+                                    "text": "The CRM is updated."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:22:54",
+                                    "text": "Nothing was left to memory."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:22:57",
+                                    "text": "Look, I've said it already; I'll say it again."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:22:59",
+                                    "text": "I genuinely think this capability is underappreciated."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:23:03",
+                                    "text": "Smart deal progression is like giving every rep a second brain."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:23:07",
+                                    "text": "It sees past emails, notes, and deal activity, everything."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:23:11",
+                                    "text": "So when it suggests next steps or follow-ups, it's reflecting the whole relationship, not what just happened on the last call."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:23:19",
+                                    "text": "And it knows how your team actually sells."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:23:22",
+                                    "text": "It understands your pipeline definitions, your deal stages, the way your team executes."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:23:27",
+                                    "text": "So when it suggests CRM updates or flags risks, those recommendations reflect where the opportunity actually stands, not some generic sales framework."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:23:37",
+                                    "text": "Context turns a transcription tool into something that actually moves deals forward."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:23:44",
+                                    "text": "Okay, the deal Sonder was working just closed."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:23:46",
+                                    "text": "Fantastic. 400 employees at that Sydney tech company now have access to Sonder's platform."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:23:53",
+                                    "text": "But this can often be where the relationship is made or lost."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:23:56",
+                                    "text": "Employee well-being is a sensitive category."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:24:00",
+                                    "text": "When an employee reaches out about accessing mental health support, they expect a response that knows them, their plan, their history, their situation."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:24:10",
+                                    "text": "A generic automated reply in that moment doesn't just miss the mark."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:24:14",
+                                    "text": "It does real damage to the relationship and trust."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:24:18",
+                                    "text": "But Sonder's support team can't personally handle every query at that level."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:24:22",
+                                    "text": "That's the tension."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:24:24",
+                                    "text": "And it's exactly why context here matters more, perhaps more than anywhere else."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:24:29",
+                                    "text": "So let me show you how Sonder sets up customer agent for e-mail, their highest-volume support channel."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:24:35",
+                                    "text": "The first thing they do is set their expressions, the specific instructions that tell the agent how to behave, how it greets employees, closes conversations, when to apologize, and which topics it should never answer autonomously, like anything involving clinical escalation which Sonder always routes to a human."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:24:55",
+                                    "text": "HubSpot provides out-of-the-box templates to make this fast, but Sonder can refine the instructions if needed."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:25:09",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:25:10",
+                                    "text": "Now, before going live, Sonder's team tests the agent with e-mail, simulating real customer queries without putting anything in front of actual customers."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:25:20",
+                                    "text": "They can see exactly how it would respond and build confidence before they commit."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:25:28",
+                                    "text": "Okay, then deployment."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:25:30",
+                                    "text": "Sonder starts with working hours only."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:25:33",
+                                    "text": "The agent handles e-mail after hours and on weekends when the team isn't available."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:25:44",
+                                    "text": "They also use a workflow to route by customer tier."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:25:47",
+                                    "text": "So free plan users go to the agent; enterprise accounts go straight to a human."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:25:52",
+                                    "text": "Billing and clinical questions are excluded entirely."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:25:57",
+                                    "text": "And here's what it looks like on the receiving end."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:26:00",
+                                    "text": "An employee emails in, asking about booking a wellness coaching session and whether her plan covers it."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:26:05",
+                                    "text": "The agent reads the e-mail, pulls her record from the CRM, her plan tier, her session history, what she's accessed before, and replies with exactly what she can book, how to do it in a direct link, formatted clearly, signed off professionally, thanks to our agent expressions, and answered in seconds."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:26:24",
+                                    "text": "She got an answer that felt like someone actually knew her because the agent did."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:26:29",
+                                    "text": "And that's what context in support looks like."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:26:33",
+                                    "text": "Customer agent responds based on the complete context."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:26:36",
+                                    "text": "It's pulling from your knowledge base, your product data, and that individual customer's full history."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:26:42",
+                                    "text": "So every response is tailored to the person and their situation, not just the ticket in front of them."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:26:48",
+                                    "text": "And when a human needs to step in, the handoff actually makes sense."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:26:52",
+                                    "text": "Because customer agent lives inside of HubSpot, so it sees the entire relationship."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:26:57",
+                                    "text": "Your service rep isn't starting from scratch."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:27:00",
+                                    "text": "They're starting with full context, what the customer tried, what the agent recommended, and how to make the agent better based on your customer context with Smart QA."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:27:10",
+                                    "text": "And what you saw wasn't five separate product demos."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:27:15",
+                                    "text": "It was one story: Sonder building awareness in a world where discovery has moved to AI answer engines; converting that awareness into pipeline by reaching the right people at the right moment using the right context; and closing that deal because nothing's slipped; and then cementing the customer relationship through support that actually knows who it's talking to."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:27:38",
+                                    "text": "And we are already seeing real customer outcomes, thanks to HubSpot's context advantage."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:27:44",
+                                    "text": "With Breeze Assistant, we're seeing four times more leads created."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:27:48",
+                                    "text": "Without business and market context, AI can only use generic marketing advice to create generic plans."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:27:55",
+                                    "text": "With it, it gives you one that's actually targeted to your customers."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:27:59",
+                                    "text": "That's the difference between campaigns that resonate and ones that don't."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:28:04",
+                                    "text": "With prospecting agents, we're seeing a 19% increase in e-mail send rate."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:28:09",
+                                    "text": "And the increase in send rate is important, but the real measure here isn't volume."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:28:13",
+                                    "text": "HubSpot is focused on high-value outreach that reps want to sign their name to."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:28:18",
+                                    "text": "Send rate went up, but we also went from reps rewriting two-thirds of the drafts that we produced to approving two-thirds of the drafts without edits."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:28:28",
+                                    "text": "That shift happened because the outreach is grounded in the growth context they needed, real buying signals, and emails written in the rep's own voice."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:28:37",
+                                    "text": "It feels authentic because it is."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:28:40",
+                                    "text": "Smart deal progression, we're seeing 10x improvements in CRM update accuracy."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:28:45",
+                                    "text": "Anybody can build a CRM updating agent."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:28:48",
+                                    "text": "What's hard is earning your sales team's trust."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:28:51",
+                                    "text": "Reps hate filling out CRM data, but they're held accountable for it, so the bar is high."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:28:56",
+                                    "text": "With growth context, not using just the current call, our suggestions are 10 times more likely to be accepted."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:29:04",
+                                    "text": "And that's what it means to actually save a rep time."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:29:07",
+                                    "text": "And then with customer agent, we're seeing 70% of tickets on average resolved."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:29:12",
+                                    "text": "We can achieve average rates this high because growth context means we surface the full customer history."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:29:18",
+                                    "text": "And if the agent fails, we can tell you exactly why, whether it's a gap in your knowledge base or missing customer data."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:29:25",
+                                    "text": "That's the flywheel here."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:29:27",
+                                    "text": "Every escalation makes the agent smarter for next time."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:29:32",
+                                    "text": "And for HubSpot AEO, we're excited to have it in market."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:29:35",
+                                    "text": "And we've seen incredible early results from customers who've been early testers."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:29:40",
+                                    "text": "For example, in a matter of weeks, Sonder drove 8,000 new website visitors and moved their brand visibility score two points."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:29:48",
+                                    "text": "AEO didn't just tell them the problem; it told them what to do about it."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:29:53",
+                                    "text": "Docebo went from guessing at their AI visibility to leading their category, with nearly 15% of leads now coming from AI sources."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:30:01",
+                                    "text": "And that number is growing."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:30:03",
+                                    "text": "And for Fresha, the question was simple: are we showing up?"
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:30:06",
+                                    "text": "And now they know the answer, and their traffic growth reflects that."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:30:12",
+                                    "text": "The thread running through all of these results is growth context, that rich set of information that go-to-market teams to actually deliver outcomes."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:30:22",
+                                    "text": "And that is only possible on HubSpot."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:30:24",
+                                    "text": "That's because growth context isn't one thing; it's business, team, process, customer, and network context all working together."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:30:33",
+                                    "text": "Almost every meaningful AI action in the go-to-market process needs all of them."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:30:38",
+                                    "text": "Point solutions might have one slice, but that's why they hit a ceiling."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:30:42",
+                                    "text": "Let's say you're preparing a prospecting e-mail."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:30:44",
+                                    "text": "A point solution providing customer context might help you get their attention with a personal hook, but it won't match your voice or product positioning without business and team context."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:30:55",
+                                    "text": "A support tool that's great at surfacing your knowledge base can answer some questions, but it won't know why the customer bought your product in the first place and be able to use that context to the team's advantage."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:31:08",
+                                    "text": "Even platforms that tout being unified have found it incredibly challenging to solve this."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:31:13",
+                                    "text": "Many may have the data, but they aren't and haven't been opinionated about the structure, so they can't understand how the pieces relate."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:31:21",
+                                    "text": "HubSpot has always been deeply opinionated about what it takes to grow."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:31:27",
+                                    "text": "Opinions that were formed very early on about what a contact is, how a deal works, what a campaign does."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:31:34",
+                                    "text": "These are the foundations that allow us to organize disparate data into rich, complex infrastructure of growth context."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:31:42",
+                                    "text": "That's what the agentic customer platform is built on, and that's what HubSpot's context advantage makes possible."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:31:50",
+                                    "text": "I'm going to hand it back to Yamini to close us out by discussing how we transformed, how we build, grow, and operate at HubSpot."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "yaminirangan",
+                            "segments": [
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:32:00",
+                                    "text": "Well, thank you so much, Duncan, for that really comprehensive walkthrough of agents as well as the context layer."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:32:08",
+                                    "text": "I hope that was very informative in terms of what we launched and how growth context shows up."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:32:14",
+                                    "text": "Look, I'm super excited about the outcomes that we can drive for customers with our agentic customer platform."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:32:20",
+                                    "text": "And that is exactly what everything is about, driving outcomes."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:32:24",
+                                    "text": "We've always taken sophisticated technology and democratized it for small- and mid-market customers to drive outcomes."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:32:32",
+                                    "text": "And that is exactly what we are doing with AI."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:32:36",
+                                    "text": "So, let me actually walk you through a few examples of what customers are adopting and how that is driving outcomes for those customers."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:32:48",
+                                    "text": "Okay, and let me start with Metrie."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:32:50",
+                                    "text": "Now, Metrie is a North American buildings material company."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:32:54",
+                                    "text": "They have about 400 HubSpot users across multiple regions."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:32:58",
+                                    "text": "Now, they had a completely manual process to triage incoming emails."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:33:04",
+                                    "text": "So they created a workflow and used customer agent to read every incoming e-mail, route that e-mail to the right queue, and then respond to that request specifically with the growth context."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:33:19",
+                                    "text": "Now, they used up their 5,000 included credits in two days."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:33:26",
+                                    "text": "And then they bought 100,000 more to keep that agent running, and now they are well on the way to leverage nearly 300,000 credits."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:33:37",
+                                    "text": "In Q1 2026 alone, customer agent handled over 16,000 customer conversations for Metrie."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:33:44",
+                                    "text": "Quote turnaround time is down by 33%, and order turnaround time is down by 35%, clear example of a customer scaling with customer agent."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:33:55",
+                                    "text": "Then let's talk about ISSA."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:33:57",
+                                    "text": "Now, they're in edtech, and they run one of the largest fitness certification programs in the world, which means you can imagine that they get a constant stream of customer questions across chat, across e-mail, as well as phone."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:34:12",
+                                    "text": "And now they came to HubSpot to consolidate their entire fragmented support stack, and they went all in on AI from the start."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:34:22",
+                                    "text": "They started leveraging customer agent as well as all of the AI features within Service Hub."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:34:29",
+                                    "text": "And now customer agent handles 100% of their chat volume."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:34:35",
+                                    "text": "And that means they have freed up all of their human agents to be able to handle more complex questions that comes in phone."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:34:42",
+                                    "text": "And that means the phone abandoned rate has dropped by nearly 70%, clear example of leveraging platform capabilities as well as leveraging customer agent."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:34:55",
+                                    "text": "And then I'll finish up with an example on prospecting agent."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:34:59",
+                                    "text": "And this is with Eventus."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:35:01",
+                                    "text": "They are a fast-growing fintech company."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:35:03",
+                                    "text": "They wanted to scale prospecting but within their CRM, they had nearly 10,000 dormant contacts and inaccurate data, which means that every outreach e-mail they were sending, they were just getting a huge bounce rate back."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:35:19",
+                                    "text": "So they wanted to fix that problem and drive growth."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:35:21",
+                                    "text": "So they started with adopting data agent."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:35:24",
+                                    "text": "And data agent helps enrich the company data, helps enrich the contact data, and provides a very clear prospect score."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:35:33",
+                                    "text": "From there, they started using prospecting agent to personalize the outreach across multiple channels, and that is working."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:35:42",
+                                    "text": "Because of this, they've been able to replace point agents and other solutions and data that they were using."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:35:48",
+                                    "text": "In Q1, 50% of all of the engaged prospects interacted with prospecting agent, and that is driving more pipeline for Eventus."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:36:00",
+                                    "text": "And you can see that they have continued to scale credit consumption based on this."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:36:05",
+                                    "text": "I hope you can see the clear momentum in both our product innovation, as well as customer adoption and the kinds of use cases that we are seeing traction in."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:36:16",
+                                    "text": "With that, I want to shift gears, and I want to talk about the internal transformation at HubSpot."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:36:23",
+                                    "text": "We're transforming how we build, how we grow, how we operate, and the pace and progress here is exciting."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:36:30",
+                                    "text": "We have fundamentally changed how we build products at HubSpot."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:36:36",
+                                    "text": "Now, we started with Copilots like everybody did."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:36:39",
+                                    "text": "We scaled very quickly from there with coding agents."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:36:42",
+                                    "text": "And now, we have a HubSpot-specific agentic execution platform that is compounding our advantage and driving the pace of innovation."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:36:53",
+                                    "text": "I'll walk through each of these phases."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:36:55",
+                                    "text": "Now, in phase one, it was all about Copilots."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:36:59",
+                                    "text": "We proved that AI could make every engineer go faster while maintaining the reliability of the product."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:37:05",
+                                    "text": "That gave us organizational confidence as well as the data to move into agentic AI, and that was our phase two."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:37:15",
+                                    "text": "So in phase one, if it was about making engineers go faster."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:37:18",
+                                    "text": "Phase two was about using coding agents to do the work."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:37:21",
+                                    "text": "So we moved from AI-assisted coding to fully autonomous agentic coding."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:37:27",
+                                    "text": "But here's the thing that we found."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:37:30",
+                                    "text": "We found that off-the-shelf coding agents that we were using were okay."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:37:35",
+                                    "text": "But at our scale, which is 1 million [builds] a day across tens of thousands of microservices, it's just not optimized for HubSpot."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:37:45",
+                                    "text": "We needed an agent harness that was optimized specifically for our environment."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:37:51",
+                                    "text": "So we moved into phase three pretty quickly, and we built that infrastructure ourselves, a Kubernetes-based agent execution platform, where every single coding agent runs in an isolated container that replicates a real HubSpot developer environment, complete with interim build tools, the test suites, and the service access that is needed."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:38:14",
+                                    "text": "What does this mean?"
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:38:15",
+                                    "text": "Well, this means that instead of building every agent from scratch, we have built a foundation once, how agents access data, what actions they can take, how they connect to the rest of the growth context within HubSpot, everything."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:38:33",
+                                    "text": "Now, that decision has compounded really fast."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:38:37",
+                                    "text": "Many of you know that we've always taken a platform-centric approach to development, and that has helped us maintain the pace of innovation and built that pace."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:38:49",
+                                    "text": "You've seen that with reporting, automation, messaging, things that are platform primitives, that helped us ship more capabilities across every hub."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:38:59",
+                                    "text": "That is exactly what we are doing with agentic execution."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:39:04",
+                                    "text": "We now have the unified tools, the unified skills, and all of our agents are interoperable."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:39:12",
+                                    "text": "That means they speak the same language, they share the same tool sets, the same skills, and they draw from that same growth context."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:39:21",
+                                    "text": "And that means our customers, they get a consistent experience, regardless of which agent they are using."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:39:29",
+                                    "text": "Because underneath it is a platform that is scaling."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:39:33",
+                                    "text": "And that is a massive advantage."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:39:35",
+                                    "text": "For our customers, it's an advantage."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:39:37",
+                                    "text": "But for HubSpot, this is what enables the pace of innovation with AI."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:39:43",
+                                    "text": "Really exciting."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:39:44",
+                                    "text": "Okay, let's talk about how we grow."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:39:47",
+                                    "text": "Now, over the last two years, we've systematically rebuilt how we attract, engage, and delight with AI agents as well as assistants."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:39:57",
+                                    "text": "And the result is an agent-first go-to-market, a flywheel, where agents are doing the work and humans are operating with higher leverage, but much deeper connections with our customers."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:40:11",
+                                    "text": "And of course, the value is really clear in why we do this."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:40:14",
+                                    "text": "When we are in the bleeding edge of go-to-market, we learn faster."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:40:18",
+                                    "text": "We provide that feedback to product, and we also educate our customers in terms of best practices."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:40:26",
+                                    "text": "So what exactly is this agent-first go-to-market?"
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:40:30",
+                                    "text": "Let me talk exactly about the agents that we are now using."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:40:34",
+                                    "text": "In terms of how we are attracting, the top of funnel is nothing as it looked like three years ago."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:40:40",
+                                    "text": "We once had a bunch of content leads and inbound chat teams to be able to do it."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:40:45",
+                                    "text": "Now top of funnel is an AI-powered demand generation engine."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:40:49",
+                                    "text": "And it actually starts with a demand agent."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:40:53",
+                                    "text": "Demand agent builds up our TAM."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:40:56",
+                                    "text": "It identifies our ideal customer profiles."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:40:59",
+                                    "text": "It enriches the company and contact information through a variety of HubSpot as well as third-party sources."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:41:08",
+                                    "text": "And it scores every single account, so we know what to prioritize."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:41:13",
+                                    "text": "Then we use an inbound agent that handles roughly 82% of all of our website chats with no human involvement."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:41:23",
+                                    "text": "It qualifies visitors, it handles competitive questions, it identifies real buying intent from who is on that, and it's now even beginning to start closing starter deals."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:41:37",
+                                    "text": "Pretty exciting."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:41:38",
+                                    "text": "And then we also have AEO agent."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:41:41",
+                                    "text": "We've been proponents of this."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:41:43",
+                                    "text": "We've been experimenting, iterating, and working on AEO for the past couple of years."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:41:47",
+                                    "text": "And that is why we are the number one CRM with visibility across all of the LLMs."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:41:54",
+                                    "text": "Our qualified leads are up significantly, and those leads convert 3x better."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:42:01",
+                                    "text": "That's the transformation in the top of the funnel."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:42:04",
+                                    "text": "Then let us talk about how we engage our customers."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:42:07",
+                                    "text": "We have built agents at every stage of the sales motion, and we have provided assistance to our reps using AI."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:42:16",
+                                    "text": "Our prospecting agent does exactly that."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:42:18",
+                                    "text": "It tracks the intent of our prospects."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:42:20",
+                                    "text": "It then generates personalized messages that our BDR teams as well as our reps can use in terms of outreach."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:42:29",
+                                    "text": "And that has improved the productivity."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:42:31",
+                                    "text": "At the same time, for active deals, reps have now a conversational assistant that sits on top of everything that they do."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:42:40",
+                                    "text": "It provides risk scores."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:42:42",
+                                    "text": "It provides similar one deals as they're having the conversation."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:42:47",
+                                    "text": "And when reps and managers use it together to work a deal, the win rates go up."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:42:53",
+                                    "text": "And finally, we've also built pre-sales agent that handles technical questions and a demo agent that spins up a tailored demo environment on the spot for a specific prospect."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:43:07",
+                                    "text": "So lots of innovation going on there."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:43:09",
+                                    "text": "And then finally, let's talk about the delight stage."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:43:12",
+                                    "text": "Here's where we have seen two clear patterns emerge."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:43:15",
+                                    "text": "The first is in support."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:43:17",
+                                    "text": "We found product market fit here almost immediately."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:43:20",
+                                    "text": "Customers got faster answers here."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:43:23",
+                                    "text": "Our team got capacity back."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:43:25",
+                                    "text": "And obviously, AI has added to productivity."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:43:29",
+                                    "text": "We've not hired a single Tier 1 support rep since 2024."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:43:36",
+                                    "text": "So clear value that we are driving there."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:43:40",
+                                    "text": "In the case of customer success, the story is more interesting."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:43:43",
+                                    "text": "Because that actually is providing an assistant for all customer success managers to understand the usage of a customer by specific use case, where they're using HubSpot, where they're not, and how they can have deeper conversations with customers."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:44:01",
+                                    "text": "So really exciting to see this transformation within our go-to-market."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:44:06",
+                                    "text": "And I'll kind of finish off with this."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:44:08",
+                                    "text": "HubSpot is going through a process of massive AI transformation and metamorphosis."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:44:15",
+                                    "text": "Over the last couple of years, we have inspired HubSpotters to leverage AI, provide access to tools."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:44:22",
+                                    "text": "We have transformed the culture to be one-off experimentation, and we have changed the organizational clock speed to go from annual planning to now operating in just six-week sprints."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:44:35",
+                                    "text": "The result is an organization that is genuinely AI-first, with 95% of HubSpotters using AI weekly."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:44:44",
+                                    "text": "But we're just getting started."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:44:46",
+                                    "text": "What we've also recognized is that employees becoming 10x more efficient with AI tools does not automatically mean the company is 10x more productive."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:44:57",
+                                    "text": "There is a gap between AI driving individual productivity to AI driving institutional productivity."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:45:05",
+                                    "text": "And that is what we are focused on."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:45:07",
+                                    "text": "We're investing in the infrastructure to provide context across all of the teams."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:45:14",
+                                    "text": "We are reimagining workflows within specific teams and identifying pods that can actually drive this type of institutional productivity."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:45:25",
+                                    "text": "That is the transformation that we're building towards."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:45:29",
+                                    "text": "So let me close this out."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:45:30",
+                                    "text": "I hope you found this very useful."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:45:32",
+                                    "text": "I hope you take away a few things."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:45:35",
+                                    "text": "One is that we have a very clear and focused strategy."
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:45:39",
+                                    "text": "We want to make AI work for SMBs, we're reimagining marketing, and we are accelerating upmarket progress."
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:45:48",
+                                    "text": "We have a clear advantage, growth context."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:45:51",
+                                    "text": "It shows up across the platform."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:45:54",
+                                    "text": "It shows up in every single agentic use case that we saw in the product demos today."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:46:00",
+                                    "text": "And our pace of product innovation is accelerating."
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:46:04",
+                                    "text": "We remain laser-focused on delivering great outcomes for our customers."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:46:09",
+                                    "text": "We know that is a massive opportunity for us."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:46:12",
+                                    "text": "Thank you so much for taking the time to join us for this update."
+                                },
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:46:16",
+                                    "text": "I look forward to speaking to many of you in early May."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

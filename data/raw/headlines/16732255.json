@@ -1,0 +1,75 @@
+{
+    "EventId": 16732255,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Western Union Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T18:02:07.227000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "B7630DB2-6467-4687-853D-8CF997B315DC",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Western Union Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WU.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-7193594580",
+        "Password": "843898",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1C926985-B411-4DEE-9E09-C224FD7C6ABE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DAEAF2AC-52BA-4A81-8048-D4258F94375E"
+    },
+    "Transcript": {
+        "TranscriptId": "AC45C8AD-7BB0-4559-8400-814FCB790D5E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16717906,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 MSC Industrial Direct Co Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-01T15:47:11.083000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "581E7B03-324C-4694-96F2-FB99038768A7",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "MSC Industrial Direct Co Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MSM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062 ",
+        "Password": "987025",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "64FF8596-D279-4EFE-B15A-2CD009C77948"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F53D28C0-7D37-4FE2-95CF-4DB99D49E565"
+    },
+    "Transcript": {
+        "TranscriptId": "0FEB93E1-33BF-432C-8741-7E412E312C98",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

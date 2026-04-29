@@ -1,0 +1,71 @@
+{
+    "EventId": 16714369,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "Custom Truck One Source Inc to Host a Webinar on Changes to its Segment Reporting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-01T15:02:10.870000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Custom Truck One Source Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CTOS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871 ",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "744E7A14-6289-4A65-A29E-506DBFEB93AE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "320F8441-B4B3-473D-A0A9-5FFAF3889585"
+    },
+    "Transcript": {
+        "TranscriptId": "E188F2F1-5A2C-45A8-B3DB-5FA5A9739613",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

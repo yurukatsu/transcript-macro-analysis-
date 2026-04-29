@@ -1,0 +1,64 @@
+{
+    "EventId": 16706899,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "CF Industries Holdings Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T18:20:54.957000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "0B900DE8-7667-42D3-851D-0828565505B8",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "CF Industries Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3A21F2BE-3131-4C6F-BF20-2335475472E2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D0ED13E9-8A74-4B3B-8E9F-B710B7C821DE"
+    },
+    "Transcript": {
+        "TranscriptId": "CA795A3F-62BD-4EA7-8123-2E66E31B3F85",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

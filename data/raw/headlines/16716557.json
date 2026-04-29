@@ -1,0 +1,71 @@
+{
+    "EventId": 16716557,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2026 Skillsoft Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-08T01:05:03.873000",
+    "Duration": {
+        "StartDateTime": "2026-04-07T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-07T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Skillsoft Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SKIL.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-07T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774073088",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-07T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "86BE859E-7F56-4569-9264-9FF1719ABA72"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-08T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D0B7E34B-A00D-4980-A600-E7378F678DF1"
+    },
+    "Transcript": {
+        "TranscriptId": "7E48E2E6-5F99-4ADB-9661-B27E9CE3B97D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

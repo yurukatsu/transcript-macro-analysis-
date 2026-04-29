@@ -1,0 +1,60 @@
+{
+    "EventId": 16703416,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Portland General Electric Co Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T18:13:39.317000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Portland General Electric Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "POR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DDE61E5D-0F2C-40F9-9B1A-56D84AA70909"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A676F571-0B85-46D6-94E1-B1569615B115"
+    },
+    "Transcript": {
+        "TranscriptId": "AFD13EAA-3D65-499A-B17F-05473AB2513A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

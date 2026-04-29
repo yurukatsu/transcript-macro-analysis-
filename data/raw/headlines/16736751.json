@@ -1,0 +1,71 @@
+{
+    "EventId": 16736751,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Curbline Properties Corp. Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T14:09:49.667000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Curbline Properties Corp.",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CURB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "6823859",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1FBC9F2C-9BF0-456B-BF7A-39FA8B64E616"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7CBEE9D9-8BD5-45F8-A34D-D1801E299799"
+    },
+    "Transcript": {
+        "TranscriptId": "43767D08-5430-4662-9E55-48CDDB73DB3B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

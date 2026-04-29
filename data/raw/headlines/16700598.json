@@ -1,0 +1,60 @@
+{
+    "EventId": 16700598,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Life Time Group Holdings Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T15:52:49.070000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Life Time Group Holdings, Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LTH.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "41364DB4-525F-4274-8EE7-412F74D10A66"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1F4D523A-9CC7-4A83-8185-E85100565972"
+    },
+    "Transcript": {
+        "TranscriptId": "8DF210B8-2050-41BA-9DB7-D1A85F6B91E3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

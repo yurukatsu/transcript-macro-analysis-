@@ -1,0 +1,64 @@
+{
+    "EventId": 16717871,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Boston Scientific Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T16:00:18.930000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "E18744A3-5C22-412C-BD59-493F6CB83083",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Boston Scientific Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BSX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "17F01FC0-9F3F-4FBE-8F4E-0635D13041FE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7225DA9C-5EE2-479F-B972-45554706B916"
+    },
+    "Transcript": {
+        "TranscriptId": "F27C2880-A9CB-45AD-83EA-ADC7ECFAC3B3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

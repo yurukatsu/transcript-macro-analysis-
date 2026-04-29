@@ -1,0 +1,71 @@
+{
+    "EventId": 16731868,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Visteon Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T00:25:51.623000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Visteon Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883302508",
+        "Password": "8897485",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "20348503-6755-44B6-B03D-F87C2D8E32EC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "75D77613-5885-4CBB-A93D-6F8EFFF55869"
+    },
+    "Transcript": {
+        "TranscriptId": "28D0B53A-73B8-4AF4-B2F3-BC07908303B3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

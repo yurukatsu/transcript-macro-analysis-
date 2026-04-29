@@ -1,0 +1,1267 @@
+{
+    "event_id": "16742160",
+    "last_edited": "2026-04-21T23:32:26Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137426479554\nEvent Name: Inhibrx Biosciences Inc to Discuss Clinical Update on Ozekibart\nEvent Date: 2026-04-21T20:30:00 UTC\n\nP: Operator;;\nC: Mark Lappe;Inhibrx Biosciences Inc;Chairman of the Board, President, Chief Executive Officer\nP: Dara Azar;Stifel Nicolaus & Company Inc;Equity Analyst\nP: Oliver McCammon;LifeSci Capital;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "marklappe": {
+                "id": "marklappe",
+                "first_name": "Mark",
+                "last_name": "Lappe",
+                "company_name": "Inhibrx Biosciences Inc",
+                "position": "Chairman of the Board, President, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "daraazar": {
+                "id": "daraazar",
+                "first_name": "Dara",
+                "last_name": "Azar",
+                "company_name": "Stifel Nicolaus & Company Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "olivermccammon": {
+                "id": "olivermccammon",
+                "first_name": "Oliver",
+                "last_name": "McCammon",
+                "company_name": "LifeSci Capital",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:02:21",
+                                    "text": "Good day, everyone, and thank you all for joining us for this Inhibrx Biosciences provides clinical update on ozekibart on -- in late-line colorectal cancer."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:02:33",
+                                    "text": "As a reminder, all phone participants have been placed in a listen-only mode to prevent any background noise, and today's session is being recorded."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:02:42",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:02:42",
+                                    "text": "With that, it is my pleasure to turn the floor over to Founder and Chief Executive Officer, Mr. Mark Lappe."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:02:52",
+                                    "text": "Welcome, sir."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:02:54",
+                                    "text": "Thanks."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:02:55",
+                                    "text": "Thank you, everyone, for joining the call this afternoon."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:02:58",
+                                    "text": "This is Mark Lappe, the CEO and one of the Co-Founders of Inhibrx."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:03:02",
+                                    "text": "We are excited to discuss the results from the Phase 1/2 trial of ozekibart in combination with FOLFIRI for the treatment of advanced or metastatic unresectable colorectal cancer, or CRC, released today, which shows a clear signal of meaningful, durable activity in a patient population that has largely exhausted all other options."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:03:25",
+                                    "text": "Before proceeding, I would like to remind you that during our call today, we will be making several forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:03:37",
+                                    "text": "These forward-looking statements include goals, beliefs, expectations, plans."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:03:43",
+                                    "text": "Prospects, timing of events, and future results are based on current information, assumptions, and expectations that are inherently subject to change and involve several risks and uncertainties that may cause results to differ materially."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:03:57",
+                                    "text": "These factors and other risks associated with our business can be found in our filings made with the SEC."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:04:04",
+                                    "text": "You are cautioned not to place undue reliance on these forward-looking statements, which are made only as of today's date, and we assume no obligation to update or revise these forward-looking statements as circumstances change except as required by law."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:04:17",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:04:18",
+                                    "text": "With that out of the way, let's get on with the data."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:04:22",
+                                    "text": "To appreciate these results, we have to first highlight the patient population in this study."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:04:28",
+                                    "text": "Of the 45 valuable patients, 70% of the patients received ozekibart in combo with FOLFIRI as a fourth line of therapy, and 30% received it as a third line of therapy. 80% of these patients were already refractory to irinotecan."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:04:47",
+                                    "text": "Historically, in this late-line setting, the standard of care offers an objective response rate, or ORR, of almost zero, and a median progression-free survival rate, or PFS, of only two to three months."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:05:02",
+                                    "text": "We are operating in a space where these patients are very sick and have exhausted all options."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:05:06",
+                                    "text": "The data we released today greatly changed those historical benchmarks."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:05:11",
+                                    "text": "We've observed an ORR of 20%, a massive improvement over the current standard of care, and nearly half of those responses were durable for over six months."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:05:23",
+                                    "text": "The medium PFS reported was 5.5 months."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:05:28",
+                                    "text": "But what is more compelling is at the six-month mark, over 41% of these patients remain progression-free."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:05:35",
+                                    "text": "With nine patients still on treatment as of the cutoff date, it's clear that for those who achieve disease control, the benefit is remarkably durable, extending well beyond the median."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:05:47",
+                                    "text": "The SWMR plot just added to our investor deck today provides a clear visual of this durability and sustained benefit."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:05:56",
+                                    "text": "The safety profile for ozekibart in combination with FOLFIRI is another key differentiator."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:06:03",
+                                    "text": "The most common treatment emergent adverse events included diarrhea, fatigue, and nausea, with the majority being low-grade and consistent with the known side effects of FOLFIRI."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:06:16",
+                                    "text": "Additionally, 68% of these patients entered the study with liver metastasis, which is typical for CRC, but often a limiting factor for treatment due to toxicity."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:06:28",
+                                    "text": "Notably, we observe no significant liver toxicity in these patients."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:06:34",
+                                    "text": "The manageable safety profile combined with the strong data released today give us the confidence to move into earlier lines of therapy."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:06:43",
+                                    "text": "Biologically, what we know about the cell death pathway and mechanism of action is ozekibart can be diminished by earlier rounds of therapy."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:06:53",
+                                    "text": "From here, we plan to meet with the FDA in the second half of this year to discuss plans for a registrational trial in the first-line setting."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:07:02",
+                                    "text": "We also plan to discuss with the FDA the potential for accelerated regulatory pathways for unresectable refractory Ewing sarcoma and unresectable metastatic CRC in the fourth-line setting."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:07:17",
+                                    "text": "Although we cannot predict the timing or outcome of the FDA decision-making, we are optimistic about an accelerated approval in Ewing based on the superior response rate and disease control rate and high unmet need, especially since it's predominantly a pediatric indication."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:07:34",
+                                    "text": "An accelerated pathway for CRC in the fourth line might be a bigger ask based on the sheer volume of treatments already available on the market."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:07:43",
+                                    "text": "But we believe the data are compelling enough to have the conversation since existing treatments don't show much efficacy in late-line colorectal."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:07:52",
+                                    "text": "In closing, the CRC data validates ozekibart as not only a sarcoma drug, but one that has much broader application in solid tumors."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:08:01",
+                                    "text": "It underscores the ability for this drug to stretch across many other tumor types, which opens up the commercial opportunities significantly, and most importantly, unlocks greater potential treatment options for patients."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:08:14",
+                                    "text": "Thank you for taking the time to listen to this call, and we'll now open the line for questions."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:08:18",
+                                    "text": "Operator?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:08:20",
+                                    "text": "(Operator Instructions) Dara Azar, Stifel."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "daraazar",
+                            "segments": [
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:08:22",
+                                    "text": "Can you guys hear me?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:08:25",
+                                    "text": "Yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "daraazar",
+                            "segments": [
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:08:26",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:08:27",
+                                    "text": "Well, congrats to you and the team on confirming this synergistic ORR signal, improving translation to PFS."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:09:00",
+                                    "text": "Maybe I should start there."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:09:02",
+                                    "text": "Based on your history of developing ozekibart over the years, what gives you confidence that the signal you're seeing here reflects a real therapeutic effect?"
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:09:12",
+                                    "text": "And I have a few follow-ups."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:09:14",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:09:16",
+                                    "text": "So I think what's important is, I mean, you look at this field of DR5, this is the only DR5 that's really shown meaningful activity in patients, and we have shown efficacy in a registrational control study."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:09:38",
+                                    "text": "I think what is unique about it is it's four binding domains."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:09:42",
+                                    "text": "And what we really understood from the beginning of developing this program is it needs to be a tetramer, because if you're below a tetramer, you reach -- you just aren't an agonist."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:09:56",
+                                    "text": "And if you go above a tetramer, you start reaching into healthy hepatocyte population."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:10:01",
+                                    "text": "The other thing, though, that's really important is these binding domains need to be in very close proximity to engage on the cell surface."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:10:08",
+                                    "text": "So if you have like a large format where the binders are all -- the binding domains are all spread out, you will not get much engagement."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:10:17",
+                                    "text": "And then I think, too, here, it's really nice to see the single agent activity in the registrational study in chondrosarcoma."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:10:27",
+                                    "text": "And what we saw preclinically now is playing out clinically."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:10:31",
+                                    "text": "We saw really nice synergy with irinotecan, where irinotecan stresses tumor cells in a way that really makes them much more susceptible to DR5 agonism turning on cell death pathway."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:10:44",
+                                    "text": "So we've seen that in the Ewing's data, and now, it's really -- you'll be becoming apparent in the colorectal data as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "daraazar",
+                            "segments": [
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:10:57",
+                                    "text": "Thanks for all that commentary."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:11:01",
+                                    "text": "So I hear and I see the picture that you're painting here that is you have monotherapy proof of concept already established from a pivotal trial in chondrosarcoma, and you've previously delivered Ewing sarcoma or signal showing that, okay, this is -- this mechanism is perhaps synergizing with irinotecan to support the confidence in colorectal."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:11:31",
+                                    "text": "But let me press more on that point."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:11:37",
+                                    "text": "What do you think makes Inhibrx's approach and the cadence of data generation over the years, kind of unique in this space, in the DR5 development landscape?"
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:11:51",
+                                    "text": "Was it always -- was it your intention to sequence these indications and data updates in this way that is presented now?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:12:03",
+                                    "text": "Yes, it was."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:12:04",
+                                    "text": "When we first started development, we really wanted to validate the single agent activity."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:12:10",
+                                    "text": "And in chondrosarcoma, it just seems like there's something unique about those tumors, that they're just more naturally receptive to DR5 pathway."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:12:22",
+                                    "text": "And then from the research that we've done too, we have seen that preclinically irinotecan makes tumors much more receptible to turning on DR5 agonism."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:12:35",
+                                    "text": "And there's some other pathway modulators, and then also kind of the other area that you can think about expansion would be the topoisomerase-based class of ADCs because those are really essentially are irinotecan-based."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:12:52",
+                                    "text": "So I think that's where we really are going to push the emphasis in the development of this drug into other solid tumor indications."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:13:05",
+                                    "text": "But I think for us, it was important first to really establish the single agent efficacy and then kind of go from there into combinations."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "daraazar",
+                            "segments": [
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:13:18",
+                                    "text": "Understood."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:13:18",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:13:19",
+                                    "text": "And I think the next natural question that I have is, what would you do now that you have this signal, how would you act on these data?"
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:13:33",
+                                    "text": "If you could provide some commentary on the development path that you're seeing from here forward as specific as you can be at this time."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:13:43",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:13:44",
+                                    "text": "No, I appreciate that."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:13:45",
+                                    "text": "So I think we're going to go to a first-line registrational study that we would plan to fire up around the end of this year, very early next year."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:13:56",
+                                    "text": "The study design would be ozekibart plus FOLFIRI and bev, or FOLFOXIRI plus bev combined with ozekibart, and that would be versus either FOLFIRI plus bev or FOLFOXIRI plus bev."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:14:19",
+                                    "text": "PFS is the kind of accepted, first-line registrational endpoint."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:14:25",
+                                    "text": "This would be approximately about a 500-patient study to power."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:14:31",
+                                    "text": "We would kind of target a PFS difference of about five months, so going from 11 to 16 months, so an HR less than 0.68. And this would be about a two-year study to enroll, and then about a one-year follow-up for PFS."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:14:46",
+                                    "text": "You kind of bring your readout in sometime in 2030."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:14:51",
+                                    "text": "We would do this as an all-comers population, although some mutationally-driven patients will go on mutation-specific studies or go for mutation-driven therapies."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:15:04",
+                                    "text": "We will keep the study open to them as ozekibart is expected to work irrespective of mutation status."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:15:12",
+                                    "text": "And this will keep kind of our promotional label broad."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:15:17",
+                                    "text": "And I think also the beauty of this is if, in fact, we show robust efficacy in these mutationally-driven subgroups, we can provide a simple option for oncologists."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:15:28",
+                                    "text": "They won't need to test for mutations before initiating first line."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:15:32",
+                                    "text": "And I think this is relevant as the majority of frontline CRC treatment is done in the community setting."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:15:41",
+                                    "text": "And then I would say, although FOLFOX is more commonly used in first-line treatment, the efficacy of FOLFOX and FOLFIRI is exactly the same."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:15:53",
+                                    "text": "It really only comes down to physician preference."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:15:57",
+                                    "text": "They're kind of considered interchangeable."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:15:59",
+                                    "text": "The only difference in side effect, really, between the two chemo regiments is FOLFOX is more associated with sensory neuropathy, and FOLFIRI is more gastrointestinal toxicity."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:16:11",
+                                    "text": "But oncologists are very comfortable using both."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:16:15",
+                                    "text": "The overwhelming feedback has been that if ozekibart plus FOLFIRI plus bev shows a significant PFS advantage over FOLFIRI plus bev, it'll become you'll have the new standard of care immediately and will displace the FOLFOX/bev in the first-line study."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:16:34",
+                                    "text": "And I would say here, we want to stick to irinotecan-containing chemo regimen."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:16:41",
+                                    "text": "As we know, it's kind of synergistic with ozekibart."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:16:45",
+                                    "text": "And I think, too, as we talk to physicians, they treat a small percent of patients, generally younger patients that are really fit with FOLFOXIRI and bev."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:16:58",
+                                    "text": "And that tends to be much more toxic."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:17:02",
+                                    "text": "But the idea there is that those patients can withstand it and can potentially drive them to be resectable."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:17:09",
+                                    "text": "So again, here, as we talked to physicians, they kind of asked us to include that in this study as well."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:17:16",
+                                    "text": "But we expect that that's going to be a small percentage of patients that go on that treatment with FOLFOXIRI."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:17:26",
+                                    "text": "And then I would say, also, what we're doing is right now we're starting a second-line study."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:17:34",
+                                    "text": "And this is a Phase 1/2 cohort of ozekibart plus FOLFIRI and bev."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:17:41",
+                                    "text": "This will be about 30, 40 patients, single arm."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:17:44",
+                                    "text": "The primary purpose will be to generate the safety data for the triplet, but we'll be able to get a good efficacy read from this data as well."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:17:53",
+                                    "text": "Response rates in second line of FOLFIRI plus bev are low, only around 15%."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:17:59",
+                                    "text": "So I think a response rate significantly above this would get investigators quite excited."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:18:06",
+                                    "text": "I think we'll be able to recruit this fast, and we should have this readout complete ORR as the frontline registrational study is beginning early next year."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:18:17",
+                                    "text": "I think and also positive data here will also really help speed up the recruitment for the first-line study."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:18:23",
+                                    "text": "And then we're also initiating right now a third-line study, and this will be a third line of ozekibart plus LONSURF and bev, the current third-line standard of care."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:18:36",
+                                    "text": "Preclinically, it looks like LONSURF is synergistic with DR5, and what this would do is really open the third-line studying for us as well, because a lot of patients receive FOLFOXIRI in the second line, ozekibart having FOLFIRI as a combo partner in third line would not be as feasible as patients usually don't want to stay on FOLFIRI across two consecutive lines of therapy."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:19:06",
+                                    "text": "So it's nice to have a viable third-line treatment option."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:19:10",
+                                    "text": "We need to be able to show that we're able to combine with LONSURF and bev."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:19:15",
+                                    "text": "And given that the response rate of LONSURF and bev is low, like around 6%, we can see it in the single-arm cohort quite quickly."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:19:23",
+                                    "text": "Ozekibart has activity in combination."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:19:26",
+                                    "text": "And I think that would be another one, then, if that looks good, that we would run in the third line of the registrational study as well."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:19:34",
+                                    "text": "Because essentially, the patients that you don't capture first line, you can capture a good portion of those patients as they could come down to third line."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:19:44",
+                                    "text": "So I think the message is that kind of when you look holistically across our CRC strategy, we have a very robust development plan designed to position ozekibart as the new standard of care in CRC."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:19:58",
+                                    "text": "So we have fourth-line data now, we'll have third-line data in combination with LONSURF and bev, we'll have second-line data in combination with FOLFIRI and bev, and then we'll have a registrational study in first line."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:20:10",
+                                    "text": "So we're kind of moving this and working to become kind of the premier CRC player."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "daraazar",
+                            "segments": [
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:20:17",
+                                    "text": "Understood."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:20:19",
+                                    "text": "And correct me if you think I'm wrong here, but it sounds like the inclusion of RAS, RAS-mutant tumors and the ability to allow oxaliplatin in one of the chemo options is a change here and is new."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:20:40",
+                                    "text": "What makes you incrementally more aggressive with the strategy here?"
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:20:46",
+                                    "text": "If you could comment."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:20:48",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:20:48",
+                                    "text": "So I would say that what we've seen in our fourth-line patients is we're seeing responses and activity regardless of mutation type."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:21:01",
+                                    "text": "So we kind of know that we're broadly active."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:21:05",
+                                    "text": "I think the other piece is that the safety profile looks really good."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:21:13",
+                                    "text": "I think as we've learned more with this drug, we know how to better screen patients coming in."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:21:19",
+                                    "text": "And then, of course, we know now we can very closely monitor that first dose between day 8 and 15, and if necessary, intervene."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:21:29",
+                                    "text": "So I think what happens, really, as you see in this study, is when you have patients who have a fundamentally relatively healthy liver at baseline as a functioning liver, even if they have liver metastasis, the side effect profile that ozekibart adds is pretty minimal."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:21:53",
+                                    "text": "So I think it really opens the door to bring in a potential therapy that adds a little more tox to the mix without crushing the therapeutic window."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "daraazar",
+                            "segments": [
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:22:07",
+                                    "text": "Understood."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:22:07",
+                                    "text": "And going back to another comment that you made about having an independent path in third line and also pursuing second-line to frontline strategy, that it looks like the front line will have that as a map combination."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:22:24",
+                                    "text": "Based on what you've learned with ozekibart and its development in various trials that you've conducted, what gives you the confidence that you'll be able to combine ozekibart with bevacizumab safely?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:22:40",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:22:42",
+                                    "text": "I think based on the safety profile of bevacizumab, we don't see any interactions between the two."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:22:53",
+                                    "text": "We don't anticipate any that would be limiting."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:22:58",
+                                    "text": "I think part of, I would say that two areas that we would pursue registrational wise are first line and then potentially third line."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:23:06",
+                                    "text": "The second-line dataset is really just the safety dataset, including bev, and we'll basically kind of bring that in right as the registration study is starting so that we feel really confident going to that registration study with bev on board that it's not a safety issue."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:23:26",
+                                    "text": "But I would say based on everything that we know about bev and everything that we know about ozekibart, we don't think there should be an issue with bev being part of the combination."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "daraazar",
+                            "segments": [
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:23:38",
+                                    "text": "Understood."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:23:39",
+                                    "text": "And I'd like to ask kind of a specific question."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:23:44",
+                                    "text": "I see in the press release that you mentioned 80% of your patients have previously progressed on irinotecan-containing regimens."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:23:54",
+                                    "text": "And in your opening remarks, you also put emphasis on irinotecan refractoriness in patients."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:24:02",
+                                    "text": "Did you observe any responses in patients that received irinotecan right before they enrolled into your trial to have confidence that you truly have this ability to re-sensitize irinotecan refractory patients with your DR5 and topoisomerase synergistic mechanism?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:24:31",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:24:31",
+                                    "text": "So we've seen patients that have received irinotecan or essentially, FOLFIRI."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:24:42",
+                                    "text": "In earlier lines of therapy before coming in to this study, and we've had patients that responded in this study that didn't -- and we've seen patients in this study respond that didn't respond with seeing irinotecan in an earlier line of therapy, so we've definitely you know seen that."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:25:09",
+                                    "text": "And it's -- I don't think it's overwhelmingly surprising."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:25:14",
+                                    "text": "I would expect, too, that the earlier that we get into patients, I would expect in second line, too, that it's very likely that we see a response rate that's greater than the 15% that seeing now with FOLFIRI and bev."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "daraazar",
+                            "segments": [
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:25:34",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:25:37",
+                                    "text": "And I'm looking at the waterfall -- waterfall plot in the deck."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:25:44",
+                                    "text": "I don't see that many progressors."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:25:47",
+                                    "text": "I see the responses, but I also see a number of stable disease patients."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:25:54",
+                                    "text": "Could you please contextualize how significant is the ability to suppress late-line tumors?"
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:26:02",
+                                    "text": "And what does it tell you about earlier settings based on what you know on ozekibart's mechanism?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:26:12",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:26:12",
+                                    "text": "So when we started this study, several investigators I know commented to us that, hey, don't expect to see, I mean, if you see any responses, that's kind of amazing."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:26:22",
+                                    "text": "But what we really need is like disease control."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:26:26",
+                                    "text": "Because especially when you get in these late-line patients, you get the blockages and everything else that cause a lot of issues."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:26:33",
+                                    "text": "So their biggest interest really was more the disease control rate of being able to hold these tumors and check or shrink them somewhat."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:26:44",
+                                    "text": "I think what's nice here is that we've seen a really nice disease control rate close to 90%."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:26:52",
+                                    "text": "And it's also nice, too, that we've seen a good rate of deeper responses getting to a PR."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:27:00",
+                                    "text": "The one thing that I think we know based on our working knowledge in the cell death pathway and we also know this from our registrational study in chondrosarcoma, is when we get into naïve patients, we expect it to be at its best."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:27:19",
+                                    "text": "Because chemotherapy utilizes the cell death pathway, and the more pretreatment a patient has, the more likely it is that their cell death pathway mechanism is getting degraded or gone."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:27:39",
+                                    "text": "So based on kind of the literature, the understanding of this, what we saw in the ozekibart registrational study, too, we expect this to perform even better as we get up into earlier lines of therapy."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "daraazar",
+                            "segments": [
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:27:59",
+                                    "text": "Okay, thanks so much for allowing me to ask all these follow-ups, and congrats again on this update to you and the entire team."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:28:13",
+                                    "text": "Thanks, Dara."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "daraazar",
+                            "segments": [
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:28:29",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:28:30",
+                                    "text": "Oliver McCammon, LifeSci Capital."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "olivermccammon",
+                            "segments": [
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:28:35",
+                                    "text": "Congratulations on the data, and thanks for taking my questions."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:28:38",
+                                    "text": "So it looks like you had at least one response around the six-month mark."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:28:43",
+                                    "text": "Do you know if that's seen with FOLFIRI alone, and what do we know about the duration of response comparatively of that regimen here?"
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:28:51",
+                                    "text": "And then another question is just, if you need to initiate a frontline study to support an initial approval, how quickly could you start that trial, and are there any dating factors, such as manufacturing, to be aware of?"
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:29:03",
+                                    "text": "Thanks again."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:29:04",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:29:06",
+                                    "text": "No, just to take the latter part of your question."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:29:11",
+                                    "text": "I think here, we don't have any gating factors."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:29:15",
+                                    "text": "Again, we're getting ready to commercially launch ozekibart, and we plan on that, kind of timing for that later this year."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:29:22",
+                                    "text": "So from a manufacturing perspective, like we have a large amount of drug supply that's going to be commercially ready anyway."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:29:31",
+                                    "text": "So no issue in terms of being ready to initiate registrational studies."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:29:36",
+                                    "text": "And I think here, we'll just complete that second-line study just to get the early safety data with bev and FOLFIRI together with ozekibart, and then we should be plan on being ready, right around the end of the year, early next year to fire up that registrational study."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:30:03",
+                                    "text": "And Oliver, could you -- yeah, could you ask me again that -- you had like one question that preceded that."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:30:08",
+                                    "text": "I wanted to make sure I answered that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "olivermccammon",
+                            "segments": [
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:30:10",
+                                    "text": "Absolutely."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:30:11",
+                                    "text": "Yeah, it looks like you had at least one response around the six-month mark."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:30:15",
+                                    "text": "Do you know if that's typically seen with FOLFIRI alone?"
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:30:19",
+                                    "text": "And what do we know also about the duration of response of that regimen here typically?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:30:24",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:30:25",
+                                    "text": "So typically, like if you're -- if you kind of go through all the data that's out there on these late-line patients, especially when you get the fourth line, regardless of treatment type, I mean, it's generally a few months, unfortunately."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:30:42",
+                                    "text": "And on that one particular patient, I know it's pretty rare that you would see a response late with FOLFIRI, because generally, as you know with all of these chemo-based regimens, they tend to have responses really quickly."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:30:56",
+                                    "text": "It's just a question."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:30:57",
+                                    "text": "They just don't have a lot of duration."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:30:59",
+                                    "text": "So I think it would be really surprising to see FOLFIRI drive a late response in a study or in a patient, so."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "olivermccammon",
+                            "segments": [
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:31:15",
+                                    "text": "Very helpful, and thanks again for taking my questions."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:31:19",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:31:20",
+                                    "text": "Thanks, Oliver."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:31:23",
+                                    "text": "And Mr. Lappe, that is all the time we have for questions."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:31:25",
+                                    "text": "Sir, I will turn it back to you for any additional or closing remarks that you have."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "marklappe",
+                            "segments": [
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:31:31",
+                                    "text": "No, thank you."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:31:31",
+                                    "text": "Just wanted to thank everyone."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:31:33",
+                                    "text": "For joining the call today and your interest in Inhibrx."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:31:36",
+                                    "text": "Also, just wanted to thank our patients and investigators who participated in this study."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:31:44",
+                                    "text": "Thank you, everybody."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:31:47",
+                                    "text": "Ladies and gentlemen, this does conclude today's conference, and we thank you all for your participation."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:31:51",
+                                    "text": "You may now disconnect your lines."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16721952,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "Academy Sports and Outdoors Inc to Host Analyst Day",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-07T20:36:59.793000",
+    "Duration": {
+        "StartDateTime": "2026-04-07T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-07T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Academy Sports and Outdoors Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ASO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-07T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A68D45FF-3422-4885-BD0B-A006BDA1C69D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-08T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "173388EE-E4DB-4A5F-9A7C-84AD7157A3F9"
+    },
+    "Transcript": {
+        "TranscriptId": "8D6EF117-DBD0-4426-A786-D3ADE4CF416B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

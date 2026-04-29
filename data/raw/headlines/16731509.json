@@ -1,0 +1,64 @@
+{
+    "EventId": 16731509,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Cincinnati Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T18:00:53.750000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "4C3AA647-8C09-4A9A-9F71-730283EE6C95",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Cincinnati Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CINF.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6BBF2C8C-04FE-4653-A80F-2195F3DC06E2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "03439972-580C-4968-A264-2BA7983BFF23"
+    },
+    "Transcript": {
+        "TranscriptId": "9F3FA7D0-D05E-4BCF-9977-19C4EBA31379",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

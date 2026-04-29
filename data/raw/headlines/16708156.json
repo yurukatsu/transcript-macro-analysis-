@@ -1,0 +1,71 @@
+{
+    "EventId": 16708156,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 AngioDynamics Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-02T18:16:05.657000",
+    "Duration": {
+        "StartDateTime": "2026-04-02T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-02T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "AngioDynamics Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ANGO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-02T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774070784",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-02T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9AAF59B7-0147-45A2-87BE-FAB03A1DFE45"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-03T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8FDA102E-D92D-4E47-980F-8304F729E98D"
+    },
+    "Transcript": {
+        "TranscriptId": "B7259C13-ED96-4ACF-8315-033411518FA5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

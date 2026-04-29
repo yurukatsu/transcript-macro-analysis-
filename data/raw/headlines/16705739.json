@@ -1,0 +1,64 @@
+{
+    "EventId": 16705739,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 PepsiCo Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T18:05:45.860000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T12:15:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T12:15:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "4BF6C8E6-DD67-4072-9AE0-0ABB9348A3D0",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "PepsiCo Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PEP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T12:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T14:15:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DA502795-6EAA-4CC2-9FD9-9A0FAF3F965E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T14:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E043CE70-52A0-4C24-98EE-30B91ABB7344"
+    },
+    "Transcript": {
+        "TranscriptId": "93D2A0BD-D1F4-4B1B-81D4-59A7143A4413",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

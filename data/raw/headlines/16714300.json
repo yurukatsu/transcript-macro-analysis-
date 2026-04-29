@@ -1,0 +1,71 @@
+{
+    "EventId": 16714300,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Milestone Scientific Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-01T15:13:40.573000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Milestone Scientific Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MLSS.A"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062 ",
+        "Password": "875878",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5A5B07F6-9F68-45D7-B29A-1EA375D9342C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "42446B4D-97E6-4F78-A316-A4A87423DA46"
+    },
+    "Transcript": {
+        "TranscriptId": "4BBA3FE1-8C84-406B-9F33-F60424526314",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

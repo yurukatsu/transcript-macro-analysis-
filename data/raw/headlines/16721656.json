@@ -1,0 +1,71 @@
+{
+    "EventId": 16721656,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Vince Holding Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T16:42:13.977000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Vince Holding Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VNCE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "8749496",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0A391FCA-D27D-488D-BD28-6318C407EF1F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5C773650-DB6D-44E3-BFAB-5E07ECBF21AB"
+    },
+    "Transcript": {
+        "TranscriptId": "E3FD8DAC-1E5F-4DA7-8AD6-9104C4D2EF66",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

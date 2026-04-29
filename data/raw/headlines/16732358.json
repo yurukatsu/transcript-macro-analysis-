@@ -1,0 +1,71 @@
+{
+    "EventId": 16732358,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Metropolitan Bank Holding Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T11:16:02.833000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Metropolitan Bank Holding Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MCB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002453047",
+        "Password": "MCBQ126",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0EFAC928-BACE-4335-9AC9-B9D5CDB8A9B8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5A5051EB-7764-4932-A2E1-658538BDD998"
+    },
+    "Transcript": {
+        "TranscriptId": "22FA7C34-7778-485A-BFBA-50E19D6F95FD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

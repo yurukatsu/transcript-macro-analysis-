@@ -1,0 +1,75 @@
+{
+    "EventId": 16418513,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 PNC Financial Services Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T12:45:40.943000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "12BC178F-6BEE-4C37-9E57-1AD205411B70",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "PNC Financial Services Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PNC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8666041697",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "99122EE1-DD2A-4358-B03C-1B2698505C80"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7E3977CA-B6B8-4CFD-80D4-8E02CC7ABD69"
+    },
+    "Transcript": {
+        "TranscriptId": "C150B6D8-ADA3-457E-9FA9-94CC5B3F2FC8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16714792,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 HCA Healthcare Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T18:30:42.050000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "61248FF8-8668-44BC-94EA-A8A135CD1395",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "HCA Healthcare Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HCA.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6216E19A-49DB-4976-BB6E-4CCA793EFB10"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AED4242D-5620-4830-8C8C-1556F614370E"
+    },
+    "Transcript": {
+        "TranscriptId": "7436A598-9BEF-4E39-9004-32F0C8675A77",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16713208,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Nexgel Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T00:55:42",
+    "Duration": {
+        "StartDateTime": "2026-04-21T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Nexgel Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NXGL.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002676316",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DAEB2B14-D61B-4E29-A1DE-EE64348B98E5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5AE24D32-6437-41E5-A271-4F997F84301D"
+    },
+    "Transcript": {
+        "TranscriptId": "EF694B1E-5661-4D41-BE8E-FB6FEC9B33CB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

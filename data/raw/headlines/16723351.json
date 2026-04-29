@@ -1,0 +1,60 @@
+{
+    "EventId": 16723351,
+    "EventType": "ConferencePresentations",
+    "Name": "Levi Strauss & Co at JPMorgan Retail Round Up",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T18:50:41.977000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Levi Strauss & Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LEVI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8A913E04-5629-4687-BEC4-55C4CB600F1A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1CBD85BA-7BC1-41BB-AC1B-5E36068C7B9C"
+    },
+    "Transcript": {
+        "TranscriptId": "6CCF3D6F-980C-49CA-8F95-72079C69CDE2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

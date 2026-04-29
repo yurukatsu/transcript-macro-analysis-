@@ -1,0 +1,71 @@
+{
+    "EventId": 16723402,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Eastern Bankshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T18:10:57.403000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Eastern Bankshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EBC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "8778186",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7513205B-9508-4AE4-8CD7-F7FA232097F2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BE87621F-A6C4-4CDB-89DA-7EDEA2D02B72"
+    },
+    "Transcript": {
+        "TranscriptId": "1A10B486-8CCF-40C5-AF4B-890F38C41419",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

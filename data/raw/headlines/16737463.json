@@ -1,0 +1,71 @@
+{
+    "EventId": 16737463,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Vivos Therapeutics Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T03:21:02.267000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Vivos Therapeutics Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VVOS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007171738",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8DC997D6-C5E6-4648-ABE6-515636811E68"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "962FF17D-BDEB-4F86-801B-9068F40B1EB2"
+    },
+    "Transcript": {
+        "TranscriptId": "19151E71-E041-4F4A-9915-463F6E8BEAAC",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

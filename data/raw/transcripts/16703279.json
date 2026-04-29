@@ -1,0 +1,2572 @@
+{
+    "event_id": "16703279",
+    "last_edited": "2026-04-28T09:33:11Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137336948762\nEvent Name: Q1 2026 Netflix Inc Earnings Call\nEvent Date: 2026-04-16T20:45:00 UTC\n\nC: Spencer Wang;Netflix Inc;Vice President - Finance, Investor Relations, Corporate Development\nC: Gregory Peters;Netflix Inc;Co-Chief Executive Officer, Director\nC: Theodore Sarandos;Netflix Inc;Co-Chief Executive Officer, Chief Content Officer, Director\nC: Spencer Neumann;Netflix Inc;Chief Financial Officer\n  ",
+    "transcript": {
+        "speakers": {
+            "spencerwang": {
+                "id": "spencerwang",
+                "first_name": "Spencer",
+                "last_name": "Wang",
+                "company_name": "Netflix Inc",
+                "position": "Vice President - Finance, Investor Relations, Corporate Development",
+                "identified": true,
+                "organizer": true
+            },
+            "gregorypeters": {
+                "id": "gregorypeters",
+                "first_name": "Gregory",
+                "last_name": "Peters",
+                "company_name": "Netflix Inc",
+                "position": "Co-Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "theodoresarandos": {
+                "id": "theodoresarandos",
+                "first_name": "Theodore",
+                "last_name": "Sarandos",
+                "company_name": "Netflix Inc",
+                "position": "Co-Chief Executive Officer, Chief Content Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "spencerneumann": {
+                "id": "spencerneumann",
+                "first_name": "Spencer",
+                "last_name": "Neumann",
+                "company_name": "Netflix Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:03:01",
+                                    "text": "Good afternoon and welcome to the Netflix Q1 2026 earnings interview."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:03:05",
+                                    "text": "I'm Spencer Wang, VP of Finance and Capital Markets."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:03:09",
+                                    "text": "Joining me today are co-CEOs, Ted Sarandos and Greg Peters; and CFO, Spence Neumann."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:03:14",
+                                    "text": "As a reminder, we'll be making forward-looking statements, and actual results may vary."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:03:19",
+                                    "text": "We'll now take questions submitted by the analyst community, and we'll begin on the topic of our results and outlook."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:03:26",
+                                    "text": "The first question comes from Robert Fishman of MoffettNathanson."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:03:31",
+                                    "text": "His question is, can you speak to your full-year margin guidance and how it compares to prior guidance with the Warner Brothers deal costs?"
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:03:41",
+                                    "text": "And beyond content spending, where else are you accelerating investment in 2026?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gregorypeters",
+                            "segments": [
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:03:48",
+                                    "text": "Perhaps, I can kick this one off and just sort of step back and do a little bit of high-level framing."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:03:52",
+                                    "text": "Of course, it's early in the year."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:03:54",
+                                    "text": "There's still plenty of time to go, plenty of work left to go do."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:03:58",
+                                    "text": "But we've seen really good progress so far in this first quarter that builds on the solid momentum and results from 2025."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:04:05",
+                                    "text": "So given that, we are maintaining our guidance, our strong outlook for organic growth that we established for 2026."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:04:13",
+                                    "text": "That's revenue growth 12% to 14%, operating margin at 31.5%, that includes roughly doubling the advertising business to about $3 billion."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:04:27",
+                                    "text": "Now, we ended last year with more than 325 million paid members, and as that number continues to grow, we are entertaining an audience that is approaching 1 billion people, which is an exciting milestone to strive for and it will be an exciting milestone to achieve."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:04:45",
+                                    "text": "But even given that number, we still have plenty of room to grow into our addressable market."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:04:50",
+                                    "text": "So if you look at it from an addressable household perspectives that have good data, that have a Smart TV, all those things that we think are enabling, we're still under 45% penetrated in terms of that number."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:05:01",
+                                    "text": "We think that number is roughly 800 million, and it grows every year, obviously."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:05:06",
+                                    "text": "We've captured about 7% of addressable revenue."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:05:10",
+                                    "text": "This is countries and categories that we currently directly participate in."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:05:14",
+                                    "text": "We now estimate that's $670 billion as of 2026, and that number grows, of course, year over year as well."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:05:21",
+                                    "text": "And we estimate that we account for only 5% of TV view share globally."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:05:25",
+                                    "text": "So you can pretty much use any measure and say we've got tons of room for growth still ahead of us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoresarandos",
+                            "segments": [
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:05:32",
+                                    "text": "Yeah, and I'd just add, Greg, looking ahead, we're focused on three big priorities."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:05:36",
+                                    "text": "Number one, to deliver even more entertainment value for our members, and we do that by continuing to strengthen our core offering, series and films, originals and license."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:05:47",
+                                    "text": "But we also are pushing into new categories that are really exciting, like our further expansion to podcasts."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:05:53",
+                                    "text": "We announced a few exciting new ones just today."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:05:56",
+                                    "text": "We're adding more regional live sports events, like the incredible event we just did in Japan with World Baseball Classic."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:06:02",
+                                    "text": "And we're growing our games offering, including a brand-new kids' gaming app."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:06:06",
+                                    "text": "Number two, we're leveraging technology to improve the service."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:06:10",
+                                    "text": "From how it's delivered, to how to find great things to watch, and now even how content is created and produced."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:06:18",
+                                    "text": "And number three, we're improving monetization."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:06:21",
+                                    "text": "We're doing this through a combination of broad distribution, mostly organic, but also supplemented with some great partners."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:06:28",
+                                    "text": "We have increasingly sophisticated pricing and pricing plans, and we have a great and growing ad business, as Greg just said."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:06:35",
+                                    "text": "These features help position us to deliver multi-year growth, we think beyond the 12% to 14% that we expect to deliver this year."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:42",
+                                    "text": "At Netflix, we kind of -- we embrace change, we thrive on competition, we stay focused on constant and consistent improvements, all the things that make us faster and better than the competition in whatever form the competition takes."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:56",
+                                    "text": "So we really feel great about the business, about the organic growth opportunity ahead."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:07:01",
+                                    "text": "And we are just as energized as ever to achieve our mission to entertain the world."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:07:06",
+                                    "text": "Spence, maybe you could talk a second about the WB deal costs and the guide?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerneumann",
+                            "segments": [
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:07:10",
+                                    "text": "Yeah, sure."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:07:11",
+                                    "text": "Thanks, Ted."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:11",
+                                    "text": "So with respect to the Warner Brothers deal and those costs and how it impacts the guide, so you may recall back in January, our initial forecast, our guidance for the year was carrying $275 million of costs for M&A-related activity."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:26",
+                                    "text": "But that wasn't just Warner Brothers actually, so one thing that we were carrying in there was the InterPositive acquisition, it wasn't announced yet, but it was in our guidance and that carries also through our OpEx, so that's kind of hitting our operating margin."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:40",
+                                    "text": "And for Warner Brothers specifically, even though we obviously walked away from the deal."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:45",
+                                    "text": "And some of our initially planned costs for the deal, they won't fully materialize, but also some that we were planning to carry into '27 were pulled forward into 2026."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:07:57",
+                                    "text": "So when you kind of put all that together, we're still in the ballpark, frankly, of the total that we were projecting for M&A-related expenses in the year."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:08:04",
+                                    "text": "There's no material impact on our operating margin outlook."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:08:07",
+                                    "text": "And as a result, there's not a reflection of some increase or acceleration in other expenses in the year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:08:14",
+                                    "text": "Thanks, Spence."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:14",
+                                    "text": "Thanks, Ted."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:08:15",
+                                    "text": "Thanks, Greg."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:16",
+                                    "text": "Well, following up on that question, we have from Sean Diffley of Morgan Stanley."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:08:22",
+                                    "text": "His question is, what have been your biggest learnings from the Warner Brothers experience, and does it in any way change your appetite for M&A or capital structure going forward?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoresarandos",
+                            "segments": [
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:34",
+                                    "text": "So at the risk of being a broken record here, I just want to remind you that, we said this from the beginning, that the WB deal was a nice to have, not a need to have."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:44",
+                                    "text": "We were very confident in the core business."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:46",
+                                    "text": "So we really looked at this going into it."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:48",
+                                    "text": "Our biggest risk was losing focus on our core business while we were working on the transaction."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:08:54",
+                                    "text": "So as you can see from our Q1 results, we did not lose focus."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:57",
+                                    "text": "We were very encouraged by the team's ability to stay focused on our core business while exploring this opportunity as well."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:09:06",
+                                    "text": "Historically, we've been builders and not buyers."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:09:09",
+                                    "text": "So there were certainly questions internally and externally about our ability to do a deal of this size."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:09:15",
+                                    "text": "What we did learn, though, is that our teams were more than up to the task."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:09:19",
+                                    "text": "We've learned so much about deal execution, about early integration."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:09:24",
+                                    "text": "We're really proud of the teams that did all that work."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:09:27",
+                                    "text": "We were proud to win the bid."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:29",
+                                    "text": "We were confident in our ability to get to the finish line with regulators for the approvals that we needed."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:35",
+                                    "text": "But mostly, we really built our M&A muscle."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:38",
+                                    "text": "The most important benefit of this entire exercise, though, was that we tested our investment discipline."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:44",
+                                    "text": "And when the cost of this deal grew beyond the net value to our business and to our shareholders, we were willing to put emotion and ego aside and walk away."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:53",
+                                    "text": "And doing it at this level, I think, sets up our teams to understand that that's the expectation of them day-to-day."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:10:00",
+                                    "text": "I would like to add, though, that we met a bunch of great people in WBD during this process."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:10:06",
+                                    "text": "So if there's any emotion in all of this, it was the disappointment of not getting to work with those folks, and we're really looking forward to that."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:14",
+                                    "text": "But we do come through this with no change in our capital allocation philosophy."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:19",
+                                    "text": "We invest in the business both organically and opportunistically with M&A, like you just saw with InterPositive."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:25",
+                                    "text": "And we do that while maintaining strong liquidity and returning excess cash to shareholders through share repurchase."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:31",
+                                    "text": "So M&A for us remains a tool to help us achieve our goals."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:35",
+                                    "text": "And as you can see with the WB deal, we'll remain very disciplined in how we approach it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:10:42",
+                                    "text": "Thank you, Ted."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:10:43",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:43",
+                                    "text": "I'll move this along now to the next topic, which is on engagement."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:47",
+                                    "text": "And the question here comes from Vikram Kesavabhotla of Baird."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:10:51",
+                                    "text": "The question is, last quarter, you shared that your primary quality metric for engagement achieved an all-time high in 2025."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:10:59",
+                                    "text": "How is this metric performing so far in 2026?"
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:03",
+                                    "text": "What are some examples of the data points that inform your measurement of quality?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gregorypeters",
+                            "segments": [
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:09",
+                                    "text": "Sure, I'll take this one."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:10",
+                                    "text": "First, just to note that volume of engagement is still relevant."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:14",
+                                    "text": "We still track it."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:11:15",
+                                    "text": "We still seek to grow it."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:11:17",
+                                    "text": "And actually, in Q1, view hours were up at a similar rate of growth to what we saw in the second half of 2025."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:11:25",
+                                    "text": "And that's actually despite having a Winter Olympics, 17 days of robust streaming competition land in Q1 as well."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:11:33",
+                                    "text": "But as we said, and as you alluded to here, while view hours are important, it's actually just one of several metrics that we look at, and we're increasingly trying to make that a more sophisticated view."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:11:43",
+                                    "text": "Member quality is an important part of that increasing sophistication in measuring our performance, and it's got several associated signals."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:11:54",
+                                    "text": "And in Q1, that primary member quality metric that you referenced, it hit another all-time high, so we're making good progress there."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:01",
+                                    "text": "We're excited about that."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:12:03",
+                                    "text": "I am not going to detail how we compose our metrics because they often take quite a time and quite an effort to actually build them and to prove them out."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:12:12",
+                                    "text": "I'm sure our competitors would like to get that cheat sheet, but we're not going to give it to them."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:12:16",
+                                    "text": "But I will say this, that we build confidence in our metrics."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:12:20",
+                                    "text": "And specifically, this member quality metric, as well as assess how we evolve and improve those metrics over time by evaluating their predictive and explanatory power to really important primary metrics like retention."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:12:35",
+                                    "text": "So that's why we are clear that improving that number improves the business."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:12:40",
+                                    "text": "And expanding on this, I would say, as we invest into new forms of content, we also have to learn how the new programming provides different kinds of value."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:12:49",
+                                    "text": "I think live is a really great example of this."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:12:52",
+                                    "text": "It often drives really significant viewing value for our members, albeit with fewer view hours than perhaps a scripted series."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:13:01",
+                                    "text": "It's also got different acquisition characteristics."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:13:03",
+                                    "text": "So these are all things that we have to continually understand better."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:13:07",
+                                    "text": "We have to build models for how that programming matters to our members."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:13:10",
+                                    "text": "We got to figure out how that supports the business, and then, of course, we can bid appropriately based on that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:13:16",
+                                    "text": "Thanks, Greg."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:13:16",
+                                    "text": "Our next question on engagement comes from Rich Greenfield of LightShed Partners."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:13:21",
+                                    "text": "Nielsen adjusted their methodology."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:13:23",
+                                    "text": "The end result was lower streaming viewership and higher broadcast and cable viewership, albeit the trend lines were similar."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:13:31",
+                                    "text": "Nielsen has delayed implementing these changes into its monthly gauge report until 2026."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:13:37",
+                                    "text": "The base of Netflix viewership will be lower, but also have more room to take share."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:13:42",
+                                    "text": "Curious how you think about the coming impact, especially on your advertising revenue?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gregorypeters",
+                            "segments": [
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:13:47",
+                                    "text": "So Nielsen's methodology change in the gauge reporting is a change in how they calculate the national TV universe."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:13:55",
+                                    "text": "So it's not a change in how people actually watch TV."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:13:59",
+                                    "text": "It changes Nielsen's numbers, and those are really a methodology change."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:14:04",
+                                    "text": "They're not reflecting any actual viewing behaviors."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:14:07",
+                                    "text": "It's just simply a change how they think about relative viewing methodologies."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:14:12",
+                                    "text": "So specifically, the new approach is getting the details, reduces the weight of streaming-only households."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:14:18",
+                                    "text": "It increases the weight of linear households, which makes streaming look smaller and broadcast cable look larger on a relative basis as they measure and report."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:14:27",
+                                    "text": "Now, of course, we have the actual data on how much members stream."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:14:31",
+                                    "text": "We include that in our engagement report."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:14:33",
+                                    "text": "I think that methodology is very straightforward."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:14:36",
+                                    "text": "Other streamers have started to measure views in that same way, so just note that."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:14:41",
+                                    "text": "Turning to the question of how does this impact our advertising."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:14:44",
+                                    "text": "The Nielsen gauge is not the currency for the video marketplace."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:14:48",
+                                    "text": "And given that there's no change in consumer behavior or amount of viewing related to this shift, none of this changes our effectiveness or our aspirations in the ad space."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:14:56",
+                                    "text": "We continue to expect to deliver that $3 billion in advertising revenue this year."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:15:01",
+                                    "text": "We haven't adjusted that target."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:15:03",
+                                    "text": "On your point about growth potential."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:15:06",
+                                    "text": "Really independent of this shift, we still see tremendous upside in the business and being able to win more moments of truth, especially the most valuable moments."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:15:15",
+                                    "text": "And with our current position of being less than 5% of global TV time or any other credible measurement out there really, which doesn't change that number that much, we've got just a ton of room to grow in this space."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:15:27",
+                                    "text": "Thanks, Greg."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:15:28",
+                                    "text": "We have several questions that have come in about our content and content strategy."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:15:32",
+                                    "text": "But first, I'll begin with Jon Hollick of UBS."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:15:36",
+                                    "text": "Any details you can share about the World Baseball Classic viewership?"
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:15:43",
+                                    "text": "Are there other similar sports and live event opportunities out there that can appeal to a global audience and driving engagement?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoresarandos",
+                            "segments": [
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:15:51",
+                                    "text": "Well, thanks for asking, Jon, about the World Baseball Classic because it was a hit."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:15:54",
+                                    "text": "It was amazing."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:15:56",
+                                    "text": "In fact, it was the most watched program we've ever had in Japan."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:15:59",
+                                    "text": "It is the biggest global baseball streaming event of all time."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:16:04",
+                                    "text": "It was 31.4 million viewers."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:16:07",
+                                    "text": "It was really exciting to see how this played out."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:16:09",
+                                    "text": "And events like this are super important because, as Greg was just saying, they really drive outsized business impact."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:16:16",
+                                    "text": "And they're kind of a proof point that all engagement is not created equal."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:16:20",
+                                    "text": "For those few days, that was really an incredible time for our members in Japan."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:16:24",
+                                    "text": "But the WBC drove the largest single sign-up day ever in Japan."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:16:30",
+                                    "text": "And Japan led our Q1 member growth around the world, and Japan had its highest quarter of paid net adds in our history."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:16:37",
+                                    "text": "It's also the kind of -- it was the first big regional live event for us outside of the US, which was great, and we got to flex our new muscle here, really, which was streaming multiple games concurrently, so a big expansion of our capabilities."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:16:52",
+                                    "text": "It's very, very exciting."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:16:53",
+                                    "text": "So we were excited, the fans were thrilled, and the leagues were super excited."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:16:57",
+                                    "text": "So yes, much more to come."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gregorypeters",
+                            "segments": [
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:17:00",
+                                    "text": "I think also a great example of how we were firing on all cylinders cross-functionally."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:17:04",
+                                    "text": "So whether our marketing teams, our partnership teams working to make sure that we're bringing this to Japanese consumers in a friendly way, it was really impressive to see everyone organize around that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoresarandos",
+                            "segments": [
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:17:14",
+                                    "text": "And a great shot in the arm for our ad sales group in Japan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gregorypeters",
+                            "segments": [
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:17:18",
+                                    "text": "Totally."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerneumann",
+                            "segments": [
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:17:18",
+                                    "text": "One other thing on it, not to dismiss [WBC], but also just thinking about it because it may -- at first, great as it was, and it was great, you may notice that APAC was our strongest FX-neutral revenue growth market for the quarter."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:17:32",
+                                    "text": "And it wasn't just because of this."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:17:34",
+                                    "text": "Actually, we had really strong performance in a number of areas in APAC."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:17:38",
+                                    "text": "We had a great quarter in India."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:17:39",
+                                    "text": "Really strong quarter in Korea, Southeast Asia had showed strength."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:17:44",
+                                    "text": "So I just want to kind of make the point across the board at APAC, we executed."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:17:48",
+                                    "text": "It wasn't just one title, one country."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoresarandos",
+                            "segments": [
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:17:50",
+                                    "text": "And I'd say, too, that it was exciting to see people pick up on recent original series."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:17:55",
+                                    "text": "So that viewing went up."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:17:56",
+                                    "text": "You saw some of those shows pop back into the top 10, the success of One Piece on the heels of WBC too."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:18:02",
+                                    "text": "So it was a really great time for the content, and it all just came together with that gigantic halo of the WBC."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:18:10",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:18:10",
+                                    "text": "I'll take the next question from Robert Fishman of MoffettNathanson."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:18:16",
+                                    "text": "His question is, with the NFL in the market for new packages, do you judge ROI on live event content spending the same way as scripted content, or does adding NFL games give you the ability to drive higher CPMs and ad growth that one-off scripted shows wouldn't be able to deliver?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoresarandos",
+                            "segments": [
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:18:35",
+                                    "text": "That's a great question, Robert."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:18:37",
+                                    "text": "I'll take a step up, which is, first of all, our sports strategy is pretty much unchanged."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:18:42",
+                                    "text": "We're most interested in those big breakthrough events, less so in the regular season packages."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:18:48",
+                                    "text": "Everything we pursue has to make economic sense in the ways that you just talked through."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:18:52",
+                                    "text": "And when we consider this, we have to consider all the benefits that you derive, both from the viewing and from the ads business."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:18:59",
+                                    "text": "So as a reminder, sports is an important piece of our live strategy."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:19:03",
+                                    "text": "But that strategy also includes other big live events."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:19:06",
+                                    "text": "We had Skyscraper Live, the Star Search reboot with live voting, which was really exciting, the BTS Comeback Concert."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:19:14",
+                                    "text": "But Sports Day is an important component of that live business."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:19:17",
+                                    "text": "And we've had a number of successes there, including our opening night MLB baseball game with the Yankees and the Giants, our Christmas Day NFL games, some big fights, the WBC we just talked about in Japan."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:19:29",
+                                    "text": "And the NFL is a great property, and it delivers value as part of our total offering."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:19:35",
+                                    "text": "And we are in discussions right now because we think there's an opportunity to expand the relationship."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:19:40",
+                                    "text": "But overall, within the same strategy, focused on creating big events for them."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:19:45",
+                                    "text": "We've learned a lot about what works and how to value the NFL and live generally over the last couple of years."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:19:51",
+                                    "text": "And this is going to inform how we have those discussions and help us be much even more disciplined about it."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:19:58",
+                                    "text": "I'd point out, the event strategy is working."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:20:01",
+                                    "text": "We've announced Tuesday we have a multi-year deal with Concacaf for rights in Mexico, and that's in addition to like the Women's World Cup in US and Canada, our first big global MMA event with Ronda Rousey and Carano."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:20:14",
+                                    "text": "So we're ramping up our sports events globally and local for local, both in terms of volume and profile."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:20:22",
+                                    "text": "But we really do this because I think we bring a lot of value, we receive a lot of value, but most importantly, our members receive a lot of value."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:20:30",
+                                    "text": "Thanks, Ted."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:20:30",
+                                    "text": "Our next question comes from Peter Supino of Wolfe Research."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:20:35",
+                                    "text": "Help us better understand your business model in podcasting."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:20:39",
+                                    "text": "I think he means probably business strategy in podcasting."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoresarandos",
+                            "segments": [
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:20:42",
+                                    "text": "Yeah, look, I think we talked a bit about it in the letter, but I think what's most exciting about it, even though it's very early days."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:20:48",
+                                    "text": "What we're seeing is some data that would indicate that we're gaining incremental engagement to the platform."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:20:54",
+                                    "text": "And how do we know it's incremental?"
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:20:56",
+                                    "text": "Well, two things really jump out."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:20:57",
+                                    "text": "One is the daytime viewing."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:20:59",
+                                    "text": "So podcast consumption indexes to daytime hours on Netflix, which allows us to capture a time where we historically have less engagement during the day."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:21:10",
+                                    "text": "The other one is that it indexes much more mobile."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:21:13",
+                                    "text": "So podcasting being more mobile than professional TV."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:21:16",
+                                    "text": "And professional TV and film historically makes up a pretty small percentage of mobile viewing."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:21:21",
+                                    "text": "So it's great that we get to meet our members where they are, even when they're enjoying other forms of entertainment."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:21:27",
+                                    "text": "So that's really a thrilling early sign."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:21:30",
+                                    "text": "And we've been building out a great lineup of podcasts, both licensed and owned."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:21:35",
+                                    "text": "Shows like the Bill Simmons Podcast, The Breakfast Club, Therapuss from Jake Shane which I've been waiting to say all day, Pardon My Take."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:21:43",
+                                    "text": "All these are doing great."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:21:44",
+                                    "text": "And we have our own podcasts as well like the White House with Michael Irvin and The Pete Davidson show."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:21:50",
+                                    "text": "Our companion podcasts have been great for super fans like the Bridgerton: The Official Podcast and a few others."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:21:56",
+                                    "text": "And then just today, we announced new podcasts from Brian Williams, from Evan Ross Katz, from [Stephanie Soo], Ellison Barber, David Kwong."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:22:06",
+                                    "text": "So the list keeps growing, and it's very promising."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:22:10",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:22:11",
+                                    "text": "We'll now shift over to the topic of advertising."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:22:14",
+                                    "text": "And this question comes from Dan Salmon of New Street Research."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:22:19",
+                                    "text": "Can you share more on the growth of your total advertiser base?"
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:22:23",
+                                    "text": "What proportion of advertisers are being serviced directly by the Netflix sales team and what proportion are buying on Netflix through third-party DSP partners?"
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:22:35",
+                                    "text": "Are you still largely focused on the top 500 brands or is a mid-market strategy beginning to emerge?"
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:22:43",
+                                    "text": "So about five questions in one there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gregorypeters",
+                            "segments": [
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:22:45",
+                                    "text": "We'll do our best to handle them all."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:22:47",
+                                    "text": "So maybe just start with, as we've mentioned before, the biggest benefit we got from moving to our own ad tech stack is just making it easier for advertisers to buy on our service."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:22:57",
+                                    "text": "And then additionally, we've added more and more DSPs, which, of course, are more ways to buy."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:23:02",
+                                    "text": "And we're seeing through that a pretty significant growth in programmatic, which is on its way to becoming more than 50% of our non-live ads business."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:23:13",
+                                    "text": "So due to those moves, as well as things like improving go-to-market capabilities, more sales force, continue to build out our ads products, more attractiveness in those products, our advertiser base grew over 70% year to year in 2025 to be more than 4,000 advertisers."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:23:30",
+                                    "text": "We've seen a pretty good expansion of that advertiser base, which, of course, is a key indicator of the health of that business."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:23:37",
+                                    "text": "Today, we're still currently concentrating in those top advertising accounts, the largest buyers, which are serviced primarily by the Netflix sales teams that could be directly through our stack or basically the sales team driving buying behavior through DSPs."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:23:51",
+                                    "text": "Either of those are not separate, let's say."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:23:55",
+                                    "text": "And over time, we expect continued growth in that number of advertisers."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:23:59",
+                                    "text": "We're clearly pushing in that direction."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:24:01",
+                                    "text": "We think we're going to see a percentage of advertisers who buy programmatically increase, and therefore, the programmatic share of ad revenue will go up as well."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:24:09",
+                                    "text": "And as we scale programmatic and our advertiser base broadens further, of course, we're going to be able to follow this pretty fairly standard model, time-tested model of expanding iteratively into larger and larger pools of advertisers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:24:25",
+                                    "text": "Thanks, Greg."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:24:27",
+                                    "text": "Let's see."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:24:28",
+                                    "text": "I'll move on to a question around plans and pricing."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:24:32",
+                                    "text": "And this one comes from Vikram Kesavabhotla, Baird."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:24:36",
+                                    "text": "What informed your decision to raise subscription prices in the US recently?"
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:24:41",
+                                    "text": "What are your early observations regarding the impact on customer acquisition and churn in the region?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gregorypeters",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:24:49",
+                                    "text": "This change was part of our plan for some time."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:24:52",
+                                    "text": "We are continually monitoring signals from our members, things like quality weighted engagement, plan selection, plan moves, retention, which is industry leading."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:25:02",
+                                    "text": "So we see improvements in value delivered to our members well in advance of making a price adjustment."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:25:09",
+                                    "text": "And those same signals inform this, and frankly, all of our price changes."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:25:14",
+                                    "text": "So as a reminder, our initial full-year guidance factors in the pricing adjustments that we expect to make throughout the year."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:25:23",
+                                    "text": "And those are almost always all of the pricing changes."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:25:26",
+                                    "text": "It's very rare that we have an unexpected or surprise pricing change."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:25:31",
+                                    "text": "So that guidance factors in everything that we're planning on doing."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:25:34",
+                                    "text": "As for the most recent changes, the early signals we're seeing are in line with our expectations."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:25:39",
+                                    "text": "They're similar to the performance that we've observed historically with price changes in the United States."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:25:44",
+                                    "text": "So this is based on early data, the rollout is still ongoing, so a caveat that, but I would say all the indications that we see are consistent with what we've seen before."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:25:54",
+                                    "text": "And worth noting that also consistent is our pricing philosophy."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:25:58",
+                                    "text": "We haven't changed that in quite some time, we look to provide more and more value to our members to invest the revenue that we've got successfully and well."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:26:07",
+                                    "text": "Occasionally, when we've added more value, we ask our members to contribute more so that we can invest that into delivering them even more entertainment value."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:26:15",
+                                    "text": "And we think we are delivering one of the best entertainment values that has ever existed."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:26:21",
+                                    "text": "And as a comparison point to support that statement, in the US right now, Netflix subscribers are paying the least per hour of viewing compared to other SVOD offerings."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:26:32",
+                                    "text": "So in some case, you'd have to pay two times per hour to get a competitive service."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:26:37",
+                                    "text": "And our ads plan at $899 in the United States, we think is a great entry point, highly accessible and an incredible value."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:26:43",
+                                    "text": "So we're excited about keeping all of those intact."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerneumann",
+                            "segments": [
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:26:46",
+                                    "text": "And maybe, Greg, just to add to that, kind of the value we're delivering and how we see it in the metrics, just think of the retention that we're seeing in the business, that kind of the churn factor, the opposite of strong retention, we saw it across the board this quarter, every region was better year over year."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:27:05",
+                                    "text": "So that's really encouraging in terms of the value you provide, which also speaks to a little bit earlier when you talked about our kind of primary engagement value metric, where we had kind of a record in Q4 of last year, a record again in Q1 of this year, which is playing out in the numbers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:27:19",
+                                    "text": "Thanks, Spence."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:27:21",
+                                    "text": "A couple of questions on gaming, the first of which comes from Eric Sheridan of Goldman Sachs."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:27:27",
+                                    "text": "You are in your fifth year of the gaming strategy."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:27:30",
+                                    "text": "What have been the key learnings over that period?"
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:27:33",
+                                    "text": "How do platform games change user consumption habits?"
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:27:39",
+                                    "text": "What do you see as the most interesting areas to invest behind gaming in the coming years?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gregorypeters",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:27:44",
+                                    "text": "Yeah, I think platform games just means games on our platform, but let me just start by zooming out and saying, why are we doing this?"
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:27:51",
+                                    "text": "At the highest level, we really see this as a significant market opportunity."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:27:55",
+                                    "text": "It's about $150 billion in consumer spend ex-China, ex-Russia."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:28:00",
+                                    "text": "That doesn't even include ad revenue."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:28:02",
+                                    "text": "So just in the current model and the ways that we're operating, that number is getting bigger as well."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:28:08",
+                                    "text": "So large expansion potential."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:28:10",
+                                    "text": "And where we see a significant part of that market is facing issues like new player acquisition or low-friction game discovery and play that we believe we are well positioned to improve."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:28:22",
+                                    "text": "So we've been building foundations."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:28:24",
+                                    "text": "This is the ability just to develop games, to bring games onto our service, connect those games with players, give players high-quality experience."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:28:31",
+                                    "text": "And just as we've seen with film and series, and just as we hypothesized, and I think you might say it's sort of obvious, but we have learned that gameplay can have a positive impact on member retention as well as driving acquisition, although the observed effect of that acquisition has really been small to date, which I think is consistent with sort of our maturity or expectation amongst consumers as a gaming platform still."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:28:57",
+                                    "text": "Now, a key user dynamic that we have observed repeatedly is that delivering a fan of a film or series, an interactive experience in that same universe, it not only extends the audience's engagement, but it also creates the synergy that reinforces both mediums."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:29:14",
+                                    "text": "So the interactive and the non-interactive side both do better, it further drives engagement, and it delivers more value."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:29:21",
+                                    "text": "You asked about interesting areas that we're investing in."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:29:24",
+                                    "text": "A few of those games that reflect our other beloved IP or events and giving fans interactive experience that extend those universes."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:29:33",
+                                    "text": "That's a key focus. games on TV."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:29:36",
+                                    "text": "This is a new canvas for players and for game developers."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:29:38",
+                                    "text": "It's exciting to be able to expand the market opportunity in that way, as well as kids and providing a dedicated experience for them."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:29:46",
+                                    "text": "So given all that, though, I think it's worth noting that while we've been a couple of years in building this, we're still really just scratching the surface today in terms of what we can ultimately do in this space."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:29:57",
+                                    "text": "We've been building a bunch of infrastructure, a bunch of core capabilities, but now we're increasingly able to deliver more and more the kinds of experiences that we were originally thinking about that move us toward our vision and our aspirations."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:30:13",
+                                    "text": "So there's tons more work to do for sure, but it's fun to get to this stage and we're excited about the potential we see, and I believe you'll see some increasingly interesting releases from us in the year to come."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:30:25",
+                                    "text": "But having said all that, we're going to continue to ramp our investment, which is still currently small relative to our overall spend on content based on demonstrated performance and growing returns to the business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:30:37",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:30:37",
+                                    "text": "And Greg, a follow-up question on games from Brian Pitz of BMO Capital."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:30:43",
+                                    "text": "The recent announcement of Netflix Playground is seemingly one of your biggest moves into the video game space to date."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:30:50",
+                                    "text": "Would you help us understand how you will measure success with Playground and the incremental value you expect it will draw for your broader subscriber base?"
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:30:58",
+                                    "text": "Maybe start with just explaining for folks what Netflix Playground is."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gregorypeters",
+                            "segments": [
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:31:02",
+                                    "text": "Yeah, great."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:31:02",
+                                    "text": "I was going to go there as well."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:31:03",
+                                    "text": "Thanks."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:31:03",
+                                    "text": "But Playground is essentially a separate app for games for kids."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:31:08",
+                                    "text": "And Kids really represents one of our four key focus areas for games."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:31:12",
+                                    "text": "We've got kids, we have narrative as well, and then we've got party/puzzle games, and then mainstream games."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:31:19",
+                                    "text": "And our goal here is to become a destination where kids' favorite worlds come to life through games and through interactive experience."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:31:27",
+                                    "text": "Now, this represents the sort of extension of a long history we've had."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:31:31",
+                                    "text": "We've always viewed kids as a special audience."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:31:33",
+                                    "text": "They deserve special care."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:31:35",
+                                    "text": "We provide kids with a dedicated experience."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:31:37",
+                                    "text": "We provide parents with tools that ensure they have control and can determine what's appropriate for their kids."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:31:43",
+                                    "text": "These include tools like gradings, like parental controls, pin controls, et cetera."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:31:47",
+                                    "text": "So Playground, the separate app, extends that core philosophy into games."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:31:52",
+                                    "text": "It includes things like a growing collection of kids' games in one app, so they can navigate between those."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:31:58",
+                                    "text": "It's fully curated, age-appropriate titles based on beloved shows and movies."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:32:02",
+                                    "text": "Think Peppa Pig, Dr. Seuss, Bad Dinosaurs, no ads, no in-app purchases."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:32:10",
+                                    "text": "It fits also with kids' natural viewing habits, so a significant portion of kids' viewing already happens on mobile and tablet, so this happens in the same place."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:32:18",
+                                    "text": "And this is all as added value included in your membership already."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:32:24",
+                                    "text": "Now, we're seeing some encouraging signals with kids' games."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:32:27",
+                                    "text": "As we've added more kids' games, we've seen strong growth and engagement through both new titles, as well as improved discovery on titles that we had before."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:32:35",
+                                    "text": "So that's exciting to see."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:32:36",
+                                    "text": "And then ultimately, we see an important long-term opportunity to deliver more entertainment to kids in ways that parents feel good about, not just across games, but across TV and film as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:32:50",
+                                    "text": "Thanks, Greg."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:32:51",
+                                    "text": "Let's see, next question from Eric Sheridan of Goldman Sachs."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:32:55",
+                                    "text": "Entering 2026, how would you characterize the current competitive landscape or content?"
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:33:01",
+                                    "text": "Are you seeing any differences in competitive intensity by geography, language, and/or format?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoresarandos",
+                            "segments": [
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:33:08",
+                                    "text": "Well, first of all, competition is not new for Netflix."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:33:12",
+                                    "text": "Consumers have always had an incredible amount of choices when it comes to entertainment."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:33:16",
+                                    "text": "And we've continued to grow, as kind of what Greg said earlier, by offering enormous value to our members."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:33:23",
+                                    "text": "And we grow against other services who are launching against us all over the world."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:33:28",
+                                    "text": "Now, great projects are immensely competitive, and they remain so."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:33:31",
+                                    "text": "And those are the projects we want."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:33:33",
+                                    "text": "So we've been pleased that Bella and the content team have been able to land some of the most competitive projects recently, like Strangers with Gwyneth Paltrow [Attach] to the Star, which is this great, incredible New York Times bestselling book that everyone was after for the adaptation; Rabbit, Rabbit with Adam Driver, which is going to be directed by Philip Barantini, who directed Adolescence for us, incredibly competitive project that we were able to land."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:33:59",
+                                    "text": "And so, and I'd say I'm really proud of the team, but also it's not just about paying the most, because relationships really matter, particularly when there's a lot of competitive choices."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:34:09",
+                                    "text": "So providing a great experience for creators, delivering a big audience for them."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:34:14",
+                                    "text": "This is hard work, so they want people to see it."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:34:17",
+                                    "text": "Delivering a ton of buzz, which is what we do constantly in the work that we do."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:34:22",
+                                    "text": "And we're seeing a lot of repeat business, which is an ultimate sign that we're doing our job well here."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:34:27",
+                                    "text": "So this week we're -- today actually, BEEF season two starts."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:34:32",
+                                    "text": "And if you look at that project, the show's creator, Sonny Lee, he did the first season."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:34:38",
+                                    "text": "It was the most honored limited series of the year when it came out two years ago. 45 individual awards and was a massive hit for us all over the world."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:34:46",
+                                    "text": "But we just did an overall deal with Sonny's."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:34:48",
+                                    "text": "He's going to be creating for Netflix for years."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:34:50",
+                                    "text": "And that cast Oscar Isaac, just starred in Frankenstein, is Golden Globe nominated for that performance."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:34:57",
+                                    "text": "He has got another film coming out this year and another project that we just screened that with Oscars."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:35:02",
+                                    "text": "So we're thrilled about that."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:35:03",
+                                    "text": "Carey Mulligan who's done multiple projects for Netflix, including our Oscar-nominated performance in Maestro."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:35:10",
+                                    "text": "She's in Narnia coming up later this year."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:35:12",
+                                    "text": "She was in Mudbound."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:35:12",
+                                    "text": "She's in Dig."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:35:13",
+                                    "text": "We love working with Carey."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:35:14",
+                                    "text": "She's a genius."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:35:16",
+                                    "text": "Charles Melton, who was a Golden Globe nominee for May December, incredible in the new season of BEEF."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:35:23",
+                                    "text": "And Cailee Spaeny, who was just in Wake Up Dead Man. It's like the whole cast is like Netflix's family."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:35:28",
+                                    "text": "So I think that's a really good sign that we're doing something right."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:35:32",
+                                    "text": "Running Point comes out next week."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:35:34",
+                                    "text": "It's another new hit series with Mindy Kaling, who we've worked with steadily, who we love the relationship, and we hope she does too."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:35:42",
+                                    "text": "And it's not just happening in the US, by the way."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:35:45",
+                                    "text": "Álex Pina, who created La Casa de Papel, has done a bunch of multiple projects since that show, including the one he's working on right now."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:35:53",
+                                    "text": "So if repeat business is a sign of success, I'm really excited about what we're doing."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:35:59",
+                                    "text": "But I also think about the competition in terms of the folks."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:36:03",
+                                    "text": "Not just who we're competing for projects with or competing for members with, but we're also a customer to most of these folks."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:36:10",
+                                    "text": "So Running Point is produced by Warner Brothers for us."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:36:14",
+                                    "text": "We license shows like Watson and Mayor of Kingstown from Paramount."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:36:19",
+                                    "text": "We have a Pay-1 deal with Sony."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:36:21",
+                                    "text": "We have it with NBC Universal that includes DreamWorks Animation and Illumination."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:36:26",
+                                    "text": "Our investment in those films and in co-productions and in licensing actually feeds the entire movie ecosystem around the world."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:36:33",
+                                    "text": "So while it's a little unusual to be the customer and the competitor, it's not that unusual in the entertainment business, and we manage those relationships pretty well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:36:44",
+                                    "text": "Thanks, Ted."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:36:45",
+                                    "text": "Eric Sheridan from Goldman also has another question, this time on AI."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:36:54",
+                                    "text": "How does the company's approach to the role AI can play in the creative process continue to evolve?"
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:37:00",
+                                    "text": "With the announced acquisition of InterPositive, can you discuss the decision around that deal measured against your broader strategy?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoresarandos",
+                            "segments": [
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:37:09",
+                                    "text": "Well, in general, we expect GenAI to help make content better and better."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:37:14",
+                                    "text": "Better tools, better processes."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:37:17",
+                                    "text": "And I think Netflix is going to remain at the forefront in the exploration and the innovation of AI in the creative process."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:37:24",
+                                    "text": "Given our technology DNA, we have a significant and unique data assets here."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:37:30",
+                                    "text": "We have tremendous scale."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:37:31",
+                                    "text": "So we see that as all great opportunities to leverage new technical capabilities across every aspect of the business."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:37:38",
+                                    "text": "So I think AI is going to deliver benefits for our members, for creators, and for our employees."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:37:43",
+                                    "text": "So on the content side, specifically to your question, it takes a great artist to make great art, and AI won't change that."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:37:51",
+                                    "text": "But AI will give those artists better tools to bring those visions to life in ways that we're just scratching the surface on."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:37:57",
+                                    "text": "So today, our talent leverages these tools for things like set references, pre-visualization, visual effects, sequence prep, shot planning, all of these things, by the way."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:38:09",
+                                    "text": "Also improve onset safety, which is something that's not talked about enough."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:38:13",
+                                    "text": "And this is all just the beginning."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:38:16",
+                                    "text": "With our acquisition of InterPositive, we think it accelerates our GenAI capabilities, because it's a proprietary technology that was created specifically for filmmakers and specifically for filmmaking, and thus, different than other GenAI video applications."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:38:31",
+                                    "text": "So while our ownership of InterPositive is very new, we have generated a bunch of interest with our creators who spent time with the tools, and we're seeing real momentum build around adoption."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gregorypeters",
+                            "segments": [
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:38:43",
+                                    "text": "Maybe just to pick it up from there, I would say, Ted mentioned these, what are the factors that inform where we think we should be developing technology where we have a differential or unique capability to invest in Generative AI to deliver returns to the business."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:38:59",
+                                    "text": "And data, the uniqueness and scale of data is a critical one."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:39:04",
+                                    "text": "The other one is where are there products or business processes that are also at scale that we can essentially attach this technology to and get good leverage off it."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:39:12",
+                                    "text": "So content production, which Ted went through, is a big one."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:39:15",
+                                    "text": "Member experience is another big one."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:39:16",
+                                    "text": "Now, we've been in personalization and recommendation for two decades, but we still see tremendous room and opportunity to make it even better by leveraging some of these newer technologies."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:39:27",
+                                    "text": "We see that recommendation systems based on these new model architectures not only improve the current personalization, but it also allows us to iterate and improve more quickly, to improve that velocity."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:39:39",
+                                    "text": "Things like adding support for different content types going forward, that's much more quick, much more efficient."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:39:45",
+                                    "text": "And as we noted in the letter, we already saw in this last quarter, these new capabilities driving increased engagement with the service."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:39:51",
+                                    "text": "That's super exciting to see."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:39:54",
+                                    "text": "And the better we execute here, the more our product experience acts as a force multiplier to the large content investments we make."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:40:01",
+                                    "text": "So there's sort of a multiplier effect."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:40:03",
+                                    "text": "And the last area I'll mention is advertising, which again, we're growing scale in, and we really see an opportunity to leverage AI within our Netflix ad suite, make it easier to design new creative formats, custom ads, improve that improved contextual relevance."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:40:18",
+                                    "text": "And the technology stack just allows us to roll them out more quickly, more effectively, and allow partners to leverage those things in an easier manner."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:40:27",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:40:28",
+                                    "text": "We have time for one last question, which comes from Rich Greenfield of LightShed Partners."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:40:34",
+                                    "text": "He's asking about Reed's decision to not stand for re-election at our upcoming Annual Meeting."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:40:41",
+                                    "text": "The question is you have talked publicly that Reed Hastings preferred to build versus buy."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:40:47",
+                                    "text": "Was Netflix's decision to pursue Warner Brothers a key factor in his timing of leaving the Netflix Board this year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoresarandos",
+                            "segments": [
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:40:56",
+                                    "text": "Sorry for anyone who is looking for some palace intrigue here."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:41:00",
+                                    "text": "Not so."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:41:01",
+                                    "text": "Reed was a big champion for that deal."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:41:04",
+                                    "text": "He championed it with the Board."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:41:05",
+                                    "text": "The Board unanimously supported the deal."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:41:07",
+                                    "text": "So we had perfect alignment with management and the Board on the Warner Brothers deal."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:41:12",
+                                    "text": "So that was absolutely had nothing to do with it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:41:16",
+                                    "text": "And Ted, do you want to close this out then with some words on the decision?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoresarandos",
+                            "segments": [
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:41:22",
+                                    "text": "Absolutely."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:41:23",
+                                    "text": "Look, Reed Hastings, our Founder and our Board Chair, let us know that he's decided not to run for re-election for our Board at the next Shareholder Meeting."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:41:32",
+                                    "text": "It's very unusual for a Founder to step away from the Board of the company after succession, but Reed is no ordinary Founder."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:41:41",
+                                    "text": "The first time I met Reed in 1999, he said that he was building a company that would be around long after him, and that requires succession."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:41:50",
+                                    "text": "Now, imagine talking about succession while you're just starting to build."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:41:55",
+                                    "text": "When Reed took the first steps in all of this more than a decade ago, he said he would hang around for about another 10 years."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:42:01",
+                                    "text": "And it's only been 6."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:42:02",
+                                    "text": "But this is Reed's style."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:42:04",
+                                    "text": "Make decisions and move fast."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:42:06",
+                                    "text": "We have a long history of going from brainstorm to scale at breakneck speed in almost everything we do."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:42:13",
+                                    "text": "Reed will remain the Chairman and a member of our Board through his current term."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:42:17",
+                                    "text": "The Board and the [NomGov] committee are going to take the next steps in reshaping the Board in the months to come."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:42:21",
+                                    "text": "But I want to say on a personal note."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:42:24",
+                                    "text": "I've been very fortunate in my life to have great bosses."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:42:27",
+                                    "text": "People who've inspired me, who've coached me, who gave me opportunities."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:42:32",
+                                    "text": "Reed did these things at levels unimaginable."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:42:36",
+                                    "text": "Reed is an economist and an engineer in his head, but he's a teacher in his heart."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:42:42",
+                                    "text": "And Reed not only shared the spotlight, a real rarity in Hollywood, by the way."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:42:46",
+                                    "text": "He pushed me into the spotlight and celebrated the wins and coached through the misses and, in short, made me the executive that I am today."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:42:55",
+                                    "text": "I am forever grateful."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:42:57",
+                                    "text": "He built a company of risk takers and a culture where character matters and nobody rests in the pursuit of excellence."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:43:05",
+                                    "text": "I have loved working with and for Reed through amazing twists and turns in our business, and he has modeled what it is to be a leader and a friend."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:43:15",
+                                    "text": "In reflecting on Reed's leadership here in Netflix, I was reminded of a quote from Max De Pree."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:43:21",
+                                    "text": "He said, the first responsibility of a leader is to define reality, and the last is to say thank you."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:43:28",
+                                    "text": "And in between the two, the leader must become a servant and a debtor."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:43:33",
+                                    "text": "That sums up the progress of an artful leader."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:43:36",
+                                    "text": "Reed Hastings is the ultimate artful leader, and he leaves me and Greg enormous shoes to fill."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:43:44",
+                                    "text": "Now, in the spirit of an artful leader work in progress, I say to Reed, thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gregorypeters",
+                            "segments": [
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:43:51",
+                                    "text": "Ted, I'll join you."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:43:53",
+                                    "text": "I would just say that from the very beginning, Reed essentially established the standard for what leadership, for what culture looks like at Netflix."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:44:03",
+                                    "text": "His vision, his willingness to take risks, to embrace change to motivate change really, to be transparent even when it's hard to be, his total commitment to our values, to always putting our members and the company first have shaped every part of what Netflix is today."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:44:24",
+                                    "text": "And the innovations that Reed championed didn't just build Netflix."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:44:28",
+                                    "text": "They helped move a whole industry forward."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:44:30",
+                                    "text": "They expanded what is possible for storytellers around the world, for audiences."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:44:35",
+                                    "text": "We now bring stories from around the world to audiences in ways that weren't possible, weren't even imaginable before."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:44:41",
+                                    "text": "And we got to this point because Reed has a way of pushing you to think bigger, to be more honest, not only with others, but with yourself, to own your decisions, but always in a way that made you feel supported, trusted."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:44:57",
+                                    "text": "He would debate his perspective with tremendous passion to try and get us to the best, most informed answer, but then would support you in your decision with equal passion, even when he personally disagreed."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:45:11",
+                                    "text": "And then even better, he would celebrate you with even greater passion if you ended up being right."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:45:15",
+                                    "text": "I think actually those are some of his most favorite moments."
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:45:20",
+                                    "text": "And that style of interaction has quite literally shaped who I and many others across Netflix are today."
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:45:26",
+                                    "text": "And a lesson among many that I learned from Reed, and perhaps the most meaningful, and certainly I think the most apropos to this moment, is a realization that while many of us can spend most of our lives' tremendous effort into building something we believe in, something we're proud of, how we hand that work off to someone else is of equal importance to all that time building, and we should put in equal effort, thoughtfulness, planning into that transition as we did into all that came before it."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:45:56",
+                                    "text": "So when my time to transition comes, I aspire to be as selfless, disciplined, and graceful as Reed has been."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:46:02",
+                                    "text": "So, Reed, thank you for the trust you placed in us, the example you set."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:46:06",
+                                    "text": "We're going to carry those principles with us every day."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:46:10",
+                                    "text": "Thank you, Reed."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:46:11",
+                                    "text": "I echo that as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerneumann",
+                            "segments": [
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:46:14",
+                                    "text": "Same, same."
+                                },
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:46:15",
+                                    "text": "You couldn't say it better."
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:46:17",
+                                    "text": "It's weird."
+                                },
+                                {
+                                    "sync_id": "L452",
+                                    "time": "00:46:18",
+                                    "text": "Even as it's got, I get chills thinking about it."
+                                },
+                                {
+                                    "sync_id": "L453",
+                                    "time": "00:46:22",
+                                    "text": "Oddly to spark so many memories, but one thing standing out for me right now, which is just real time, is that that big singular red N of the Netflix logo, because it seems so appropriate, Reed, you're literally an N-of-1, forever DNA of this place."
+                                },
+                                {
+                                    "sync_id": "L454",
+                                    "time": "00:46:34",
+                                    "text": "So thanks for everything."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "spencerwang",
+                            "segments": [
+                                {
+                                    "sync_id": "L455",
+                                    "time": "00:46:37",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L456",
+                                    "time": "00:46:37",
+                                    "text": "And with that, we'll conclude the call on that note."
+                                },
+                                {
+                                    "sync_id": "L457",
+                                    "time": "00:46:41",
+                                    "text": "So I just want to thank everybody for joining us again, and we will see you next quarter."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

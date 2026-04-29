@@ -1,0 +1,75 @@
+{
+    "EventId": 16730898,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Mondelez International Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T23:15:29.927000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "D12D331A-4CA9-4AA6-90E4-FE51687297DF",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Mondelez International Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MDLZ.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002453047",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "81022777-D8A0-45DA-88F3-C933685273A1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "35BBF841-19C9-4674-958F-E2558ABDB414"
+    },
+    "Transcript": {
+        "TranscriptId": "E93FF55E-037E-4AA3-9D9B-76614827C0C5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

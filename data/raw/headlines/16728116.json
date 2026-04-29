@@ -1,0 +1,71 @@
+{
+    "EventId": 16728116,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Bridgewater Bancshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T18:48:52.207000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bridgewater Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BWB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8444812913",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "410502CC-3E5D-4CA4-B5C6-C9BDED25DDEF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "495A48D4-CFC4-4B64-B64C-B7C4D97A5E88"
+    },
+    "Transcript": {
+        "TranscriptId": "F34F4157-FA2C-4339-BFDF-E2FE133AE2D6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16735115,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Hilltop Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-26T12:25:24.733000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Hilltop Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HTH.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "4151629",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C70D5CE6-C904-4F03-9CC4-B4BCDB0C7881"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3AF8FDBE-6D10-45DD-AC68-B45FE48F92A5"
+    },
+    "Transcript": {
+        "TranscriptId": "471BAA37-74E7-4E9E-8099-40FE61F7EF5E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

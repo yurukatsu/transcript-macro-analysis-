@@ -1,0 +1,64 @@
+{
+    "EventId": 16683775,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Lennar Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-08T18:30:50.053000",
+    "Duration": {
+        "StartDateTime": "2026-04-08T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-08T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "ECD348F2-263B-4A0E-B6AF-98EDC8F0BFF7",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Lennar Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LEN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-08T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "420F7A7D-313E-4E81-B6BD-0786DC7E5EC4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-08T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2F8ED208-B4A4-41D1-99CF-BA385EAE76EF"
+    },
+    "Transcript": {
+        "TranscriptId": "3E159D58-E723-410B-8785-7874403C0900",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

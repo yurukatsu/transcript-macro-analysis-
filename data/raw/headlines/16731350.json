@@ -1,0 +1,71 @@
+{
+    "EventId": 16731350,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Betterware de Mexico SAPI de CV Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T04:12:55.610000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Betterware de Mexico SAPI de CV",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BWMX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T21:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774516152",
+        "Password": "13759384",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "74A202DC-9671-48F3-AB80-95267D1B41D1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "39E3B2DD-8A70-4AA1-BBC8-E13F6A65424E"
+    },
+    "Transcript": {
+        "TranscriptId": "10D074DE-0B79-474D-8A77-B9B79A33ECCA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

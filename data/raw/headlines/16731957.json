@@ -1,0 +1,75 @@
+{
+    "EventId": 16731957,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Old Republic International Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-25T00:20:45.527000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T19:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T19:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "B2936A55-1631-4D8E-8A85-8ECA260B45A1",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Old Republic International Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ORI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T19:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "8649152",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "992D58E3-D283-4438-A592-A20F848AC0AF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "88A1918D-4C48-44E9-9A4B-1A0A946D21FD"
+    },
+    "Transcript": {
+        "TranscriptId": "B1BB8871-D670-4ED1-AE40-6DD4EEBA8B6C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

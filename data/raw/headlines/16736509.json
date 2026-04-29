@@ -1,0 +1,60 @@
+{
+    "EventId": 16736509,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "Innventure Inc to host Operating Company CEO Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T00:09:04.490000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Innventure Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "INV.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AE650ECB-7E72-44A4-AA11-82501C357397"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BE8EBE27-FE68-40AC-BBF4-7C1478DECEE8"
+    },
+    "Transcript": {
+        "TranscriptId": "3EFB740A-D49C-439A-BD24-10A7F593C8FB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

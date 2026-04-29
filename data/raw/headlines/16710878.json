@@ -1,0 +1,75 @@
+{
+    "EventId": 16710878,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 CSX Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T00:05:27.740000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "513F9BD5-7E4E-48D1-A5B7-37DEA4DB69EC",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "CSX Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CSX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885102008",
+        "Password": "3368220 ",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C866A1E4-7604-4F15-A40C-6C12BF414DC9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0C1F9084-2E2E-4C32-9207-A84E65C5B685"
+    },
+    "Transcript": {
+        "TranscriptId": "8E85191C-B42A-4689-92ED-F49F926E37E8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16732135,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Washington Trust Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T15:40:54.290000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Washington Trust Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WASH.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "948138",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "107C2A0D-3575-4DDD-B799-B8DD5AFD932E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2B82D9EB-308B-4FDE-A312-941C67BB41D2"
+    },
+    "Transcript": {
+        "TranscriptId": "07AC96C1-4081-425D-B9CC-45E1CB8F8E09",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

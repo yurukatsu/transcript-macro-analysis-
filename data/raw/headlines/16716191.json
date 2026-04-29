@@ -1,0 +1,71 @@
+{
+    "EventId": 16716191,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Equity Bancshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-26T05:18:47.120000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Equity Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EQBK.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885003691",
+        "Password": "35767",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "32EE5CD3-24DC-461D-A301-53E5886945ED"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-01T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B43411D0-8DC0-4442-A93D-B6AB67F3BE29"
+    },
+    "Transcript": {
+        "TranscriptId": "59AFF0D5-D264-4A58-9166-03563542E3D3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": true
+}

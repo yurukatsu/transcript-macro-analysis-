@@ -1,0 +1,59 @@
+{
+    "EventId": 16736298,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Greystone Logistics Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T05:14:37.983000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Greystone Logistics Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GLGI.PK"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T18:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8889996281",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3C4645A3-5B9E-4606-A7EE-CE9246DE0E87"
+    },
+    "Transcript": {
+        "TranscriptId": "CD4E49BC-0081-4459-821F-4E687B66F6CA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

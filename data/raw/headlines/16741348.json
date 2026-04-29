@@ -1,0 +1,75 @@
+{
+    "EventId": 16741348,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Raymond James Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T23:55:57.180000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "45A316A0-0697-4F1D-8452-522DC56C9075",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Raymond James Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RJF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883303573",
+        "Password": "3778589",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2FAEA987-05E9-43D4-876F-9B627F13CA10"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "98DAA0FF-C70D-4121-AB24-EE0089106482"
+    },
+    "Transcript": {
+        "TranscriptId": "05430E2C-A893-43DB-930E-99BE08AA29F9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

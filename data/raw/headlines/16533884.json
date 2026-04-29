@@ -1,0 +1,75 @@
+{
+    "EventId": 16533884,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 DR Horton Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T17:10:55.760000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "7384684B-50CD-41D4-BDCF-A91FCBB909AD",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "D.R. Horton Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DHI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062",
+        "Password": "659301",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DD9618AC-8866-4A84-B41B-0E5B8B3531AA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-07-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "57C56B2F-6DA1-4A47-ACD3-4C3C21E3B68C"
+    },
+    "Transcript": {
+        "TranscriptId": "E86A77DC-4BD5-4F67-9D6D-0A0A97C0C21B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

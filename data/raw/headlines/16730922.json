@@ -1,0 +1,71 @@
+{
+    "EventId": 16730922,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 First Business Financial Services Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T22:15:43.343000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "First Business Financial Services Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FBIZ.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T18:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "2129267",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8916260D-D86E-4DC6-8308-A4895C07344B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A0EA0E59-C10B-4CD0-9250-028227B923DE"
+    },
+    "Transcript": {
+        "TranscriptId": "8316ACB9-8E61-462B-AAB9-A8EDCFC9BC3A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

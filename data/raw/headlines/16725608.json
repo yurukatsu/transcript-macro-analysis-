@@ -1,0 +1,71 @@
+{
+    "EventId": 16725608,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Rambus Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T23:41:33.637000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Rambus Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RMBS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007702030",
+        "Password": "9039474#",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D52BC9D7-D8BC-4BFB-A4E8-4F5B32BDA62D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C9EBC94D-ADAE-43F0-97CF-3FC0C23C0B50"
+    },
+    "Transcript": {
+        "TranscriptId": "43318286-9CE1-4D9F-BB11-7EFCDBDA12B4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

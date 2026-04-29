@@ -1,0 +1,71 @@
+{
+    "EventId": 16706231,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Greenbrier Companies Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-07T23:49:02.660000",
+    "Duration": {
+        "StartDateTime": "2026-04-07T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-07T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Greenbrier Companies Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GBX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-07T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883176003 ",
+        "Password": "6357300",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-07T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "03FD8898-AFF0-48B2-8CC4-F3B77CD9ED84"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-08T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CFA6A29E-4619-4328-AE52-FE02EC0B0EA7"
+    },
+    "Transcript": {
+        "TranscriptId": "23A98B0D-19DA-47C2-9D75-6E6B4466E84C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

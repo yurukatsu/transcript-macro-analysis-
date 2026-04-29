@@ -1,0 +1,71 @@
+{
+    "EventId": 16727751,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 RBB Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T23:08:31.920000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "RBB Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RBB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T18:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062",
+        "Password": "715551",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A81B348E-9929-4267-8AD8-227AF4463B3C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CFE41D98-EABD-4B83-BADE-BE5D3F1DAC77"
+    },
+    "Transcript": {
+        "TranscriptId": "E2FAC3AC-0475-49FA-8EA4-E1C3A57DDC84",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

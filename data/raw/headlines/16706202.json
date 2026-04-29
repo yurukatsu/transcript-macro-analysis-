@@ -1,0 +1,64 @@
+{
+    "EventId": 16706202,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Pfizer Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-25T00:54:01.770000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "36C434E4-045C-47BA-BF91-B7C15AB1DE05",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Pfizer Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PFE.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8956BA56-9CCB-488F-A9B7-98127136AFE3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C3B00EFE-9848-4A76-9B13-D03D7F409EFC"
+    },
+    "Transcript": {
+        "TranscriptId": "ECC577C5-DBF3-40EA-A11F-DA48157CE324",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

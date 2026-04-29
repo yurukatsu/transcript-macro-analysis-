@@ -1,0 +1,71 @@
+{
+    "EventId": 16724659,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Avidbank Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T19:25:55.100000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Avidbank Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AVBH.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "1715743",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A69656E6-E82B-4E99-B4D2-7C920CC32A0C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "876C2B16-EF9C-4033-97EA-83A55F07DAAA"
+    },
+    "Transcript": {
+        "TranscriptId": "94D80B22-2B29-42F1-A57A-FE11D7C5162A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

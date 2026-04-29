@@ -1,0 +1,71 @@
+{
+    "EventId": 16732368,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Cathay General Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T00:17:57.560000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Cathay General Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CATY.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8338161377",
+        "Password": "10208393",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B33859C1-EFBE-4557-9E1C-0F3162B1B7B1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "75F932D3-54A4-49AF-8614-0B48C84F0178"
+    },
+    "Transcript": {
+        "TranscriptId": "F1F8D35D-B69F-4029-B345-9495A4D9CB23",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,616 @@
+{
+    "event_id": "16717913",
+    "last_edited": "2026-04-01T23:28:31Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138394374515\nEvent Name: Q4 2025 Skillz Inc Earnings Call\nEvent Date: 2026-04-01T21:00:00 UTC\n\nP: Operator;;\nC: Joseph Jaffoni;JCIR;Analyst\nC: Andrew Paradise;Skillz Inc;Chief Executive Officer, Co-Founder\nC: Gaetano Franceschi;Skillz Inc;Chief Financial Officer\nP: Ed Alter;Jefferies;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "josephjaffoni": {
+                "id": "josephjaffoni",
+                "first_name": "Joseph",
+                "last_name": "Jaffoni",
+                "company_name": "JCIR",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": true
+            },
+            "andrewparadise": {
+                "id": "andrewparadise",
+                "first_name": "Andrew",
+                "last_name": "Paradise",
+                "company_name": "Skillz Inc",
+                "position": "Chief Executive Officer, Co-Founder",
+                "identified": true,
+                "organizer": true
+            },
+            "gaetanofranceschi": {
+                "id": "gaetanofranceschi",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "Skillz Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "edalter": {
+                "id": "edalter",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "Jefferies",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:29",
+                                    "text": "Good afternoon."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:30",
+                                    "text": "I'd like to welcome you to the Skillz Inc. fourth-quarter and full-year 2025 results call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:35",
+                                    "text": "I'll now turn the conference over to your host, Joe Jaffoni from JCIR to begin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephjaffoni",
+                            "segments": [
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:44",
+                                    "text": "Thank you, operator, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:46",
+                                    "text": "Skillz has issued its 2025 fourth-quarter and full-year earnings release, which is available on the company's Investor Relations website."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:54",
+                                    "text": "Let me read the Safe Harbor language, and then we'll get right into the call."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:58",
+                                    "text": "All statements and comments made by management during this conference call, other than statements of historical fact, may be deemed forward-looking statements for purposes of the Private Securities Litigation Reform Act of 1995."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:10",
+                                    "text": "Skillz cautions that these forward-looking statements are subject to risks and uncertainties that may cause actual results to differ materially from those reflected by the forward-looking statements made during this call."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:20",
+                                    "text": "For additional details on these risks and uncertainties, please see Skillz annual report on Form 10-K for the year ended December 31, 2025, as filed with the Securities and Exchange Commission, and Skillz subsequent public filings with the SEC."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:35",
+                                    "text": "Skillz undertakes no obligation to update or revise any forward-looking statements, whether it is a result of new information, future events, or otherwise."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewparadise",
+                            "segments": [
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:43",
+                                    "text": "Thank you, Joe, and good afternoon."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:47",
+                                    "text": "I'll begin today's call with an overview of our fourth-quarter and full-year 2025 financial performance."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:53",
+                                    "text": "For the fourth quarter of 2025, GAAP revenue was $30 million, up 11% from $27 million in the third quarter and up 67% from $18 million in the prior-year period."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:06",
+                                    "text": "Adjusted EBITDA loss was $10 million, compared to a loss of $12 million in the third quarter and a loss of $17 million in the prior-year period."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:15",
+                                    "text": "These results mark four consecutive quarters of sequential revenue growth and two consecutive quarters of year-over-year revenue growth."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:22",
+                                    "text": "For the full year of 2025, GAAP revenue was $105 million, up from $93 million in 2024, which represented a 13% year-over-year growth."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:33",
+                                    "text": "Adjusted EBITDA loss was $51 million, compared to a loss of $61 million in 2024, which represented a 16% year-over-year improvement."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:43",
+                                    "text": "A key driver of 2025 was our AI ad-tech segment RZR, spelled RZR, which was rebranded from Aarki last month."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:54",
+                                    "text": "RZR delivered 146% net revenue growth year-over-year, and for the first time since its 2021 acquisition, it generated positive adjusted EBITDA for the full year 2025."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:06",
+                                    "text": "In addition to the headline growth, we're encouraged by RZR's performance and momentum supported by stronger systems, deeper advertiser relationships and disciplined channel growth."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:18",
+                                    "text": "Moving on to our four business pillars."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:21",
+                                    "text": "The first pillar, enhancing the platform for player and developer engagement."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:25",
+                                    "text": "On Skillz platform, we continue to invest in new content and strengthen the developer experience."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:30",
+                                    "text": "Last month at the Annual Game Developers Conference in San Francisco, we debuted our Pro SDK product."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:38",
+                                    "text": "Our Pro SDK architecture expands our development framework and provides developers with full creative control of the entire gameplay experience."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:45",
+                                    "text": "It also strengthens monetization capabilities through meta-game systems while leveraging the competition infrastructure and secure layer that power the Skillz platform."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:56",
+                                    "text": "Turning to RZR, over the past two years, we've focused on modernizing its technology stack and scaling its infrastructure."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:04",
+                                    "text": "RZR's is evolving into a scaled performance marketing platform with meaningful monetization capabilities across the broader digital ecosystem."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:12",
+                                    "text": "RZR is improving its machine learning training capacity and improving auction-level intelligence across the platform."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:19",
+                                    "text": "Building on the data models introduced in Q2 of 2025, RZR is expanding its retargeting and user acquisition share and improving performance across channels."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:30",
+                                    "text": "Moving to our second pillar, up-leveling our organization."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:34",
+                                    "text": "Operational efficiency continues to improve across both Skillz and RZR platforms, allowing us to better leverage our people and resources."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:43",
+                                    "text": "Both businesses operate globally and are poised to execute on scaling their teams to support growth."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:49",
+                                    "text": "We recently strengthened our Board of Directors with the addition of Gary Vecchiarelli and Shannon Demus."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:56",
+                                    "text": "Gary serves as President and Chief Financial Officer of CleanSpark and brings extensive public company finance, capital markets and strategic planning experience supporting high-growth companies."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:08",
+                                    "text": "Shannon serves as CFO of the Americas of Light & Wonder and brings deep financial leadership experience across global gaming and digital entertainment businesses."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:17",
+                                    "text": "In addition, Jeff Shouger joined the Skillz Board Advisory after serving as Chief Financial Officer of Niantic, where he helped scale the company through global expansion and strategic transactions, including its recent $3.5 billion sales Scopely."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:33",
+                                    "text": "Together, they add significant capital market expertise, gaming and platform operating experience, and financial discipline as we continue to scale the business and execute our strategies."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:43",
+                                    "text": "As it relates to our third pillar, go-to-market strategy and monetization."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:47",
+                                    "text": "As Skillz, our focus remains on acquiring and retaining high-quality paying players while driving efficient monetization."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:55",
+                                    "text": "Paying monthly active users, or PMAU, was 141,000, down 9% from 155,000 in the third quarter and up from 110,000 in the prior-year period, which represented 28% year-over-year growth."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:09",
+                                    "text": "For RZR, machine learning enhancements, together with improved bidding efficiency and campaign optimization, have contributed to margin expansion."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:17",
+                                    "text": "RZR is meeting customer demand by advancing its product capabilities."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:22",
+                                    "text": "Importantly, RZR's revenue growth is coming from both existing and new customers."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:28",
+                                    "text": "For our fourth pillar, path to profitability, with RZR achieving positive full-year adjusted EBITDA paired with continued improvements across the Skillz platform, we're making progress on our path to profitability."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:42",
+                                    "text": "Let's now move to an update on our Fairplay initiative."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:46",
+                                    "text": "As we've discussed and disclosed previously, protecting players and preserving fair competition remain core to our values as the pioneers of the skill-based gaming category."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:56",
+                                    "text": "We continue to pursue litigation against Papaya Gaming and Voodoo Gaming for their alleged use of bots, a practice we believe undermines consumer trust and harms the entire industry."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:07",
+                                    "text": "We remain committed to our position as both the Papaya and Voodoo matters continue through the litigation process."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:14",
+                                    "text": "Regarding Papaya."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:15",
+                                    "text": "Our trial is now set for April 13, 2026, in the Southern District of New York, and we look very much forward to our day in court."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:25",
+                                    "text": "As a reminder, in connection with our 2024 settlement with AviaGames, our annual $7.5 million payment was received in Q1 of 2026."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:34",
+                                    "text": "To date, a total of $65 million has been received from AviaGames."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:38",
+                                    "text": "The company expects to receive two additional payments of $7.5 million in each of March 2027, March 2028."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:07:48",
+                                    "text": "In closing, 2025 was a meaningful year of progress across the enterprise."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:53",
+                                    "text": "We stabilized the business, strengthened our platform infrastructure, improved operating discipline and preserved our balance sheet to support ongoing growth."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:02",
+                                    "text": "Additionally, we continued to deliver sequential in year-over-year revenue growth and expanded the technology foundation of both our Skillz and RZR platforms."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:08:13",
+                                    "text": "By combining competitive skilled gaming with AI-driven performance marketing, we're building an ecosystem designed to scale engagement, data, and monetization with discipline."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:23",
+                                    "text": "We believe this integrated approach creates long-term optionality in gaming as well as in adjacent areas where content, identity, commerce, and performance marketing converge."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:33",
+                                    "text": "Our focus remains on executing against that opportunity while maintaining financial discipline and driving long-term shareholder value."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:41",
+                                    "text": "With that, I'll turn over the call to Gaetano for a review of the financial results."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gaetanofranceschi",
+                            "segments": [
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:46",
+                                    "text": "Thank you, Andrew."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:47",
+                                    "text": "Our fourth quarter results highlight the benefits of disciplined execution and structural improvements across both the Skillz and Razor businesses, producing stronger fundamentals and a trajectory toward profitability."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:09:01",
+                                    "text": "Q4 2025 GAAP revenue was $30 million, up from $27 million in Q3 2025 and up from $18 million in Q4 2024, representing a 11% growth quarter-over-quarter and 67% growth year-over-year."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:09:20",
+                                    "text": "Q4 2025 research and development expenses of $6 million increased 78% year-over-year, reflecting ongoing investment in our Skillz and RZR businesses."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:31",
+                                    "text": "Q4 2025 sales and marketing expenses of $19 million increased 27% year-over-year, which reflected ongoing user acquisition and engagement marketing spend."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:45",
+                                    "text": "Q4 2025 general and administrative expenses of $18 million decreased 13% year-over-year, reflecting continued focus on expenses."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:57",
+                                    "text": "Q4 2025 net loss of $18 million improved 27% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:10:04",
+                                    "text": "Q4 adjusted EBITDA loss was $10 million, up from a loss of $12 million in Q3 2025 and up from a loss of $17 million in Q4 2024, which represented a 17% improvement quarter-over-quarter and 41% improvement year-over-year."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:10:22",
+                                    "text": "Our balance sheet remains healthy, and we continue to manage capital prudently as we progress toward sustained profitability."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:10:30",
+                                    "text": "We ended Q4 2025 with $195 million in cash and cash equivalents and $130 million of debt outstanding that is now classified as current."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:10:41",
+                                    "text": "As the debt approaches maturity later this year, we continue to evaluate a range of strategic alternatives to optimize our capital structure."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:51",
+                                    "text": "We are driving the business forward with focus and discipline to deliver meaningful, long-term value for our shareholders."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:58",
+                                    "text": "I look forward to updating you further on our progress in 2026."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:11:03",
+                                    "text": "Operator, we're now ready to open the line for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:11:30",
+                                    "text": "(Operator instructions) Ed Alter, Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edalter",
+                            "segments": [
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:11:36",
+                                    "text": "Hi, everyone."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:11:36",
+                                    "text": "Thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:11:37",
+                                    "text": "I would love to just dig into the skill side of the results and the paying MAUs and GMV."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:11:45",
+                                    "text": "It looks like kind of the direction of growth from paying users versus GMV has kind of flipped versus the last couple of quarters where paying users were up a little bit, and then GMV per payer was down a bit, and that kind of flipped in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:11:58",
+                                    "text": "We'd love to hear your thoughts on kind of what changed here, and is this kind of the trajectory going forward or how to think about that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gaetanofranceschi",
+                            "segments": [
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:12:06",
+                                    "text": "Hey, Ed. Thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:12:09",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:12:10",
+                                    "text": "As you recall, in Q4, we had one of our larger gaming developers leave the platform, so we had a little bit of a dip in our paying MAUs."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:12:25",
+                                    "text": "But you can see that we continue to increase on our GMV per paying MAUs."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:12:33",
+                                    "text": "Going forward, as we restore, -- as we continue to drive better efficiencies in our UA, we're going to rescale our UA spend and continue to grow also on our PMAU."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edalter",
+                            "segments": [
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:12:51",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:12:51",
+                                    "text": "So, and then, I guess on the partner that you guys kind of, leaving the platform, you guys had disclosed that in your 10-K yesterday that there were 51% of revenue last year."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:13:06",
+                                    "text": "How is the progress going in terms of kind of moving folks from those games into, I think you talked about some Skillz branded versions."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:13:13",
+                                    "text": "Of that content."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:13:15",
+                                    "text": "I would love to hear how that rollout's gone."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gaetanofranceschi",
+                            "segments": [
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:13:19",
+                                    "text": "We don't disclose the transition for a variety of reasons, but basically, when the partner left the platform, there were some gains that left immediately, and then the two larger games that are, call it the majority, call it 80%-plus, are there, and we're in the process of transitioning to our own games."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewparadise",
+                            "segments": [
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:13:43",
+                                    "text": "Also, if I could just jump in, this is Andrew, and thank you for the question, Ed. The other thing that we saw in Q4 is we had a technical issue with some of our engagement and marketing technologies for our player base, and we've now addressed that."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:14:05",
+                                    "text": "So it's kind of you're seeing both effects in the change in PMAU in Q4."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:14:22",
+                                    "text": "Thank you for your question."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:14:23",
+                                    "text": "There are no additional questions waiting at this time, so that will conclude the conference call."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:14:27",
+                                    "text": "Thank you for your participation."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:14:28",
+                                    "text": "We may now disconnect your lines."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

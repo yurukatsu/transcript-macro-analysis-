@@ -1,0 +1,64 @@
+{
+    "EventId": 16723983,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 EQT Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T18:15:51",
+    "Duration": {
+        "StartDateTime": "2026-04-22T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "885D9712-7A65-415E-A528-F1CD6067EA3D",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "EQT Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EQT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0D7ECA94-727B-4C6A-9907-3ED2CAE65A70"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B83FD6C5-850C-4CB9-A5D3-5306A342FB12"
+    },
+    "Transcript": {
+        "TranscriptId": "C0FB7B68-8CBB-4244-8B86-8DC812B65418",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

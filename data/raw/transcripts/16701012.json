@@ -1,0 +1,2561 @@
+{
+    "event_id": "16701012",
+    "last_edited": "2026-04-23T17:50:26Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138703053077\nEvent Name: Q1 2026 Dover Corp Earnings Call\nEvent Date: 2026-04-23T13:30:00 UTC\n\nP: Operator;;\nC: Jack Dickens;Dover Corp;Vice President - Investor Relations\nC: Richard Tobin;Dover Corp;Chairman of the Board, President, Chief Executive Officer\nC: Christopher Woenker;Dover Corp;Chief Financial Officer, Senior Vice President\nP: Nigel Coe;Wolfe Research LLC;Analyst\nP: Andrew Obin;Bank of America;Analyst\nP: Joseph O’Dea;Wells Fargo Securities LLC;Analyst\nP: Mike Halloran;Robert W. Baird & Co. Incorporated.;Analyst\nP: Jeffrey Sprague;Vertical Research Partners LLC;Analyst\nP: Andrew Kaplowitz;Citibank Cameroon SA (Douala Branch);Analyst\nP: Amit Mehrotra;UBS AG;Equity Analyst\nP: Joe Ritchie;Goldman Sachs Group Inc;Analyst\nP: Julian Mitchell;Barclays Services Corp;Analyst\nP: Patrick Baumann;JPMorgan Chase & Co;Analyst\nP: Chris Snyder;Morgan Stanley & Co LLC.;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "jackdickens": {
+                "id": "jackdickens",
+                "first_name": "Jack",
+                "last_name": "Dickens",
+                "company_name": "Dover Corp",
+                "position": "Vice President - Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "richardtobin": {
+                "id": "richardtobin",
+                "first_name": "Richard",
+                "last_name": "Tobin",
+                "company_name": "Dover Corp",
+                "position": "Chairman of the Board, President, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "christopherwoenker": {
+                "id": "christopherwoenker",
+                "first_name": "Christopher",
+                "last_name": "Woenker",
+                "company_name": "Dover Corp",
+                "position": "Chief Financial Officer, Senior Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "nigelcoe": {
+                "id": "nigelcoe",
+                "first_name": "Nigel",
+                "last_name": "Coe",
+                "company_name": "Wolfe Research LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "andrewobin": {
+                "id": "andrewobin",
+                "first_name": "Andrew",
+                "last_name": "Obin",
+                "company_name": "Bank of America",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "josephodea": {
+                "id": "josephodea",
+                "first_name": "Joseph",
+                "last_name": "O’Dea",
+                "company_name": "Wells Fargo Securities LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "mikehalloran": {
+                "id": "mikehalloran",
+                "first_name": "Mike",
+                "last_name": "Halloran",
+                "company_name": "Robert W. Baird & Co. Incorporated.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jeffreysprague": {
+                "id": "jeffreysprague",
+                "first_name": "Jeffrey",
+                "last_name": "Sprague",
+                "company_name": "Vertical Research Partners LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "andrewkaplowitz": {
+                "id": "andrewkaplowitz",
+                "first_name": "Andrew",
+                "last_name": "Kaplowitz",
+                "company_name": "Citibank Cameroon SA (Douala Branch)",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "amitmehrotra": {
+                "id": "amitmehrotra",
+                "first_name": "Amit",
+                "last_name": "Mehrotra",
+                "company_name": "UBS AG",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "joeritchie": {
+                "id": "joeritchie",
+                "first_name": "Joe",
+                "last_name": "Ritchie",
+                "company_name": "Goldman Sachs Group Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "julianmitchell": {
+                "id": "julianmitchell",
+                "first_name": "Julian",
+                "last_name": "Mitchell",
+                "company_name": "Barclays Services Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "patrickbaumann": {
+                "id": "patrickbaumann",
+                "first_name": "Patrick",
+                "last_name": "Baumann",
+                "company_name": "JPMorgan Chase & Co",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "chrissnyder": {
+                "id": "chrissnyder",
+                "first_name": "Chris",
+                "last_name": "Snyder",
+                "company_name": "Morgan Stanley & Co LLC.",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:01:13",
+                                    "text": "Good morning, and welcome to Dover's first-quarter 2026 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:01:20",
+                                    "text": "Speaking today are Richard J. Tobin, President and Chief Executive Officer; Chris Woenker, Senior Vice President, and Chief Financial Officer; and Jack Dickens, Vice President of Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:35",
+                                    "text": "After the speaker's remarks, there will be a question-and-answer period."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:39",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:39",
+                                    "text": "As a reminder, ladies and gentlemen, this conference call is being recorded, and your participation implies consent to our recording of this call."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:02:03",
+                                    "text": "If you do not agree with these terms, please disconnect at this time."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:02:09",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:02:10",
+                                    "text": "I would now like to turn the call over to Mr. Jack Dickens."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:02:14",
+                                    "text": "Please go ahead, sir."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jackdickens",
+                            "segments": [
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:02:16",
+                                    "text": "Thank you, Clay."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:17",
+                                    "text": "Good morning, everyone, and thank you for joining our call."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:21",
+                                    "text": "An audio version of this call will be available on our website through May 14, and a replay link of the webcast will be archived for 90 days."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:30",
+                                    "text": "Our comments today will include forward-looking statements based on current expectations."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:34",
+                                    "text": "Actual results and events could differ from those statements due to a number of risks and uncertainties, which are discussed in our SEC filings."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:42",
+                                    "text": "We assume no obligation to update are forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:46",
+                                    "text": "With that, I will turn the call over to Rich."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:49",
+                                    "text": "Thanks, Jack."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:50",
+                                    "text": "Good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:51",
+                                    "text": "Let's get started on slide 3."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:54",
+                                    "text": "We're off to a good start in 2026."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:56",
+                                    "text": "Revenue grew double digits in the quarter, driven by continued strength in our secular growth exposed end markets acquired company performance and constructive demand conditions across the portfolio."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:10",
+                                    "text": "Bookings were a key highlight in the quarter. first-quarter bookings totalled $2.5 billion, up 24% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:18",
+                                    "text": "Book-to-bill was healthy at 1.2% in the quarter with each of the five segments well above one, providing improved visibility and confidence in our forecast."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:30",
+                                    "text": "Our balance sheet remains strong and continues to provide flexibility for long-term value creation."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:37",
+                                    "text": "During the quarter, we continued to return capital to shareholders through opportunistic share repurchases while also investing behind high-return capacity expansions and productivity projects, our acquisition pipeline remains active as industrial M&A begins to pick up."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:55",
+                                    "text": "As always, we will remain disciplined with a focus on maximizing value creation through strong financial returns and strategic fit."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:04",
+                                    "text": "All in, adjusted EPS of $2.28 per share was up 11% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:12",
+                                    "text": "While we are keeping a keen eye on the geopolitical machinations, and the possible impacts to the macro environment, we believe we are well positioned to drive value creation for our shareholders given the underlying strength of our order books, the flexibility of our business model and the operational execution of our teams and our opportunities for capital deployment."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:35",
+                                    "text": "We remain committed to delivering double-digit adjusted EPS growth for the full year consistent with Dover's long-term performance trajectory."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:45",
+                                    "text": "We have chosen to reaffirm full guidance for the year for the time being."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:49",
+                                    "text": "But clearly, based on order rates, we are driving to the top end of the range."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:54",
+                                    "text": "We will revisit guidance next quarter."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:57",
+                                    "text": "Let's go to slide 5."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:00",
+                                    "text": "Engineered Products revenue increased modestly in the quarter supported by strong underlying demand and healthy bookings in aerospace and defense components and industrial winches, along with improving trends in the global vehicle aftermarket business."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:14",
+                                    "text": "Clean Energy and fuelling grew 11% organically led by strong shipments in new orders and clean energy components, fluid transport, and retail fuelling."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:24",
+                                    "text": "We continue to see aggressive build-outs from national retailers in North America, which we believe is still in the early innings of a multiyear growth cycle and we are also seeing healthy improvement in Europe as well."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:36",
+                                    "text": "Margin performance was driven by volume leverage and operational execution with recent pricing actions expected to further bolster margin performance over the balance of the year."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:48",
+                                    "text": "Imaging & Identification delivered stable performance across core marking and coding equipment, consumables and in serialization software."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:56",
+                                    "text": "Segment margins remained strong with some foreign currency translation headwinds in the quarter that should abate as the year progresses."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:05",
+                                    "text": "Revenue in Pumps and Process Solutions declined modestly in the quarter as solid performance in artificial intelligence, energy infrastructure components and industrial pumps allowed us to lap a tough comp in biopharma, segment margins expanded on favourable mix and strong productivity execution."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:26",
+                                    "text": "Climate and sustainability technologies was a standout during the quarter, delivering 15% organic growth."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:34",
+                                    "text": "Heat exchanges performed especially well across all regions, particularly in North America on the growth in liquid cooling applications and data centers."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:43",
+                                    "text": "Food retail also delivered solid top line performance supported by continued double-digit growth in CO2 refrigeration systems together with the recovery in refrigerated door cases and services as forecast."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:00",
+                                    "text": "Demand remains strong and the order book supports our confidence in the full year outlook as we are already booking into the second half."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:06",
+                                    "text": "Margins were up in the quarter on volume leverage and a higher mix of CO2 systems and heat exchangers."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:07:12",
+                                    "text": "I'll pass it to Chris here."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christopherwoenker",
+                            "segments": [
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:14",
+                                    "text": "Thanks, Rich."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:15",
+                                    "text": "Good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:16",
+                                    "text": "Let's go to our cash flow statement on slide 6."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:19",
+                                    "text": "Our free cash flow in the quarter was $131 million or 6% of revenue."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:23",
+                                    "text": "This was a $22 million increase when compared to the first-quarter of last year as cash conversion on higher year-over-year earnings was partially offset by higher capital expenditures tied to growth and productivity investments."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:37",
+                                    "text": "Our full year capital expenditure estimate remains at $190 million to $210 million."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:42",
+                                    "text": "Consistent with prior quarters, we expect Q1 to be our lowest cash flow quarter of the year as our operating businesses make investments in inventory ahead of seasonally stronger volume quarters in Q2 and Q3."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:55",
+                                    "text": "Our guidance for 2026 free cash flow remains on track at 14% to 16% of revenue."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:00",
+                                    "text": "With that, let me turn it back to Rich."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:02",
+                                    "text": "Thanks, Chris."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:03",
+                                    "text": "I'm on slide 7."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:08:04",
+                                    "text": "Bookings momentum continued to build in the first-quarter."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:07",
+                                    "text": "Bookings are up 12% over the last 12 months, reflecting broad-based acceleration across most end markets."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:14",
+                                    "text": "Importantly, Trailing 12-month book-to-bill is now above one, providing further visibility and confidence in the growth outlook."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:23",
+                                    "text": "The acceleration in bookings and demand is driving longer lead times in certain growth markets."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:28",
+                                    "text": "We are seeing the most clearly in programs specific orders for aerospace and defense components and longer cycle components for steam and gas turbines and engines."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:38",
+                                    "text": "And in retail refrigeration CO2 systems and in heat exchangers as customers work to secure supply of critical components for fast-growing applications such as liquid cooling applications."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:51",
+                                    "text": "Turning to slide 8."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:53",
+                                    "text": "We highlight several key end markets that are material drivers of our revenue growth in 2026 and beyond."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:00",
+                                    "text": "We expect to generate over $1 billion in revenue from applications tied to artificial intelligence and power generation infrastructure this year."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:08",
+                                    "text": "In data centers, increasing density of thermal requirements are necessitating a shift towards liquid cooling, which directly benefits our connector and heat exchanger businesses."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:18",
+                                    "text": "Our SIKORA acquisitions, which closed in June of 2025, expands our exposure to electricity infrastructure through measurement and inspection control solutions for high-voltage polymer-coated wires and cables a direct beneficiary of growing electrification trends and demand for customers for product quality assurance and improvement."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:39",
+                                    "text": "SIKORA is performing well ahead of its acquisition underwriting case."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:43",
+                                    "text": "We are actively working to expand its geographic offering through our global channels and relationships."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:49",
+                                    "text": "Natural gas remains the most visible option for scalable, reliable energy to meet the growing demands for electricity."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:57",
+                                    "text": "Our Precision Components business provides bearing seals and compressor components for gas and steam turbines, engines, and midstream natural gas infrastructure."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:07",
+                                    "text": "Demand for steam and gas turbine components remains robust, a reflection of OEM lead times that now extend multiple years."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:15",
+                                    "text": "While we have not seen a corresponding acceleration in midstream investment necessary to transport the gas to those turbines, early customer indications suggest a pickup in shorter cycle orders for midstream compression beginning in the second half of this year into early next year."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:32",
+                                    "text": "Our clean energy components business continues to build to see solid growth in valves and vacuum jacketed piping used in LNG liquefication, infrastructure, including export terminals."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:46",
+                                    "text": "We are also seeing strong demand in space launch-related applications, which recently booked its single largest order ever for space launch infrastructure where growth rates remain firmly in double digits."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:11:01",
+                                    "text": "And biopharma customers continue to invest behind new therapies and increasing production rates driving long-term growth for our single-use connector pump and flow meter solutions; and finally, in CO2 refrigeration, we maintain a clear market leadership position in the US supported by fully platformed product portfolio from our retrofitted plants in Condas, Georgia that provides strong competitive moats and product performance lead times and scalability, the shift to natural refrigerants has transitioned from a regulatory mandated demand to performance and productivity driven adoption as early installs have proven that the technology delivers improved operating performance versus legacy technologies."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:11:45",
+                                    "text": "Despite the strong growth we've experienced, North America remains in its early adoption of natural refrigerants with penetration still below 10%."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:11:56",
+                                    "text": "Let's go to slide 9."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:11:58",
+                                    "text": "Our organic investments remain our highest priority for capital deployment."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:12:02",
+                                    "text": "Here, we highlight several most meaningful high-return capital projects planned for 2026."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:12:07",
+                                    "text": "We continue to invest where demand visibility and returns are strongest while maintaining discipline around productivity and cost optimization."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:12:16",
+                                    "text": "We also outlined a number of ongoing fixed cost reduction and facility consolidation initiatives."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:12:22",
+                                    "text": "In aggregate, these actions are expected to generate more than $40 million of rightsizing savings in 2026 with an incremental carryover benefits into 2027."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:12:34",
+                                    "text": "The precise timing of these savings will depend on where able to finalize certain facility moves as we balance site consolidation with underlying demand trends in certain growth markets."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:12:47",
+                                    "text": "Let's go to 10."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:12:50",
+                                    "text": "In Engineered Products, we expect low single-digit organic growth for the year, driven primarily by aerospace and defense, which continues to experience significant demand strength tied to electronic warfare and signal intelligence solutions."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:13:04",
+                                    "text": "We expect to see further stabilization of vehicle aftermarket businesses supported by recent booking trends."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:13:10",
+                                    "text": "Clean Energy and Fuelling is expected to deliver broad-based organic growth across clean energy components, fluid transport and retail fuelling and retail fuelling domestic demand from national customers remains strong."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:13:24",
+                                    "text": "We believe that this is a multiyear cycle."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:13:26",
+                                    "text": "Our greenfield facility expansion and below-ground retail fuelling is expected to support this growth cycle, particularly in our fibre like composite solutions business which is seeing accelerating adoption globally, including increased specification and data center-related infrastructure applications from hyperscalers."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:13:47",
+                                    "text": "We expect margin improvement in clean energy and fuelling for the year on volume leverage, acquisition integration and productivity initiatives and positive price versus cost dynamics."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:14:00",
+                                    "text": "Imaging and ID should deliver low single-digit growth driven by serialization software and marketing and coding hardware and consumables supported by strong order rates."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:14:10",
+                                    "text": "Pumps and Process Solutions should benefit from growth in industrial pumps single-use biopharma components, precision measurement solutions for electrification infrastructure and critical components for steam and gas turbine engines and midstream compression."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:14:26",
+                                    "text": "We also expect gradual improvement in our core polymer processing equipment is supported by improved quoting activity."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:14:33",
+                                    "text": "Finally, we expect climate and sustainability technologies to deliver double-digit organic growth for 2026 driven by continued strength in CO2 reiteration systems and the anticipated recovery in refrigerated door cases and engineering services were national."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:14:53",
+                                    "text": "Retailers are reengaging in maintenance and replacement activity following a period of tariff-related delays supporting a rebound from historically low volume levels in the previous year."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:15:06",
+                                    "text": "We expect the robust demand across all geographies for brazed plate heat exchanges to continue over the balance of the year with particular strength in North America tied to liquid cooling of data centers and other HVAC applications."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:15:19",
+                                    "text": "Lead times for large and extra-large heat exchanges have extended materially with additional capacity coming online as the year progresses."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:15:27",
+                                    "text": "We have a margin opportunity here from volume leverage and the fact that we are carrying redundant fixed cost in refrigeration as we complete our facility consolidation."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:15:38",
+                                    "text": "Let's go to 11."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:15:39",
+                                    "text": "Full year guidance is on the left."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:15:41",
+                                    "text": "We expect 2026 seasonality to be consistent with recent years."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:15:45",
+                                    "text": "The operating environment still has a share of macro noise, whether it's politics input costs or policy-related uncertainty."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:15:56",
+                                    "text": "That said, the demand signals we're seeing across the portfolio remain constructive and provide a level of visibility that supports our outlook."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:16:05",
+                                    "text": "We are staying disciplined in our operations in our response to demand conditions."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:16:10",
+                                    "text": "We are investing behind the platforms where returns are most compelling and we have the balance sheet flexibility to opportunistically play offense with capital deployment to create long-term value for our shareholders."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:16:24",
+                                    "text": "With that, I'll pass it to Q&A."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:16:49",
+                                    "text": "Jack?"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:16:51",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:16:51",
+                                    "text": "Nigel Coe, Wolfe Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nigelcoe",
+                            "segments": [
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:16:56",
+                                    "text": "Thanks quite a -- I think you got through at an hour's worth of prepared remarks about 15 minutes of well done."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:17:09",
+                                    "text": "I think just want to kind of clear up the kind of the obvious question."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:17:14",
+                                    "text": "I mean obviously, the orders -- this is a record order quarter."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:17:18",
+                                    "text": "So just anything unusual supply chain of your concern people are getting ahead of maybe potential concerns around Middle East, et cetera?"
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:17:28",
+                                    "text": "And have you seen the strength continue into April?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:17:33",
+                                    "text": "No, I don't -- we don't see any kind of prebuy."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:17:37",
+                                    "text": "I mean, what we put in the comments about longer lead times is -- what you do see is customers ordering for later delivery periods than normal, just because demand is outstripping supply at the end of the day."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:17:56",
+                                    "text": "So that's really what's driving up especially in brazed plate heat exchangers, CO2 systems, and refrigeration cases."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:18:04",
+                                    "text": "And you can see that in the portfolio."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:18:06",
+                                    "text": "So overall, we don't say -- we don't see anything based on changes in tariffs or anything like that."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:18:14",
+                                    "text": "It's just more the demand is there."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:18:16",
+                                    "text": "And I think there's a recognition that you would need to get in line if you want deliveries because of capacity constraints."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nigelcoe",
+                            "segments": [
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:18:27",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:18:27",
+                                    "text": "That's great."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:18:28",
+                                    "text": "And my follow-up on the tariffs."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:18:30",
+                                    "text": "You mentioned tariffs, which a lot of inflation coming through on some of the base metals and steel."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:18:37",
+                                    "text": "Maybe just talk about some of the countermeasures to that?"
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:18:41",
+                                    "text": "And just maybe just clarify how the different tariff landscape is impacting Dover."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:18:46",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:18:47",
+                                    "text": "Well, with the diversification of the portfolio, we've been trying to run down literally tens of thousands of line items of input costs and the like, and I won't bore you with the details other than the fact that it kind of comes out relatively neutral at the end of the day."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:19:08",
+                                    "text": "So everything that we are planning on based on the last round of tariffs."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:19:12",
+                                    "text": "Now with these changes, we kind of go 360 degrees and come out in the same spot at the end of the day."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:19:19",
+                                    "text": "So there will be pockets where it may be detrimental, and there will be pockets where potentially, it's a strategic advantage because of the fact that we're mostly a build in the region to ship into the region kind of company at the end of the day."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:19:35",
+                                    "text": "So net-net, after thousands of man hours of work it's solved nothing here."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:19:52",
+                                    "text": "Andrew Obin, Bank of America."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:19:55",
+                                    "text": "Maybe a different angle on S232."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:19:59",
+                                    "text": "You are largely domestic manufacturer."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:20:02",
+                                    "text": "Will the change to Section 232 tariffs provide you?"
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:20:06",
+                                    "text": "Is any competitive advantage versus importers of finished goods?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:20:10",
+                                    "text": "I hope so."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:20:12",
+                                    "text": "Hard to tell, right?"
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:20:14",
+                                    "text": "This is all new news."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:20:15",
+                                    "text": "And like we saw the last time a year ago, it takes four to six months for these changes to work their way through because of the fact that you've got inventory changes and a variety of other things."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:20:31",
+                                    "text": "I'm not going to talk about where we think we may have a strategic advantage, we'd just rather take advantage of it."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:20:36",
+                                    "text": "But clearly, just like the last time we went through this, having relatively short supply chains has proven to be helpful."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:20:47",
+                                    "text": "And I can't resist."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:20:50",
+                                    "text": "I will ask this question."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:20:51",
+                                    "text": "Organic growth, 5%, bookings in the mid-20s and you're guiding 3% to 5% organic growth?"
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:20:57",
+                                    "text": "The comps don't get tough until Q4."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:21:05",
+                                    "text": "It seems a conservative guide."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:21:07",
+                                    "text": "I know."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:21:08",
+                                    "text": "And if you remember, Andrew, we actually got questions about our guide when we initiated our guide."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:21:13",
+                                    "text": "So this is -- and I think -- look, I think if you go back and read the transcript, I was pretty explicit they were driving clearly to the top end of the guide."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:21:23",
+                                    "text": "We're 90 days into this."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:21:24",
+                                    "text": "Well, what are we now 120 days into it or whatever."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:21:29",
+                                    "text": "If bookings trends remain consistent through Q2, it's clear that we're going to have to revisit top line expectations."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:21:41",
+                                    "text": "And booking in April bookings are just for April booking seems to be fine."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:21:45",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:21:46",
+                                    "text": "So far so."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:21:52",
+                                    "text": "Joe O'Dea, Wells Fargo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephodea",
+                            "segments": [
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:22:01",
+                                    "text": "Rich, maybe just in terms of that comment on Nigel's question around the demand is there."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:22:07",
+                                    "text": "Trying to understand the triggers behind the demand being there because it's very broad-based when we look at the order strength."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:22:14",
+                                    "text": "And so what has shifted from sort of customer sentiment, what you're seeing out there around the confidence to order right now?"
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:22:23",
+                                    "text": "And it sounds like that has persisted even through the geopolitical situation now."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:22:31",
+                                    "text": "Well, look, I mean, when we gave our guidance for the year, we basically targeted both the clean energy and climate segments as the two segments that were going to drive the growth going into 2026 and here we are in Q1."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:22:48",
+                                    "text": "And they are driving the top line growth, and they are the ones that are -- got the best order rates in terms of bookings."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:22:54",
+                                    "text": "So in a way we knew it was coming and there was a reason for it."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:22:59",
+                                    "text": "I mean I don't want to rehash the whole issue of what we went through for a couple of years on under investment in both retail fuelling and now we're seeing that during the corner and kind of the headwind that we had to overcome last year on refrigeration."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:23:15",
+                                    "text": "So there's kind of the secular story of the CapEx cycle swinging in those particular markets."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:23:24",
+                                    "text": "The balance of it is generally either acquisitions or the growth platforms, and that is kind of widespread across the portfolio with the exception of DII."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:23:41",
+                                    "text": "So it's a combination of a lot of things, whether it's a secular growth driver and a lot of -- we've been investing pretty heavily in capacity expansions and new product introductions over the last couple of years and knock wood they are gaining some pretty good traction in the marketplace."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephodea",
+                            "segments": [
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:24:01",
+                                    "text": "And then just shifting to M&A."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:24:04",
+                                    "text": "Sound pretty constructive on the pipeline."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:24:06",
+                                    "text": "Just I guess, confidence in getting something done this year. it doesn't look like multiples are moving any lower, and you've got a track record of discipline so how you're kind of navigating through that dynamic?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:24:19",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:24:20",
+                                    "text": "Multiples are frustratingly high for sure."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:24:24",
+                                    "text": "But we got a variety of different balls in the air."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:24:28",
+                                    "text": "I would just got to see if we can get them across the finish line or not."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:24:33",
+                                    "text": "So look, the good news is there's more product available, right, because the fact that equity markets are performing well and multiples paid are pretty high."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:24:47",
+                                    "text": "So that generally is a precursor to product becoming available."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:24:51",
+                                    "text": "That's the good news."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:24:52",
+                                    "text": "Can we find stuff that we like, hope so."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:24:57",
+                                    "text": "We've got a couple of proprietary things going on."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:24:59",
+                                    "text": "So we'll see."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:25:00",
+                                    "text": "But better than it's been over the last couple of years, just in terms of the total environment."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:25:13",
+                                    "text": "Mike Halloran, Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mikehalloran",
+                            "segments": [
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:25:19",
+                                    "text": "I'll ask both my questions in one shot, because my convention is a little poor."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:25:24",
+                                    "text": "First, you saw the long-cycle orders roll through appropriately."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:25:29",
+                                    "text": "Are you seeing any improvement sequentially as you work through the quarter into April on the short-cycle order side of the things?"
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:25:35",
+                                    "text": "Did it mirror from a trajectory perspective, at least a long-cycle orders -- and then on the long-cycle orders, maybe just talk to how you think that plays out in terms of conversion to revenue, what it means for sequentials or first half, second half weighting, however you want to put it, as you work through the year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:25:53",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:25:55",
+                                    "text": "The pace of the orders remained relatively consistent from Q4 into Q1."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:26:05",
+                                    "text": "And that's just a broader base comment."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:26:08",
+                                    "text": "Let's not get confused between long-cycle orders and kind of longer-cycle capital goods demand."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:26:19",
+                                    "text": "What we're seeing is a phenomenon that we're getting what would have been reasonably short cycle orders being booked to reserve capacity."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:26:30",
+                                    "text": "So it's -- that's why you see the order rates what they are."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:26:34",
+                                    "text": "And if I showed you the expected delivery times, you would see that we're getting orders well into Q2, into Q3 in certain businesses that we wouldn't see that."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:26:47",
+                                    "text": "And that's just because there's a demand supply constraint there."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:26:51",
+                                    "text": "So over time, we would expect those orders to build, which is great."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:26:56",
+                                    "text": "We have them, and then we kind of -- we'd see them probably normalize as we ramp up production to kind of -- to meet that demand."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:27:04",
+                                    "text": "So the good news is we got the orders and the pace of that rate sustained itself throughout Q1 and has sustained itself through April."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:27:16",
+                                    "text": "So -- but it's not as if in polymer processing and can-making equipment, the stuff that's got really long lead times, those are not what's driving the order rate in the backlog."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:27:41",
+                                    "text": "Jeff Sprague, Vertical Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreysprague",
+                            "segments": [
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:27:44",
+                                    "text": "Rich, maybe just kind of picking up on that then, the supply constraints that you're talking about are Dover internal, not kind of supply chain inputs."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:27:55",
+                                    "text": "And I guess I sort of get that right?"
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:27:57",
+                                    "text": "You've been waiting for growth."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:27:58",
+                                    "text": "You probably kept your boot on the throat of some investment here when it wasn't growing."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:28:04",
+                                    "text": "But maybe -- am I right on that?"
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:28:08",
+                                    "text": "And maybe just a."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:28:11",
+                                    "text": "It's -- Jeff, it's more of that -- it's not that we haven't had any constraints, right?"
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:28:19",
+                                    "text": "At the end of the day, when you're booking the way we're booking and trying to ramp and it's cost us quite a few margin dollars in Q1 trying to like ramp up to do everything here."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:28:32",
+                                    "text": "But it's more of like these data center projects."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:28:38",
+                                    "text": "There's -- we operate in some markets with very few competitors, which is the beauty of the business model."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:28:45",
+                                    "text": "So everybody understands that, so they're ordering advance to reserve the capacity."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:28:51",
+                                    "text": "So it's -- and that's the same thing for a lot of the markets that we participate."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:28:56",
+                                    "text": "And it's not a question of -- we would never ramp the capacity to meet what you see in terms of the orders as if we could get it out in Q1 anyway, right?"
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:29:07",
+                                    "text": "All we're doing is -- the funnel is the funnel."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:29:11",
+                                    "text": "We have ramped for sure."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:29:13",
+                                    "text": "But the funnel is the funnel, and we're just working with the customers and saying, look, we're sold out in Q2, you got to start ordering for Q3."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreysprague",
+                            "segments": [
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:29:20",
+                                    "text": "That's what sound like you like you ramped down, and now we're doing a 180 and we're ramping back up."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:29:25",
+                                    "text": "It's just."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:29:25",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:29:26",
+                                    "text": "We've never -- look, I mean, we're good at cost management at the end of the day, but it's not like we've taken plants out or anything as part of our consolidation."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:29:39",
+                                    "text": "Those are all efficiency."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:29:41",
+                                    "text": "We've not real fully taken out production capacity in the markets that we wish to participate in over the long term."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jeffreysprague",
+                            "segments": [
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:29:52",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:29:52",
+                                    "text": "And then just on the climate-related stuff, then this -- the strength in orders there and on the top line, is that pretty level loaded between the CO2 and the heat exchange or heat pump-related pieces of the portfolio."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:30:08",
+                                    "text": "Could you just elaborate on that a little bit more?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:30:09",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:30:10",
+                                    "text": "I mean it's the law small numbers now, right?"
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:30:12",
+                                    "text": "So you don't want to use percentages because the size of the business is different."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:30:17",
+                                    "text": "But it is broad-based with the exception of Belvac, right?"
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:30:21",
+                                    "text": "So the heat exchanger business is growing very well."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:30:24",
+                                    "text": "We're actually back to your capacity question, adding more capacity and heat exchangers?"
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:30:31",
+                                    "text": "And on the refrigeration side, CO2, we are adding capacity there, right?"
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:30:38",
+                                    "text": "So we've just been selling a new production line in ones a plant that was empty is now getting close to being full now."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:30:47",
+                                    "text": "And then on the refrigeration side, I mean, we beat that to debt last year."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:30:51",
+                                    "text": "There was that delay that cost us two points of growth."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:30:54",
+                                    "text": "That's all the orders coming through."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:30:57",
+                                    "text": "That's where it's been quite the juggling act of taking leading customer demand almost in an inefficient way because we're in the midst of a facility consolidation."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:31:11",
+                                    "text": "We're actually delayed in getting that project done because we had so many orders."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:31:15",
+                                    "text": "We had to keep the plant open and that's cost us margin dollars."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:31:19",
+                                    "text": "We're on path to get that all done probably by midyear."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:31:23",
+                                    "text": "So I would expect the incremental margin in that segment to be robust in H2."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:31:31",
+                                    "text": "We're probably going to have to carry it a little bit through Q2, but then we should see a pretty material inflection in margin performance if we can get this right."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:31:42",
+                                    "text": "Andy Kaplowitz, Citigroup."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewkaplowitz",
+                            "segments": [
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:31:56",
+                                    "text": "Which just in DPS, you mentioned you overcame tough comps and pump some process in Q1 and you didn't own biopharma and you didn't change your forecast for the year, but -- are you seeing business gas compression picking up?"
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:32:11",
+                                    "text": "And obviously, your business is guest turbines from, but what's the outlook for the overall business?"
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:32:16",
+                                    "text": "I would imagine maybe slightly stronger versus last quarter, but you tell me?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:32:23",
+                                    "text": "Well, I mean, I think that we were pretty transparent even in Q1 last year that we had a great Q1 that we -- was going to set this up."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:32:32",
+                                    "text": "We are very pleased actually with the performance of the segment despite that, particularly in terms of the margin performance, right?"
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:32:39",
+                                    "text": "Because we not only had the tough comp, that's tough comp on the top line, but it's a tough comp in terms of a margin comparison, too."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:32:50",
+                                    "text": "And so not only did we do a great job in MOG in terms of margin preservation despite tough top line conditions across the balance of the portfolio in biopharma and thermal connectors and industrial pumps and precision components, the margin performance has been exemplary."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:33:11",
+                                    "text": "So I'm always trying to kind of manage expectations about margin performance."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:33:19",
+                                    "text": "I think we actually did better than we would have expected in Q1."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:33:23",
+                                    "text": "For the balance of the year, I think if you go back and look at the comments, yes, we've been doing really well on the turbine side for some time now, and that will continue to do well."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:33:35",
+                                    "text": "What we're really looking for is the inflection on compression."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:33:41",
+                                    "text": "Signs are there, but if there's any upside to the performance of that segment in the second half, it would be in compression, but we'll know when we get the orders, that that's coming."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewkaplowitz",
+                            "segments": [
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:33:54",
+                                    "text": "That's helpful."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:33:56",
+                                    "text": "And then maybe just on DII, you're still talking about low single digit organic growth and margin expansion for the year."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:34:03",
+                                    "text": "But can you give us more color what happened in Q1, sort of any additional color on that business, I think, would be helpful."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:34:12",
+                                    "text": "I mean, I don't think we have a lot of angst about 30 basis points of margin compression."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:34:18",
+                                    "text": "That's a rounding error."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:34:20",
+                                    "text": "It's FX, Andy."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:34:21",
+                                    "text": "I mean we -- you know it's our most global business."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:34:26",
+                                    "text": "And because of that, it's got a ton of FX running through it."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:34:30",
+                                    "text": "So we're not worried at all."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:34:32",
+                                    "text": "It's not a negative at all, the performance in the quarter."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:34:36",
+                                    "text": "It's going to do it."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:34:37",
+                                    "text": "This business is going to do what it does every year, right?"
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:34:40",
+                                    "text": "It's going to deliver single-digit top line growth, very healthy margins, and a ton of cash."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:34:54",
+                                    "text": "Amit Mehrotra, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitmehrotra",
+                            "segments": [
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:35:04",
+                                    "text": "Rich, I wanted to ask about Engineered Products."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:35:04",
+                                    "text": "It was nice to see that business return to growth and book-to-bill was obviously very strong."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:35:13",
+                                    "text": "I think you guys have a pretty decent defense business inside of there that's I guess, fortunately or really unfortunately quite relevant in today's geopolitical environment."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:35:24",
+                                    "text": "Can you just maybe talk about the growth you're seeing there."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:35:28",
+                                    "text": "Is it really specific to that business?"
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:35:30",
+                                    "text": "Or is it more broad-based?"
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:35:31",
+                                    "text": "And then I guess with the book-to-bill, can we accelerate off of this and do you have enough capacity to kind of meet that opportunity?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:35:39",
+                                    "text": "It is driven by the defense business in the segment right now, but that's not to say that the industrial wind side is actually doing quite well."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:35:50",
+                                    "text": "And as we talked about before, on the vehicle service side, the headwind that we saw last year in Europe is abated."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:35:59",
+                                    "text": "So the management team is doing a good job there in terms of margin performance and the like."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:36:05",
+                                    "text": "On the defense side, yes, I mean this goes back to this a long discussion about long lead times and everything else."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:36:13",
+                                    "text": "We are working like mad to increase production capacity in aerospace and defense to get it done."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:36:22",
+                                    "text": "It's just not something you can kind of throw money at, unfortunately."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:36:27",
+                                    "text": "It in order to do it, it takes a lot of time to do it."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:36:31",
+                                    "text": "So it's doing really well."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:36:34",
+                                    "text": "And I would expect if we can get a little bit more production capacity online, we're probably going to be able to sell it in as we march through the balance of the year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amitmehrotra",
+                            "segments": [
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:36:46",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:36:47",
+                                    "text": "And then just as a follow-up."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:36:49",
+                                    "text": "You had mentioned earlier this net impact of tariffs and I guess, Section 232."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:36:54",
+                                    "text": "But I wanted to just double click on something you mentioned a little bit because I think you do have some competitors in certain specific business lines that do disproportionately manufacture in Mexico."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:37:07",
+                                    "text": "I think they've been historically quite stubborn in cutting prices, but are you seeing any competitive behaviour that either gives you an umbrella or an opportunity for share in those markets?"
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:37:17",
+                                    "text": "If you can just give a little bit of color on what you're seeing?"
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:37:19",
+                                    "text": "I know April 6 just happened."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:37:21",
+                                    "text": "So maybe it's too early, but anything you could offer would be helpful."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:37:26",
+                                    "text": "History would say that in that particular market that you're referring to is that they will not give up market share and just eat it."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:37:39",
+                                    "text": "The success of our business is more predicated upon the significant investments that we've made in our own production processes that has enabled us to have best-in-class product lead times, meaning that we don't have to go grab market share on price."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:37:59",
+                                    "text": "We can do it on lead times."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:38:01",
+                                    "text": "That's the strategy."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:38:02",
+                                    "text": "And knock wood what it seems to be working right now."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:38:14",
+                                    "text": "Joe Ritchie, Goldman Sachs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joeritchie",
+                            "segments": [
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:38:21",
+                                    "text": "So Rich, I'm wondering like how are you thinking about the TAM for both CO2 systems and liquid cooling?"
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:38:29",
+                                    "text": "Obviously, CO2 systems still way under penetrated relative to Europe and just got back from data center world and liquid cooling is growing like wildfire."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:38:39",
+                                    "text": "So I'm just trying to think about like what the opportunity is for you guys."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:38:44",
+                                    "text": "Well, we -- I think we can give you a much more intelligent answer about CO2 systems that we're going to be able to give you about liquid cooling because I'll leave it to much larger market participants to try to figure out what that TAM is."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:39:02",
+                                    "text": "But clearly, it's growing."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:39:03",
+                                    "text": "On the CO2 systems side, as we put in the notes, North America is 10% penetrated."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:39:10",
+                                    "text": "So that's basically -- the math there is the installed base has converted 10% of the footprint, which doesn't include kind of growth, but our estimates in retail refrigeration and commercial refrigeration, it's kind of one for one."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:39:32",
+                                    "text": "For every greenfield, there's probably a shutdown."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:39:34",
+                                    "text": "So -- but if we just look at the installed base, we're at 10% penetration."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:39:39",
+                                    "text": "So that gives plenty of opportunity."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:39:43",
+                                    "text": "The base couldn't if it wanted to convert in a short period of time."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:39:49",
+                                    "text": "So the beauty of it is, if it's -- if we stay in front in terms of product line performance and we stay in front in terms of online capacity that we can kind of just run this run the table a little bit over a multiyear period."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:40:04",
+                                    "text": "Well, at least that's what we're going to try to do."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joeritchie",
+                            "segments": [
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:40:09",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:40:10",
+                                    "text": "That's helpful."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:40:11",
+                                    "text": "And then just maybe on that point, on the capacity piece."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:40:15",
+                                    "text": "So it seems like you're expecting incremental margins to really to inflect, I guess, maybe in the second half of the year, I guess, in DCST."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:40:25",
+                                    "text": "I guess I don't know how do we think about that?"
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:40:30",
+                                    "text": "Like how much capacity you have available?"
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:40:34",
+                                    "text": "Is it like -- do you think you've got like is it a multiyear capacity?"
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:40:39",
+                                    "text": "Is it -- do you have enough through the end of next year?"
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:40:41",
+                                    "text": "I'm just trying to understand it, because obviously, it has implications for the margin trajectory of those businesses."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:40:48",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:40:49",
+                                    "text": "With the -- if you go to the slide in the deck where we're adding capacity is now is generally speaking for '27 demand at this point."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:41:02",
+                                    "text": "So we're -- when any time we're adding capacity, it's not generally intra-year capacity."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:41:07",
+                                    "text": "I mean sometimes you can do it."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:41:08",
+                                    "text": "But generally speaking, it's kind of -- the CapEx that we spent 18 months ago is now productive capacity now."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:41:15",
+                                    "text": "So where we're adding is based on an even forecast, three-year forecast evolving over time."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:41:24",
+                                    "text": "So I think that we've got it right, I guess, is the best way to put it."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:41:30",
+                                    "text": "But back to your question about the TAM about data centers -- if we were to install the capacity of some of the estimates of the TAM, there is never going to be enough capacity in the marketplace."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:41:48",
+                                    "text": "So we're just going to have to see from what -- our interactions with our customers, we think that we're on the front foot of kind of rolling the capacity rollout based on the demand curve."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:42:10",
+                                    "text": "Julian Mitchell, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "julianmitchell",
+                            "segments": [
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:42:18",
+                                    "text": "Maybe, Rich, I know you've touched on this a couple of times, but I think it's sort of worth looking at just, because there's some various cross currents."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:42:27",
+                                    "text": "So you said that the pace of bookings was sort of steady in the last several months, but you had very good bookings growth, which you said is a function not of pre-buy, but customers sort of placing orders with a longer lead time because of supply concerns later in the year."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:42:50",
+                                    "text": "So maybe just to flesh that out a little bit."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:42:54",
+                                    "text": "I guess I'm most interested in the point around is that sort of view based on customer conversations that they're not placing the orders ahead of price increases."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:43:03",
+                                    "text": "And also, your point on the bookings sort of pace being quite steady, you didn't see a spike around when Iran started."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:43:12",
+                                    "text": "Just sort of help us put some of those things together."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:43:15",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:43:16",
+                                    "text": "I think for the most part, as a general comment, all of our pricing was done at the beginning of the year."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:43:26",
+                                    "text": "So it was all announced."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:43:28",
+                                    "text": "I mean the argument would have been we drive orders in Q4 because they knew it was coming in Q1, and we've gone past that now."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:43:35",
+                                    "text": "So there's some exceptions as the vast majority of the pricing is out there now."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:43:42",
+                                    "text": "No, we did not see any kind of spike."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:43:46",
+                                    "text": "Like I said, I mean it's different by business, but kind of the pacing that we saw into Q4 just rolled right through Q1."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:43:57",
+                                    "text": "In particular, in the segments where we thought it was coming anyway, right?"
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:44:02",
+                                    "text": "And so a lot of that is while that's coming, you're communicating with your customers about, okay, here's where we are in terms of product lead times."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:44:14",
+                                    "text": "And they're beginning to stretch a little bit just because of the fact that we -- that capacity is being utilized."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:44:19",
+                                    "text": "So I don't foresee."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:44:24",
+                                    "text": "I don't -- it was more of a secular growth in the areas that we had kind of bet on we're going to come anyway just came."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:44:34",
+                                    "text": "Not -- it wasn't like we were surprised at all by any individual business other than, I think, like I mentioned before, the margin performance in DPS despite that having to change a pretty tough headwind there from a mix point of view, I think it was probably the only thing that surprised us."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:44:56",
+                                    "text": "And I think the other issue is, as I mentioned before, the demand in kind of retail refrigeration was a little bit stronger than we would have expected, and that's necessitated us to keep a plant open longer than we would have liked to."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:45:16",
+                                    "text": "It's great."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:45:17",
+                                    "text": "It drives the revenue, and we'll take it."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:45:19",
+                                    "text": "But weirdly, it's a little bit dilutive in terms of margin conversion because we can't get that fixed cost out."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:45:26",
+                                    "text": "We'll get it out, but it's probably going to take us a quarter longer than we would have expected."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:45:31",
+                                    "text": "And that was my comment of if you think about the Climate segment, you've got brave plate heat exchangers, which is very capital intensive."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:45:44",
+                                    "text": "So at a certain point, incremental margin flips over on the depreciation of all the investment, and we see in that growth -- and then once we get those redundant costs out of refrigeration business, we can expect incremental margin there to inflect positively also."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "julianmitchell",
+                            "segments": [
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:45:59",
+                                    "text": "Yes, that was very helpful."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:46:03",
+                                    "text": "And that was sort of where I was going with the second point, which you had, I think, 10% revenue growth all in, in Q1."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:46:10",
+                                    "text": "EBITDA margins company-wide were up basis points, though."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:46:16",
+                                    "text": "You've gone through sort of in DCST maybe why the operating leverage picks up later in the year."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:46:21",
+                                    "text": "I just wondered, across the other segments in aggregate, kind of anything you'd call out that helps the operating leverage improve later in the year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:46:33",
+                                    "text": "I would think the retail fuelling business will also inflect sequentially positive throughout the year on volume leverage and on product mix through the year also."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:46:56",
+                                    "text": "We would expect this to be one of the lower margin quarters for us, right?"
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:47:00",
+                                    "text": "Because if you think about the seasonality, if everything goes as planned, you've got volume leverage on that kind of bookings and growth, which we would expect would drive margins higher in that particular segment."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:47:15",
+                                    "text": "I think DPPS if we can stay where we are, I think we'd be pleased."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:47:26",
+                                    "text": "Patrick Baumann, JPMorgan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "patrickbaumann",
+                            "segments": [
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:47:34",
+                                    "text": "Just -- just had a follow-up on the orders."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:47:38",
+                                    "text": "So generally, looking historically, the first-quarter orders convert at a similar level into second-quarter sales."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:47:46",
+                                    "text": "So I guess I'm just trying to get a sense on how to think about that $2.5 billion in orders versus the $2.2 billion in sales that consensus has for the second-quarter."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:47:56",
+                                    "text": "And it would be helpful if you could, in that vein, maybe quantify what was, I guess, unusually longer-dated orders in magnitude within that $2.5 billion number?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:48:09",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:48:09",
+                                    "text": "You can do the math here and take the order rates and stuff it all into Q2 and get a pretty big revenue growth number."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:48:17",
+                                    "text": "And I would advise you, that's why we had all these discussions around here about the machinations of describing longer-dated orders, right, to kind of prevent that at the end of the day."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:48:29",
+                                    "text": "We'll -- seasonality, we will move up in Q2 for sure."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:48:33",
+                                    "text": "But I don't think we get ahead of our skis here and trying to look at bookings of Q1 and say, well, wait a minute, if it's that much, let's go stuff that into Q2 because I think it's just not realistic from a capacity point of view."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:48:49",
+                                    "text": "So -- we are booking in certain businesses into Q3 now."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:48:56",
+                                    "text": "So that is great for us, but let's not get overly excited about the revenue growth in Q2."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:49:03",
+                                    "text": "We will get as much as we possibly can get out in Q2."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "patrickbaumann",
+                            "segments": [
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:49:09",
+                                    "text": "Is it like $100 million, $200 million of longer-dated borrowers?"
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:49:13",
+                                    "text": "Is that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:49:13",
+                                    "text": "Patrick, we're not going there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "patrickbaumann",
+                            "segments": [
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:49:17",
+                                    "text": "In, I would try."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:49:19",
+                                    "text": "My follow-up on price expectations for the year now, based on what you're seeing from a commodities cost inflation perspective, do you still expect to be a kind of 1.5% to 2%?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:49:32",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:49:33",
+                                    "text": "Right now, I mean, it's a moving target."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:49:35",
+                                    "text": "We'll see what happens with input costs and metals and everything else."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:49:38",
+                                    "text": "But right now, even if we see it, we won't see it in the back half of next year anyway because we've got everything else in inventory."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "patrickbaumann",
+                            "segments": [
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:49:47",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:49:47",
+                                    "text": "So that guidance is unchanged for price then?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:49:49",
+                                    "text": "If you want to give us price guidance, sure."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:50:00",
+                                    "text": "Chris Snyder, Morgan Stanley"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "chrissnyder",
+                            "segments": [
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:50:08",
+                                    "text": "I just kind of wanted to follow up on some of the price commentary."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:50:12",
+                                    "text": "Rich, I thought earlier in the call, you were saying maybe there is more price coming into Q2 to combat the cost inflation."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:50:19",
+                                    "text": "I don't know if that's just maybe the earlier action being realized in Q2."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:50:23",
+                                    "text": "So just kind of I guess, did you guys put more price in place since the start of the year just in response to the cost inflation?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:50:31",
+                                    "text": "I'm sure we did anecdotally, but no."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:50:34",
+                                    "text": "I mean, I think all the pricing that we put out started at the beginning of the quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christopherwoenker",
+                            "segments": [
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:50:41",
+                                    "text": "I appreciate that."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:50:42",
+                                    "text": "And then I guess just on Q2, I don't think anyone has asked it yet."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:50:46",
+                                    "text": "I mean like is the expectation that Q2 is kind of still in this 10% EPS growth mid-single-digit organic growth range."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:50:58",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardtobin",
+                            "segments": [
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:51:00",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:51:00",
+                                    "text": "I haven't done the math."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:51:01",
+                                    "text": "I know that we're driving towards over 10% EPS growth for the full year."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:51:10",
+                                    "text": "I guess, seasonality says that our profits are generally highest in Q2 and Q3, and I'll leave it to you to do the math."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:51:23",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:51:24",
+                                    "text": "That concludes our question-and-answer period and Dover's first-quarter 2026 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:51:31",
+                                    "text": "You may now disconnect your line at this time and have a wonderful day."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

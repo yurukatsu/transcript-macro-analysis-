@@ -1,0 +1,60 @@
+{
+    "EventId": 16723427,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 S&T Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-25T22:39:09.903000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "S&T Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "STBA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "83F28C79-71F5-46DD-80BB-CDF124040D2D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A1407A08-AA76-47D6-9BEB-084B3F09908C"
+    },
+    "Transcript": {
+        "TranscriptId": "F95CBB5D-893B-4FCA-8514-BA51767ED717",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

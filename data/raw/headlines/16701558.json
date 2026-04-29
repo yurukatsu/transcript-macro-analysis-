@@ -1,0 +1,64 @@
+{
+    "EventId": 16701558,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Graco Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T16:09:44.283000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "64F41404-A07C-4D60-BFDE-580DB7068108",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Graco Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GGG.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "311AE3C6-71AF-4C2C-87B3-4B1C0D70E893"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1F53C6D8-60AC-466E-A62B-769730171B09"
+    },
+    "Transcript": {
+        "TranscriptId": "7B9196B2-0FEC-4146-BF96-34AD1BEACAD1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

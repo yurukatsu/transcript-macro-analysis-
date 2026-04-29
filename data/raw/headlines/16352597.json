@@ -1,0 +1,75 @@
+{
+    "EventId": 16352597,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Truist Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-25T13:39:00.283000",
+    "Duration": {
+        "StartDateTime": "2026-04-17T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-17T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "61011726-DF2C-4EFE-B8D4-6A35F1018207",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Truist Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TFC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8778830383",
+        "Password": "4353788",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F110AA73-DEE7-41E0-9647-5CB0D0509FD2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-18T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "751CE1E6-F1A0-41A4-BE47-4D27F7A2CEE2"
+    },
+    "Transcript": {
+        "TranscriptId": "C37404BD-BF14-43D0-AD26-303D8B502455",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

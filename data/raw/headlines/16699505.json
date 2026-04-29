@@ -1,0 +1,60 @@
+{
+    "EventId": 16699505,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Levi Strauss & Co Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T20:31:53.153000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T17:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T17:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Levi Strauss & Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LEVI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T17:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T19:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "72B1CAFC-AA33-4267-8D8C-3E292BF97571"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T19:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AEEC3DD0-9696-4614-9ACC-6E42756139DC"
+    },
+    "Transcript": {
+        "TranscriptId": "81B0BE0C-ECB4-4FC7-BFEB-288CC4C96BA2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

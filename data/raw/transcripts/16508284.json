@@ -1,0 +1,2670 @@
+{
+    "event_id": "16508284",
+    "last_edited": "2026-04-20T15:49:20Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137281911402\nEvent Name: Q1 2026 Morgan Stanley Earnings Call\nEvent Date: 2026-04-15T13:30:00 UTC\n\nP: Operator;;\nC: Edward Pick;Morgan Stanley;Chairman of the Board, Chief Executive Officer\nC: Sharon Yeshaya;Morgan Stanley;Chief Financial Officer, Executive Vice President\nP: Ebrahim Poonawala;Bofa Merrill Lynch Asset Holdings Inc;Analyst\nP: Daniel Fannon;Jefferies LLC;Equity Analyst\nP: Steven Chubak;Wolfe Research LLC;Equity Analyst\nP: Brennan Hawken;Bank of Montreal;Analyst\nP: Devin Ryan;Citizens JMP Securities LLC;Analyst\nP: Glenn Schorr;Evercore Inc;Analyst\nP: Mike Mayo;Wells Fargo Securities LLC;Analyst\nP: Erika Najarian;UBS AG;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "edwardpick": {
+                "id": "edwardpick",
+                "first_name": "Edward",
+                "last_name": "Pick",
+                "company_name": "Morgan Stanley",
+                "position": "Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "sharonyeshaya": {
+                "id": "sharonyeshaya",
+                "first_name": "Sharon",
+                "last_name": "Yeshaya",
+                "company_name": "Morgan Stanley",
+                "position": "Chief Financial Officer, Executive Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "ebrahimpoonawala": {
+                "id": "ebrahimpoonawala",
+                "first_name": "Ebrahim",
+                "last_name": "Poonawala",
+                "company_name": "Bofa Merrill Lynch Asset Holdings Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "danielfannon": {
+                "id": "danielfannon",
+                "first_name": "Daniel",
+                "last_name": "Fannon",
+                "company_name": "Jefferies LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "stevenchubak": {
+                "id": "stevenchubak",
+                "first_name": "Steven",
+                "last_name": "Chubak",
+                "company_name": "Wolfe Research LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "brennanhawken": {
+                "id": "brennanhawken",
+                "first_name": "Brennan",
+                "last_name": "Hawken",
+                "company_name": "Bank of Montreal",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "devinryan": {
+                "id": "devinryan",
+                "first_name": "Devin",
+                "last_name": "Ryan",
+                "company_name": "Citizens JMP Securities LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "glennschorr": {
+                "id": "glennschorr",
+                "first_name": "Glenn",
+                "last_name": "Schorr",
+                "company_name": "Evercore Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "mikemayo": {
+                "id": "mikemayo",
+                "first_name": "Mike",
+                "last_name": "Mayo",
+                "company_name": "Wells Fargo Securities LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "erikanajarian": {
+                "id": "erikanajarian",
+                "first_name": "Erika",
+                "last_name": "Najarian",
+                "company_name": "UBS AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:01",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:02",
+                                    "text": "Welcome to Morgan Stanley's first quarter 2026 earnings call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:07",
+                                    "text": "On behalf of Morgan Stanley, I will begin the call with the following information and disclaimers."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:13",
+                                    "text": "This call is being recorded."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:15",
+                                    "text": "During today's presentation, we will refer to our earnings release and financial supplement, copies of which are available at morganstanley.com."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:24",
+                                    "text": "Today's presentation may include forward-looking statements that are subject to risks and uncertainties that may cause actual results to differ materially."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:33",
+                                    "text": "Morgan Stanley does not undertake to update the forward-looking statements in this discussion."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:38",
+                                    "text": "Please refer to our notices regarding forward-looking statements and non-GAAP measures that appear in the earnings release."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:46",
+                                    "text": "This presentation may not be duplicated or reproduced without our consent."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:00:51",
+                                    "text": "I will now turn the call over to Chairman and Chief Executive Officer, Ted Pick."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardpick",
+                            "segments": [
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:00:57",
+                                    "text": "Thank you, and good morning."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:00:59",
+                                    "text": "Thank you for joining us."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:01",
+                                    "text": "Morgan Stanley entered 2026 from a position of strength."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:05",
+                                    "text": "Amidst increased geopolitical uncertainty, the firm generated a record quarter with revenues of $20.6 billion and EPS of $3.43. The top and bottom line results are an ongoing demonstration of the capabilities of our integrated firm in periods when clients and markets are active."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:27",
+                                    "text": "The first quarter's return on tangible of 27% evidences the operating leverage of Morgan Stanley's business model, a leading wealth and asset manager alongside a leading global investment bank."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:40",
+                                    "text": "The consistent execution of the last two years plus is the proof of Morgan Stanley's ability to deliver on a higher plane of performance against different mini and macro backdrops of uncertainty."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:54",
+                                    "text": "Wealth Management demonstrated continued momentum with growing durable fee-based revenues and increasing margins."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:01",
+                                    "text": "Our client acquisition funnel remains unrivaled in driving industry-leading growth with $118 billion of net new assets and $54 billion of fee-based flows."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:11",
+                                    "text": "With long-standing relationships across banking and markets, the investment bank was well positioned to serve clients around the world, underscored by a record $10.7 billion in quarterly revenues, inclusive of $5 billion-plus in equities."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:25",
+                                    "text": "A well-diversified investment management business continues to attract strong demand for Parametric."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:31",
+                                    "text": "Across wealth and investment management, total client assets exceed $9 trillion on the road to $10 trillion plus."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:39",
+                                    "text": "In the first quarter, we deployed resources to support client activity and opportunistically bought back stock."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:46",
+                                    "text": "Our reported CET1 ratio of 15.1% against the capital requirement of 11.8% translates into a capital buffer of over 300 basis points."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:57",
+                                    "text": "We're encouraged by this period of enhanced regulatory transparency and balance as we move through rule-making comments toward the finalization of Basel."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:06",
+                                    "text": "It's worth noting that over the last nine quarters, we've accreted $15 billion of capital."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:13",
+                                    "text": "During the quarter, we also closed our acquisition of Equity Zen."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:19",
+                                    "text": "As discussed in our annual letter, we remain mindful of the known unknowns of 2026, the accelerating adoption of AI at the enterprise level and the ongoing military conflict in the Middle East."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:31",
+                                    "text": "Against this backdrop, our approach is one of measured confidence."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:35",
+                                    "text": "Our institutional wealth clients demonstrate continued resilience and as much as ever seek the depth and breadth of content and market access that Morgan Stanley provides."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:46",
+                                    "text": "At the same time, we remain vigilant in the context of higher asset prices, tight credit spreads and interest rate path uncertainty."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:54",
+                                    "text": "We will endeavor to navigate the upcoming period with the same level of intensity and execution that has defined our performance over the last nine quarters."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:03",
+                                    "text": "The end of the end of history is now at hand and alongside accelerating AI development, we're committed to staying in our strategic lane to execute with rigor, humility and partnership and to be prepared to tactically pivot on the ongoing military disruption or technology adaptation warrant."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:22",
+                                    "text": "Morgan Stanley strategy and client-centric culture is set to raise manage and allocate capital with excellence, to invest in our clients and technology across the integrated firm and to grow assets and compound earnings in a capital-efficient way."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:37",
+                                    "text": "Now I'll turn it over to Sharon to discuss the quarter."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:39",
+                                    "text": "Thank you, Sharon."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sharonyeshaya",
+                            "segments": [
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:39",
+                                    "text": "Thank you, and good morning."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:42",
+                                    "text": "The firm produced record revenues of $20.6 billion and record EPS ex DVA of $3.43. Our ROTCE was very strong at 27.1%."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:55",
+                                    "text": "The results this quarter demonstrated the strength of our integrated model and the scale of our global platform."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:01",
+                                    "text": "Clients increasingly turned to our trusted advisers across the firm, particularly when market volatility became more pronounced."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:10",
+                                    "text": "For the quarter, our efficiency ratio was 65% reflecting strong operating leverage and disciplined execution as we continue to invest strategically across the firm."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:21",
+                                    "text": "Improved efficiency includes $178 million of severance charges."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:26",
+                                    "text": "Now to the businesses."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:29",
+                                    "text": "Institutional Securities delivered record revenues of $10.7 billion."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:34",
+                                    "text": "Strength was broad-based across asset classes in both banking and markets and in all regions."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:41",
+                                    "text": "The year began with optimism supported by solid economic growth in the US, significant strategic and financial assets waiting to transact an AI-driven transformational opportunities."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:54",
+                                    "text": "AI themes followed by geopolitical uncertainty and market dispersions contributed to strong client engagement throughout our quarter."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:06",
+                                    "text": "Our global team across the integrated investment bank led as a trusted and long-standing partner to advise clients in an increasingly complex environment."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:16",
+                                    "text": "Investment banking revenues increased year-over-year to $2.1 billion, led by growth in the Americas."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:06:24",
+                                    "text": "Investments in our talent are yielding results."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:27",
+                                    "text": "And despite ongoing geopolitical volatility, capital market activity remains resilient and boardroom dialogue remains active."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:36",
+                                    "text": "Advisory revenues of $978 million increased 74% versus the prior year, driven by higher completed activity in the Americas."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:46",
+                                    "text": "Building on the momentum in the back half of last year, M&A activity broadened across sectors with notable strength in technology and industrials."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:56",
+                                    "text": "Equity underwriting revenues were solid at $396 million, led by higher issuance across IPOs and convertibles compared to the prior year."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:06",
+                                    "text": "Fixed income underwriting revenues were $742 million."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:07:11",
+                                    "text": "Outperformance was driven by record issuance in the investment-grade market on the back of higher event-driven activity."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:19",
+                                    "text": "Looking ahead to the remainder of the year, investment banking pipelines remain steady, supported by ongoing strategic activity from both corporates and sponsors and increasing needs for strategic capital formation."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:07:33",
+                                    "text": "Our integrated investment bank remains global, diversified and well positioned to effectively support clients."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:07:41",
+                                    "text": "Turning to equity."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:07:43",
+                                    "text": "Revenues surpassed previous records reaching $5.1 billion for the first time."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:07:48",
+                                    "text": "The performance reflected year-over-year growth across businesses and regions on the back of very strong levels of client activity."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:07:57",
+                                    "text": "Our continued investment in technology is supporting scale and access across our global franchise."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:05",
+                                    "text": "Prime brokerage revenues increased versus the prior year, driven by higher average balances that outperformed market indices, particularly in Asia with investor interest across the region."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:18",
+                                    "text": "Cash results increased against the prior year, driven by higher volumes across regions."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:24",
+                                    "text": "Derivative results were also a standout, up versus the prior year, driven by robust client activity across products and regions."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:34",
+                                    "text": "Fixed income revenues were postcrisis record at $3.4 billion."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:08:40",
+                                    "text": "Our performance this quarter highlights our business mix and our ability to capture market opportunities."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:08:48",
+                                    "text": "Micro results increased meaningfully year-over-year, driven by securitized products and credit corporates."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:08:55",
+                                    "text": "Macro results were solid, reflecting declines in foreign exchange, which benefited from a more favorable trading environment last year."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:04",
+                                    "text": "Results in commodities increased significantly compared to the prior year."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:08",
+                                    "text": "The business navigated elevated volatility in energy markets well, benefiting from increased flow and structured client activity."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:18",
+                                    "text": "Turning to Wealth Management."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:21",
+                                    "text": "Record revenues and robust margins in the first quarter reflected the scale of our platform that continues to drive exceptional performance."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:09:30",
+                                    "text": "Retail clients were engaged across channels."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:09:33",
+                                    "text": "Net new assets of $118 billion, fee-based flows of $54 billion and growth of bank lending balances all showcased that our investments supporting both advisers and clients are working."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:09:48",
+                                    "text": "Revenues reached a record of $8.5 billion."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:09:52",
+                                    "text": "The business delivered a PBT margin of 30.4%."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:09:57",
+                                    "text": "Asset Management revenues grew year-over-year to $5.1 billion, reflecting higher market levels and the cumulative impact of consistently strong fee-based flows."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:10:08",
+                                    "text": "We are setting the industry standard in fee-based flows, generating $54 billion this quarter, a new record, excluding prior acquisitions."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:10:19",
+                                    "text": "Transactional revenues were $1.1 billion, Daily average trades reached the second highest level on record as clients remained active in volatile markets."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:31",
+                                    "text": "Results were supported by ongoing demand for our diversified alternative offering, which had record sales this quarter."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:38",
+                                    "text": "This was driven by significant growth in private equity and real assets highlighting the benefits of our scaled alternatives platform."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:10:49",
+                                    "text": "Bank lending balances increased $5 billion quarter-over-quarter to $186 billion, driven by securities-based lending and steady growth in mortgages."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:01",
+                                    "text": "Household penetration of lending products is now at 18%."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:06",
+                                    "text": "This is up from 14% just five years ago."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:10",
+                                    "text": "Through ongoing investments in technology, adviser and client education and an expanded product set."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:18",
+                                    "text": "Sequentially, total period end deposits grew to $419 billion and net interest income increased to $2.2 billion."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:28",
+                                    "text": "NII growth in the quarter was supported by both lending balances and higher average sweeps, which more than offset the impact of the two rate cuts in the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:11:38",
+                                    "text": "Continued growth in lending has supported a steady build in NII over the past six quarters."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:11:45",
+                                    "text": "Looking ahead, we expect NII to build over the course of the year, with a modest increase in the second quarter compared to the first."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:11:54",
+                                    "text": "Net new assets were very strong at $118 billion, the growth showcases our diverse asset gathering capabilities, which benefited from contributions across channels."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:07",
+                                    "text": "Workplace stood out as having sourced clients who continue to aggregate assets onto our platform and benefit from stock plan vesting events."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:18",
+                                    "text": "Finally, while driving exceptional quarterly results, we remain focused on long-term growth opportunities."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:25",
+                                    "text": "We closed the acquisition of Equity Zen, enhancing our leadership position in the [private markets ecosystem] (corrected by company after the call) and further deepening market access for clients."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:36",
+                                    "text": "We launched our digital asset pilot through our partnership with Zero Hash, enabling select clients to buy and sell several major digital currencies through eTrade and we are investing in the development of our agentic infrastructure."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:12:53",
+                                    "text": "Most importantly, our investments in the funnel are servicing client needs and illustrating the value of advice."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:01",
+                                    "text": "Since 2020, we have generated over $400 billion of new adviser-led assets from relationships that originated from either workplace or E-TRADE."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:13:15",
+                                    "text": "Today, inclusive of workplace assets on our platform prior to the acquisition of E-TRADE, the total value of adviser-led assets sourced from Workplace and E-TRADE exceeds $1.2 trillion."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:13:30",
+                                    "text": "This represents roughly 20% of our current $5.8 trillion of adviser-led assets."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:37",
+                                    "text": "The scale of our client acquisition funnel is already powerful and combined with our ability to invest in the future, uniquely positions us as a category of one."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:13:50",
+                                    "text": "Moving to Investment Management."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:13:52",
+                                    "text": "Revenues were solid at $1.5 billion."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:13:55",
+                                    "text": "Asset management and related fees that were up 3% year-over-year on the back of higher AUM were offset by declines in accrued carried interest in our private funds."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:14:07",
+                                    "text": "Long-term net flows were $3.3 billion, driven by ongoing demand for our Parametric solutions and fixed income strategies, which help offset equity flows."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:19",
+                                    "text": "Total AUM now stands at $1.9 trillion."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:24",
+                                    "text": "Turning to the balance sheet."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:25",
+                                    "text": "Total spot assets were $1.6 trillion."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:14:29",
+                                    "text": "We strategically deployed leverage-based capital this quarter to help facilitate client activity in our markets franchise."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:14:37",
+                                    "text": "Standardized RWAs increased quarter-over-quarter as we actively supported clients."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:14:43",
+                                    "text": "We ended the period with a standardized CET1 ratio of 15.1%."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:14:50",
+                                    "text": "During the period, we opportunistically bought back $1.75 billion of common stock."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:14:57",
+                                    "text": "Our first quarter tax rate was 19.6%."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:15:01",
+                                    "text": "The lower rate was driven by share-based award conversions which largely take place in the first quarter."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:15:08",
+                                    "text": "We continue to expect our 2026 tax rate to be between 22% and 23%, which similar to prior years, will exhibit some quarterly volatility."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:15:21",
+                                    "text": "Our integrated firm has proven critical through this period."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:15:25",
+                                    "text": "Clients are engaged relying on our advice in an increasingly complex environment."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:15:31",
+                                    "text": "We are well positioned to continue to support clients as they navigate fast-moving markets, and we have the capital and the resources to do so."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:15:41",
+                                    "text": "With that, we will now open the line up to questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:16:16",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:16:16",
+                                    "text": "Ebrahim Poonawala, Bank of America."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ebrahimpoonawala",
+                            "segments": [
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:16:26",
+                                    "text": "Maybe, I guess we can start with all things, private credit."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:16:31",
+                                    "text": "So heard your prepared remarks, there were two things, given kind of where Morgan Stanley interacts with private credit, you had the fund that you talked about, where we had some redemptions during the quarter."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:16:45",
+                                    "text": "But just talk to us, Ted, your perspective on what's going on with the private credit market, how does that change or inform your view on how you deal with the business?"
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:16:57",
+                                    "text": "And specifically, if it's caused you to rethink how to distribute some of these products through the retail channel in wealth?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardpick",
+                            "segments": [
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:17:08",
+                                    "text": "Well, I think what's important over the last number of days is that there's more balance in the conversation."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:17:16",
+                                    "text": "As you know, private credit as a sub-asset class has come of age over the last number of years as a new set of lenders has stepped in post the financial crisis in the place of Wall Street."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:17:30",
+                                    "text": "While it's still a growing class, it's having a learning moment."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:17:36",
+                                    "text": "We call it an adolescent moment where both the lenders and the borrowers are being looked at carefully."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:17:45",
+                                    "text": "But the reality is it's credit and credit is going to broadly perform when the economy is in the kind of good shape it's in right now."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:17:55",
+                                    "text": "And the fact that it's called private credit has sort of taken on a bit of it -- took on a bit of a life of its own for a while."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:18:01",
+                                    "text": "But now I think now we're all seeing that there's resiliency in the underlying product that the structures and the terms on collateral are very well thought through."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:18:16",
+                                    "text": "And that this is a market that over the long term has extraordinary growth potential, it's just a question of time and working through economic cycles."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:18:27",
+                                    "text": "Our own participation in this is in line with The Street."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:18:31",
+                                    "text": "As a distributor, bear in mind, Ebrahim, as you know, alts are about 5% of our total FA phasing wealth management pile."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:18:43",
+                                    "text": "So quite small, that's all alts."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:18:46",
+                                    "text": "That would include real estate, private equity, private credit infrastructure."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:18:49",
+                                    "text": "And then private credit is 1%."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:18:54",
+                                    "text": "So even smaller there."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:18:55",
+                                    "text": "And in fact, as you've seen spreads widen a bit, either has been an institutional bid and others from the highly sophisticated institutional community on the private wealth side have come in and stepped in and we've seen net buying across these sub-asset classes in the first quarter."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:19:12",
+                                    "text": "And then with respect to investment management, private credit is less than 1% of our total AUM, well under $20 billion of $1.9 trillion."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:19:23",
+                                    "text": "So our exposures are small, are modest, but it is an asset class that I think there was a lot of learning around over the last couple of weeks."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:19:33",
+                                    "text": "I think that is very healthy."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:19:35",
+                                    "text": "But we just need to sort of remember the headline point here, which is credit should perform during periods when the economy is performing."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:19:43",
+                                    "text": "This will be no different."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:19:45",
+                                    "text": "Some portfolios may be overloaded in a particular sector or a particular type of name in which case, there'll be winners and losers among asset managers but credit generally is going to perform as the economy performs."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:19:58",
+                                    "text": "And right now, we're not talking about the R word, and that's positive for broad credit."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ebrahimpoonawala",
+                            "segments": [
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:20:04",
+                                    "text": "Super clear."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:20:05",
+                                    "text": "And I guess maybe one for you, Sharon, just around liquidity management."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:20:10",
+                                    "text": "To the extent you can -- if you can help us understand the reorg that was approved by the Fed for the German bank into the US entity, like what does that mean in terms of adding liquidity and there are things that you may be able to do going forward?"
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:20:26",
+                                    "text": "Just how should we think about the impact of that to the P&L."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sharonyeshaya",
+                            "segments": [
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:20:31",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:20:32",
+                                    "text": "I would say -- remember, it's a bank reorg and in terms of the bank reorganization, Basically, we moved over $100 billion of assets over the course of the quarter on to the bank."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:20:44",
+                                    "text": "When looking at that, that will allow us to fund assets more effectively and make us more competitive, more broadly like our peer set and make us sort of fit for purpose as you think about how we play versus our peers in being able to distribute various products."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:21:01",
+                                    "text": "The $100 billion that we moved over, over the course of the quarter, you can think of about 30% of those assets at this point, being able to be better funded from -- you can compare unsecured funding to sort of a wholesale deposit rate."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:21:18",
+                                    "text": "The math in being able to think about what the opportunity is that you will see just for those assets over the course, say, starting in 2027, but it's really not just a 2027 story."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:21:31",
+                                    "text": "This is something that over time, as I said, we were formed differently as a bank than some of our peers, and we're playing now at a different playing field with our peer set."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:21:42",
+                                    "text": "And we should be able to see more assets and more growth and more competitive pricing and certain types of product sets that we offer to our clients, which should enable us to grow within our risk envelope in the same way with just a better funding structure."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:22:02",
+                                    "text": "Dan Fannon, Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielfannon",
+                            "segments": [
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:22:07",
+                                    "text": "Sharon, was hoping you could expand around your comments on organic growth within the wealth channel."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:22:12",
+                                    "text": "You highlighted workplace, but any additional context around that strength would be helpful."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sharonyeshaya",
+                            "segments": [
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:22:17",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:22:17",
+                                    "text": "I think that that's a fantastic question, mainly because I think what you've seen is quite encouraging over the course of this quarter."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:22:25",
+                                    "text": "Sometimes there we call out numbers over $100 billion of NNA, and we talk about a single driver or something that's really changed the profile of that particular quarter."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:22:36",
+                                    "text": "In this quarter, there was no one single driver that you can really point out."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:22:40",
+                                    "text": "You still had really high levels of engagement across the adviser-led platform."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:22:47",
+                                    "text": "But what I tried to point out in my prepared remarks is that workplace is becoming a bigger and bigger contributor and a more effective sort of thoughtful way of where we're actually seeing new client engagement."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:23:00",
+                                    "text": "Specifically, with this quarter, you'll see that often and not surprisingly, that in the first quarter, you'll see unvested assets best."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:23:08",
+                                    "text": "And what we saw in workplace this quarter is greater retention of the assets invested."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:23:14",
+                                    "text": "So that's the first right, in this kind of funnel concept of what's going on with Workplace."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:23:20",
+                                    "text": "The first is we retain those assets, and in this particular quarter, we saw greater asset retention from Workplace, which translated into NNA."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:23:30",
+                                    "text": "And then over time, and this is what I was highlighting at the sort of conclusion of my Wealth Management comments is we are seeing channel migration, and that's technology and investment where those workplace assets are now actually seeking advice and that migration is something that has helped to contribute to over $1 trillion of total assets in our adviser-led strategy."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielfannon",
+                            "segments": [
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:23:56",
+                                    "text": "That's helpful."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:23:57",
+                                    "text": "And then sticking with Wealth."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:23:58",
+                                    "text": "There's been a lot of discussion around client cash optimization and -- so longer term, I was hoping you guys could talk about how you think about your ability to earn NII on client cash as there are more tools available to move cash around more efficiently?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sharonyeshaya",
+                            "segments": [
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:24:13",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:24:14",
+                                    "text": "I think that's a great question and certainly very topical."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:24:17",
+                                    "text": "The Wealth Management team with Jed and Andy at the helm, have always been there sort of thinking about ways to disrupt and continue to think about disrupting ourselves and what tools will be available in the new frontier."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:24:28",
+                                    "text": "As you know, for us, and as you think about the current client sweep balances, those sweeps we've largely said have behaved -- there are certain places that are similar where they're looking for yield-seeking behavior."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:24:41",
+                                    "text": "But then there's also a transactional nature to that cash itself."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:24:45",
+                                    "text": "And that's what you've seen bottom out."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:24:47",
+                                    "text": "So that's right now in the near term."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:24:49",
+                                    "text": "Over the long term, we're moving towards thinking about ways and in this new world, you actually have value of advice."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:24:55",
+                                    "text": "So if you talk all -- where do you work through a tokenized world?"
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:25:00",
+                                    "text": "How do you think of an on chain world where you can move assets quickly."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:25:04",
+                                    "text": "The same way you'd be able to move those liabilities quickly, we would be there to offer different types of products on the asset side."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:25:11",
+                                    "text": "So what kinds of things might exist on the lending side for on-chain advice?"
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:25:17",
+                                    "text": "And then how do you also move and think about all of those digital assets, be that things that are yield seeking or like we said on the asset side that you're also able to get advice."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:25:28",
+                                    "text": "So how do you actually act and execute."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:25:30",
+                                    "text": "So I think that as things move on, there's a lot of creative space in terms of the advice-driven model."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:25:38",
+                                    "text": "We do, as you know, currently also offer ways to move around cash that's currently yield-seeking in nature."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:25:58",
+                                    "text": "Steven Chubak, Wolfe Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevenchubak",
+                            "segments": [
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:25:59",
+                                    "text": "So Sharon, I was hoping you could speak to the Fed's new Basel III capital proposal."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:26:05",
+                                    "text": "And given you should benefit from long overdue changes, notably to the G-SIB surcharge calculation removal of double accounting in the stress test, how that might inform where you could be comfortable running on CET1 longer term versus, say, the older legacy framework?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sharonyeshaya",
+                            "segments": [
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:26:25",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:26:25",
+                                    "text": "So let's just take a step back and just talk about what's actually been proposed."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:26:29",
+                                    "text": "There are three proposals that I think about."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:26:31",
+                                    "text": "One, the models that obviously, we've put comments in II Basel and III G-SIB."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:26:38",
+                                    "text": "So first, taking G-SIB since that's the most obvious quantitative metric."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:26:42",
+                                    "text": "If you look at the 3.5% G-SIB bucket buffer that we were in at the end of the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:26:48",
+                                    "text": "That number in the new framework, as proposed currently would be 2.2%, and that gives you a sense of just the base in terms of the rebates from where you would be from G-SIB."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:26:58",
+                                    "text": "But as you know, very well, Steve, you'd also be in a position that you'd see RWA inflation associated with the Basel proposal."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:27:06",
+                                    "text": "And we would hope that there will also be some comments taken from the stress testing models in terms of PPNR and the way you think about income-based modeling sort of for fee-based assets and the Wealth Management business as well as expenses."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:27:20",
+                                    "text": "If you take all of that together, we would expect that we're modestly up here, either where we are today from capital neutral to modestly positive in terms of the overall amount of capital that we should have."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:27:35",
+                                    "text": "But we'll have to see to quantify that, really where all three of those land and the interplay between them."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:27:42",
+                                    "text": "In terms of the actual CET1 metric, you'll see that we are using excess capital."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:27:47",
+                                    "text": "We did see -- specifically, we had the relaxation or the change, I should say, the overall change of SLR."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:27:54",
+                                    "text": "We deployed SLR and leverage-based capital over the course of the quarter, and we continue to increase our RWAs to support our client base."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardpick",
+                            "segments": [
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:28:04",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:28:04",
+                                    "text": "The only thing I would add is that the firm view is that we hope to work well with the regulator, along with the rest of the group to get Basel finalized."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:28:17",
+                                    "text": "We have a window here and the big picture is let's put the puck on the ice once and for all."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:28:23",
+                                    "text": "And not everyone is going to get everything they want that's, by definition, the way these things would be."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:28:30",
+                                    "text": "But that take as much of the lot that is reasonable to balance that, which ensures ongoing stability amongst these firms, but also allows us to the pivotal role that we do in helping to power the real economy."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:28:48",
+                                    "text": "So with that in mind, it's absolutely critical that we keep the momentum going and we land this."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevenchubak",
+                            "segments": [
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:28:57",
+                                    "text": "That's great."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:28:57",
+                                    "text": "And for my follow-up, if I could just double click a little bit more into some of the organic growth opportunities."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:29:03",
+                                    "text": "You talked about leaning more heavily into markets."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:29:06",
+                                    "text": "We certainly saw a nice uptick in loan growth in the quarter."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:29:10",
+                                    "text": "Just want to get a better sense as we start to look under the new proposal, what are some opportunities that might be more compelling just given the strength of your capital position that you might be more inclined to lean into here?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardpick",
+                            "segments": [
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:29:22",
+                                    "text": "I think you just have to go to the business model as it exists."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:29:26",
+                                    "text": "The three segments, the TAMs are all growing at 2x GDP organically, and our share, depending on the space is somewhere between 10% and 15%."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:29:41",
+                                    "text": "So that alone, knowing what we do and getting after it is critical."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:29:46",
+                                    "text": "It's interesting when Sharon gave the earlier answer with respect to how the funnel is working."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:29:51",
+                                    "text": "That's an accelerating phenomenon inside of wealth."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:29:54",
+                                    "text": "But it also gives cause for the corporate coverage Officer and Investment Banking to talk to the CEO or talk to CFO and ask her how the stock administration plan is going and how employees feel about that."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:30:05",
+                                    "text": "And now their coverage under the Wealth Management model."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:30:08",
+                                    "text": "So there is a lot of really interesting work that can be done within the frame of the integrated firm."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:30:16",
+                                    "text": "I think the decisions with respect to how we deploy capital really has to be around client selection, where we think that there is a long-term reward and wallet setup that is appropriate against our risk parameters."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:30:34",
+                                    "text": "I'd also point out that the Investment Bank is really a global investment bank coming of age now."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:30:41",
+                                    "text": "If you see the growth that's been experienced in Asia, not just in Greater China."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:30:47",
+                                    "text": "And of course, Japan, where, as you know, we have a special relationship with our partners, MUFG, who own one-fourth of the firm, but also the growth we've seen in the re-equitization of India and then, of course, the AI connectivity that exists in Korea and Taiwan."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:31:03",
+                                    "text": "So too, we are now putting in incremental management strength in places like Germany and the core of Continental Europe, which is looking to reindustrialize given everything that's going on."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:31:17",
+                                    "text": "So being a global firm and doing it the way we've done it, but also to stick -- it's why I reiterated very simply in the opening that we stick to our strategic knitting, which is that we raise manage and allocate capital for institutions and individuals and that we keep it that way."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:31:35",
+                                    "text": "And on the organic front, assuming the economy continues to grow, we think we've got a ton of opportunity to put top line up and continue to carry margin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:31:50",
+                                    "text": "Brennan Hawken, BMO Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brennanhawken",
+                            "segments": [
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:31:53",
+                                    "text": "I'd love to circle back on some of the comments, one you made on cash."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:32:05",
+                                    "text": "You spoke to on-chain."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:32:08",
+                                    "text": "I don't know if you guys saw, but a competitor in the annual report, J.P. Morgan put out that they're planning to reduce some of the friction on brokerage cash."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:32:17",
+                                    "text": "Is it right that in your comments around on-chain that that's the direction you guys are thinking of going as far as reducing that friction?"
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:32:26",
+                                    "text": "And then relatedly, today, the 15th tax day tends to be a big event seasonally for you in your wealth business, how should we think about cash and then net new?"
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:32:40",
+                                    "text": "And what the expected impact is on that this year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sharonyeshaya",
+                            "segments": [
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:32:43",
+                                    "text": "Thanks so much, Brennan."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:32:44",
+                                    "text": "So going first, just to cash, we continue to offer our clients different ways to access cash, talk about cash, talk about the cash management."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:32:53",
+                                    "text": "And as we've talked about before, there are a lot of different places for people to think through."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:32:59",
+                                    "text": "And we have been talking to our clients around various cash management over time, just given what's gone on over the course of the last five years."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:33:08",
+                                    "text": "But we're obviously, as you know, always looking at ways to continue to enhance conversations that we have with various clients."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:33:15",
+                                    "text": "As it relates just to Tax Day and what we've seen so far this quarter, so far, right now, taxes are as we would have expected, but it's worth noting that from an SBL perspective, we've started the quarter strong."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:33:29",
+                                    "text": "So the lending growth that we've talked about even at the beginning of this year continues."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:33:34",
+                                    "text": "And we've put in a lot of resources towards lending products more broadly."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:33:40",
+                                    "text": "So digital tools, digital enhancement and using automation to be able to help with the paper backlog associated with some of the various lending products more broadly."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brennanhawken",
+                            "segments": [
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:33:54",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:33:55",
+                                    "text": "And Ted, you spoke to an adolescent moment for private credit, which I thought was an interesting way to put it."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:34:05",
+                                    "text": "You also flagged as a distributor, 1% of client assets in private credit, obviously, very small."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:34:12",
+                                    "text": "But curious, but you do have great touch points across your Wealth Management business."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:34:18",
+                                    "text": "And clearly, all the attention here is around wealth specifically given these vehicles."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:34:26",
+                                    "text": "What are you hearing from the field around the temperature on some of these non-traded BDCs."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:34:33",
+                                    "text": "Is the concern coming from more of the FA population or the investor side?"
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:34:39",
+                                    "text": "And is there any emerging signs of looking at other asset classes besides credit?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardpick",
+                            "segments": [
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:34:46",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:34:47",
+                                    "text": "Adolescent I mean to say sort of coming of age."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:34:54",
+                                    "text": "The asset clients did not exist."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:34:57",
+                                    "text": "And when the private lenders stepped in effectively in the place of the traditional Wall Street firms, it was new and of course, became part of the story for private and also public asset managers."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:35:11",
+                                    "text": "We have to remember that this class is real."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:35:16",
+                                    "text": "It's at anywhere between $1.5 trillion, $1.7 trillion, high yield, similar size, levered lending, similar size."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:35:23",
+                                    "text": "But the IG market, obviously, is enormously bigger at $13 trillion to $15 trillion."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:35:29",
+                                    "text": "So it's just one piece of the credit stack."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:35:33",
+                                    "text": "And the reality is that with spreads having widened out a bit, there is an institutional bid."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:35:41",
+                                    "text": "And we've seen this now in the last week where a number of the top asset managers have underwritten."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:35:49",
+                                    "text": "And we've been very happy to act as underwriter on some benchmark issuances, they have been actually two over the last couple of days, wherein the -- at the asset manager level, at the BDC level, our real capital has been raised at quite reasonable rates to help get at the refinancing phenomenon that will exist in the years ahead."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:36:15",
+                                    "text": "Now the reality is some asset managers are going to outperform other asset managers, and that's just the nature of product selection and diversification."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:36:24",
+                                    "text": "Part of the reason that the FAs do such a brilliant job with our clients is that they very much preach this idea of durably growing your portfolio in a risk-managed way, taking into account your liquidity needs in every imaginable scenario."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:36:43",
+                                    "text": "And then importantly, to think about how alts over time, over decades, generations and even lifetimes can be an additive part of your portfolio."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:36:56",
+                                    "text": "And even with that, through the decades of alt being introduced into the system."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:37:01",
+                                    "text": "This is going back to the financial crisis, through COVID through BREIT a number of years ago."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:37:09",
+                                    "text": "These products have sort of sustained the test of time."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:37:14",
+                                    "text": "And even now, the penetration is only 5%."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:37:18",
+                                    "text": "So on the one hand, it's material."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:37:20",
+                                    "text": "On the other hand, it is still an area of growth."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:37:23",
+                                    "text": "And the key is to be selective in how you've put that capital across different alternative selections, whether it's PE, private credit infrastructure, and do -- or just straight private equity and then real estate, the four big ones and how you have selected managers on a diversified basis on the basis of where they have expertise by sector, what their history is of deployment, what their history is of return on capital, and that is part of the learning."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:37:59",
+                                    "text": "And I think that has been taking place."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:38:01",
+                                    "text": "And the data point that I would put to you, which we've heard elsewhere to is that during the quarter, notwithstanding all of the press and discussion, the system was a better buyer of alts."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:38:19",
+                                    "text": "And so that is an important indicator that folks want to be participating at the right price with the right manager."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:38:28",
+                                    "text": "And then over time, the asset managers that perform will generate terrific results."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:38:33",
+                                    "text": "And the ones that perform less or -- less well will underperform, and that becomes part of the asset manager selection dynamic."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:38:51",
+                                    "text": "Devin Ryan, Citizens Bank."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "devinryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:38:54",
+                                    "text": "Question on Wealth Management."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:38:56",
+                                    "text": "Stocks obviously sold off several times during the quarter on AI feature announcements the customer cash sweep optimization."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:39:03",
+                                    "text": "I think to Dan's question was one of the events about other automation tools, I think, and just potential implications on revenue models."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:39:10",
+                                    "text": "So the market seems like it's currently weighing AI as a negative for wealth towards a risk."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:39:15",
+                                    "text": "And I suspect you don't agree with that."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:39:17",
+                                    "text": "So it'd just be great to hear more about your view on some of the biggest implications of AI on the business."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:39:23",
+                                    "text": "I know you guys have been investing for a number of years here."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardpick",
+                            "segments": [
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:39:27",
+                                    "text": "Yes, I want to weigh in on that one."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:39:29",
+                                    "text": "AI is our friend, okay?"
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:39:33",
+                                    "text": "It is just the latest generation of technology that is going to be part of the ecosystem."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:39:40",
+                                    "text": "And we're at an important moment."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:39:43",
+                                    "text": "We're working with Claude Mythos, the beta version, and we are looking at different places inside of infrastructure, where we will just continue to -- there'll just be continuous improvement and that's going to go on with the firms that have the history that we have of cybersecurity infrastructure as the number one priority."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:40:08",
+                                    "text": "This is not a new phenomenon."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:40:10",
+                                    "text": "What is new is that we are beginning to evolve from pure efficiency exercises where you could have effectively replacements of what might have been a call center or what might have been an operational function to automate routine tasks like moving money to something that over time becomes a productivity phenomenon."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:40:34",
+                                    "text": "And that efficiency and effectiveness transform is super compelling."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:40:42",
+                                    "text": "The efficiency you talked about, but what about the effectiveness where you can have the historical context as between the financial adviser and the client where she is well aware of the past interactions and how that might drive against certain market dynamics, future action."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:41:03",
+                                    "text": "And so that co-piloting, I think, is something that Jed Fin under the leadership of Andy Saperstein is spending a lot of time on where they effectively have corridors or super agents they are going to be working to drive, again, efficiency and effectiveness across the portfolio in wealth."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:41:24",
+                                    "text": "I'd also say that this phenomenon is taking place inside of our our equities business, where, as you know, we have a leadership business where we are able to take some of the complex questions that are asked, but sort of of the technical type and they can be answered directly by a client agent inside of the electronic trading platform."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:41:49",
+                                    "text": "And then, of course, there are the numerous examples inside of core infrastructure, where efficiency around classic operational flow and surveilling is a foot."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:42:01",
+                                    "text": "So there will be the continuous arms race of one AI platform versus another, but this is not new, and this is something we consider to be additive to what we have, which is world-class technology, world-class cyber defense and then the best trusted advisers sitting with the client."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:42:23",
+                                    "text": "That is ultimately, again, the secret sauce, whether it's the investment banker, the asset manager coverage Officer or importantly, the wealth management and financial adviser."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:42:33",
+                                    "text": "That is the key."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "devinryan",
+                            "segments": [
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:42:38",
+                                    "text": "I appreciate that color."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:42:39",
+                                    "text": "As a follow-up, I want to touch just on Asia, 45% of the firm sequential revenue improvement came from Asia."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:42:47",
+                                    "text": "It's only 16% of firm-wide revenues."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:42:48",
+                                    "text": "I know a lot of that delta is from prime brokerage, but can you just expand a bit on the momentum in Asia?"
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:42:56",
+                                    "text": "How sustainable is it further growth opportunity in the region, just given the big step-up we've been seeing here?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardpick",
+                            "segments": [
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:43:04",
+                                    "text": "Well, it's a question of people."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:43:06",
+                                    "text": "The person who runs Asia for Morgan Stanley is Gogo Leroy, who is a plus or minus three-decade veteran of the firm."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:43:18",
+                                    "text": "And he's one of the trusted leaders of the firm."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:43:23",
+                                    "text": "He is also the co-head of equities with Alan Thomas, and they've done a phenomenal job in equities."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:43:29",
+                                    "text": "But the Asia strategy has been one where we have really integrated the effort as between the bankers and the sales and trading unit inside of Institutional Securities for the last many years, there's a firm that has been a leader in Hong Kong from the '90s right through SARS and the handover and through recent years,"
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:43:54",
+                                    "text": "But the game changer for us, of course, was during the depths of the financial crisis to be effectively married to our friends at MUFG and the senior management team of the firm travels to Tokyo three, sometimes four, times a year to meet with our partners day in turn, join us, they have two seats on our board."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:44:17",
+                                    "text": "So we are deeply sconced in Japan with two ventures that were formed 20 years ago."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:44:25",
+                                    "text": "We expanded our capability across our research, integrating the research and equities trading platform now we help MUFG monetize through the old Bank of Tokyo, foreign exchange spot flow, which is incredibly powerful."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:44:41",
+                                    "text": "So this is one of the classic cases where a great idea somewhat out of necessity was nurtured through management teams through the years of Mr. Gorman and now this management team has really gone even further to think about what Align 3.0 could look like, which is to really tap into the demography and opportunity that's inside of Japan."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:45:08",
+                                    "text": "So the ecosystem works."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:45:10",
+                                    "text": "We also have a world-class wealth business inside of Hong Kong that caters to the Asia Pac region."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:45:15",
+                                    "text": "That's quietly a $1 billion business."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:45:17",
+                                    "text": "And then the last piece I'd say is some of this is location strategy."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:45:22",
+                                    "text": "We decided years ago to exit a number of places."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:45:26",
+                                    "text": "We exited the Russia ecosystem."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:45:29",
+                                    "text": "We lightened up on non-core parts of the emerging world."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:45:35",
+                                    "text": "But we really doubled down on places like Korea and Taiwan and then importantly, in India, where we not only have 15,000 people as an infrastructure phenomenon, but we have a world-class investment banking trading business."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:45:50",
+                                    "text": "So this is not sort of the region du jour, this is a region where we've had a leadership position."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:46:00",
+                                    "text": "Actually, I think we've attracted some incremental competition into the space."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:46:04",
+                                    "text": "So in a way that actually makes the challenge harder now. because I think people have seen the success, but that's the nature of our business, and we just keep on going."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:46:13",
+                                    "text": "As these countries re-equitize, they take great companies and they want to list them and they want to effectively also deal with the issues around a lack of energy independence or where they sit in the AI ecosystem."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:46:27",
+                                    "text": "You can expect some very interesting M&A and hybrid activity."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:46:31",
+                                    "text": "And that's right in the sweet spot for corporate finance coverage."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:46:36",
+                                    "text": "So we like that region very much, and we like the growth potential and it's, of course, also very closely risk-managed."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:46:48",
+                                    "text": "Glenn Schorr, Evercore."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "glennschorr",
+                            "segments": [
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:46:53",
+                                    "text": "I wonder if we could talk about and equity pipeline for a second, usually when the markets are this strong."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:47:04",
+                                    "text": "It's a little bit better, but I know it's building, and I know there's some really big ones out there that might -- that are talked about coming."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:47:10",
+                                    "text": "But thought one of the interesting angles on this was also that it seems like some of these big IPOs are very partial towards having a big retail allocation."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:47:23",
+                                    "text": "And just curious if you thought that's true, how you use E-TRADE as part of your selling process?"
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:47:31",
+                                    "text": "And then just talk about the overall pipeline in general would be helpful."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:47:34",
+                                    "text": "So appreciate that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sharonyeshaya",
+                            "segments": [
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:47:36",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:47:37",
+                                    "text": "So it's a great question."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:47:38",
+                                    "text": "And I think that you do continue to see the democratization sort of products more broadly."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:47:45",
+                                    "text": "That's one of the reasons when you actually think about the acquisition of Equity Zen and what we're trying to do, right?"
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:47:51",
+                                    "text": "So a place where there's stuff within the private domain that's actually already beginning to transact."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:47:58",
+                                    "text": "We see that as a technology that can help us."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:48:01",
+                                    "text": "We have already begun to offerings come through that platform, and we would expect that to continue."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:48:08",
+                                    "text": "So that is a market, as you know, it's growing."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:48:11",
+                                    "text": "There are a lot of places within the retail channel, the different companies are looking to attract, and we have that channel and those capabilities. you have it already existing on the adviser side, you have an existing to some degree when you think about the underlying E-TRADE side, but what you really need is to make sure that you also have the private market ecosystem necessarily before you see an IPO come through the marketplace that you're able to have different access and different corporate relationships."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:48:43",
+                                    "text": "And those are the pieces that Jed and Andy have really begun to lay the foundation and build over time."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:48:50",
+                                    "text": "So it's not just one thing."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:48:51",
+                                    "text": "I'd say that it's a build across the other."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:48:53",
+                                    "text": "And I think we have that offering to many of these companies that are looking for ability to transact within retail."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "glennschorr",
+                            "segments": [
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:49:02",
+                                    "text": "And do you have any numbers that you could throw at the pipeline or some soft details, we've been all been waiting for years on the sponsor-led pipeline, but in general, it feels like a backdrop that should be improving."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:49:15",
+                                    "text": "Just curious on your take."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardpick",
+                            "segments": [
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:49:18",
+                                    "text": "Yes, Glenn, what I'd say on that is, as you know, the PE firms are sitting on $1 trillion plus of dry powder."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:49:27",
+                                    "text": "There are 1,500 companies plus that are privately held with an average duration of five years that are worth $1 billion plus."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:49:39",
+                                    "text": "And the entire ecosystem of private companies, hard to know."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:49:43",
+                                    "text": "Are they worth $3 trillion or $5 trillion, but there were multiple trillions."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:49:47",
+                                    "text": "And so the question now is, do they come and how do the markets feel?"
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:49:52",
+                                    "text": "And I think the reality is I give you a balanced answer on this."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:49:58",
+                                    "text": "I think that on the one hand, you see the earnings power of the large-cap group, the balance sheets and the earnings growth."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:50:08",
+                                    "text": "And of course, now if the war is contained, 7,000 S&P and NASDAQ working its way back to."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:50:16",
+                                    "text": "So pretty constructive backdrop."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:50:20",
+                                    "text": "The fact is that the sponsors, as you know, would like to crystallize some of this portfolio, especially the publicly traded ones so they can keep this process going of effectively deploying and raising."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:50:32",
+                                    "text": "I do think that not every company is going to be able to make it as an IPO in this environment."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:50:41",
+                                    "text": "There's going to be some selection."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:50:43",
+                                    "text": "And what we're seeing is that the largest asset managers, the largest private equity firms, some of whom have very high-quality companies are likely to be the first to move."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:50:55",
+                                    "text": "And the data point I'd give you is that there are increased numbers of bake-offs with sponsors."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:51:02",
+                                    "text": "And again, think of it the way Dan Simkowitz would describe it is think about sort of corporates think about public asset managers, private asset managers."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:51:11",
+                                    "text": "There's effectively competition and horizontal to see where capital clears is the way I'd put it."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:51:19",
+                                    "text": "And a number of these bake-offs are two track, can we make a sale or can we list?"
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:51:26",
+                                    "text": "And I think if we can get to a period now where we resume some of the narrative that we had going into 2026, which was a very strong one."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:51:36",
+                                    "text": "I think what you'll see is effectively the resumption of pipeline hitting the marketplace, whether it's through outright sales to other sponsors or likely to strategics or partial sales through IPOs, which is kind of a call that we collectively made going into the year."
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:51:57",
+                                    "text": "But I do think there is some selection."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:52:01",
+                                    "text": "There are going to be mid-cap or small and mid-cap companies that aren't going to be ready to make it as public companies because the reality is that the bar is very high for public manager and investors, as you know, against the resiliency that's been demonstrated across sectors in the C-suite through COVID and now this period."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:52:27",
+                                    "text": "So the comps in a sense are tougher."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:52:31",
+                                    "text": "But I do think that the desire for private equity sponsors to begin steadfastly to liquefy chunks of their portfolio in order to get to the next, which is to deploy capital into the next leg of the cycle."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:52:47",
+                                    "text": "I think that has increased."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:52:49",
+                                    "text": "And I think what you should expect to see is a reasonable drumbeat of leading sponsor and leading companies hitting either the private or public markets if the macro environment permits."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:53:07",
+                                    "text": "Mike Mayo, Wells Fargo Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mikemayo",
+                            "segments": [
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:53:16",
+                                    "text": "Can you elaborate more on the financing business within trading?"
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:53:21",
+                                    "text": "I assume that's for both private credit and liquid markets, and that's just been growing so much the last year for this decade and a comment on the resiliency of that."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:53:33",
+                                    "text": "Does that mean trading is less volatile than it used to be or if and when we get a bear market, does this shrink back down?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sharonyeshaya",
+                            "segments": [
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:53:42",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:53:42",
+                                    "text": "Thank you so much, Mike, for the question."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:53:45",
+                                    "text": "There is a stabilizer, I would say, over the course of the last 10 years."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:53:49",
+                                    "text": "I mean you've been covering us nearly two decades, I think."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:53:53",
+                                    "text": "The last decade in fixed income has been marked by refocusing our business on clients and also creating durable sources of revenue."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:54:01",
+                                    "text": "What you point out to is one of those sources of revenue."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:54:05",
+                                    "text": "It is, to some degree, the intent is to be more stable on a balanced business."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:54:10",
+                                    "text": "But as Ted said, it is a credit risk business."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:54:13",
+                                    "text": "So overall, all of those types of products are looking at underlying credit, looking at counter-party risk, understanding both risk limits as well as the diversification, the structural protections that you might have, the various haircuts."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:54:28",
+                                    "text": "What I think is important, specifically about the private credit business we started the call is that you also have this ability to look down on a loan-by-loan basis and we have the ability to both mark and margin across that."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:54:40",
+                                    "text": "So there's a lot there within the ecosystem."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:54:43",
+                                    "text": "But yes, that has been a stabilizing factor within our fixed income revenue results."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardpick",
+                            "segments": [
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:54:47",
+                                    "text": "What I would add to that is I think the durability of the lending business is good."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:54:52",
+                                    "text": "Of course, it kind of speaks to the proposition around valuation is repeatable P&L."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:55:01",
+                                    "text": "But one of the things that Sharon and I have observed over the last number of quarters, the leadership groups in both and this is, I think, part of your underlying question, Mike, as well, in equities and fixed income have both really looked to try to build a well-governed classic trading business, effectively the moving of inventory market making, taking the world-class content that Katy Huberty has and getting it to clients in all kinds of different forms, not just traditional big conferences, but finding curated ways to get institutions to effectively act on bespoke ideas in a moment where you had to take a view when we had so-called Good Vol at the beginning of the year, and we have the content available for you to express that view."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:55:59",
+                                    "text": "And then we effectively take that content and offer market access."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:56:05",
+                                    "text": "And that market access is to be on the cash desk where the equities guys did a fantastic job."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:56:12",
+                                    "text": "And then importantly, in the derivatives business, that has really grown into a classic market-making, risk management business around Morgan Stanley's content."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:56:24",
+                                    "text": "Similarly, in fixed income, again, contain risk alongside of -- largely it being a financing business, but doing that around clients wanting to express a view."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:56:37",
+                                    "text": "So one of the things we kind of look at is having enough of the durable financing revenues throughout these businesses, and by the way, similarly in Wealth Management."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:56:47",
+                                    "text": "There is an element of wanting to expand the lending product, but also we're looking very closely at DARTs and other indicators of just transaction activity, whether it's in cash form or derivatized form."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:56:59",
+                                    "text": "And the answer is we want both because there are going to be periods where the markets are not going to be conducive to activity where either it will be risk off or just people sort of set in what they want to do, in which case, the financing revenues are the kind of durable P&L that allow you to sort of sustain the balance of the firm."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:57:21",
+                                    "text": "But at the same time, we want to have the right levels of activity around times when Morgan Stanley content matters."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:57:30",
+                                    "text": "When we're delivering something that actually is differentiated and importantly can be acted upon."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:57:35",
+                                    "text": "And then we wish to try to find a way to express that through liquid markets and market access."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:57:44",
+                                    "text": "So it's an excellent question because I think one doesn't want to go too far to one end of the continuum or the other."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:57:51",
+                                    "text": "But the fact that we really have built this financing business with some of our smartest people throughout the firm and that we have these credits as well structured and focused on as we have over the last number of years allows us to have an interesting activities based business alongside of it."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:58:10",
+                                    "text": "And that, again, is not just in the Institutional Securities business, very much in the wealth business as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mikemayo",
+                            "segments": [
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:58:17",
+                                    "text": "Sticking to that topic of risk and following up on the other question. all I have are the headlines in the paper about Anthropic and the Mythos model."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:58:30",
+                                    "text": "And the article said only a few players had that model."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:58:36",
+                                    "text": "It sounds like you said you have the beta version of the Anthropic Mythos model."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:58:42",
+                                    "text": "And again, the articles said that you guys were summing down to D.C. and that people are extremely concerned."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:58:53",
+                                    "text": "And you say AI is your friend and you should be a beneficiary, not a victim."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:58:58",
+                                    "text": "But I'm just wondering about the cyber risk and how that may have increased and what extra steps you're taking now that you're looking to the model if you're allowed to disclose what you've learned?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardpick",
+                            "segments": [
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:59:10",
+                                    "text": "Well, we have the regular way meetings in Washington, the Financial Services Forum."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:59:19",
+                                    "text": "So we happen to have been down there, and the press as reported, we all got together."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:59:25",
+                                    "text": "This is not new."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:59:25",
+                                    "text": "We've gotten together before cyber resiliency, as you know, has been a top priority at this firm and other firms."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:59:32",
+                                    "text": "And yes, we are permissioned on -- I think the official name is Claude Mythos Preview."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:59:41",
+                                    "text": "And certainly, the reality is that cyber risk is in the ecosystem, Mike, as you know, an increasing threat broadly."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:59:58",
+                                    "text": "And so our ability to, along with others, I assume, continue to act a stalwart defense in our industry is important."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "01:00:13",
+                                    "text": "So we will, I would imagine, collectively get better via that, and then there will be other competitive products."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "01:00:21",
+                                    "text": "This is another step in kind of the long tail technology transformation that we've been talking about that is once in a generation, and now it's here."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "01:00:32",
+                                    "text": "And as you've heard others say, cyber resiliency is a top priority at institutions like ours across all of our businesses."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "01:00:43",
+                                    "text": "And if the ecosystem risk is likely increasing because of the quality and muscularity of the model than we do need to get our gloves up and take it to another level, and that's exactly what you'd expect, and we very much intend to do so."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "01:01:02",
+                                    "text": "But I want to say on the back end, that a lot of the good that AI is going to bring both as an efficiency and effectiveness matter should not get dismissed because that's an important phenomenon that's going to continue to transform this firm."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L431",
+                                    "time": "01:01:24",
+                                    "text": "Erika Najarian, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "erikanajarian",
+                            "segments": [
+                                {
+                                    "sync_id": "L432",
+                                    "time": "01:01:29",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "01:01:29",
+                                    "text": "Sorry to prolong an already long call, but just wanted to ask one question?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardpick",
+                            "segments": [
+                                {
+                                    "sync_id": "L434",
+                                    "time": "01:01:35",
+                                    "text": "Erika, for you. we're very happy to take that last question."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "01:01:43",
+                                    "text": "You stepped in there, you stepped in there."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "01:01:45",
+                                    "text": "What was that $25 ago."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "erikanajarian",
+                            "segments": [
+                                {
+                                    "sync_id": "L437",
+                                    "time": "01:01:51",
+                                    "text": "Hopefully, some people are still listening."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "01:01:53",
+                                    "text": "So anyway, here's my question"
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "01:01:56",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "edwardpick",
+                            "segments": [
+                                {
+                                    "sync_id": "L440",
+                                    "time": "01:01:56",
+                                    "text": "It may just be you and me, but I'm good."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "erikanajarian",
+                            "segments": [
+                                {
+                                    "sync_id": "L441",
+                                    "time": "01:01:58",
+                                    "text": "I know exactly."
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "01:01:59",
+                                    "text": "We're good."
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "01:02:00",
+                                    "text": "We're good."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "01:02:01",
+                                    "text": "You talked about organic growth opportunities in wealth you talked about broad-based drivers for NNA."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "01:02:09",
+                                    "text": "You talked about AI being your friend and you talked about advisers really being empowered by AI."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "01:02:16",
+                                    "text": "As we think about the pretax margin of 30% in a quarter where wealth comp had some upward pressure, should we think about the low 30s as sort of a high level where you can sustain?"
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "01:02:32",
+                                    "text": "Or is there potential for upward pressure given all of the dynamics that you mentioned?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sharonyeshaya",
+                            "segments": [
+                                {
+                                    "sync_id": "L448",
+                                    "time": "01:02:40",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "01:02:41",
+                                    "text": "Thank you so much for the question, Erika, and thank you for noting all the places that we're investing."
+                                },
+                                {
+                                    "sync_id": "L450",
+                                    "time": "01:02:46",
+                                    "text": "We reaffirmed our targets at 30% in the strategy deck."
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "01:02:52",
+                                    "text": "And we did that for good reason, mainly because we want to be in a position that we can invest."
+                                },
+                                {
+                                    "sync_id": "L452",
+                                    "time": "01:02:58",
+                                    "text": "And so we've never really managed the margin quarter-by-quarter."
+                                },
+                                {
+                                    "sync_id": "L453",
+                                    "time": "01:03:02",
+                                    "text": "We've said that multiple quarters."
+                                },
+                                {
+                                    "sync_id": "L454",
+                                    "time": "01:03:04",
+                                    "text": "We always said when we were below 30% that could cut our way very quickly to a 30% margin."
+                                },
+                                {
+                                    "sync_id": "L455",
+                                    "time": "01:03:11",
+                                    "text": "But for us, what's most important is that we're constantly investing and there are so many places within this best business to invest, and it's paying off."
+                                },
+                                {
+                                    "sync_id": "L456",
+                                    "time": "01:03:19",
+                                    "text": "And over time, we'll continue to move up the margin on its own organically."
+                                },
+                                {
+                                    "sync_id": "L457",
+                                    "time": "01:03:25",
+                                    "text": "The most important thing for us is to continue to put dollars to work to service both our clients and advisers and continue to be a category of one in this business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L458",
+                                    "time": "01:03:36",
+                                    "text": "Ladies and gentlemen, this concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L459",
+                                    "time": "01:03:40",
+                                    "text": "Thank you, everyone, for participating."
+                                },
+                                {
+                                    "sync_id": "L460",
+                                    "time": "01:03:42",
+                                    "text": "You may now disconnect, and have a great day."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

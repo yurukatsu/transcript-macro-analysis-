@@ -1,0 +1,75 @@
+{
+    "EventId": 16714303,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Union Pacific Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T19:35:47.230000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T12:45:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T12:45:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "0C22AF76-B6C6-4E88-A63B-11B99711D0D3",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Union Pacific Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UNP.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T12:45:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774078293",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T14:45:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7C0FC9C3-3CD0-4972-B8D0-3E1B69A5C6AD"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:45:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6C3B286B-A365-4A01-ADDA-DC7D5690F02C"
+    },
+    "Transcript": {
+        "TranscriptId": "7C414E7B-C8F8-499F-817E-B4AE1D5802AF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16703305,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Getty Realty Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T19:48:58.500000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T18:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T18:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Getty Realty Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GTY.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T18:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T20:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "137720ED-4D50-4E9E-8691-61D2DEA69C20"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-21T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AA6B141D-3519-4E1D-BC69-47C438AB9F82"
+    },
+    "Transcript": {
+        "TranscriptId": "E410B1A5-E197-4168-AA4B-4DEC736EAC2A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16724119,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Bank of Marin Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T17:49:57.157000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T15:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T15:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bank of Marin Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BMRC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T17:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "320EF9B0-7F28-4AFB-BE02-C27D914BF34D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T17:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "89ED32D8-66F5-4820-9AAC-930AA4EDC6A6"
+    },
+    "Transcript": {
+        "TranscriptId": "07E06052-5F29-4EDF-A078-9491E790A7B3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

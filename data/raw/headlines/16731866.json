@@ -1,0 +1,71 @@
+{
+    "EventId": 16731866,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Gentherm Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T18:48:46.307000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Gentherm Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "THRM.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774074018",
+        "Password": "13759979",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9908C8CC-DE0C-4096-A7ED-ED2BA2B3A3D2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F988CDDD-21A8-4A8B-87E1-E4152B40130A"
+    },
+    "Transcript": {
+        "TranscriptId": "C8F08291-EEEE-4623-86B3-7DF1EF84B9C5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

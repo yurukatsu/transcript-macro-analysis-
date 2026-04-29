@@ -1,0 +1,64 @@
+{
+    "EventId": 16720226,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Boeing Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T19:50:24.080000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "AD9D6440-290B-42B5-8102-00A47550A176",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Boeing Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BA.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0516C8BF-DEDE-4ACC-BB5F-AD31142DDEA4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2A1CD531-31BA-4715-95A4-F4492BCC322B"
+    },
+    "Transcript": {
+        "TranscriptId": "A47A7CD0-E154-4D29-A519-5D7A93927280",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

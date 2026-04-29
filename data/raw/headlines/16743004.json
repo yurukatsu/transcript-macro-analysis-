@@ -1,0 +1,60 @@
+{
+    "EventId": 16743004,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Lightbridge Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T04:27:05.193000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T20:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T20:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Lightbridge Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LTBR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T22:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "39C24D2B-E660-4C38-BC07-3C1B00DCD12F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AD8AA244-43B2-4819-A1E6-64DCA2B97BE3"
+    },
+    "Transcript": {
+        "TranscriptId": "D87259A9-49C2-4AA5-873F-D54141BC77A1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

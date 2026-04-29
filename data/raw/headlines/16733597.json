@@ -1,0 +1,71 @@
+{
+    "EventId": 16733597,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "ASP Isotopes Inc Business Update Conference Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-13T15:09:07.083000",
+    "Duration": {
+        "StartDateTime": "2026-04-13T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-13T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "ASP Isotopes Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ASPI.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-13T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-6469682525",
+        "Password": "5073116#",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-13T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "367765B0-B955-4E12-8ED0-D0B332927F75"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-14T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C010FCAE-41AB-4087-8475-46BBC0AC57DE"
+    },
+    "Transcript": {
+        "TranscriptId": "B25EEA2D-FEDF-45CD-8768-43675D058612",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

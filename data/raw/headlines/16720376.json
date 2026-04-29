@@ -1,0 +1,71 @@
+{
+    "EventId": 16720376,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Surgepays Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-14T22:45:36.190000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Surgepays Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SURG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062",
+        "Password": "395490",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "28410927-AB51-4C3A-9BAB-1ECBEFA69633"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-15T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "25C53FC4-4D0A-4E29-A614-336B8182EB91"
+    },
+    "Transcript": {
+        "TranscriptId": "F926C831-7857-4857-AC7A-DEC6401CB575",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

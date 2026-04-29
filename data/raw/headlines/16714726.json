@@ -1,0 +1,64 @@
+{
+    "EventId": 16714726,
+    "EventType": "ConferencePresentations",
+    "Name": "Home Depot Inc at JPMorgan Retail Round Up",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-10T03:20:19.873000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "48D2814C-94CD-4BA7-BB95-968D8F6F36A8",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Home Depot Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HD.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "838AFB60-AB47-4F7A-9450-087683F3CB98"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E8CBD20F-8E12-4284-83F3-BD1ED7F8C15C"
+    },
+    "Transcript": {
+        "TranscriptId": "FAD319CD-24EC-4070-8695-D6A2483BE209",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

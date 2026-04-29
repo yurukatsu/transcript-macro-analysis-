@@ -1,0 +1,64 @@
+{
+    "EventId": 16721266,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Newmont Corporation Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T03:50:56.553000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "62C3070D-21E3-4A4E-BB40-7680CEA13ADE",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Newmont Corporation",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NEM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B133430F-ED52-40FF-8532-582B4EEC5DE1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F09DFCDB-6B78-44FF-813F-AA550E654C90"
+    },
+    "Transcript": {
+        "TranscriptId": "14D38C24-B123-45EA-89D4-B5A47526B593",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

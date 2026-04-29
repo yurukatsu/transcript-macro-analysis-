@@ -1,0 +1,59 @@
+{
+    "EventId": 16743030,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Purple Innovation Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T20:45:56.800000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Purple Innovation Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PRPL.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "7609054",
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "241146BB-D517-4B41-9D47-E45D30A6AD08"
+    },
+    "Transcript": {
+        "TranscriptId": "89A402F4-FE50-4FC6-8D17-882F8545E616",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

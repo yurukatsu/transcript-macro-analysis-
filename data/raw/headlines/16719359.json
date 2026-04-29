@@ -1,0 +1,64 @@
+{
+    "EventId": 16719359,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Gentex Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T17:50:43.147000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "B0A28741-E3D7-4570-AE38-9172E5ED6498",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Gentex Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GNTX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "36C5B0B8-D60B-4CEF-84A3-F23D811B6611"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "44987B8B-F0FE-424A-9D97-49C8755E7884"
+    },
+    "Transcript": {
+        "TranscriptId": "2D010286-4B61-4D62-BDD9-529025944EEF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

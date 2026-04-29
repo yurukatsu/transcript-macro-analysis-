@@ -1,0 +1,60 @@
+{
+    "EventId": 16709787,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Parke Bancorp Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T20:50:53.820000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Parke Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PKBK.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C03764C2-3DF2-4123-B61A-5233C4943C09"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-21T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9E0533B5-7DD8-48D0-93DC-55C6012C79E4"
+    },
+    "Transcript": {
+        "TranscriptId": "7F417E24-C8D7-4AA8-BD10-8ADA0F4CAE43",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16716040,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Axe Compute Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-03T16:21:56.460000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Axe Compute Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AGPU.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-2532158782",
+        "Password": "09741",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "82D781B1-A3BC-4D5A-ABB0-FD78FEC5DAB8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "96AAFD9C-EEAA-46B4-A22E-AF5A4DADC331"
+    },
+    "Transcript": {
+        "TranscriptId": "BBD4277B-BC20-42BA-9A26-3B83C6FC88A0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

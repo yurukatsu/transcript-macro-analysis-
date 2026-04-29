@@ -1,0 +1,75 @@
+{
+    "EventId": 16718369,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 NewMarket Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T07:20:58.633000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T19:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T19:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "3AC621A7-BB96-49C6-BBA6-5255B07DA508",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "NewMarket Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NEU.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T19:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062",
+        "Password": "293886",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "893F28FA-8ADD-4724-9166-3D185517142D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3CE107E9-5449-4D58-928B-939803B3E26F"
+    },
+    "Transcript": {
+        "TranscriptId": "8E9A3987-38F3-4427-BFE6-925D407FE64B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16707578,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 State Street Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T05:25:39.123000",
+    "Duration": {
+        "StartDateTime": "2026-04-17T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-17T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "CA6261C4-0DCD-4E56-9BA7-0B4A3F63EA6C",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "State Street Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "STT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8053090220",
+        "Password": "68683#",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6D37013E-0556-4146-B484-D0E43C405E91"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-18T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "863DFD3A-3381-4968-9BB6-573E0E1F8A34"
+    },
+    "Transcript": {
+        "TranscriptId": "4BE4134A-8564-4694-B31D-7B38BA71995B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

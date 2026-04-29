@@ -1,0 +1,71 @@
+{
+    "EventId": 16731403,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Liberty Energy Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T06:46:58.210000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Liberty Energy Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LBRT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8332552827",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2B289604-4DA5-40C4-BC7C-0357C3E2EDB2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "74214823-C4D2-4320-99C5-31CCAEAF303C"
+    },
+    "Transcript": {
+        "TranscriptId": "2D7AF8B5-7A92-4B19-812E-6CE18C2249ED",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

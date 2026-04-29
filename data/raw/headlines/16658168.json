@@ -1,0 +1,64 @@
+{
+    "EventId": 16658168,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Hewlett Packard Enterprise Co Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-02T20:25:38.017000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "C91F1E8E-DC23-4DED-AF8D-1CA4AD60DC92",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Hewlett Packard Enterprise Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HPE.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8129B024-EBCF-4E89-9BF0-F37637BD7E38"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-01T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "23A1BBBA-4125-4D7E-9411-6CEA5BFB569E"
+    },
+    "Transcript": {
+        "TranscriptId": "4CBDD3A2-37AF-4959-BB74-5DB179F66D69",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

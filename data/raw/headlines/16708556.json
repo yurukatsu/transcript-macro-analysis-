@@ -1,0 +1,75 @@
+{
+    "EventId": 16708556,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2026 Constellation Brands Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T15:17:08.870000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "07E0D704-5A3F-42C5-A7DC-A5779D7D47B1",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Constellation Brands Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "STZ.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774079121",
+        "Password": "13759056",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2FEE7A5E-9747-4A24-B2C7-E3BEBC8AECA3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4989E04D-B2F6-438B-93CB-80749B276475"
+    },
+    "Transcript": {
+        "TranscriptId": "1050F572-80E4-4887-88E9-765D04DC44B3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

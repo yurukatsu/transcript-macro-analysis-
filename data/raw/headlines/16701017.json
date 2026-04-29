@@ -1,0 +1,64 @@
+{
+    "EventId": 16701017,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "MSCI Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T20:50:53.573000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T18:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T18:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "DC082A6F-5C7B-4EC0-9BE0-F58BCB4D05BB",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "MSCI Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MSCI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T18:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T20:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D158AF0D-B376-4B3F-8A18-F09D8B63F6A0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-21T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "646E5833-7806-462D-81B7-6FD3CF17DBD3"
+    },
+    "Transcript": {
+        "TranscriptId": "CBDEFA8B-DAA3-49E1-B8B2-2356274ED2E3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

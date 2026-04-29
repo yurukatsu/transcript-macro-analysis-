@@ -1,0 +1,75 @@
+{
+    "EventId": 16195905,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 M&T Bank Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-15T16:20:52.647000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "37542A46-16D8-4043-AF44-4F7BB35DC5A0",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "M&T Bank Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MTB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8003477315",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F4EC7469-E2B2-4F28-8156-E4F0E7356D58"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6A2234DF-2CB6-4A3F-91F3-8278DCA04BEC"
+    },
+    "Transcript": {
+        "TranscriptId": "6E1D6F1C-B0CC-42E6-88AA-5E9EE0C386A6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

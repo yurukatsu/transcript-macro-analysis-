@@ -1,0 +1,64 @@
+{
+    "EventId": 16632993,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Philip Morris International Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T18:40:51.220000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "8EE0EBA6-F466-4975-8D32-0562F8775C4B",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Philip Morris International Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4E84BB68-6B82-4783-9A72-E16B636A6024"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9CB71238-966E-4249-911D-C74AC93DC5D0"
+    },
+    "Transcript": {
+        "TranscriptId": "277FCE6F-04AF-4E80-A1A3-D9121D7F61B2",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

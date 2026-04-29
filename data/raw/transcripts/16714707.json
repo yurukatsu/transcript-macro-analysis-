@@ -1,0 +1,3283 @@
+{
+    "event_id": "16714707",
+    "last_edited": "2026-04-29T08:57:19Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140581717455\nEvent Name: Q1 2026 T-Mobile US Inc Earnings Call\nEvent Date: 2026-04-28T20:30:00 UTC\n\nP: Operator;;\nC: Quan Yao;T-Mobile US Inc;Senior Vice President of Investor Relations\nC: Srinivasan Gopalan;T-Mobile US Inc;President and Chief Executive Officer\nC: Peter Osvaldik;T-Mobile US Inc;Chief Financial Officer, Executive Vice President\nC: Michael Katz;T-Mobile US Inc;Chief Business & Product Officer\nC: Andre Almeida;T-Mobile US Inc;President - Growth and Emerging Businesses\nC: John Saw;T-Mobile US Inc;President - Technology\nP: Craig Moffett;Moffettnathanson LLC;Analyst\nP: Samuel McHugh;Exane Bnp Paribas;Analyst\nP: John Hodulik;UBS AG;Analyst\nP: Michael Rollins;Citibank Cameroon SA (Douala Branch);Analyst\nP: Sean Diffley;Morgan Stanley;Analyst\nP: Kannan Venkateshwar;Barclays Services Corp;Equity Analyst\nP: Michael Ng;Goldman Sachs Group Inc;Analyst\nP: Peter Supino;Wolfe Research LLC;Equity Analyst\nP: Sebastiano Petti;JPMorgan Chase & Co;Analyst\nP: Brandon Nispel;KeyBanc Capital Markets Inc;Analyst\nP: Timothy Horan;Oppenheimer & Co Inc;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "quanyao": {
+                "id": "quanyao",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "T-Mobile US Inc",
+                "position": "Senior Vice President of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "srinivasangopalan": {
+                "id": "srinivasangopalan",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "T-Mobile US Inc",
+                "position": "President and Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "peterosvaldik": {
+                "id": "peterosvaldik",
+                "first_name": "Peter",
+                "last_name": "Osvaldik",
+                "company_name": "T-Mobile US Inc",
+                "position": "Chief Financial Officer, Executive Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "michaelkatz": {
+                "id": "michaelkatz",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "T-Mobile US Inc",
+                "position": "Chief Business & Product Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "andrealmeida": {
+                "id": "andrealmeida",
+                "first_name": "Andre",
+                "last_name": "Almeida",
+                "company_name": "T-Mobile US Inc",
+                "position": "President - Growth and Emerging Businesses",
+                "identified": true,
+                "organizer": true
+            },
+            "johnsaw": {
+                "id": "johnsaw",
+                "first_name": "John",
+                "last_name": "Saw",
+                "company_name": "T-Mobile US Inc",
+                "position": "President - Technology",
+                "identified": true,
+                "organizer": true
+            },
+            "craigmoffett": {
+                "id": "craigmoffett",
+                "first_name": "Craig",
+                "last_name": "Moffett",
+                "company_name": "Moffettnathanson LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "samuelmchugh": {
+                "id": "samuelmchugh",
+                "first_name": "Samuel",
+                "last_name": "McHugh",
+                "company_name": "Exane Bnp Paribas",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "johnhodulik": {
+                "id": "johnhodulik",
+                "first_name": "John",
+                "last_name": "Hodulik",
+                "company_name": "UBS AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelrollins": {
+                "id": "michaelrollins",
+                "first_name": "Michael",
+                "last_name": "Rollins",
+                "company_name": "Citibank Cameroon SA (Douala Branch)",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "seandiffley1": {
+                "id": "seandiffley1",
+                "first_name": "Sean",
+                "last_name": "Diffley",
+                "company_name": "Morgan Stanley",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "kannanvenkateshwar": {
+                "id": "kannanvenkateshwar",
+                "first_name": "Kannan",
+                "last_name": "Venkateshwar",
+                "company_name": "Barclays Services Corp",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelng": {
+                "id": "michaelng",
+                "first_name": "Michael",
+                "last_name": "Ng",
+                "company_name": "Goldman Sachs Group Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "petersupino": {
+                "id": "petersupino",
+                "first_name": "Peter",
+                "last_name": "Supino",
+                "company_name": "Wolfe Research LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "sebastianopetti": {
+                "id": "sebastianopetti",
+                "first_name": "Sebastiano",
+                "last_name": "Petti",
+                "company_name": "JPMorgan Chase & Co",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "brandonnispel": {
+                "id": "brandonnispel",
+                "first_name": "Brandon",
+                "last_name": "Nispel",
+                "company_name": "KeyBanc Capital Markets Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "timothyhoran": {
+                "id": "timothyhoran",
+                "first_name": "Timothy",
+                "last_name": "Horan",
+                "company_name": "Oppenheimer & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:48",
+                                    "text": "(Operator Instructions) After today’s presentation, there will be an opportunity to ask questions."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:01:02",
+                                    "text": "(Operator Instructions) You may also submit a question via X by sending a post to @T-MobileIR or @Srinigopalan using number TGTM-US."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:13",
+                                    "text": "I would now like to turn the conference over to Quan Yao, Senior Vice President of Investor Relations for T-Mobile US."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:21",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:22",
+                                    "text": "Good afternoon, and welcome to T-Mobile's First Quarter 2026 Earnings Call."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:27",
+                                    "text": "Joining me on our call today are Srinivasan Gopalan, our President and CEO; Peter Osvaldik, our CFO; as well as other members of the leadership team."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:37",
+                                    "text": "During this call, we will make forward-looking statements, which involve risks and uncertainties that may cause actual results to differ materially."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:44",
+                                    "text": "We encourage you to review the risk factors set forth in our SEC filings."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:49",
+                                    "text": "Our earningss release, investor fact book, and other documents related to our results, as well as reconciliations between GAAP and non-GAAP results discussed on this call, can be found on our Investor Relations website."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:02:01",
+                                    "text": "With that, let me now turn it over to Srini."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:05",
+                                    "text": "Thanks, Cathy, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:08",
+                                    "text": "We’re here in Bellevue today, ready to discuss another extraordinary quarter for T-Mobile."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:18",
+                                    "text": "This quarter is a powerful demonstration that the strategy we outlined for you in February is working."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:25",
+                                    "text": "Our strategy is driven by widening differentiation—providing customers with the best network, best value, and best experience all in the same place so that they don’t need to make trade-offs anymore."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:36",
+                                    "text": "We made strong progress on this strategy this quarter, and nothing demonstrates this more succinctly than our NPS score, an industry-leading 45, over 20% higher than that of our next closest competitor."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:52",
+                                    "text": "This widening differentiation gives us access to unprecedented growth opportunities, and our industry-leading growth this quarter is a testament to this."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:03:03",
+                                    "text": "One of the largest of these growth opportunities is the 20 million-plus families and businesses who are network seekers not currently with T-Mobile."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:09",
+                                    "text": "This is an opportunity with a lot of runway and one where we’re making great progress."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:11",
+                                    "text": "In fact, this quarter, amongst recent switchers who chose to come to T-Mobile from another carrier, the highest percentage ever said they chose us for one reason: network quality."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:40",
+                                    "text": "Similarly, across multiple third-party surveys like HarrisX and feedback from the analyst community, we’ve seen a strong improvement in the perception of our network."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:51",
+                                    "text": "That’s what led us once again to grow our share of postpaid households in each of our cohorts in the top 100 cities."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:04:01",
+                                    "text": "In smaller markets and rural areas, where we have only 24% share of households, we continue to accelerate and capture more switching share, with word-of-mouth driving strong momentum."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:04:15",
+                                    "text": "In addition to our tremendous momentum in consumer across network seekers and other underpenetrated cohorts, our low share in T-Mobile for Business also continues to give us substantial growth runway."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:04:30",
+                                    "text": "This quarter, we continued to capture share with our network superiority-led value proposition in T-Mobile for Business."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:39",
+                                    "text": "Our industry-leading nationwide 5G Advanced network continues to allow us to drive TAM creation with advanced network solutions and leverage that as a thoughtful cross-sell opportunity into traditional voice and broadband offerings."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:56",
+                                    "text": "One example of our innovation in action is Major League Baseball’s recent rollout of our automated ball-strike system, which uses the T-Mobile network to allow challenges to umpire calls."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:05:10",
+                                    "text": "Let’s now turn to broadband."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:05:12",
+                                    "text": "For yet another quarter, we were the fastest-growing ISP in America, adding over 0.5 million total broadband net additions, with 5G broadband net adds accelerating year-over-year."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:05:26",
+                                    "text": "5G broadband continues to lead the industry in terms of customer experience, topping J.D. Power, Forbes, CNET Consumer Reports, and OpenSignal, just to name a few."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:05:39",
+                                    "text": "Our 5G broadband speeds also continue to lead the peer group at over 50% faster than the next closest competitor."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:50",
+                                    "text": "Fiber is tracking great, leveraging the T-Mobile brand to draw strong interest."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:56",
+                                    "text": "I’m excited about our announcement earlier today that we’re entering into two additional JVs with leading infrastructure partners to acquire GoNetspeed, Greenlight Networks, and i3 Broadband as part of our returns-focused, capital-efficient approach."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:06:13",
+                                    "text": "Every piece of the business I’ve talked about so far helped drive our tremendous postpaid net account additions of 217,000 in Q1, which was up 6% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:06:26",
+                                    "text": "But in addition to volume growth, as I said in February, we also have a double-digit advantage in back-book pricing over our leading competitors."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:06:35",
+                                    "text": "In Q1, that translated to a really strong postpaid ARPA growth of 3.9%, a powerful proof point that our unique and durable value proposition is resonating as we deepen relationships with customers."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:52",
+                                    "text": "T-Ads and financial services—smart and thoughtful adjacencies that piggyback off the success and scale of our brand and ecosystem—are also delivering strong incremental growth."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:07:05",
+                                    "text": "Now, even as we capitalize on our differentiation to drive growth, we consciously double down on the sources of this differentiation across best network, best value, and best customer experience."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:07:18",
+                                    "text": "Let’s start with the network."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:07:20",
+                                    "text": "We’re continuing to push the envelope of what’s possible."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:07:24",
+                                    "text": "We’re excited to be rolling out live translation on data soon, our first network-native AI application that we demoed for you at our February event."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:07:35",
+                                    "text": "Live translation uses language learning models embedded into our core to translate your voice into one of 80 different languages anywhere in the world."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:46",
+                                    "text": "All you need is one connected T-Mobile phone."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:50",
+                                    "text": "Importantly, this is just the initial step in building AI capabilities directly into our network core."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:58",
+                                    "text": "Longer term, we see a world where our network becomes the connective tissue for physical AI and accommodates inferencing at the edge."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:08:06",
+                                    "text": "As a step toward this, we’re delighted to share today that we’re connecting our 5G Advanced network to Figure AI’s F3 humanoid robots, enabling seamless and reliable connectivity from the moment they power on."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:08:25",
+                                    "text": "This partnership, among others, will allow us to explore how the T-Mobile 5G Advanced network and its capabilities, including assets like the network edge, can support the broader evolution of physical AI."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:08:27",
+                                    "text": "This is an important stepping stone toward building an even more capable network of the future with 6G."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:08:35",
+                                    "text": "On value leadership, which we guard zealously, we further strengthened our credentials with the rollout of our Better Value plan earlier this year, which offers access to our premium wireless experience to even more customers at a great value."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:08:52",
+                                    "text": "Our other key differentiator is our customer experience."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:55",
+                                    "text": "T-Life continues to drive digital interactions, with about 25 million monthly active users engaging with the app multiple times a month."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:09:05",
+                                    "text": "T-Life will also serve as the unified platform to support growth into considered adjacencies like financial services and advertising."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:09:14",
+                                    "text": "In retail, we’re well underway in our journey toward more experience-led stores, with several hundred already up and running."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:09:22",
+                                    "text": "Our experience stores see higher premium mix and higher NPS scores than our traditional outlets."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:09:28",
+                                    "text": "Over time, our mix shift will lead to fewer doors but more meaningful customer experiences."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:09:35",
+                                    "text": "So even as our differentiation drives industry-leading growth, we continue to feed and strengthen it so that the gap to the competition only widens further."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:09:46",
+                                    "text": "Pulling all this together, this is what drives the industry-leading financial growth we’ve delivered yet again across all key metrics in Q1."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:09:55",
+                                    "text": "Our postpaid service revenue grew 15% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:10:01",
+                                    "text": "Total service revenue grew 11%, a rate that’s more than four times that of our next closest competitor."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:10:08",
+                                    "text": "Our core adjusted EBITDA grew an industry-leading 12% year-over-year, all while continuing to deliver industry-leading free cash flow margins of 24%."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:10:21",
+                                    "text": "Alongside this incredible financial growth, we returned $6 billion to shareholders in the form of dividends and share buybacks."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:10:31",
+                                    "text": "I’ll end by saying our results speak for themselves."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:10:34",
+                                    "text": "The unique differentiation we have as a carrier continues to lead to best-in-class results."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:10:40",
+                                    "text": "Just look at our NPS scores."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:10:44",
+                                    "text": "The best part of all of this is this team’s hunger and the incredible passion our people have to truly delight customers, which means we’re only at the beginning."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:10:53",
+                                    "text": "Okay, Peter, over to you to provide an exciting update on our guidance."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "peterosvaldik",
+                            "segments": [
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:10:57",
+                                    "text": "Thanks, Srini."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:10:58",
+                                    "text": "As you can see, our growing differentiation not only drove a strong start to the year, but also gives us the confidence to increase our guidance across multiple fronts."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:11:09",
+                                    "text": "Starting with accounts, we are raising our expectation for total postpaid net account additions to be between 950,000 and 1.05 million on the strength of the underlying momentum in the business."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:11:23",
+                                    "text": "Turning to service revenues, we continue to expect to deliver full-year service revenue of approximately $77 billion, representing 8% growth, with Q2 expectations of approximately $19 billion, or up 9% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:11:40",
+                                    "text": "As part of that service revenue growth, we continue to expect strong postpaid ARPA growth of between 2.5% and 3% for the full year."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:11:50",
+                                    "text": "We are also raising our full-year core adjusted EBITDA guidance, which is now expected to be between $37.1 billion and $37.5 billion, an increase of $100 million at the lower end of the range."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:12:04",
+                                    "text": "As part of that, we expect Q2 core adjusted EBITDA of approximately $9.4 billion, up 10% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:12:13",
+                                    "text": "Our expectation for full-year 2026 cash CapEx remains unchanged at approximately $10 billion as we continue to invest to further differentiate the network."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:12:24",
+                                    "text": "We now expect adjusted free cash flow to be between $18.1 billion and $18.7 billion for the full year, also an increase of $100 million at the lower end of the range."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:12:36",
+                                    "text": "Finally, last week we announced that we are increasing our 2026 stockholder return authorization by up to $3.6 billion to a total authorization of up to $18.2 billion."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:12:50",
+                                    "text": "As always, we will continue to follow our disciplined capital allocation philosophy."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:12:56",
+                                    "text": "To sum it all up, we continue to see strong momentum in the business and cannot be more excited for the future."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:13:03",
+                                    "text": "With that, I’ll now turn the call back to Cathy to begin the Q&A."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:13:07",
+                                    "text": "Thanks, Peter."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:13:08",
+                                    "text": "All right, let’s get to your questions."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:13:11",
+                                    "text": "(Operator Instructions) We will start with a question on the phone."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:13:24",
+                                    "text": "Operator, first question, please."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:13:29",
+                                    "text": "Craig Moffett, MoffettNathanson."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "craigmoffett",
+                            "segments": [
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:13:34",
+                                    "text": "Hi, thank you."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:13:35",
+                                    "text": "Let me start with the reports that you’re considering a merger with Deutsche Telekom."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:13:43",
+                                    "text": "Can you talk about the logic behind that and the logistics?"
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:13:51",
+                                    "text": "Would that require a vote of the majority of the minority among Board members as independents, and exactly how would that work?"
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:14:01",
+                                    "text": "And would there be any premium for U.S. shareholders?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:14:09",
+                                    "text": "Thanks, Craig."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:14:10",
+                                    "text": "Let me pick that up."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:14:11",
+                                    "text": "As a matter of policy, we don’t comment on market rumors or speculation, nor is there anything specific to comment on anyway."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:14:20",
+                                    "text": "However, the article has raised a lot of questions inbound on governance."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:14:24",
+                                    "text": "We’ve looked into the governance, and what I’ve been told is that, hypothetically, if someone were ever to consider such a transaction reported in the article, that would specifically require a separate approval process by disinterested shareholders, what many of you refer to as a majority of the minority."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:14:47",
+                                    "text": "Sam McHugh, BNP."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samuelmchugh",
+                            "segments": [
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:14:52",
+                                    "text": "Yes, afternoon, guys."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:14:53",
+                                    "text": "On the fiber JV you announced today, I just wonder if you’ve seen much movement in the bid-ask spread on fiber assets as we start to see fiber ARPUs come under pressure."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:15:04",
+                                    "text": "I don’t know if some of the commentary around broadband growth and pricing impacts your appetite for more fiber JVs going forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:15:12",
+                                    "text": "Thanks, Sam."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:15:13",
+                                    "text": "As you well know, and as I’ve read in all of your surveys, the reason we’re doing fiber is much more because we see an equity value creation opportunity rather than the myth of convergence."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:15:29",
+                                    "text": "That drives the way we think about these assets."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:15:42",
+                                    "text": "When you think about bid-ask spreads, multiples, compression, and the rest, each of these assets is a unique case."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:15:42",
+                                    "text": "The way we think about it is whether we believe that an asset has a strong likelihood of giving us our target IRRs, which are in the double-digit range."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:15:51",
+                                    "text": "We evaluate each asset very specifically because each operates in a distinct geography, competitive environment, and pricing environment."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:16:06",
+                                    "text": "It’s hard to give a broad statement on bid-ask spreads, multiple compression, or pricing."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:16:16",
+                                    "text": "What we do know is that the fiber JVs we’ve launched so far are well on track and delivering exactly what we expected."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:16:25",
+                                    "text": "The lift from the T-Mobile brand and our distribution is completely in line with expectations."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:16:31",
+                                    "text": "For the new JVs, we’re very confident in their double-digit IRRs."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:16:37",
+                                    "text": "There’s no magic number we’re chasing for homes passed."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:16:46",
+                                    "text": "We’re looking for opportunities where we can create true equity value."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:16:50",
+                                    "text": "That will drive our appetite going forward."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:17:03",
+                                    "text": "Are we going to chase a homes-passed number?"
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:17:06",
+                                    "text": "Absolutely not."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:17:09",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:17:10",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:17:10",
+                                    "text": "Thanks."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:17:11",
+                                    "text": "Operator, next question, please."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:17:15",
+                                    "text": "Sean Diffley, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:17:27",
+                                    "text": "Let's move on to the next one."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:17:32",
+                                    "text": "John Hodulik, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnhodulik",
+                            "segments": [
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:17:37",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:17:38",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:17:39",
+                                    "text": "Srini, could you comment on the competition you're seeing in the sort of postpaid market."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:17:45",
+                                    "text": "I think both of your competitors have talked about sort of less handset subsidies going forward and ride when you do what they saw as a sort of less competitive market as they look out."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:17:56",
+                                    "text": "So just any thoughts on that side."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:18:00",
+                                    "text": "And then on the broadband, the greater than $500,000 was a great number."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:18:05",
+                                    "text": "And sounds like you got some real strength in fixed warehouse."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:18:09",
+                                    "text": "How does the runway look there?"
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:18:11",
+                                    "text": "Do you expect similar growth this year as we saw last year, and any issues sort of constraining the network in terms of your ability to grow that bid?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:18:24",
+                                    "text": "Thanks for that question, John."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:18:26",
+                                    "text": "So first on competition and the broader way we think about competing in this market."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:18:33",
+                                    "text": "I think sometimes we tend to over-rotate on promotions and specific subsidies and how all of that is playing out."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:18:40",
+                                    "text": "In the end, the direction of flow gets driven by differentiation."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:18:45",
+                                    "text": "And this is where our unique position of kind of best network, best value, best experience and therefore, no trade-offs for the customer really drives traffic in our direction."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:18:57",
+                                    "text": "And that's what drove not just the 6% growth in accounts year-on-year, but also the near 4% growth in ARPA."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:19:06",
+                                    "text": "That's the fundamental way we think of competing."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:19:09",
+                                    "text": "Now all of that happened in a quarter where I'd say January was particularly competitive and particularly heavy in one dimensional competition based on subsidies."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:19:21",
+                                    "text": "I think Feb and March and going into April, we've seen some cooling down of that environment."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:19:26",
+                                    "text": "But through that quarter, we focused very much on what differentiates us, and that differentiator is a much broader set of things than purely subsidy."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:19:36",
+                                    "text": "And the way we think of it, and you saw a lot of our advertising, it was about savings you make every day rather than savings, you simply make at the point you get a phone."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:19:45",
+                                    "text": "It was about our network."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:19:46",
+                                    "text": "It was about that more rounded broad proposition."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:19:50",
+                                    "text": "And then we decide how hard and heavy we go based on CLVs, right?"
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:19:54",
+                                    "text": "That ultimately is the test of how much volume we want in any quarter in the context of our overall guidance."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:20:02",
+                                    "text": "That should give you some sense of the competitive dynamic."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:20:04",
+                                    "text": "But Mike, I don't know if you wanted to add anything specifically on the subsidy section."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelkatz",
+                            "segments": [
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:20:08",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:20:08",
+                                    "text": "No, I think you've got exactly right, Srini."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:20:10",
+                                    "text": "I mean the way that we think about this is customers -- we're providing customers the most important technology in their lives that they use every single day."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:20:17",
+                                    "text": "And so how through both best network, best experience and best value, can we prove that to customers every single day."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:20:25",
+                                    "text": "Not once every 1,000 days when they're replacing their phone."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:20:28",
+                                    "text": "And so that's where you've really seen us focus is having a great overall value message for our customers where they can save more with T-Mobile than anywhere else."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:20:36",
+                                    "text": "In fact, $3,800 T-Mobile customers save relative to competitors over the last 5 years."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:20:42",
+                                    "text": "And they can get a suite of benefits that they only get because they're T-Mobile customers."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:20:47",
+                                    "text": "And these are benefits that really matter."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:20:48",
+                                    "text": "They're not throwaway benefits, free Netflix subscription et cetera."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:20:51",
+                                    "text": "So I think the results that you saw in Q4 as well as in Q1 really demonstrate that, that's important to customers, and that's why they're choosing us at the rate that they are right."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:21:03",
+                                    "text": "Your question on broadband, let me just touch on the big picture, and be great if you can talk about some of the stats we're seeing in terms of how many more users and usage."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:21:12",
+                                    "text": "We're very confident on the runway on fixed wireless access."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:21:16",
+                                    "text": "Just to give you a sense of this, right?"
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:21:19",
+                                    "text": "We said we would get to 15 million customers by 2030, a couple of months ago."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:21:24",
+                                    "text": "Now how do we get to that $15 million?"
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:21:27",
+                                    "text": "We basically divide the country to almost 36 million expense order of magnitude, -- and we look at a Hexben level, we forecast the level of wireless traffic and what is left is really fallow capacity."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:21:42",
+                                    "text": "And then we subject that fallow capacity to saying, yes, we've got that fallow capacity, but let's put a reasonable market share on how much we can get to in fixed wireless access."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:21:51",
+                                    "text": "And then we commit to a number."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:21:54",
+                                    "text": "And that calculation we did for 2030, remember, assumes we buy no further spectrum."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:21:59",
+                                    "text": "It doesn't assume 6G."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:22:00",
+                                    "text": "It doesn't assume any further spectral efficiency improvement."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:22:03",
+                                    "text": "That's the basis on which we got to the $15 million."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:22:06",
+                                    "text": "We're tracking strong to that."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:22:08",
+                                    "text": "And this quarter was another demonstration of it."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:22:10",
+                                    "text": "So we feel very good at it, but about it, but Andre."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrealmeida",
+                            "segments": [
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:22:14",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:22:15",
+                                    "text": "As Srini said, I think, one, we're very confident about the 2030 number."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:22:20",
+                                    "text": "I think one of the reasons that makes us very comfortable is what we're seeing today in reality."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:22:25",
+                                    "text": "So not just the outstanding commercial performance we've had for many quarters in a row."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:22:30",
+                                    "text": "But also the fact that all the leading indicators in terms of capacity and customer satisfaction continue to go up."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:22:38",
+                                    "text": "We continue to increase our NPS, the average speeds our customers have on our product continue to go up quarter-over-quarter. -- the new routers we just launched, as we mentioned in February, have even higher speed than the existing routers."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:22:54",
+                                    "text": "And all of this, we've done while increasing 80% the number of customers we have on the network in three years."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:23:00",
+                                    "text": "So -- as Srini said, we plan very carefully."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:23:03",
+                                    "text": "We have a very detailed plan for the next four to five years in terms of the capacity of the business and beyond that time frame to make sure that this is completely sustainable long, long term, and we're seeing it come through every day, every quarter for our customers."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:23:20",
+                                    "text": "So very, very confident on the runway we have."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnhodulik",
+                            "segments": [
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:23:23",
+                                    "text": "Thanks, Andre."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:23:25",
+                                    "text": "Thanks, John."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:23:25",
+                                    "text": "All right, operator, let's go with the next one."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:23:31",
+                                    "text": "Michael Rollins, Citi."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelrollins",
+                            "segments": [
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:23:36",
+                                    "text": "Thanks, and good afternoon."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:23:38",
+                                    "text": "Two topics, please."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:23:39",
+                                    "text": "The first one, I was curious if you could unpack the contributors to the ARPU growth of about 4% year-over-year in terms of price actions of curing, lines per account, the broadband update, just some color on what you're seeing there."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:23:59",
+                                    "text": "And then second, just curious if you can share what was happening with the postpaid account churn on a year-over-year basis."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:24:10",
+                                    "text": "And given the comments of what you're just describing competitively in the answer to an earlier question, is that something that actually started to get better maybe through the quarter and into the second quarter?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:24:24",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:24:25",
+                                    "text": "Thanks, Mike."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:24:25",
+                                    "text": "Let me pick up the postpaid account churn piece, and I'll hand off to Peter for the ARPA piece."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:24:31",
+                                    "text": "So postpaid account churn is doing exactly what we expected."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:24:36",
+                                    "text": "The -- when you look at the underlying postpaid phone churn, that was pretty stable."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:24:41",
+                                    "text": "It was up about 3 bps."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:24:44",
+                                    "text": "Now there's 2 things that are worth explaining, given this is the first time we're reporting this metric."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:24:45",
+                                    "text": "One, why is account churn higher than line churn?"
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:24:50",
+                                    "text": "And two, why has account churn gone up more than line churn."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:24:54",
+                                    "text": "The simple answer is basically math."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:24:57",
+                                    "text": "Now there's kind of two groups of customers who churn more than the average."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:25:04",
+                                    "text": "One is new customers; and the second is broadband-only customers."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:25:08",
+                                    "text": "Now the reality is the weighting of these customers in accounts is higher than the weighting in lines."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:25:16",
+                                    "text": "Now that's obvious when you look at broadband alone customers, but also with newer customers, we just haven't had enough time to grow that relationship."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:25:24",
+                                    "text": "So the lines per account with newer customers tends to be less."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:25:28",
+                                    "text": "So the two groups that churn quicker than the average have a higher weighting in accounts than they do in lines."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:25:35",
+                                    "text": "That's why account churn is higher than line churn."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:25:38",
+                                    "text": "Why is it increased more than line churn?"
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:25:41",
+                                    "text": "Again, it's pure math."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:25:43",
+                                    "text": "It's simply that our fastest-growing business by a long distance is broadband, which structurally, and we've talked about this before, has higher churn than wireless."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:25:52",
+                                    "text": "So those -- it's really a math that explains the postpaid account churn."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:25:55",
+                                    "text": "Line churn looks great."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:25:56",
+                                    "text": "We're really happy with where we are."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:25:58",
+                                    "text": "Account churn is doing exactly what we thought it would do."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:26:01",
+                                    "text": "Peter?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "peterosvaldik",
+                            "segments": [
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:26:02",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:26:02",
+                                    "text": "Probably just to add to that."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:26:03",
+                                    "text": "I think one of your questions, Mike, was, did it get better in March?"
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:26:06",
+                                    "text": "Well, I think you've heard some of our competitors kind of cherry pick the, well, March is better than December."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:26:11",
+                                    "text": "Well, that's every single year."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:26:13",
+                                    "text": "So yes, of course, we saw churn improvement in March -- in the last week -- and 2:34 AM, on Tuesday, was even better."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:26:24",
+                                    "text": "."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:26:24",
+                                    "text": "In terms of ARPA growth, it was all the factors, and that's the beauty of this model."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:26:28",
+                                    "text": "Certainly, if you recall back last year, we did a round of rate plan optimizations that impacted particularly Q2 of last year."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:26:38",
+                                    "text": "So you see a little bit of year-over-year impact on the comparatives in Q1 of this year from that."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:26:43",
+                                    "text": "But it's also continually deepening the relationships, so an increase in lines per account, and that's across all product categories, the continued success that we're having with rate plan self election up the tiers continues to be at over 60% of new account lines are on our premium tier rate plans."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:27:04",
+                                    "text": "Value-add service attached."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:27:06",
+                                    "text": "So it's really every element of the equation that we've been talking about before that's driving the ARPA increase."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:27:12",
+                                    "text": "So again, Q2 will be a little bit different because Q1 didn't have the impact of the rate plan optimizations, but continually for the full year, we're seeing strength of 2.5% to 3% growth."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:27:23",
+                                    "text": "Remember, that includes the anticipated dilutive impacts of U.S. Cellular and the acquisitions of Metronet and Lumos."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:27:31",
+                                    "text": "So the underlying organic growth of ARPA is even stronger than that 2.5% to 3%."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:27:38",
+                                    "text": "Thanks, Mike."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:27:40",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:27:41",
+                                    "text": "We're going to try Sean Diffley again in the queue."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:27:44",
+                                    "text": "Sean, are you on this time?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "seandiffley1",
+                            "segments": [
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:27:48",
+                                    "text": "Can you guys hear me?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "peterosvaldik",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:27:49",
+                                    "text": "Yes, you're on."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "seandiffley1",
+                            "segments": [
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:27:51",
+                                    "text": "Hi, sorry for the delay."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:27:52",
+                                    "text": "Thank you very much."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:27:54",
+                                    "text": "Was hoping you could further elaborate on the inference at the edge opportunity, which you referenced."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:27:58",
+                                    "text": "I think you said you signed a figure AI deal."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:28:01",
+                                    "text": "But maybe just flesh out, T-Mobile is better positioned than peers to capture this?"
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:28:05",
+                                    "text": "Is it your network architecture, AI RAN, your spectrum position?"
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:28:09",
+                                    "text": "And how should we think about the business model?"
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:28:11",
+                                    "text": "Is this something where you'd have to buy GPUs."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:28:14",
+                                    "text": "And how big could this revenue opportunity be?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:28:16",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:28:16",
+                                    "text": "So let me deal with the second part of the question, and then I'll hand over to Dr. John Saw."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:28:21",
+                                    "text": "We might be here for a while."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:28:25",
+                                    "text": "So just on the -- here's the vision of this, right, for me, do we need to buy GPUs, et cetera."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:28:32",
+                                    "text": "So we're going to be -- we've already started introducing large amounts of AI into our network."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:28:38",
+                                    "text": "And as we move closer towards Iran, in fact, even doing things like winter storm fan, you saw AI in our network being a big reason why things like antenna tilt being done automatically, things like optimizing our network, a self-healing network in many ways, is not kind of science fiction, it's reality."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:28:58",
+                                    "text": "It's the way our network runs every day."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:29:00",
+                                    "text": "Now as we do more and more AI in our network and as we build for more and more AI in our network, we will be building compute into our network."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:29:10",
+                                    "text": "And just as in FWA, we have the concept of fallow capacity."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:29:16",
+                                    "text": "As we build more AI into our network, we will generate a bunch of fallow compute, especially at the edge."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:29:24",
+                                    "text": "Now the fallow compute plus low latency creates an incredible opportunity because if you're thinking of scale, automation -- it's impossible to do that without low latency."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:29:35",
+                                    "text": "Just think of robots running into each other or even we're still somebody trying to do remote heart surgery without low latency, right?"
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:29:42",
+                                    "text": "Low latency has to be essential to any form of robotics or automation that you do."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:29:47",
+                                    "text": "So the combination of low latency as well as follow compute, is what makes us excited about the opportunity."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:29:54",
+                                    "text": "It's too early to size TAM."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:29:56",
+                                    "text": "It depends on who you're listening to at any point in time, but all estimates of this market are very large."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:30:02",
+                                    "text": "But John, do you want to talk about architecture and how we're different."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnsaw",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:30:05",
+                                    "text": "Sure, Sean."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:30:06",
+                                    "text": "And by the way, we are highly optimistic with the prospects of physical AI just because I think when intelligence moves into the rail world, right, you're going to start seeing a shift from generative AI to physical AI."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:30:21",
+                                    "text": "And when objects move that has built an intelligence, we believe that we have a big role to play."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:30:29",
+                                    "text": "So we are more than prepared to take this on and we saw this coming a while back."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:30:33",
+                                    "text": "So the big advantage we have is our 5G advanced network that we have built."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:30:34",
+                                    "text": "And we are the only ones that have rolled out 5G advantage nationwide."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:30:38",
+                                    "text": "And with that, we have a bunch of innovations that we have developed with 5G advance to increase spectral efficiencies and capacity like especially for the uplink, which is really needed for physical AI, like things like uplink transmit switching, higher transmit power and uplink MIMO, right?"
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:30:58",
+                                    "text": "This is why the latest iPhones and the latest Samsung phones actually perform best on our network."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:31:04",
+                                    "text": "Now we didn't build a 5G advanced network just for faster phones."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:31:08",
+                                    "text": "We actually built it for physical AI and with an eye to the future, right?"
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:31:13",
+                                    "text": "And now that we have a 5G advanced network we can take on the extra capabilities that is needed to support etch inferencing for physical AI better than anybody else."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:31:26",
+                                    "text": "And we believe that we have a multiyear advantage over the competition for this."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:31:30",
+                                    "text": "Thanks, John."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:31:32",
+                                    "text": "Operator, let's go to the next question in the queue, and then we'll probably flip over to social."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:31:37",
+                                    "text": "Kannan Venkateshwar, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kannanvenkateshwar",
+                            "segments": [
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:31:45",
+                                    "text": "So make in the broadband business, when we think about the model you guys seem to be adopting."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:31:50",
+                                    "text": "It's obviously a capital-efficient model of joint ventures combined with iWireless -- but the trade of, I guess, is there's also some embedded inefficiencies of managing all these JVs, and it's not clear what the economics are, if it's symmetrical, but would be great to get some sense of that as well."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:32:10",
+                                    "text": "But the bigger question is -- is there a path here where maybe you look at more scaled deals instead of trying to scale this in bits and pieces across multiple JVs."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:32:22",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:32:22",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:32:22",
+                                    "text": "Let me pick that up and Andre, you can add on to it. -- so I think it's important to understand scale in the context of fiber."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:32:31",
+                                    "text": "Scale in the context of fiber comes from two things. a national brand and local scale."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:32:38",
+                                    "text": "Because scale and fiber is about local zoning, local permitting, local expertise in terms of digging trenches -- the fact that you have it in one geography means nothing for the next geography you go into because quite often zoning and permitting are completely different things."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:32:55",
+                                    "text": "The important thing for us is local scale."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:32:59",
+                                    "text": "We are not chasing a random number of x million spread all over."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:33:04",
+                                    "text": "We're very focused on where we are creating that local scale so that we're meaningful in that community so that we can drive the right economics."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:33:13",
+                                    "text": "To your point on scale deals, I think there's kind of two or three different cuts to it, right?"
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:33:19",
+                                    "text": "Are we interested in a scale deal purely for homes passed on fiber? -- no?"
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:33:26",
+                                    "text": "Are we interested in mixed ILEC and different deals, no, we want to be first to fiber, and there would be exceptions where we'd look at it where some part of the footprint potentially has some has some nonfirst to fiber."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:33:38",
+                                    "text": "But on the whole, we want to focus on first of fiber and driving the economics out of that."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:33:44",
+                                    "text": "And that's really the coherent strategy that we're executing."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:33:48",
+                                    "text": "FWA, of course, is a national product."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:33:50",
+                                    "text": "Andre, do you want to add anything to that in terms of"
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:33:53",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrealmeida",
+                            "segments": [
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:33:53",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:33:53",
+                                    "text": "I think to just to underpin a couple of things you said, Srini."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:33:56",
+                                    "text": "One, as we said before, we look at all of these partnerships, all of these JVs from a creation of shareholder value perspective."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:34:07",
+                                    "text": "And that also includes making sure we have partners that are experts in deploying fiber, experts in managing this deployment business but also have strong, as Srini said, local footprint and the ability to build in an efficient manner in each of these geographies."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:34:28",
+                                    "text": "So we're not looking at master plan on having fiber everywhere."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:34:33",
+                                    "text": "We're looking at geographically with each of the partners, where does it make sense to build, where we can create value out of these builds."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:34:43",
+                                    "text": "And the second thing, as Srini said, which is very important for us is also partners that bring the right technology."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:34:49",
+                                    "text": "So when we look at each of these assets, it's very important for us that these are pure-play fiber assets."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:34:54",
+                                    "text": "We've done it with the first 2 deals with Lumos and Metronet and we've done it now with these 2 JVs that we set up."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:35:02",
+                                    "text": "On your other question on just addressing it on inefficiencies, the way we've built this is to make sure that we can take the advantages of scale where that scale is meaningful."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:35:14",
+                                    "text": "And that scale is meaningful in distribution."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:35:16",
+                                    "text": "That scale is meaningful one brand."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:35:18",
+                                    "text": "That's why T-Mobile has taken over all of the retail consumer operations for these assets."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:35:25",
+                                    "text": "That scale is also important in terms of, for example, the way we look at internal processes and IT."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:35:30",
+                                    "text": "And the way we've integrated the JVs is we have a common IT platform that runs across all of the JVs that allows us, from the perspective of our customers, our front line and our processes that these JVs all look like one single operation from our perspective and from our customers' perspective."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:35:50",
+                                    "text": "So we take scale where scale matters, where it's more important to have local knowledge and local scale, we will take that."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:35:59",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:36:00",
+                                    "text": "Kannan just struck me that your reference to large deals potentially was you asking the question I get quite asked quite often, which is the cable story."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:36:09",
+                                    "text": "And I think I've said this at least a couple of times before, we're not going to go do scale for scale sake."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:36:16",
+                                    "text": "Specifically, cable is not something we're interested in."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:36:20",
+                                    "text": "We see our strength as attacking incumbents rather than becoming an incumbent."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:36:25",
+                                    "text": "We see a huge opportunity to attack incumbents across fiber and FWA."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:36:30",
+                                    "text": "That will be our key play."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:36:33",
+                                    "text": "Thank you, Kannan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:36:34",
+                                    "text": "Thanks, both."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:36:36",
+                                    "text": "We're going to go over to X from Walt Paycheck."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:36:40",
+                                    "text": "T-Mobile is packaging Starlink as a backup for businesses using 5G Internet branding at super broadband good sign for T-Mobile SpaceX relationship, MVNO Next?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:36:51",
+                                    "text": "Thanks, Walt."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:36:53",
+                                    "text": "Let me deal with some of that and then hand over to Andre on some of the pieces on super broadband."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:36:58",
+                                    "text": "So first, I think it's -- I know everyone around this call gets it, but this is something that gets confused quite often, which is SpaceX, Starlink, -- are we talking broadband?"
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:37:08",
+                                    "text": "Are we talking direct to sell?"
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:37:10",
+                                    "text": "We see them as two completely different businesses. we see the broadband business as actually a substitution to broadband, especially in the rural areas."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:37:20",
+                                    "text": "We see direct to sell very much as a complementary product -- and I think if you listen carefully to some of the things, SpaceX talked about at MWC as well, they were very clear in positioning it as a complementary product."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:37:34",
+                                    "text": "Let me deal with the MVNO question, and then I can pass on to Andre on super broadband."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:37:41",
+                                    "text": "So first on direct to sell as a whole."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:37:43",
+                                    "text": "Look, our partnership with SpaceX is very strong."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:37:47",
+                                    "text": "We've worked closely with them to really invent an entire category."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:37:52",
+                                    "text": "And that's been putting an end to dead zones."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:37:55",
+                                    "text": "We're pleased with that."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:37:56",
+                                    "text": "Most of the usage we're seeing is a national box -- and if anything, courtesy of the great network that Dr. Saw has built, we're seeing a lot less usage than we were originally thinking."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:38:09",
+                                    "text": "But it's a great complementary product."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:38:11",
+                                    "text": "And as you look at the future, -- we're seeing multiple other space providers show up."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:38:16",
+                                    "text": "And the way this will evolve, we think is as a complementary product, it will become more and more of a standard feature of a whole set of offerings."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:38:26",
+                                    "text": "So in some sense, less differentiated."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:38:28",
+                                    "text": "And we're good with that at the Un-carrier, because this is our history."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:38:31",
+                                    "text": "We go out there, innovate, create a breakthrough, solve a customer problem and then the others follow.And while they're following, we're on to our next big thing."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:38:42",
+                                    "text": "So that's how we see DTC as a whole."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:38:43",
+                                    "text": "On MVNOs, we've got a very clear philosophy or approach to MVNOs."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:38:49",
+                                    "text": "MVNOs make sense for us when it's a TAM expansion."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:38:53",
+                                    "text": "A TAM expansion happens because it's a new customer base that we couldn't target earlier."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:38:58",
+                                    "text": "It's a new channel."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:39:00",
+                                    "text": "I mean an example of this is what we did with cable focused on SMB."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:39:04",
+                                    "text": "It's not obvious to me how an MVNO with SpaceX or any other LEO operator fulfills those conditions."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:39:14",
+                                    "text": "Andre, on Super broadband?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrealmeida",
+                            "segments": [
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:39:15",
+                                    "text": "Thanks, Srini."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:39:16",
+                                    "text": "On super broadband, as Srini said, one, just a grounding element."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:39:20",
+                                    "text": "I know as Srini said that most people -- or all of the people on the call understand this, but just as a grounding element -- this is a broadband product."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:39:29",
+                                    "text": "So it's not a direct to sell product, and it's B2B only."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:39:35",
+                                    "text": "So we see an explain a little bit why we see that this is an opportunity in B2B, but we don't see any translation of this into the consumer space."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:39:44",
+                                    "text": "First, two things."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:39:46",
+                                    "text": "One, this product is only possible because it's anchored on our 5G FWA product and the best network in America."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:39:54",
+                                    "text": "And that's the core, core anchor of the product."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:39:59",
+                                    "text": "Second thing is what we're bringing to the market today and we announced this morning is anchored on an innovation by T-Mobile, which is our ability to within one single device."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:40:11",
+                                    "text": "And within one single network policy to be able to aggregate and coordinate between 5G FWA, for businesses and the second connection, which in this case is satellite."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:40:27",
+                                    "text": "And that allows customers to solve three problems that businesses feel today."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:40:33",
+                                    "text": "Number 1 is reliability and redundancy, which this product has incorporated by default."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:40:41",
+                                    "text": "Second thing is coverage."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:40:42",
+                                    "text": "Obviously, the reason why we're using satellite and StarLink is that allows us to provide the service nationwide in every single ZIP code in America, which is a challenge we see some of our customers facing."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:40:54",
+                                    "text": "And third is that it's very simple from a customer perspective, because this means that to cover all your locations with primary and redundancy, you only need one contract, one provider and one management platform."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:41:10",
+                                    "text": "And so we're very excited about this."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:41:12",
+                                    "text": "If you remember, when we talked in February, I said that business Internet was one of the areas where we were looking into where we thought and believe there was opportunity and that we were going to announce something in a couple of months, and we did so today."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:41:27",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:41:29",
+                                    "text": "Thanks, Andre."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:41:30",
+                                    "text": "Operator, let's go back to the queue."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:41:35",
+                                    "text": "Michael Ng, Goldman Sachs"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelng",
+                            "segments": [
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:41:39",
+                                    "text": "Just two, if I could."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:41:40",
+                                    "text": "First, just on cost synergies."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:41:43",
+                                    "text": "How are you progressing against the $3 billion target exiting 2027?"
+                                },
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:41:49",
+                                    "text": "And -- how much have you kind of realized to date in 2026?"
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:41:52",
+                                    "text": "And where are the key sources of those cost savings come from?"
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:41:58",
+                                    "text": "And then just as a housekeeping item on the JVs."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:42:03",
+                                    "text": "Anything you could share as it relates to how much you're contributing to the JVs or how much they should contribute to EBITDA on a run rate basis once it closes?"
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:42:12",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:42:13",
+                                    "text": "Peter, do you want to."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "peterosvaldik",
+                            "segments": [
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:42:14",
+                                    "text": "Yes, happy to take it."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:42:15",
+                                    "text": "Let me start with the JVs."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:42:17",
+                                    "text": "Much like we did with the last ones."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:42:19",
+                                    "text": "From an investment perspective, we laid out in the press release that it's about $2.7 billion of investment across the JVs when they close."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:42:28",
+                                    "text": "And at the time that they close, we'll certainly give you a more wholesome update as appropriate then around -- or what does it mean from a subscriber perspective, increase in our target fiber households past figures and all of those things."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:42:42",
+                                    "text": "But it's a little early because they haven't closed -- so please hold on that."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:42:47",
+                                    "text": "In terms of the cost synergies, I'm glad you asked just two months after we laid it out for you on, how is the progress going and what are you doing out there?"
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:42:55",
+                                    "text": "And frankly, it's going really well."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:42:57",
+                                    "text": "And remember what we laid out at Capital Markets Day, is the source of synergies are across a number of fronts, inclusive of customer care, retail, but you also have back-office efficiencies from AI and transfer formation -- and we're seeing great progress."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:43:15",
+                                    "text": "I would say, the $2.7 billion that we laid out for you exiting 2027, certainly is on track."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:43:23",
+                                    "text": "I would say most of that will come towards the last part of 2026 and then fully into 2027 and beyond."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:43:29",
+                                    "text": "And by the way, there's a lot more runway and opportunity than $2.7 billion."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:43:34",
+                                    "text": "It's just that's what we see our way to phasing through to '27, leaving more runway into 2028."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:43:40",
+                                    "text": "Probably not a lot of metrics I'll give you in the intervening two months that have created a lot of updates."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:43:45",
+                                    "text": "But we are seeing great progress on many of them."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:43:48",
+                                    "text": "And one, for example, is just the use of the Chatbot, an AI-powered Chatbot that is actually capturing a lot of customer questions and addressing them in a great uncarrier fashion that you'd expect and actually containing about 60% of those already."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:44:05",
+                                    "text": "So just another proof point on the way as we're going."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:44:10",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:44:11",
+                                    "text": "Thanks, Peter."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:44:11",
+                                    "text": "Thanks, Mike."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:44:12",
+                                    "text": "All right, operator, next question, please."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:44:17",
+                                    "text": "Peter Supino, Wolfe Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "petersupino",
+                            "segments": [
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:44:22",
+                                    "text": "Hello."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:44:23",
+                                    "text": "A question on the cost of getting new customers."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:44:28",
+                                    "text": "Just running some simple math in your income statement, the cost of equipment sales versus equipment revenue produced a greater loss than a year ago by a few hundred million dollars."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:44:42",
+                                    "text": "And if I look at sort of a rolling four-quarter average, that number for the last couple of years, it's gradually climbing."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:44:48",
+                                    "text": "So wondering what the underlying trend in the businesses that's driving up that equipment loss?"
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:44:56",
+                                    "text": "And if it's positive or are growth, I wonder if we should expect that to to continue."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:45:05",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "peterosvaldik",
+                            "segments": [
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:45:06",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:45:07",
+                                    "text": "There's a number of things there."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:45:09",
+                                    "text": "If you just focus on that one line item, and then I'll step back and kind of give you a view of the business."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:45:15",
+                                    "text": "And that is a few things."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:45:16",
+                                    "text": "One, you just have a larger base."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:45:18",
+                                    "text": "So you'll notice that our upgrade rate was similar -- and of course, our acquisitions were even higher as we see more share switching to T-Mobile."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:45:24",
+                                    "text": "And so in a world where you do have device centric promotionality that is driving switching as well as upgrades on a smart value-accretive CLV basis one, you have a larger base, kind of doing the same upgrades you're capturing more acquisitions."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:45:40",
+                                    "text": "So naturally, you're just going to have a higher dollar amount there that's associated with that."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:45:45",
+                                    "text": "To your point, though, there is an element of we are able -- because remember, we very smartly tend to design."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:45:53",
+                                    "text": "Our most premium device promotions to be associated with our most premium device plans."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:46:01",
+                                    "text": "And customers see that as a great trade-off, inclusive of all the other value that is incorporated in those premium rate plans."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:46:07",
+                                    "text": "And so you do see ARPA increases as a result of that."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:46:11",
+                                    "text": "In fact, we mentioned that we continue to see over 60% of lines on new accounts, taking our premium plans."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:46:18",
+                                    "text": "So you really have to step back and say, okay, not just that one line item, which I think this same dynamic will continue to play out on that one line item."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:46:27",
+                                    "text": "But what is it doing to totality of the business?"
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:46:30",
+                                    "text": "And how is that doing?"
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:46:32",
+                                    "text": "And I know, Peter, you've looked at this more deeply."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:46:36",
+                                    "text": "And I don't think Q1 could have been a better demonstration of the things we've been talking about for a long time now, which is if you invest in what is your product, I've heard others in the industry say you don't need to invest in your network."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:46:52",
+                                    "text": "It's not important."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:46:53",
+                                    "text": "And I just -- I mean kudos to them if that's what they believe. -- it's our product."
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:46:59",
+                                    "text": "It's what we sell to customers."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:47:01",
+                                    "text": "And the differentiation that we're starting to see with consumer sentiment now following what the actual network progress is, the value that we embed in our plans as well as the experiences mean that it's not just devices that make customers come here."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:47:17",
+                                    "text": "You see us be very thoughtful around the promotions around devices that we do, inclusive of linking up to our top-tier rate plans in most instances."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:47:26",
+                                    "text": "But you see the flow of customers coming to us, because it's not the devices."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:47:30",
+                                    "text": "It's these three other elements."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:47:33",
+                                    "text": "And not only did you see that in top line KPIs in terms of service revenue of 11%, 4 times the next nearest competitor, core EBITDA of 12% and the all-important free cash flow generation."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:47:46",
+                                    "text": "But if you double-click down like you do so often into the next level of KPIs you see a tremendously stark difference developing in Q1."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:47:58",
+                                    "text": "And it's one of those that is as a result of all this investment and differentiation that we've done mean if you take a look at what we delivered, 217,000 postpaid account net additions up year-over-year and ARPA growth of 3.9%."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:48:13",
+                                    "text": "That's what delivers the top line service revenue that's so differentiated."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:48:18",
+                                    "text": "If you look at Verizon, for example, they lost 127,000 postpaid net accounts and their ARPU was almost down 2% year over year."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:48:28",
+                                    "text": "And so if you -- I know they didn't do this for you, but if you somehow back out what you believe the frontier service revenue contribution was from M&A, their business -- the core business ex frontier actually declined in service revenue mean that's fascinatingly start to show you, by the way, why accounts and ARPA such an important metric to focus on in terms of value creation."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:48:53",
+                                    "text": "Similarly, when you look at AT&T, they just delivered the highest yet again, the highest year-overyear postpaid phone churn increase in the industry, proving that all the convergence talk is just that, it's talk, but also more importantly, they had declines in postpaid phone ARPU sequentially and year-over-year."
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:49:16",
+                                    "text": "And if you look at what they just did with contract assets in Q1, where -- that was a $300 million increase in terms of pulling costs off the P&L and putting them on the balance sheet."
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:49:27",
+                                    "text": "If you adjust for that, EBITDA was down year-over-year there."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:49:31",
+                                    "text": "So it just shows you, if you step one level down, you see the formula here that's way more than a device promotionality formula is that best network, best value, best experience means customers are choosing to change their whole relationship coming to T-Mobile, deepening that relationship vis-a-vis ARPA and our ability then because of the efficient way that we run, to translate that not only into core EBITDA leadership growth, but also that all-important free cash flow growth."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:50:03",
+                                    "text": "It just -- I think Q1 started showing you a lot more of what we've promised with this differentiation would come and that is historically different in terms of financial performance as well."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:50:15",
+                                    "text": "So sorry, letting me let me go off that because it was just not equipment revenue and COGS, you really have to step back and see the broad picture of value creation here."
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:50:25",
+                                    "text": "So I appreciate you letting me go on, Peter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:50:27",
+                                    "text": "Thank you, operator."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:50:30",
+                                    "text": "Let's move on to our next question, please."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:50:32",
+                                    "text": "Sebastiano Petti, JPMorgan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "sebastianopetti",
+                            "segments": [
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:50:35",
+                                    "text": "Thanks for taking the question."
+                                },
+                                {
+                                    "sync_id": "L452",
+                                    "time": "00:50:36",
+                                    "text": "Either Peter or Srini, I guess, for either you, could you see the increase in the capital allocation for the year of $3.6 billion, $18.2 billion."
+                                },
+                                {
+                                    "sync_id": "L453",
+                                    "time": "00:50:48",
+                                    "text": "You had the accelerated share repurchase in the first quarter that you announced, I guess, help us think shares have come in here a little bit, how are you thinking about perhaps the appetite for additional share repurchases or an accelerated buyback program here?"
+                                },
+                                {
+                                    "sync_id": "L454",
+                                    "time": "00:50:59",
+                                    "text": "And then related to the postpaid phone account -- postpaid account metric, -- great to see the upgrade."
+                                },
+                                {
+                                    "sync_id": "L455",
+                                    "time": "00:51:05",
+                                    "text": "Maybe help us think about where you are in the process of integration on the US cellular base and whether that perhaps, but to maybe some of that churn increase that you talked about earlier on, the math, Trine, whether or not -- where are you in that migration or integration in that basin, when should we anticipate churn perhaps converges with the legacy based."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L456",
+                                    "time": "00:51:27",
+                                    "text": "Peter, maybe you pick up the first bit and John do an update on your"
+                                },
+                                {
+                                    "sync_id": "L457",
+                                    "time": "00:51:30",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "peterosvaldik",
+                            "segments": [
+                                {
+                                    "sync_id": "L458",
+                                    "time": "00:51:30",
+                                    "text": "Absolutely."
+                                },
+                                {
+                                    "sync_id": "L459",
+                                    "time": "00:51:30",
+                                    "text": "So on shareholder returns, you just saw us execute in Q1 an acceleration and delivered $4.9 billion in share buybacks for a significant cumulative amount of share buyback and dividends that have been returned to date under the program."
+                                },
+                                {
+                                    "sync_id": "L460",
+                                    "time": "00:51:44",
+                                    "text": "And you saw us more excitingly just recently announced that the Board authorized us to increase up to the $3.6 billion."
+                                },
+                                {
+                                    "sync_id": "L461",
+                                    "time": "00:51:52",
+                                    "text": "And the way we're going to approach it is the way we've always approached this, which is I'm not going to talk about the daily trading dynamics and what we're thinking about and all of that for obvious reasons."
+                                },
+                                {
+                                    "sync_id": "L462",
+                                    "time": "00:52:01",
+                                    "text": "But really importantly, it's -- we're focused on where do we see this company and its discount relative to intrinsic value."
+                                },
+                                {
+                                    "sync_id": "L463",
+                                    "time": "00:52:09",
+                                    "text": "And of course, we'll follow our capital allocation philosophy, investing in the core business, investing in value-accretive M&A and then its shareholder returns consisting of this very balanced dividend and share buyback approach."
+                                },
+                                {
+                                    "sync_id": "L464",
+                                    "time": "00:52:20",
+                                    "text": "But that's how we're going to approach it."
+                                },
+                                {
+                                    "sync_id": "L465",
+                                    "time": "00:52:21",
+                                    "text": "And so I'm not going to be able to say more in terms of what we're thinking about and how and when and trading dynamics there."
+                                },
+                                {
+                                    "sync_id": "L466",
+                                    "time": "00:52:27",
+                                    "text": "But I think you saw us execute in Q1 and very smartly and thoughtfully based on where we believe the intrinsic value of the company is and the discount relative to that is going to guide us in a lot of these instances."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brandonnispel",
+                            "segments": [
+                                {
+                                    "sync_id": "L467",
+                                    "time": "00:52:39",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L468",
+                                    "time": "00:52:39",
+                                    "text": "Then I'll pick up on Sebastino."
+                                },
+                                {
+                                    "sync_id": "L469",
+                                    "time": "00:52:41",
+                                    "text": "I'll pick up on the US Cellular integration piece."
+                                },
+                                {
+                                    "sync_id": "L470",
+                                    "time": "00:52:43",
+                                    "text": "As you guys know, we closed the U.S. Cellular transaction on August 1 of last year."
+                                },
+                                {
+                                    "sync_id": "L471",
+                                    "time": "00:52:48",
+                                    "text": "And we stopped promoting US Cellular to new customers right before the holidays last year."
+                                },
+                                {
+                                    "sync_id": "L472",
+                                    "time": "00:52:52",
+                                    "text": "So we unified everything behind the T-Mobile brand, even in US Cellular branded stores we're acquiring all new accounts under the T-Mobile brand."
+                                },
+                                {
+                                    "sync_id": "L473",
+                                    "time": "00:53:01",
+                                    "text": "And to the premise of your question, we're now just now beginning into the final kind of big throws of the customer migration."
+                                },
+                                {
+                                    "sync_id": "L474",
+                                    "time": "00:53:07",
+                                    "text": "We've done a lot of the network-oriented migration that's behind us. now we're handling the customer migration."
+                                },
+                                {
+                                    "sync_id": "L475",
+                                    "time": "00:53:12",
+                                    "text": "It's a relatively small base, 4 million customers or so."
+                                },
+                                {
+                                    "sync_id": "L476",
+                                    "time": "00:53:16",
+                                    "text": "And we've got recent experience with this, given that we integrated the Sprint base back in 2020 to 2023."
+                                },
+                                {
+                                    "sync_id": "L477",
+                                    "time": "00:53:23",
+                                    "text": "So a lot of learnings that we're applying to this overall customer migration effort in terms of communications and how we're mapping customers over, making sure they're getting all the benefits and understanding the full T-Mobile value proposition."
+                                },
+                                {
+                                    "sync_id": "L478",
+                                    "time": "00:53:37",
+                                    "text": "All of that is going extremely well."
+                                },
+                                {
+                                    "sync_id": "L479",
+                                    "time": "00:53:40",
+                                    "text": "I could not be more satisfied with how it's going in the US cellular marketplace."
+                                },
+                                {
+                                    "sync_id": "L480",
+                                    "time": "00:53:44",
+                                    "text": "So we're going to be working through that over the spring, the summer and the fall."
+                                },
+                                {
+                                    "sync_id": "L481",
+                                    "time": "00:53:47",
+                                    "text": "I think we'll substantially have it wrapped up by this year in terms of the overall integration effort."
+                                },
+                                {
+                                    "sync_id": "L482",
+                                    "time": "00:53:52",
+                                    "text": "And then of course, what that's leaving with is a incredibly bolstered network advantage in smaller markets and rural areas where we're continuing to do quite well."
+                                },
+                                {
+                                    "sync_id": "L483",
+                                    "time": "00:54:02",
+                                    "text": "You heard Srini talk about where our share position is now in smaller markets, rural areas of 24%."
+                                },
+                                {
+                                    "sync_id": "L484",
+                                    "time": "00:54:08",
+                                    "text": "But -- the other big thing that we're doing in smaller markets in rural areas is continuing to drive that wind share in postpaid switching."
+                                },
+                                {
+                                    "sync_id": "L485",
+                                    "time": "00:54:16",
+                                    "text": "We're leading now 12 quarters in a row."
+                                },
+                                {
+                                    "sync_id": "L486",
+                                    "time": "00:54:19",
+                                    "text": "So when you think about the majority of 2023, 2024, 2025 and so far in continuing to lead that position, enormous runway ahead of us and really fortified by the overall US. cellular assets that we've incorporated into the T-Mobile network."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L487",
+                                    "time": "00:54:37",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L488",
+                                    "time": "00:54:38",
+                                    "text": "Just one thing, Sebastino, just to clarify, -- the math I was laying out about account churn."
+                                },
+                                {
+                                    "sync_id": "L489",
+                                    "time": "00:54:43",
+                                    "text": "US Cellular is not a contributor to that."
+                                },
+                                {
+                                    "sync_id": "L490",
+                                    "time": "00:54:45",
+                                    "text": "So that behaved exactly like we expected it."
+                                },
+                                {
+                                    "sync_id": "L491",
+                                    "time": "00:54:48",
+                                    "text": "This was more kind of weighted average math camp."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "timothyhoran",
+                            "segments": [
+                                {
+                                    "sync_id": "L492",
+                                    "time": "00:54:51",
+                                    "text": "I appreciate that."
+                                },
+                                {
+                                    "sync_id": "L493",
+                                    "time": "00:54:54",
+                                    "text": "Thank you so much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L494",
+                                    "time": "00:54:55",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L495",
+                                    "time": "00:54:55",
+                                    "text": "Let's move on to our next question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L496",
+                                    "time": "00:55:00",
+                                    "text": "Brandon Nispel, KeyBanc Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "timothyhoran",
+                            "segments": [
+                                {
+                                    "sync_id": "L497",
+                                    "time": "00:55:06",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L498",
+                                    "time": "00:55:07",
+                                    "text": "Thanks for taking questions."
+                                },
+                                {
+                                    "sync_id": "L499",
+                                    "time": "00:55:08",
+                                    "text": "I think the last couple of quarters, and it was sort of asked, but in the last couple of quarters, you guys gave an organic ARPA growth I was hoping you guys could give that organic ARPU growth this quarter."
+                                },
+                                {
+                                    "sync_id": "L500",
+                                    "time": "00:55:19",
+                                    "text": "And then just looking at the guide for service revenue in 2Q, it seems like the trend on ARPA growth needs to come down something with a one -- and I was wondering if I got that right."
+                                },
+                                {
+                                    "sync_id": "L501",
+                                    "time": "00:55:30",
+                                    "text": "And then it just seems like, again, going -- looking at your guidance to hit $77 billion, we need to reaccelerate that."
+                                },
+                                {
+                                    "sync_id": "L502",
+                                    "time": "00:55:37",
+                                    "text": "I want to just confirm that all of that was correct and get your thoughts there."
+                                },
+                                {
+                                    "sync_id": "L503",
+                                    "time": "00:55:40",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "peterosvaldik",
+                            "segments": [
+                                {
+                                    "sync_id": "L504",
+                                    "time": "00:55:41",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L505",
+                                    "time": "00:55:41",
+                                    "text": "I can go on -- you're absolutely right."
+                                },
+                                {
+                                    "sync_id": "L506",
+                                    "time": "00:55:44",
+                                    "text": "On the ARPA piece, but remember, it's a remnant of the fact that we had rate plan optimizations that benefited Q2 of last year, but not Q1 of last year."
+                                },
+                                {
+                                    "sync_id": "L507",
+                                    "time": "00:55:55",
+                                    "text": "So you had that being an impact over the year-over-year."
+                                },
+                                {
+                                    "sync_id": "L508",
+                                    "time": "00:55:58",
+                                    "text": "So yes, when you think about Q2, I think you're absolutely right in terms of the numbers, probably near 2% on a year-over-year ARPA basis there, simply because of the dynamics of you have the rate plan optimizations and you have remember the dilutive effect that was long anticipated around both US Cellular as well as MetroNet and Lumos, which were taken on and impact Q2 of this year, but not, of course, Q2 of last year."
+                                },
+                                {
+                                    "sync_id": "L509",
+                                    "time": "00:56:26",
+                                    "text": "And then we will see an acceleration for the second half of the year back."
+                                },
+                                {
+                                    "sync_id": "L510",
+                                    "time": "00:56:30",
+                                    "text": "So this is all just math dynamics here."
+                                },
+                                {
+                                    "sync_id": "L511",
+                                    "time": "00:56:33",
+                                    "text": "In terms of ARPA and giving you organic versus inorganic, we moved away from that primarily because I just don't have a great answer for you."
+                                },
+                                {
+                                    "sync_id": "L512",
+                                    "time": "00:56:43",
+                                    "text": "It would all be subject to Art."
+                                },
+                                {
+                                    "sync_id": "L513",
+                                    "time": "00:56:44",
+                                    "text": "So for example, as we brought on a US Cellular customer and they expanded their relationship with us post merger, what do I do there?"
+                                },
+                                {
+                                    "sync_id": "L514",
+                                    "time": "00:56:54",
+                                    "text": "Is that organic or inorganic?"
+                                },
+                                {
+                                    "sync_id": "L515",
+                                    "time": "00:56:56",
+                                    "text": "Or when we had fiber-only customers come on board, and then expand their relationship and take on phone and other products, how do I allocate that away -- and so we're not in the business of creating art here."
+                                },
+                                {
+                                    "sync_id": "L516",
+                                    "time": "00:57:10",
+                                    "text": "We want to be very transparent with you."
+                                },
+                                {
+                                    "sync_id": "L517",
+                                    "time": "00:57:12",
+                                    "text": "And I think at this point, because of how we've accelerated some of the US cellular elements of it, and these nuances, we're really not giving organic or inorganic ARPA for that reason."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L518",
+                                    "time": "00:57:25",
+                                    "text": "Thanks, Brandon."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnhodulik",
+                            "segments": [
+                                {
+                                    "sync_id": "L519",
+                                    "time": "00:57:26",
+                                    "text": "Appreciate you taking the question."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L520",
+                                    "time": "00:57:28",
+                                    "text": "Operator, let's do one last question, please."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L521",
+                                    "time": "00:57:34",
+                                    "text": "Timothy Horan, Oppenheimer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnhodulik",
+                            "segments": [
+                                {
+                                    "sync_id": "L522",
+                                    "time": "00:57:39",
+                                    "text": "Thanks, guys."
+                                },
+                                {
+                                    "sync_id": "L523",
+                                    "time": "00:57:39",
+                                    "text": "With basically the highest quality service out there in almost every metric, you're at a 20% price discount, give or take, versus your peers."
+                                },
+                                {
+                                    "sync_id": "L524",
+                                    "time": "00:57:47",
+                                    "text": "I mean, can you get the pricing to parity over time?"
+                                },
+                                {
+                                    "sync_id": "L525",
+                                    "time": "00:57:50",
+                                    "text": "I mean with the quality service, you might not even impact subscriber growth at all, but how are you thinking about pricing longer term?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "srinivasangopalan",
+                            "segments": [
+                                {
+                                    "sync_id": "L526",
+                                    "time": "00:57:57",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L527",
+                                    "time": "00:57:58",
+                                    "text": "Pick that up."
+                                },
+                                {
+                                    "sync_id": "L528",
+                                    "time": "00:57:59",
+                                    "text": "The way we think about pricing power and pricing as a whole is ARPA growth, right?"
+                                },
+                                {
+                                    "sync_id": "L529",
+                                    "time": "00:58:04",
+                                    "text": "We don't tend to fix it on one number."
+                                },
+                                {
+                                    "sync_id": "L530",
+                                    "time": "00:58:05",
+                                    "text": "We love the fact that our back book is actually at a lower price than our front book."
+                                },
+                                {
+                                    "sync_id": "L531",
+                                    "time": "00:58:11",
+                                    "text": "We simply put that our existing customers pay less than you."
+                                },
+                                {
+                                    "sync_id": "L532",
+                                    "time": "00:58:15",
+                                    "text": "That's rare in an annuity business, and it creates incredible dynamics. -- right?"
+                                },
+                                {
+                                    "sync_id": "L533",
+                                    "time": "00:58:20",
+                                    "text": "Because that means as you bring on customers you're growing ARPU as well as volume."
+                                },
+                                {
+                                    "sync_id": "L534",
+                                    "time": "00:58:24",
+                                    "text": "You're growing value as well as volume."
+                                },
+                                {
+                                    "sync_id": "L535",
+                                    "time": "00:58:26",
+                                    "text": "And when you have this position of having best network, best experience and best value, that creates a position of no trade-offs."
+                                },
+                                {
+                                    "sync_id": "L536",
+                                    "time": "00:58:35",
+                                    "text": "So we are going to protect our position on best value."
+                                },
+                                {
+                                    "sync_id": "L537",
+                                    "time": "00:58:38",
+                                    "text": "We're not going to look at it kind of with one variable, which is what is our ARPU versus other people's ARPU or what is our ARPU with others."
+                                },
+                                {
+                                    "sync_id": "L538",
+                                    "time": "00:58:45",
+                                    "text": "We will, from time to time, do thoughtful moves on our pricing."
+                                },
+                                {
+                                    "sync_id": "L539",
+                                    "time": "00:58:50",
+                                    "text": "They are typically more for more moves where what we end up doing is give our customers more because a lot of the plans, for example, would be outdated."
+                                },
+                                {
+                                    "sync_id": "L540",
+                                    "time": "00:58:58",
+                                    "text": "So what we will end up doing is bringing them up to date with newer, better plans and that may or may not come with a price change."
+                                },
+                                {
+                                    "sync_id": "L541",
+                                    "time": "00:59:06",
+                                    "text": "But we don't see a world where we look at a 20% discount and go, let's go back that pricing up and create a change because we think getting titrating the volume and value making sure that we stay with this position of best network, best value, best experience is what creates long-term shareholder value, long-term customer loyalty."
+                                },
+                                {
+                                    "sync_id": "L542",
+                                    "time": "00:59:28",
+                                    "text": "It's what creates the number I love the most, our NPS, 20% ahead of everyone else."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "quanyao",
+                            "segments": [
+                                {
+                                    "sync_id": "L543",
+                                    "time": "00:59:33",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L544",
+                                    "time": "00:59:36",
+                                    "text": "Thanks, Tim, and thanks, everybody, for joining us today."
+                                },
+                                {
+                                    "sync_id": "L545",
+                                    "time": "00:59:38",
+                                    "text": "We're looking forward to connecting with you again soon."
+                                },
+                                {
+                                    "sync_id": "L546",
+                                    "time": "00:59:40",
+                                    "text": "In the meantime, if you have other questions, please contact the Investor Relations or media departments."
+                                },
+                                {
+                                    "sync_id": "L547",
+                                    "time": "01:01:16",
+                                    "text": "Thank you"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

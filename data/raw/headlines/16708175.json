@@ -1,0 +1,64 @@
+{
+    "EventId": 16708175,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Northrop Grumman Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T17:20:25.870000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "1BA14952-0CD5-45C8-AFA7-AB5FC208C354",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Northrop Grumman Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NOC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D9AB83E9-D196-4D99-A160-A2682DB0C38B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E99F5338-5685-4C60-8BA2-1D474F3E6B9D"
+    },
+    "Transcript": {
+        "TranscriptId": "14E129A3-2399-4D4B-9D2D-C4BAD060F851",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

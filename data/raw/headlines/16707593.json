@@ -1,0 +1,64 @@
+{
+    "EventId": 16707593,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "STAG Industrial Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T12:25:48.517000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "6CF9CEA7-9F29-417C-A73A-B3EBC46F9FA6",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "STAG Industrial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "STAG.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AC1E9A0C-68FA-4678-877D-C7A916AF1816"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-27T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6201989E-293A-4E0F-9560-7BA374A4334D"
+    },
+    "Transcript": {
+        "TranscriptId": "2B590199-0700-4339-BAA7-A8ABDE21A3B3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16720365,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Valmont Industries Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T17:35:26.223000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "C6BCD026-4FB5-4E11-9EC1-CB7E12B9DC49",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Valmont Industries Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VMI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774076184",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AEE7906F-480A-485D-92D7-50FF89C2083E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B6A28213-24E7-4271-A311-DBD2344A50B7"
+    },
+    "Transcript": {
+        "TranscriptId": "01F5241E-911D-420F-A73B-55DE46D93374",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

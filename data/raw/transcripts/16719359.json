@@ -1,0 +1,1941 @@
+{
+    "event_id": "16719359",
+    "last_edited": "2026-04-24T17:42:28Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139195378162\nEvent Name: Q1 2026 Gentex Corp Earnings Call\nEvent Date: 2026-04-24T13:30:00 UTC\n\nP: Operator;;\nC: Josh O'Berski;Gentex Corp;Vice President of Investor Relations\nC: Steven Downing;Gentex Corp;President, Chief Executive Officer, Director\nC: Kevin Nash;Gentex Corp;Chief Financial Officer, Vice President - Finance, Treasurer\nC: Neil Boehm;Gentex Corp;Chief Operations Officer and Chief Technology Officer\nP: Joseph Spak;UBS AG;Analyst\nP: Luke Junk;Robert W. Baird & Co Inc;Analyst\nP: Mark Delaney;Goldman Sachs Group Inc;Analyst\nP: David Whiston;Morningstar Inc;Analyst\nP: James Picariello;Exane Bnp Paribas;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "joshoberski": {
+                "id": "joshoberski",
+                "first_name": "Josh",
+                "last_name": "O'Berski",
+                "company_name": "Gentex Corp",
+                "position": "Vice President of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "stevendowning": {
+                "id": "stevendowning",
+                "first_name": "Steven",
+                "last_name": "Downing",
+                "company_name": "Gentex Corp",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "kevinnash": {
+                "id": "kevinnash",
+                "first_name": "Kevin",
+                "last_name": "Nash",
+                "company_name": "Gentex Corp",
+                "position": "Chief Financial Officer, Vice President - Finance, Treasurer",
+                "identified": true,
+                "organizer": true
+            },
+            "neilboehm": {
+                "id": "neilboehm",
+                "first_name": "Neil",
+                "last_name": "Boehm",
+                "company_name": "Gentex Corp",
+                "position": "Chief Operations Officer and Chief Technology Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "josephspak": {
+                "id": "josephspak",
+                "first_name": "Joseph",
+                "last_name": "Spak",
+                "company_name": "UBS AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "lukejunk": {
+                "id": "lukejunk",
+                "first_name": "Luke",
+                "last_name": "Junk",
+                "company_name": "Robert W. Baird & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "markdelaney": {
+                "id": "markdelaney",
+                "first_name": "Mark",
+                "last_name": "Delaney",
+                "company_name": "Goldman Sachs Group Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "davidwhiston": {
+                "id": "davidwhiston",
+                "first_name": "David",
+                "last_name": "Whiston",
+                "company_name": "Morningstar Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jamespicariello": {
+                "id": "jamespicariello",
+                "first_name": "James",
+                "last_name": "Picariello",
+                "company_name": "Exane Bnp Paribas",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:43",
+                                    "text": "Good day, and thank you for standing by."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:45",
+                                    "text": "Welcome to the Gentex Reports first-quarter 2026 financial results conference call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:52",
+                                    "text": "Please be advised that today's conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:58",
+                                    "text": "(Operator Instructions)."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:58",
+                                    "text": "I would now like to hand the conference over to your speaker today, Josh O'Berski, Vice President of Investor Relations."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshoberski",
+                            "segments": [
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:20",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:21",
+                                    "text": "Good morning, and thank you for joining us today for our first quarter 2026 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:26",
+                                    "text": "I'm Josh O'Berski, Gentex's Vice President of Investor Relations, and with me today are Steve Downing, President and CEO; Neil Boehm, COO and CTO; and Kevin Nash, Vice President of Finance and CFO."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:38",
+                                    "text": "Please note that a replay of this conference call webcast along with edited transcripts will be available following the call on the Investors section of our website at ir.gentex.com."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:48",
+                                    "text": "Before we begin, I'd like to remind you that many of the statements made during today's call are forward looking and reflect our current expectations."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:54",
+                                    "text": "These statements involve a number of risks and uncertainties, both known and unknown, including those described in our press release issued this morning and in our annual report on Form 10-K for the year ended December 31, 2025, as well as general economic conditions."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:10",
+                                    "text": "Actual results may defer materially from those expressed or implied in these forward-looking statements, if risks and uncertainties materialize or if our assumptions prove to be incorrect."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:21",
+                                    "text": "I'll now hand the call over to Steve Downing for our prepared remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevendowning",
+                            "segments": [
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:24",
+                                    "text": "Thank you, Josh."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:26",
+                                    "text": "For the first quarter of 2026, the company reported consolidated net sales of $675.4 million a 17% increase compared to $576.8 million in the first quarter of last year, which did not include VOXX."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:43",
+                                    "text": "VOXX contributed $88.6 million of revenue during the quarter while Core Gentex revenue totaled $586.8 million, which was a 2% increase despite global light vehicle production that declined more than 3% versus last year."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:03:00",
+                                    "text": "Core Gentex revenue growth was driven by strength in Advanced Features across several regions, helping offset lower light vehicle production and ongoing unit volume headwinds."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:11",
+                                    "text": "In North America, revenue increased approximately 6% despite a 2% decline in light vehicle production, driven primarily by continued growth and penetration of FDM shipments."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:23",
+                                    "text": "In Europe, Japan and Korea, auto-dimming mirror unit shipments declined by approximately 8% versus last year."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:30",
+                                    "text": "However, revenue for these combined regions declined only 2%, reflecting favorable product mix driven by the successful launch of a Cabin Monitoring System in Europe and continued FDM growth."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:42",
+                                    "text": "In China, first quarter revenue totaled approximately $28 million, down 29% versus last year, reflecting the ongoing impact of tariffs on our exports to China."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:53",
+                                    "text": "Overall, given the continued challenges facing many of our customers, our revenue growth continues to be driven by expanding electronic content and the adoption of new technologies."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:04:03",
+                                    "text": "As an example, VOXX was a bright spot during the quarter with revenue coming in approximately 9% above our beginning of quarter forecast, driven by stronger-than-anticipated sales in the Premium Audio segment."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:04:17",
+                                    "text": "Consolidated gross margin for the first quarter of 2026 was 33.8% compared to 33.2% in the first quarter of last year."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:27",
+                                    "text": "Core Gentex's gross margin was 34% representing an 80 basis point increase versus last year."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:34",
+                                    "text": "Gross margin benefited from operational efficiencies and favorable product mix, partially offset by the impact of tariff-related costs and higher commodity prices."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:45",
+                                    "text": "Year-over-year, the company delivered nearly 200 basis points of operational gross margin improvement driven by strong execution and product mix despite the headwinds created by tariffs and commodity price increases."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:59",
+                                    "text": "First quarter consolidated operating expenses totaled $105 million compared to $78.7 million last year, which did not include VOXX."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:05:08",
+                                    "text": "The increase was primarily due to the VOXX acquisition, which accounted for $23.2 million of the change as well as $2.8 million of impairment charges."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:05:18",
+                                    "text": "On a non-GAAP basis, Core Gentex's adjusted operating expenses were $78.3 million compared to $75 million in the first quarter of last year when we exclude impairment charges, acquisition-related costs and severance."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:34",
+                                    "text": "As Neil mentioned in the press release, we are incredibly busy with the launch of some of the most complex and innovative technologies in the company's history."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:42",
+                                    "text": "These launches include our Gen 4 FDM, new CMOS Imaging Sensors, In-cabin Monitoring Platforms, Dimmable Visors and Large Area Devices, along with multiple new VOXX Automotive and Premium Audio launches."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:56",
+                                    "text": "These efforts are occurring at the same time our customers have drastically increased their requirements around cybersecurity for many of our existing and new products."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:06:05",
+                                    "text": "Despite this activity level, the company remains focused on operating expense discipline and continues to leverage available tools to meet customer commitments while maintaining modest expense growth."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:06:17",
+                                    "text": "Consolidated income from operations for the first quarter of 2026 was $123.7 million compared to $113 million in the prior year period."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:28",
+                                    "text": "Core Gentex income from operations totaled $117.9 million, representing a 4% year-over-year increase."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:36",
+                                    "text": "On a non-GAAP basis, adjusted Core Gentex income from operations was $121.4 million compared to $116.8 million in the first quarter of last year."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:06:49",
+                                    "text": "Total Other loss for the quarter was $5.6 million compared to Other income of $0.6 million in the prior year period, primarily reflecting lower investment income and impairment charges."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:07:01",
+                                    "text": "The effective tax rate for the first quarter of 2026 was 16.6% compared to 16.5% last year."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:07:10",
+                                    "text": "Consolidated net income was $98.5 million compared to $94.9 million in the first quarter of last year, driven by higher sales and improved profitability."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:07:20",
+                                    "text": "On a non-GAAP basis, consolidated net income was $103.7 million compared to $98 million last year."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:29",
+                                    "text": "Earnings per diluted share were $0.46 for the first quarter of 2026 compared to $0.42 last year, reflecting increased sales and improved profitability, partially offset by Other losses."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:42",
+                                    "text": "On a non-GAAP basis, adjusted earnings per share were $0.48 compared to $0.43 for the first quarter of last year."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:07:49",
+                                    "text": "I will now hand the call over to Kevin for some further financial details."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinnash",
+                            "segments": [
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:07:53",
+                                    "text": "Thanks, Steve."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:07:54",
+                                    "text": "Gentex's Automotive net sales were $566.2 million in the first quarter of '26, up from $563.9 million in the first quarter of '25 demonstrating revenue growth despite a quarter-over-quarter decline in light vehicle production and in base auto-dimming mirror unit shipments."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:08:11",
+                                    "text": "The quarter-over-quarter increase in net sales reflects favorable product mix, new technology launches and content gains with customers."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:08:19",
+                                    "text": "Net sales from Gentex's Other product lines, which includes dimmable aircraft windows, fire protection products, medical devices and biometrics were $20.6 million in the first quarter compared to $12.9 million in the first quarter of '25, which represents an increase of nearly 60%."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:08:34",
+                                    "text": "This growth was driven by quarter-over-quarter increases of $3.4 million in aircraft window sales and $2.1 million in each of fire protection products and biometric sales."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:08:44",
+                                    "text": "VOXX net sales contributed $88.6 million during the first quarter."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:08:50",
+                                    "text": "And one year after the close of the acquisition, the integration is well underway, and the VOXX business has now achieved profitability."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:56",
+                                    "text": "The focus for the next 12 months will be on scaling product launches, expanding sales channels and strengthening market position, while at the same time, improving margins and lowering operating expenses."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:09:09",
+                                    "text": "During the first quarter, the company repurchased 3.3 million shares for $71.6 million at an average price of $22.1. As of March 31, approximately 32.6 million shares remain authorized under the repurchase program, and the company expects to continue to repurchase consistent with its capital allocation strategy."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:09:30",
+                                    "text": "Turning to the balance sheet."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:09:32",
+                                    "text": "Our comparisons today are based on March 31 of '26 versus December 31 of '25."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:09:37",
+                                    "text": "Starting with liquidity."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:09:39",
+                                    "text": "Cash and cash equivalents were $164.8 million at quarter end, up from $145.6 million at year-end."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:09:47",
+                                    "text": "Short-term and long-term investments totaled $280.4 million compared to $278.4 million at the end of '25."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:09:56",
+                                    "text": "Accounts receivable was $419.5 million on March 31 compared to $368.5 million at year-end, reflecting higher first quarter sales activity."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:10:06",
+                                    "text": "Inventories totaled $523.5 million, up modestly from $516.3 million at year-end, driven by higher bill of material costs due to tariffs and precious metal cost increases."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:10:18",
+                                    "text": "Accounts payable was $276.6 million compared to $248.9 million at year-end, primarily driven by month end timing and inventory purchases."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:10:28",
+                                    "text": "Preliminary cash flow from operations for the quarter was $137.1 million compared to $148.5 million in the prior year period, as higher net income was more than offset by those changes in working capital."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:10:42",
+                                    "text": "Capital expenditures for the first quarter were $17 million compared to $36.7 million in the first quarter of last year."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:10:49",
+                                    "text": "And lastly, depreciation and amortization for the quarter was approximately $25.7 million compared to $25.5 million in the first quarter last year."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:10:57",
+                                    "text": "I'll now hand the call over to Neil for a product update."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilboehm",
+                            "segments": [
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:10:59",
+                                    "text": "Thank you, Kevin."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:11:01",
+                                    "text": "The first quarter of 2026 was another strong launch quarter."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:11:05",
+                                    "text": "In the quarter, over 65% of the launches were advanced interior and exterior auto-dimming mirrors and electronic features."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:11:13",
+                                    "text": "HomeLink Full Display Mirror and advanced feature exterior auto-dimming mirrors where the product is driving the greatest growth of the Advanced Feature launches for the quarter."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:11:22",
+                                    "text": "Within the first quarter, Gentex took part in several trade shows and customer events to demonstrate our products and capabilities."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:11:30",
+                                    "text": "At IC West, we demonstrated our suite of products aligned for the security and access control industry, highlighting our Fire Protection, Biometric Authentication and Smart Home Solution products."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:11:42",
+                                    "text": "Between our PLACE and commercial Fire Protection products, our HomeLink Smart Home Solutions and our BioConnect and EyeLock brands, our product lines provided some great conversations with customers, installers and industry professionals."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:11:56",
+                                    "text": "Across our industries and in all regions of the world, we continue to see demand for localized production as a venue to offset tariffs and de-risk supply chain constraints."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:12:07",
+                                    "text": "In China, this has created a substantial headwind in our markets."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:12:11",
+                                    "text": "But globally and especially for North America, it continues to create opportunities."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:12:16",
+                                    "text": "Our deep expertise in high-end electronics manufacturing and assembly, puts us in a unique position to participate in a number of these near-shoring opportunities."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:12:25",
+                                    "text": "We remain optimistic about our ability to capitalize on a number of these opportunities."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:12:31",
+                                    "text": "Our teams at Klipsch Onkyo, and Integra begun launching the products we showcased at CES."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:12:36",
+                                    "text": "At Klipsch, the new Fives, Sevens and Nines are now available for purchase and combined impressive sole performance with incredible design."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:12:45",
+                                    "text": "With a large number of new products still in development, we're excited to see how the balance of the year performs and how consumers react to these new products."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:12:54",
+                                    "text": "While base mirror volumes remain pressured because of tariffs and global cost-cutting trends, our customers are deploying creative strategies to attempt to capitalize on consumer demand for technology."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:13:05",
+                                    "text": "To that end, the team at Gentex remains focused on delivering the Advanced Features our customers and end consumers have grown to expect in their vehicles."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:13:14",
+                                    "text": "Full Display Mirror remains a leading performer within the quarter, and we're well on our way to adding another 200,000 to 400,000 units versus last year's volume."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:13:24",
+                                    "text": "Our Driver Monitoring Solutions are also driving revenue growth, with our product currently shipping to Rivian, Volvo and Polestar."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:13:32",
+                                    "text": "We expect to begin shipping Driving Monitoring products for the next 2 OEM customers in the second quarter to early third quarter of 2026."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:13:42",
+                                    "text": "Dimmable visor continues to gain customer interest, and our manufacturing teams are well underway to getting production lines built to support the expected volumes for first program launch, which will begin shipping in the back half of 2027 Vehicle production volumes for 2026 are slated to be flat to slightly down in our primary markets and pressure from our OEM customers to reduce cost and de-content vehicles remains a threat."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:14:08",
+                                    "text": "But Gentex is well equipped with our product portfolio to continue outperforming our markets."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:14:14",
+                                    "text": "Our pricing remains competitive, and our product quality and consumer demand for Advanced Features provides growth opportunities at our customers."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:14:22",
+                                    "text": "Internally, our teams continue to focus on driving greater efficiency in our engineering and manufacturing processes, improving our component and supply chain pricing and availability and balancing the evolving tariff impacts as we launch in the port increasingly complex array of technologies for the global market."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:14:41",
+                                    "text": "I remain highly confident in the team here at Gentex and their ability to continue to drive improvements while we advance and launch new technologies."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:14:50",
+                                    "text": "Now I hand the call back over to Steve for guidance and closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevendowning",
+                            "segments": [
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:14:53",
+                                    "text": "Thanks, Neil."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:14:54",
+                                    "text": "The company's light vehicle production forecast for the second quarter of 2026 and full years 2026 and 2027 are based on the mid-April 2026 S&P Global Mobility outlook for North America, Europe, Japan, Korea and China."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:15:11",
+                                    "text": "The S&P Global Mobility forecast for global light vehicle production for the second quarter of 2026 is expected to decline 2% versus the second quarter of last year, while light vehicle production in the company's primary markets is expected to be down over 3%."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:15:28",
+                                    "text": "Full year 2026 production in the company's primary markets is also expected to decline 2% versus last year."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:15:36",
+                                    "text": "Forecasted vehicle production volumes for the second quarter of 2026 and calendar years 2026 and 2027 were included in our press release from earlier today."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:15:47",
+                                    "text": "Consolidated revenue for 2026 is now expected to be between $2.65 billion and $2.75 billion."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:15:54",
+                                    "text": "Consolidated gross margin is still anticipated to be between 34% and 35% for the year."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:16:00",
+                                    "text": "Consolidated operating expenses, excluding severance impairments, are forecasted at $410 million to $420 million."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:16:08",
+                                    "text": "The effective tax rate is expected to be between 16% and 18%."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:16:13",
+                                    "text": "Capital expenditures are projected at $125 million to $140 million, and depreciation and amortization is expected to total $100 million to $110 million."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:16:24",
+                                    "text": "Also, based on the S&P Global Mobility light vehicle production outlook and the company's estimates for premium audio, aerospace, medical, fire protection and consumer electronics products, the company has updated its expected calendar year 2027 revenue range to be between $2.8 billion and $2.9 billion."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:16:44",
+                                    "text": "As it relates to the recent invalidation of the IEPA tariffs by the US Supreme Court, the company has not recognized any potential refund in its first quarter results."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:16:54",
+                                    "text": "The company is in the process of assessing the potential impact of such a validation in its eligibility and process for seeking refunds."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:17:02",
+                                    "text": "As of March 31, the company estimates that approximately $15 million of tariff costs have been capitalized in inventory associated with IEPA tariffs, which had not yet been expensed as of that date."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:17:15",
+                                    "text": "Since the inception of the IEPA tariffs, the company, including VOXX, has directly paid a cumulative total of approximately $42 million, excluding amounts paid indirectly through suppliers, which was partially offset by approximately $5 million of costs recovered from customers to-date."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:17:33",
+                                    "text": "Given the evolving situation, the company has not recognized any potential refunds because of the difficulty in predicting whether any tariff refunds will be available or whether the US Customs and Border Protection Agency will contest any tariff refund claims made by the company."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:17:49",
+                                    "text": "Based on first quarter performance and our current forecast for the remainder of the year, the company is increasing its current revenue guidance for the year, while maintaining the full year gross margin guidance. new tariffs, which are currently temporary, have been reflected in our outlook, assuming they will be effective for the full year."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:18:08",
+                                    "text": "The company is also facing new and ongoing cost pressures from key commodities, including a number of precious metals petroleum-based products and memory components."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:18:17",
+                                    "text": "These headwinds have not resulted in material supply chain disruptions to date, and we will continue to pursue customer reimbursement opportunities and internal VAVE projects to reduce the impact these headwinds could have on gross margin performance."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:18:32",
+                                    "text": "At the one-year anniversary of the VOXX acquisition, we are pleased with the cost improvements accomplished and how the teams continue to further integrate."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:18:41",
+                                    "text": "We are also proud of the progress made across the organization as we begin to see the benefits of a shared strategy and expanded capabilities across the combined businesses."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:18:51",
+                                    "text": "As we look ahead, we remain focused on the disciplined execution of many technology launches, development initiatives and R&D projects that are currently underway."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:19:01",
+                                    "text": "Our focus on new technology is absolutely necessary to accelerate growth in a market where light vehicle production challenges remain."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:19:09",
+                                    "text": "The efforts spent on new technology launches is designed to provide above-market growth over the next few years, and when combined with our disciplined approach to managing operating expenses, we believe we have a winning formula to create shareholder returns."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:19:22",
+                                    "text": "We are encouraged by the increased interest from our customers on Gen 4 FDM and ICMS, Dimmable Visor and Large Area Devices, as well as several ongoing discussions with customers around becoming a strategic high-volume electronic supplier with a US operating footprint to help OEM customers mitigate tariff exposure and geopolitical risks that exist in the current supply base."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:19:46",
+                                    "text": "That completes our prepared comments for today."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:19:48",
+                                    "text": "We can now proceed to questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:20:08",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:20:08",
+                                    "text": "Joseph Spak, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephspak",
+                            "segments": [
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:20:12",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:20:13",
+                                    "text": "Good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:20:15",
+                                    "text": "Steve, I actually wanted to pick up right where you left off."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:20:18",
+                                    "text": "You mentioned this interest in becoming a high -- strategic high-volume electronic supplier."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:20:24",
+                                    "text": "Can you give us some indication about how substantive the customer interest is?"
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:20:30",
+                                    "text": "Are we talking about RFQs and formal sourcing decisions?"
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:20:34",
+                                    "text": "Or is this more exploratory?"
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:20:35",
+                                    "text": "And what type of incremental investment do you think should take from your perspective?"
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:20:41",
+                                    "text": "Maybe what types of products or end markets are you talking about?"
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:20:44",
+                                    "text": "And how should investors begin to think about a potential return on that initiative?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevendowning",
+                            "segments": [
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:20:50",
+                                    "text": "No, it's a great question."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:20:52",
+                                    "text": "What I would say is we're right now with a couple of different OEMs were in the RFQ phase."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:20:57",
+                                    "text": "So nothing's been sourced or awarded yet."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:21:00",
+                                    "text": "But really, what you're looking at is, and you can imagine inside of a vehicle, there's a lot of electronic modules that are sourced as either Tier 2 or Tier 3 some of those in varying complexity."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:21:12",
+                                    "text": "But from a capital footprint, we believe, over the next couple of years, it's a very light capital lift and definitely well inside of our capital guidance already for this year."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:21:21",
+                                    "text": "Obviously, if that business were to expand significantly, then it would have a capital call, but it would be very much in line, if not a little less on it."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:21:33",
+                                    "text": "If you look at capital as a ratio to revenue it would be actually a lower ratio than what we have currently with auto-dimming products."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephspak",
+                            "segments": [
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:21:43",
+                                    "text": "And just as a follow-up, do you see opportunities outside of automotive?"
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:21:47",
+                                    "text": "And what do you think about your capabilities to be able to participate there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevendowning",
+                            "segments": [
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:21:53",
+                                    "text": "Yes, absolutely."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:21:55",
+                                    "text": "We see a lot of opportunities."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:21:57",
+                                    "text": "Obviously, we're already making electronics in the aerospace industry, both for Boeing and Airbus, one of the things we believe is an opportunity is to continue to expand our aerospace footprint in the electronic space, but it's also starting to bring in with the addition of VOXX and Klipsch."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:22:12",
+                                    "text": "We're starting to see opportunities in the consumer electronics space as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephspak",
+                            "segments": [
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:22:16",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:22:18",
+                                    "text": "And then just on the guidance."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:22:19",
+                                    "text": "I was just wondering if you could help us sort of unpack because you raised the revenue guidance, it looks like by a little bit more than the beat."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:22:25",
+                                    "text": "You did take a softer production view."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:22:28",
+                                    "text": "So maybe what's sort of just driving that optimism over the rest of the year?"
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:22:33",
+                                    "text": "And then within the unchanged gross margin guidance, just maybe a comment or two on what you're seeing from an inflationary pressure perspective and whether we should -- how we should think about that sort of falling within the range from some higher costs or if there's internal offsets to some of those pressures?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevendowning",
+                            "segments": [
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:22:54",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:22:54",
+                                    "text": "So I'll start with the revenue question first."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:22:57",
+                                    "text": "You're exactly right."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:22:58",
+                                    "text": "I mean we're seeing a lot of strength on the technology side and advanced features, which is fortunately more than offsetting some of the headwinds on the light vehicle production side."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:23:08",
+                                    "text": "We tend to be a little more -- a little -- pretty aligned with S&P where they're at."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:23:12",
+                                    "text": "I know it's a little more pessimistic than what some other Tier 1s or OEMs would say production is going to look like, after several years of this and production declines, we tend to believe that these numbers make sense to us."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:23:25",
+                                    "text": "And so we're a little conservative in terms of light vehicle production, but we do see good demand for our highest end products, especially Full Display Mirror and cabin monitoring."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:23:34",
+                                    "text": "And then like Neil mentioned in his prepared comments, as we move into '27 and beyond, advisers and large area devices, we're really starting to get a foothold there."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:23:43",
+                                    "text": "And so -- we have the one award for visors already."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:23:47",
+                                    "text": "I would say that by the end of this year, we fully expect that we'll have a couple more of those awards."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:23:52",
+                                    "text": "And so we're pretty optimistic about longer term what content will look like -- and we've known for a few years now that we -- if we're tied just to light vehicle production that was going to be a declining market."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:24:03",
+                                    "text": "So we've offset the challenges in China with growth in North America."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:24:08",
+                                    "text": "And honestly, despite even though it's down a little in Europe, we're more than beating the market, both in North America and in Europe, Japan and Korea."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:24:17",
+                                    "text": "On the margin side, yeah, we're -- definitely, there's a lot of headwinds right now in the space, especially if you look at it between the tariff situation, which is obviously very unpredictable at this stage, but between tariffs and then the cost increases we're seeing in precious metals."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:24:33",
+                                    "text": "And when we say that, we're really talking about metals that we have exposure to, silver, gold, ruthenium, very, very volatile pricing in the last 12 months."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:24:44",
+                                    "text": "And so those are definitely to a headwind."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:24:46",
+                                    "text": "And then obviously, you can read about this anywhere."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:24:48",
+                                    "text": "But when you start talking about memory components, we're kind of back to where we were about three years ago with definitely an inflationary market on the electronics side."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:24:56",
+                                    "text": "So -- but all that said, when we look at our forecast, we have a lot of internal VAVEs and some positives as well."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:25:03",
+                                    "text": "So we think we can weather that storm and still hit that margin guidance for the year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "josephspak",
+                            "segments": [
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:25:10",
+                                    "text": "Thanks for that color."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:25:11",
+                                    "text": "I appreciate it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:25:12",
+                                    "text": "Luke Junk, Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lukejunk",
+                            "segments": [
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:25:19",
+                                    "text": "Hey."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:25:19",
+                                    "text": "Thanks for taking the question."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:25:25",
+                                    "text": "Maybe I'll start with the guidance revision, Steve."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:25:28",
+                                    "text": "Just want to understand the walk a couple of points relative to a little bit of a headwind from production."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:25:37",
+                                    "text": "I hear you loud and clear in terms of the higher tech products."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:25:40",
+                                    "text": "What I want to double click in is just your [trim] mix and vehicle mix year-to-date."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:25:46",
+                                    "text": "And anything that we should be aware of relative to your updated assumption or any customers dynamics that could impact incrementally your view just underlying your shipments going through the year?"
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:25:57",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevendowning",
+                            "segments": [
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:25:57",
+                                    "text": "Yeah, no, thanks, Luke."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:26:00",
+                                    "text": "What I would say on the -- especially on the vehicle mix side, we're doing really well in terms of -- despite some of the challenges and the overall sentiment in the market, demand for higher-end or well-equipped vehicles has continued to hold steady."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:26:15",
+                                    "text": "And that's the one for us."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:26:17",
+                                    "text": "I mean, they're starting to see some incentives in the marketplace, but it's not over the top right now."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:26:22",
+                                    "text": "What we've seen on the negative side is really de-contenting on the lowest-end vehicles, and that's where you'll see some of the challenges on the volume side, both IEC and OEC volumes, especially in lower-cost markets where these features are nice to have."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:26:38",
+                                    "text": "But if the consumer is not paying for them, OEMs are looking for a way to try to save money."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:26:42",
+                                    "text": "And so that's the challenge is how does that mix shape out over time, right?"
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:26:46",
+                                    "text": "Does it continue to be moving towards lower end vehicles?"
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:26:50",
+                                    "text": "Or are we going to continue to see demand on the higher end and well-equipped vehicle side?"
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:26:54",
+                                    "text": "What we're seeing right now and on the release side and even from our customers is that, that portion of the vehicle build that's focused on higher-end consumers is holding up very well right now."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lukejunk",
+                            "segments": [
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:27:05",
+                                    "text": "Cool."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:27:05",
+                                    "text": "And then second, Neil, it would be just great to get your perspective on large area device so far this year in terms of your internal efforts now that you finally have the equipment in-house in terms of key progress markers and just iteration moving towards commercialization ultimately."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "neilboehm",
+                            "segments": [
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:27:21",
+                                    "text": "Yeah, absolutely."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:27:23",
+                                    "text": "Team's made some really good progress in the last two months with the equipment we talked about in the first -- I guess, fourth quarter a couple of months ago."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:27:31",
+                                    "text": "Equipment's up and running."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:27:33",
+                                    "text": "Just got buy off on it from the supplier, from the insulation and fixing some of the process."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:27:37",
+                                    "text": "We just started running our first passes of some material through it earlier this week."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:27:43",
+                                    "text": "So we probably have another, let me -- I'll sum it there's another month or two of kind of weeding out the process and really trying to get that tuned into what we need to be able to make good material."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:27:55",
+                                    "text": "In the meantime, we're still utilizing our third-party sources, still putting parts through construction and manufacturing and validation to prove out the technology."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lukejunk",
+                            "segments": [
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:28:08",
+                                    "text": "Thank you for that."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:28:08",
+                                    "text": "I'll stay tuned there."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:28:09",
+                                    "text": "And lastly, just the electronics manufacturing opportunity from a margin standpoint and the sorts of things you'd be looking at Steve, it seems from a capital standpoint, that's pretty light lift, at least initially?"
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:28:24",
+                                    "text": "Would it be right to think this is sort of a typical margin opportunity as well, not anything in (inaudible) the contract manufacturing type relationship?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevendowning",
+                            "segments": [
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:28:34",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:28:35",
+                                    "text": "So if you look -- if you pull the companies who are currently involved in this business, we're modeling margin profile that's very similar to theirs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lukejunk",
+                            "segments": [
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:28:45",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:28:45",
+                                    "text": "I'll leave it there."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:28:50",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:28:56",
+                                    "text": "Mark Delaney, Goldman Sachs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markdelaney",
+                            "segments": [
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:29:00",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:29:01",
+                                    "text": "Good morning."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:29:01",
+                                    "text": "Thank you for taking the questions."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:29:03",
+                                    "text": "I was hoping to start with one on what you're seeing in a bit more detail with respect to auto production trends."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:29:10",
+                                    "text": "I understand your -- based on your forecast on the latest S&P view of negative 2%."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:29:17",
+                                    "text": "But could you talk a bit more on what you're seeing with your own business by region?"
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:29:21",
+                                    "text": "And I understand some of the strength at the high end."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:29:23",
+                                    "text": "But given the war in the Middle East, I'm hoping you could help us understand if you've seen any degradation in OEM schedules maybe looking into the back half of the year."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:29:34",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevendowning",
+                            "segments": [
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:29:35",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:29:36",
+                                    "text": "Thanks, Mark."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:29:37",
+                                    "text": "What I would say first is that we haven't really seen any degradation due to the Iran situation."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:29:45",
+                                    "text": "What we have seen over the last 18 months to really the last couple of years, is definitely some weakening in the European market, especially with the traditional OEMs that we have our best content with."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:29:56",
+                                    "text": "So if you think about the German OEMs, that's usually where we've had our best book of business."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:30:02",
+                                    "text": "There has been a trend towards lower end vehicles in the European market."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:30:05",
+                                    "text": "And so that has been a negative headwind we've been dealing with for the last couple of years."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:30:10",
+                                    "text": "We don't see that worsening right now."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:30:11",
+                                    "text": "It's kind of on the same plane as it was and has been -- and so we're not too negative that it's going to continue to worsen in Europe, but it's just not the uplift that we used to have out of the -- especially out of the German market."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markdelaney",
+                            "segments": [
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:30:29",
+                                    "text": "Understood."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:30:29",
+                                    "text": "And my other question was also on the electronics opportunity you were describing."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:30:34",
+                                    "text": "I understand you've had some RFQs out, but to the extent that those are successful, could you speak a bit more as to when you think you can start to see a financial impact from these engagements?"
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:30:43",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevendowning",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:30:43",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:30:44",
+                                    "text": "I think right now, most of what we're quoting is kind of like early '28 type SOPs."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:30:52",
+                                    "text": "There's always the possibility something could come in quicker."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:30:55",
+                                    "text": "It probably wouldn't be material from a revenue standpoint if it did happen sooner, but really kind of what we're targeting is that '28 to '29 to have kind of a material level of revenue from that product line."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markdelaney",
+                            "segments": [
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:31:10",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:31:17",
+                                    "text": "David Whiston, Morningstar."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidwhiston",
+                            "segments": [
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:31:22",
+                                    "text": "Thanks, good morning."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:31:24",
+                                    "text": "Just curious how -- for Q2, how are you balancing buybacks given what I see as a very cheap stock versus rising in-book costs in the Iran war?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevendowning",
+                            "segments": [
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:31:36",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:31:36",
+                                    "text": "So it's a great question, David."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:31:38",
+                                    "text": "We would agree with you, the stock is definitely undervalued, at least given our performance."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:31:44",
+                                    "text": "And so we're going to continue to take advantage of that, whenever possible."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:31:49",
+                                    "text": "So the good news is if you look at how we fund share repurchases, it's all driven off of cash flow from operations."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:31:56",
+                                    "text": "So the conflict isn't really changing our financial performance."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:32:01",
+                                    "text": "If it did, obviously, we'd have to slow down repurchases, but we don't see anything really creating that type of financial problem with our ability to generate cash off the existing business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidwhiston",
+                            "segments": [
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:32:14",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:32:15",
+                                    "text": "And on all the EV program cuts across the industry lately."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:32:19",
+                                    "text": "Has that caused any major volume problems for you guys versus your budget?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevendowning",
+                            "segments": [
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:32:25",
+                                    "text": "Yeah, there's definitely been some headwinds."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:32:27",
+                                    "text": "I mean we were anticipating some better content."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:32:30",
+                                    "text": "If you look at that vehicle lineup that we typically have really strong content, including not only just IECs but also OECs."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:32:38",
+                                    "text": "And so as those programs have pushed out, gotten canceled, delayed, that definitely has taken some of the growth away that we are hoping for."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:32:46",
+                                    "text": "But it's not so substantive that it's causing a huge change to our forecast."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:32:52",
+                                    "text": "It's just, you would have expected another 1% or 2% of growth at least if those launches had happened on time and at volume."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davidwhiston",
+                            "segments": [
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:33:02",
+                                    "text": "Okay, thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:33:06",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:33:06",
+                                    "text": "James Picariello, BNP Paribas."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamespicariello",
+                            "segments": [
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:33:12",
+                                    "text": "Hey."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:33:12",
+                                    "text": "Good morning, everybody."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:33:15",
+                                    "text": "I want to first ask about an update on the VOXX integration and just how we should be thinking about the EBIT or EBITDA trajectory from here, right?"
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:33:33",
+                                    "text": "Last year, for the full year, we saw adjusted EBIT of just over $10 billion."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:33:40",
+                                    "text": "We're almost at $6 million, did I say $1 billion, $10 million."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevendowning",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:33:45",
+                                    "text": "I like that number better."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:33:47",
+                                    "text": "It was in yen."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:33:48",
+                                    "text": "We knew."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamespicariello",
+                            "segments": [
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:33:51",
+                                    "text": "$6 million, almost $6 million just in the first quarter alone."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:33:54",
+                                    "text": "So yeah, just any thoughts on how this trajectory looks from here?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevinnash",
+                            "segments": [
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:33:59",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:33:59",
+                                    "text": "I mean, great question."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:34:00",
+                                    "text": "I mean I think there's been a lot of hard work."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:34:02",
+                                    "text": "I mean, we are seeing a little bit of new growth from some of the new products that Steve mentioned -- or Neil mentioned in the call, so that they -- took typically carry higher margins."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:34:13",
+                                    "text": "But their business is quite seasonal."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:34:15",
+                                    "text": "So you expect a little bit of a dip probably in Q2 with a ramp in Q3 and Q4."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:34:20",
+                                    "text": "But if you annualize that first quarter number, that's our expectation from a pretax profitability, call it [6] mid- to high 20s is what we're looking at this year with the ramp towards the end of the year and into next year to get to our target of, call it, that 40% to 50%."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamespicariello",
+                            "segments": [
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:34:37",
+                                    "text": "Right."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:34:37",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:34:37",
+                                    "text": "That's great to hear."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:34:38",
+                                    "text": "And then just on the de-contenting topic."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:34:44",
+                                    "text": "I mean, I know it was touched on during the prepared remarks."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:34:49",
+                                    "text": "But I view it as two buckets."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:34:54",
+                                    "text": "Obviously, I care more about your view, right?"
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:34:56",
+                                    "text": "You have a global, major global EV manufacturer."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:35:01",
+                                    "text": "And then some dynamics taking place in Europe?"
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:35:05",
+                                    "text": "Can you just shed light on what the latest is there?"
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:35:08",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevendowning",
+                            "segments": [
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:35:11",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:35:11",
+                                    "text": "I would say you're absolutely right."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:35:13",
+                                    "text": "I mean it kind of breaks out that way."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:35:15",
+                                    "text": "I mean you have the trend of what's going on with EVs, and obviously, there's no doubt that a lot of the investment that went into that on the supplier side did not have the payout that we were hoping for from a development standpoint."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:35:29",
+                                    "text": "The good news is most of our products are ambivalent as it relates to what the powertrain is."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:35:34",
+                                    "text": "So if we're launching a product for an OEM and they move from an EV to ICE platform."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:35:41",
+                                    "text": "We typically will have the same product on both of those."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:35:43",
+                                    "text": "So it's not like the development is completely wasted."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:35:46",
+                                    "text": "However, the volume difference and the content may be different between an ICE platform and an EV platform."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:35:52",
+                                    "text": "And then as it relates to geographically, you're exactly right."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:35:56",
+                                    "text": "I mean there's definitely some trends in certain markets, obviously, the China thing is very obvious of what it is, definitely have struggles there geopolitically, even selling products into Chinese and domestic OEMs."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:36:10",
+                                    "text": "But on the flip side of that, probably the region that struggled the most, quite frankly, has been in Europe in terms of the content."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:36:17",
+                                    "text": "And like I mentioned before in the Q&A session, the German OEMs where we've traditionally had some of our best book of business have definitely have had some troubles over the last couple of years."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:36:29",
+                                    "text": "And so we don't see that changing or correcting course anytime soon."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:36:33",
+                                    "text": "And that's where the focus on content and new technology is really important is for those customers."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:36:38",
+                                    "text": "So if we want to -- you can't count on just auto-dimming mirrors for growth with those OEMs."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:36:44",
+                                    "text": "And so we have to continue to evolve, and that's where the in-cabin monitoring system and the visors are really starting to gain traction and attention from those customers. and there's definitely a lot of interest there."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:36:56",
+                                    "text": "And like we said, and you've seen at CES large area of device demand is there."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:37:03",
+                                    "text": "Right now, we're in the engineering cycle where we have to get through this product."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:37:09",
+                                    "text": "You have to make sure it's robust before we feel comfortable launching it."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:37:13",
+                                    "text": "But we're much closer today than what we were anytime in the last couple of years."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:37:18",
+                                    "text": "And so I think our confidence as a team, the durability of that product is surviving and lasting much better."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:37:24",
+                                    "text": "I mean, we fixed literally thousands of issues that could have caused a program problem."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:37:30",
+                                    "text": "And there are still challenges."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:37:32",
+                                    "text": "There's no doubt, but we're definitely way further down that path than what we were this time last year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamespicariello",
+                            "segments": [
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:37:44",
+                                    "text": "Thanks, Steve."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:37:45",
+                                    "text": "I would now like to turn the call back over to Josh O'Berski for any closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "joshoberski",
+                            "segments": [
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:37:50",
+                                    "text": "Thank you, everyone, very much for your time, questions and attention."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:37:53",
+                                    "text": "We hope that you have a great weekend."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:37:54",
+                                    "text": "This concludes our call."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:37:58",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:37:58",
+                                    "text": "This concludes the conference."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:38:00",
+                                    "text": "Thank you for your participation."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:38:01",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

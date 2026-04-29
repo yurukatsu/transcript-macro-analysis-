@@ -1,0 +1,64 @@
+{
+    "EventId": 16698327,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "US Bancorp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T14:30:49.807000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "4B44D7AE-B2CA-4221-90FE-DAB4F4D98EB5",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "US Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "USB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9F200C0B-1B47-47C7-97B1-930A15355B9D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-21T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BD9EB70A-FCC3-44E8-B065-EF78E9807CA9"
+    },
+    "Transcript": {
+        "TranscriptId": "2FB861D0-19F0-4127-8B0B-4B7F54DA9909",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

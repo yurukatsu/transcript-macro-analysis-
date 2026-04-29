@@ -1,0 +1,60 @@
+{
+    "EventId": 16698321,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Mayville Engineering Company Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T20:23:59.197000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T19:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T19:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Mayville Engineering Company Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MEC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "160C57B3-7806-4C6E-8D9F-2145B1CA81E3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-21T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "38BF0EA1-77D8-4909-8CCD-FBB349A24A97"
+    },
+    "Transcript": {
+        "TranscriptId": "B3848D67-A2FF-40A6-A90E-654058857569",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

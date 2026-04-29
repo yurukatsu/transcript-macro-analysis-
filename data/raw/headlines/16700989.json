@@ -1,0 +1,64 @@
+{
+    "EventId": 16700989,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "First Hawaiian Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T00:10:57.543000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "A543B291-96B9-46F2-9EE8-4821FF1349F5",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "First Hawaiian Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FHB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0EDF48FA-FDDC-4DF7-B558-A95ABB039F44"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F319317E-CCDB-4B25-9FC7-37709485D3E5"
+    },
+    "Transcript": {
+        "TranscriptId": "4E896385-7591-4143-805C-EA4C6713BEDA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

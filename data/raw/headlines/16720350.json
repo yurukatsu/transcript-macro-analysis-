@@ -1,0 +1,75 @@
+{
+    "EventId": 16720350,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Edison International Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T00:25:30.763000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T21:30:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "1924360C-CF95-462B-8AEF-40C1AC39578A",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Edison International",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EIX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T21:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8886739780",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4953FD56-BAA3-4EC9-A6FB-78CA6B40C60E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8C1E94A2-64A8-444C-A66E-C8B415150C4A"
+    },
+    "Transcript": {
+        "TranscriptId": "2D37BA1B-18A5-4B6F-86A1-E590FE5CDF85",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

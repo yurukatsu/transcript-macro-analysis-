@@ -1,0 +1,71 @@
+{
+    "EventId": 16722353,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Maxlinear Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T00:03:51.703000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Maxlinear Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MXL.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774073109",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8DBF8683-79EC-4C6E-A8E3-392E2AAF8A34"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8E32326D-E803-4768-8235-62A3E917D60B"
+    },
+    "Transcript": {
+        "TranscriptId": "997CA27D-3CA2-46E8-9DF3-19DBF2B2AC58",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

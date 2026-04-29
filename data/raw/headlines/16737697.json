@@ -1,0 +1,71 @@
+{
+    "EventId": 16737697,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Bloom Energy Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T01:39:01.923000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bloom Energy Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BE.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885964144",
+        "Password": "9681836",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E6C6BCD8-3E36-429B-B84A-441B627062A5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D3D681A9-29F0-4D69-97A5-1799DCC98AC8"
+    },
+    "Transcript": {
+        "TranscriptId": "4E4A5850-006E-404C-B6DF-983FFD72DFCA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16704857,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Churchill Downs Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-25T00:40:43.280000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "978D6815-0C11-4439-82F6-7F1C3463AB47",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Churchill Downs Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CHDN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "349E31C7-CDA6-4E0C-AB3D-8BB830735B4F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1AB64C0C-1577-4C7C-BC5F-49F17005B8BB"
+    },
+    "Transcript": {
+        "TranscriptId": "2C09EB28-4C50-4783-965B-8675D253A471",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16731742,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "Kura Oncology Inc IKCS Investor Event",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T10:41:49.330000",
+    "Duration": {
+        "StartDateTime": "2026-04-17T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-17T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Kura Oncology Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KURA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5BADD9B9-8AB7-4804-9B05-552FA6A26472"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-18T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "56CA51EC-EBCF-4888-90C3-2B260A002012"
+    },
+    "Transcript": {
+        "TranscriptId": "83B97B8F-B937-4F80-ADC7-748E25A44D22",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16696101,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 American Strategic Investment Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-15T16:22:52.780000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "American Strategic Investment Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NYC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8772697751",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0E47C2FE-05EB-4367-8F67-6F23CFD071CE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2DD5C945-8F2E-487A-8176-06147D79D531"
+    },
+    "Transcript": {
+        "TranscriptId": "619A7D85-6C16-4F94-95FB-472DBCAD21C0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

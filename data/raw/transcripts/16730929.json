@@ -1,0 +1,1984 @@
+{
+    "event_id": "16730929",
+    "last_edited": "2026-04-14T19:08:10Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138454169167\nEvent Name: Tempus AI Inc at Needham Healthcare Conference (Virtual)\nEvent Date: 2026-04-14T15:45:00 UTC\n\nC: James Rogers;Tempus AI Inc;Chief Financial Officer\nP: Ryan MacDonald;Needham & Company LLC;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "jamesrogers": {
+                "id": "jamesrogers",
+                "first_name": "James",
+                "last_name": "Rogers",
+                "company_name": "Tempus AI Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "ryanmacdonald": {
+                "id": "ryanmacdonald",
+                "first_name": "Ryan",
+                "last_name": "MacDonald",
+                "company_name": "Needham & Company LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Hello, everyone, and welcome to this next session of the 25th Annual Needham Virtual Healthcare Conference."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:05",
+                                    "text": "I'm Ryan MacDonald, and I lead Needham's Health Tech research efforts."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:09",
+                                    "text": "And in this session, I'm pleased to be joined by Tempus AI CFO, Jim Rogers."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:12",
+                                    "text": "Jim, thanks for joining me today."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:14",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:14",
+                                    "text": "Thanks for having me, Ryan."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:16",
+                                    "text": "So thanks for those for everybody who is joining us today."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:19",
+                                    "text": "For those listening in, we've got about 40 minutes to go through a list of questions on a fireside chat here."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:25",
+                                    "text": "But if you do have questions for Jim, feel free to put them into the chat box, and we'll make sure to get those asked and answered over the last 5 minutes or so of the fireside chat."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:00:35",
+                                    "text": "But with that, let's jump right in."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:00:36",
+                                    "text": "So Jim, for those who are less familiar with Tempus, how about a brief overview of the business?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:00:41",
+                                    "text": "Yeah, of course."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:00:42",
+                                    "text": "So we -- at Tempus, we've been spending the last 10 years kind of focused on building a platform that allows us to bring the power of data and AI to health care to positively impact patients, starting in oncology."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:00:53",
+                                    "text": "And so we've focused on kind of three different categories to date."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:00:57",
+                                    "text": "One is kind of an AI-enabled diagnostics for providers."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:01",
+                                    "text": "And so we run a very large sequencing laboratory or several of them across the United States, where we process samples on behalf of ordering physicians for their oncology patients and kind of contextualize the results even further through some optical integrations that allow us to access clinical data."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:20",
+                                    "text": "We also partner with life sciences companies to improve their drug discovery efforts through the licensing of the identified data."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:01:26",
+                                    "text": "And we also developed kind of a suite of AI application tools that can do things such as match patients to clinical trials, close care gaps or some of which even become kind of algorithmic diagnostics of their own, such as our cardiology efforts, which we can get into later on."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:01:42",
+                                    "text": "Awesome."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:01:43",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:01:43",
+                                    "text": "And you touched on it a little bit there."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:01:44",
+                                    "text": "But in my view, the tech backbone of Tempus is a real differentiator for the business."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:01:49",
+                                    "text": "You talk a bit more about how Tempus' combination of data, AI and diagnostics is really unmatched in the industry?"
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:01:55",
+                                    "text": "And how difficult would it be for another company to replicate what Tempus has today?"
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:01:59",
+                                    "text": "And how does AI play into the company's moat?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:02:03",
+                                    "text": "Yeah, so we've been a data -- we very much view ourselves as a technology company."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:02:07",
+                                    "text": "And so we've been focused on data from day one."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:02:10",
+                                    "text": "And the original idea was how do we aggregate all of the siloed data to say something insightful to a physician or to a life sciences company."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:02:20",
+                                    "text": "And so at the same time that we are kind of building out our wet lab capabilities to generate genomic information, we went to hospitals and had conversations with them about kind of building these EMR integrations that would give us access to clinical information."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:02:34",
+                                    "text": "So molecular information is obviously incredibly powerful in its own right."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:02:38",
+                                    "text": "However, when you pair it with clinical information, that allows you to do two things."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:02:42",
+                                    "text": "One, as I mentioned before, you can contextualize the results for the physician that is ordering the test."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:02:47",
+                                    "text": "Give them additional insight that you can't learn from just the molecular information."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:02:52",
+                                    "text": "That also -- that data is identified and kind of leveraged in drug discovery allow you to kind of design more effective trials and really take a different approach than what life sciences companies have historically done because they didn't have access to this multimodal kind of longitudinally updating information and so that was core to what we built from the beginning."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:03:16",
+                                    "text": "We're now connected to over 5,500 institutions."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:03:19",
+                                    "text": "And so we have a pretty broad coverage in terms of integration, and that's allowed us to amass a very large data set that really is kind of the driver of the flywheel that we have is the more data that we generate and the more data that we collect allows us to generate and garner even more insights that we can embed back into the test or with our life sciences partners."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:03:42",
+                                    "text": "And the challenge is that a lot of people have access to data."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:03:46",
+                                    "text": "There's other sequencers that have obviously a tremendous amount of molecular data."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:03:50",
+                                    "text": "You have some EMR companies that have access to clinical information, but it's really the marrying of those two that kind of sets"
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:03:58",
+                                    "text": "Tempus apart and why it's important to not only get access to data but build a suite of tools that allows you to kind of structure, harmonize that data and also tools that our partners can leverage to kind of interrogate the data itself."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:04:14",
+                                    "text": "So we have a physician-facing portal called Lens -- or sorry, a research-based portal called Lens, where our life sciences partners can go in, view the data, build models right within the environment."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:04:26",
+                                    "text": "And that's really incredibly important for them to glean the insights that we provide."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:04:32",
+                                    "text": "That's really helpful context there."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:04:34",
+                                    "text": "So as we think about the sort of two revenue segments of the business, you've got the diagnostics, which is sort of testing business and then obviously, the data business."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:04:41",
+                                    "text": "Maybe just starting with diagnostics, given sort of how large it is as a percentage of revenue."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:04:46",
+                                    "text": "For those getting up to speed, could you just cover sort of the tests within your genomics or diagnostics segment and maybe how you think about the growth prospects across those tests?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:04:56",
+                                    "text": "Yeah, so within diagnostics, we kind of have two offerings."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:04:59",
+                                    "text": "We are kind of two call points."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:05:00",
+                                    "text": "We sell to oncologists through our kind of therapy selection and MRD offering, and then we sell to genetic counsellors through our hereditary offering."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:05:10",
+                                    "text": "And the hereditary offering, largely the legacy Am business that we acquired back in 2025."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:05:17",
+                                    "text": "Within oncology, we have a very robust portfolio where we do DNA, RNA, liquid, solid, germline."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:05:24",
+                                    "text": "We have a tumour-informed offering and MRD through our partnership with Personalise and then a tumour-naive test that we've developed internally."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:05:32",
+                                    "text": "And so we can really serve as kind of a one stop shop for oncologists to meet all of their genetic testing kind of needs."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:05:38",
+                                    "text": "In the hereditary space, the majority of that business is in oncology today, although there is a small rare diagnose disorder business that is growing."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:05:48",
+                                    "text": "And so different call points."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:05:51",
+                                    "text": "The growth trajectories for the businesses are different."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:05:55",
+                                    "text": "Obviously, in oncology and therapy selection, the industry continues to grow."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:06:00",
+                                    "text": "All of our peers are experiencing strong growth as well."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:06:03",
+                                    "text": "Our oncology growth rates in Q4 were 29%, so very strong kind of volume growth in oncology."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:06:09",
+                                    "text": "On the hereditary side, in 2025, we benefited from some competitor disruption."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:06:15",
+                                    "text": "And so we had outsized growth for 2025."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:06:18",
+                                    "text": "That began to moderate in Q4 and will continue to moderate in Q1 as we've highlighted for folks. the hereditary space is more mature in oncology."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:06:27",
+                                    "text": "Rare is still relatively untapped."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:06:30",
+                                    "text": "And so that represents an opportunity for that growth rate to kind of tick up."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:06:33",
+                                    "text": "But that's kind of a quick overview of kind of the breakdown of our assays and kind of anticipated growth for each."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:06:40",
+                                    "text": "Very helpful."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:06:41",
+                                    "text": "And before we kind of drive into the growth drivers within diagnostics specifically, I wanted to ask you about some recent news."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:06:48",
+                                    "text": "Late last week, the Diagnostics group of stocks and Temps included were pressured by some updates around the crush RFI and announced efforts just more broadly from CMS to sort of eliminate wasteful spend."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:07:00",
+                                    "text": "Can you provide a bit of color on the crush RFI and what potential impacts it could have on the diagnostics business over time?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:07:07",
+                                    "text": "Yeah, so the crush RFI, as you just described, was it an effort aimed at kind of minimize wasteful spending within CMS."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:07:15",
+                                    "text": "And we -- for us, the reimbursement landscape has constantly evolved since we've started sequencing patients, and we've always taken approach of having kind of multiple mitigating strategies that hedge against any reimbursement risk."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:07:28",
+                                    "text": "We have multiple labs in different kind of MAC jurisdictions."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:07:31",
+                                    "text": "We've been bringing assays to the FDA to kind of see coverage under the national coverage determinations, and those efforts will continue."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:07:37",
+                                    "text": "So we believe we're well positioned to kind of adapt to any potential changes that could come in the future."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:07:43",
+                                    "text": "And that's always been our strategy from it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:07:46",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:07:46",
+                                    "text": "Got it."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:07:47",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:07:47",
+                                    "text": "And so as we think about sort of the Diagnostics business, obviously, it's P times Q. So volume, we'll talk about volume and pricing from a growth perspective."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:07:56",
+                                    "text": "But if we start with volumes, can you talk about the drivers of growth -- volume growth for Tempus across oncology and hereditary."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:08:03",
+                                    "text": "How much of the success in oncology is sort of market share gains versus sort of a simpler, broader market growth and sort of more patients actually just getting their cancer sequenced?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:08:16",
+                                    "text": "Yeah, so certainly, there's -- as I mentioned, we're all benefiting from the fact that the market as a whole continues to grow."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:08:24",
+                                    "text": "We used to say that we thought about one third of cancer patients were receiving this type of a sequencing."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:08:29",
+                                    "text": "We believe that number is probably about 55% today."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:08:32",
+                                    "text": "So there's still room for growth in the overall market, but everyone is benefiting from the fact that these are -- this type of testing is being ordered more frequently."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:08:42",
+                                    "text": "For us, the advantage has always been one of the insights that we can provide."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:08:47",
+                                    "text": "And so we certainly have experienced over the last several years market share gains as a result of kind of our differentiated offering."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:08:56",
+                                    "text": "As I mentioned, we grew 29% in Q4."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:08:59",
+                                    "text": "That has accelerated over the course of 2025 largely due to some sales force realignments we did in the previous year that had caused some disruption."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:09:09",
+                                    "text": "By the time we got to Q2 of last year, we had certainly kind of see efficiency kind of take off from the sales force, and that continued over the balance of the year."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:09:17",
+                                    "text": "On the hereditary side, as I mentioned, the hereditary cancer market more mature however, we still don't sequence -- if you look at the number of people that should receive hereditary cancer screening, it's still a relatively untapped market, but you have to be able to kind of see that pull through to kind of drive higher growth rates there."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:09:38",
+                                    "text": "RARE is a little bit different just because that's relatively new."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:09:41",
+                                    "text": "Reimbursement only kicked in over the last couple of years."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:09:44",
+                                    "text": "So our competitors in that space are also growing quite nicely."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:09:48",
+                                    "text": "And so we would anticipate that growing faster than the oncology hereditary market."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:09:52",
+                                    "text": "Makes sense."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:09:53",
+                                    "text": "And as you think about sort of the oncology segment, you mentioned 55% probably over the market is -- or patients are getting sequenced today."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:10:00",
+                                    "text": "Within the existing portfolio, how much of that sort of existing addressable market can you serve?"
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:10:06",
+                                    "text": "And then how does that expand as you get more tests approved across sort of solid tumour liquid and MRD the categories you talked about?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:10:12",
+                                    "text": "Yeah, but I mean I think expanding the 50%, 55% largely comes from Chi guidelines, right?"
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:10:19",
+                                    "text": "And doctors adoption of this type of testing."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:10:21",
+                                    "text": "You've seen some of that over the last couple of months where there has been expansions in things like pancreatic cancer to cover earlier stages and things."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:10:28",
+                                    "text": "So as you look at that I'd say less so tied to new assays coming to market, more so that, again, these doctors are now leveraging these types of tests in term circumstances where they may have previously not done so."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:10:41",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:10:43",
+                                    "text": "So then as we shift to sort of ASPs within the oncology segment there, you've talked about, there is a potential here to expand ASPs by about over $500 over the next several years here."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:10:56",
+                                    "text": "If we look at sort of the categories of that, you can talk about an incremental $200 ASP growth that could come from just the XT to XT CDx transition."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:11:05",
+                                    "text": "Can you remind investors sort of what percent of tests have been migrated to CDX thus far?"
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:11:11",
+                                    "text": "Sort of what's inhibited the transition at all."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:11:13",
+                                    "text": "And then when you think this migration is going to be complete?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:11:17",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:11:18",
+                                    "text": "So there's kind of three initiatives that we have on the ASP front."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:11:22",
+                                    "text": "The first being that we got XTD was FDA approved, got ADLT status, and we began migrating volume in 2025. we ended the year between 30% and 40% of kind of volume that had been migrated."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:11:37",
+                                    "text": "We're confident that we'll end the year in 2016 with the vast majority of the remaining volume kind of migrated over to the"
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:11:44",
+                                    "text": "ADLT version of the assay -- there's a variety of factors that lead to kind of the timing of that."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:11:50",
+                                    "text": "But again, we're confident that we'll be able to exit the year with the majority of that being on the ALT version."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:11:57",
+                                    "text": "The second initiative relates to our liquid biopsy portfolio XF, which we submitted to the FDA earlier this year. won't have a 26 impact on rates."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:12:08",
+                                    "text": "But as we get into 2017 and get approval, that will also lead to additional upside in reimbursement for XF."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:12:15",
+                                    "text": "And then the last initiative relates to kind of commercial payers. -- we're largely still out of network lab and kind of payments for these -- for our assays varies greatly amongst kind of commercial payers."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:12:28",
+                                    "text": "We do think that over time, we will continue to kind of make incremental gains with those payers obviously, as I just mentioned, like changes in guidelines that recommend the testing obviously need to coverage in certain instances when we get at the approval of assays, that also helps with some of those conversations with commercial payers."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:12:46",
+                                    "text": "We'll continue to crack at the number of times that we received very little or no payments from commercial payers, and we think that adds $100-plus over the next couple of years."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:12:56",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:12:56",
+                                    "text": "And how much -- as you get sort of assays approved across solid liquid and then also at MRD, like how big of a factor is having sort of test in each of those categories into, let's call it, the broader commercial reimbursement where you could start to see that final $150 million, I think you talked about that factors in ASP growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:13:19",
+                                    "text": "Yeah, exactly."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:13:20",
+                                    "text": "I mean, I think certainly, again, it's payer by payer."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:13:24",
+                                    "text": "They all have their own policies and kind of what they cover or don't."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:13:26",
+                                    "text": "So may only cover solid tumour, some may only cover FDA-approved assays."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:13:31",
+                                    "text": "So it's very fragmented, it's kind of how you chip away at it. we're doing all of the things that all of our peers are in terms of trying to drive up that ASP with commercial payers, which has lagged kind of where Medicare and metadata mine it have been."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:13:43",
+                                    "text": "That makes sense."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:13:45",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:13:46",
+                                    "text": "Then as we shift to the hereditary segment, you mentioned obviously nice market share gains due to some disruptions at a competitor last year."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:13:54",
+                                    "text": "Starting to see that market sort of moderate in terms of the growth rate there."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:13:59",
+                                    "text": "How should we think about sort of the blend of volume growth versus ASP expansion within that segment and as we think about 2020?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:14:07",
+                                    "text": "Yeah, so ASP is obviously more mature in the hereditary screening space than they are in kind of therapy selection."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:14:15",
+                                    "text": "And so on the kind of anticipated expansion we would see was as the rare business grows and becomes a larger piece of the pie."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:14:25",
+                                    "text": "Obviously, the reimbursement for that testing is higher than what we had for hereditary oncology, -- and so that would lead to some increase over time."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:14:33",
+                                    "text": "But we're not anticipating kind of significant changes in reimbursement for the hereditary space for -- until that cures."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:14:41",
+                                    "text": "Yeah, and then I'm not directly comparable."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:14:43",
+                                    "text": "Like do you see any knock-on effects from sort of the news out of Grail with some of the concerns around their test."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:14:49",
+                                    "text": "Or does it change or shift sort of consumer perception of how sort of hereditary screening or free cancer screening is viewed by consumers in the marketplace in your view?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:15:01",
+                                    "text": "We don't believe so."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:15:02",
+                                    "text": "I mean that is obviously kind of an early detection test the testing that we're doing, which is identifying whether you may be a carrier of a mutation that Luverne has the same mutation they developed cancer."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:15:14",
+                                    "text": "So it's a different type of test and one that plays an important role in people's care."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:15:19",
+                                    "text": "So we don't think that there will be much impact there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:15:21",
+                                    "text": "Yeah, absolutely."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:15:22",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:15:23",
+                                    "text": "So if we shift over to the data business, we saw total contract value climb to north of $1.1 billion from $940 million net revenue retention and what drives."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:15:34",
+                                    "text": "What are some of the key drivers that drive like future strength in the data segment?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:15:39",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:15:39",
+                                    "text": "So we have always said that over time, it kind of TCV growth in NRR should largely align with your revenue growth."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:15:49",
+                                    "text": "There's obviously -- for us, when we sign kind of some large chunkier deals that has a larger impact on TCV in the short term."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:15:57",
+                                    "text": "What we did say at year-end was greater than $1.1 billion of TCV, $350 million of that relates to 2026."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:16:05",
+                                    "text": "By way of context, we did about $317 million of data and apps revenue in 2025."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:16:10",
+                                    "text": "And so that backlog provides us a level of visibility as being through 2026 that is really strong."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:16:21",
+                                    "text": "And so we do think that the way that these relationships are kind of established are that they are set up to kind of grow over time. meaning that they typically start small or someone is licensing kind of one cohort of data."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:16:33",
+                                    "text": "They see value from that, and so they expanded to multiple indications or assets that they're working on internally."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:16:39",
+                                    "text": "Ultimately, they arise to kind of some of these strategic collaborations of which we've disclosed a handful of those over the years."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:16:45",
+                                    "text": "So the -- we work with 19 of the top 20 big pharma companies, a couple of hundred biotech’s."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:16:50",
+                                    "text": "So very good or strong customer footprint today."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:16:54",
+                                    "text": "The good news is that many of them are still kind of in that small or mid-tier in terms of the number of cohorts that they're licensing."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:17:01",
+                                    "text": "And so there's a tremendous opportunity for us to march all them up to kind of the strategic collaborations or the majority of up to those strategic collaborations that will kind of fuel the growth over the next couple of years."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:17:13",
+                                    "text": "Yeah and you've had a strong start to the year, frankly, within the data business and it's proven through sort of the announced deal with Merck, which I think is a new strategic collaboration partner, you just announced an expansion with Gilead."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:17:25",
+                                    "text": "Can you just talk about sort of the environment for the data business right now?"
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:17:29",
+                                    "text": "What kind of got Merck over the hump and sort of some context around what's involved in that deal?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:17:38",
+                                    "text": "Yeah, so we mentioned that at kind of year-end on the earnings call was that we've had really strong engagement from our biopharma partners."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:17:46",
+                                    "text": "Obviously, that's continued into the quarter with the announcement of several our deals, Merck being kind of the headline deal."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:17:53",
+                                    "text": "The thing, as"
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:17:54",
+                                    "text": "I just mentioned, these relationships kind of evolve over a multiyear period and so these are folks that we have been working with previously on a smaller scale -- they've obviously seen the value that our data can bring to their drug discovery efforts and have decided to expand kind of those relationships more broadly across kind of multiple indications."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:18:14",
+                                    "text": "So this is not a type of business where things can just kind of come up on a nowhere their relationships that we're cultivating over kind of multiple years, making sure that they see value in the data that they're licensing before they kind of expand."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:18:28",
+                                    "text": "So it's really exciting to see Merck kind of join that group."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:18:32",
+                                    "text": "Great to see the lead expansion kind of as well."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:18:35",
+                                    "text": "But one that we're not surprised by, given obviously the engagement that we see from biopharma over the last six, nine months."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:18:42",
+                                    "text": "Yeah and maybe just as a clarifying point, because I think it's something that's interesting that as we've done meetings together, that I think it's really underappreciated within the investment community is sort of the opportunity for expansion within -- even within these large strategic collaborations with customers."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:18:59",
+                                    "text": "Can you just talk about sort of what sort of in a typical deal like one of these collaborations, like what percent of the data set they're actually using and how there's opportunities to expand into additional cohorts over time. these aren't sort of just deals for the entire data platform from my understanding."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:19:16",
+                                    "text": "Is it?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:19:17",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:19:17",
+                                    "text": "So I mean, I think that the reason why people kind of end up committing to multiyear strategic deals is really one of scale and discount, right?"
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:19:28",
+                                    "text": "You can license on file from us or 10 files from us or you're just paying a higher rate than if you're committing to spend."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:19:33",
+                                    "text": "And so what typically happens is that once organizations determine that they want to embed the data across their entire portfolio, they commit to those higher levels of spend to secure a higher discount."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:19:46",
+                                    "text": "That said, it doesn't mean that you can download all of the records for these strategic collaborations."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:19:52",
+                                    "text": "There's obviously limits in terms of what people can access."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:19:55",
+                                    "text": "And it's a relatively small percentage of the overall database that they can download."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:20:00",
+                                    "text": "So a lot of times, let's get in the door, let's expand this across the entire portfolio."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:20:06",
+                                    "text": "That's a cap on what someone could spend in a given year."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:20:08",
+                                    "text": "They may still come back and have 3 other projects that they need to work on. but it gives us the ability to kind of leverage the amount of spend that they have to secure larger discount."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:20:17",
+                                    "text": "Makes sense."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:20:18",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:20:19",
+                                    "text": "One of the most notable deals you signed last year was sort of the foundation model deal with AstraZeneca."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:20:25",
+                                    "text": "Can you just provide sort of an update on sort of where we are in sort of the development process of that deal?"
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:20:31",
+                                    "text": "And how is that factoring into the pipeline of incremental opportunities for similar type of foundation model deals?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:20:41",
+                                    "text": "Yeah, so we don't say kind of AZ pathos foundation model deal last spring as we talked about kind of on the earnings call, the development and training of that model has gone well."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:20:54",
+                                    "text": "We've delivered the first version of that to Aztrazenica, and so we feel like that is going as well as we've expected."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:21:02",
+                                    "text": "I think that in terms of pipeline, that's obviously a very large deal, and so it's difficult to predict when another one of those we've certainly seen an uptick from other folks that want to build smaller models, maybe indication specific."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:21:17",
+                                    "text": "And so there's always ongoing discussions related to those types of deals."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:21:23",
+                                    "text": "I don't think long term, because we get to retain a copy of the model and leverage it to make our data products and our diagnostics more intelligence, like that's not going to kick in, in the first version of the model, but you start to identify some of these insights that we can either turn into enhancements or insights in our diagnostics or leveraging the model to improve the effectiveness of our data products."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:21:50",
+                                    "text": "That work is ongoing."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:21:51",
+                                    "text": "So we're super excited about obviously, the work that we've done over the last 12 months to kind of get a first version of the model, it will be ongoing to continue to kind of tweak and further train the model."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:22:02",
+                                    "text": "But certainly, we'll start talking more and more about the insights and things that we're seeing."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:22:08",
+                                    "text": "And as we've done sort of checks in the marketplace around sort of the competitive differentiation of Tempus data relative to peers in the group, it really sort of seems to boil down to sort of uniqueness of the proprietary data sets that you own and then sort of data visualization or ease of use in surfacing insights."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:22:25",
+                                    "text": "So when you think about sort of where things stand today and the investments you're making on the data side of the business, what are the prioritization in terms of remaining competitive and differentiated there?"
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:22:37",
+                                    "text": "Is it filling sort of gaps within the data set that you're looking at?"
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:22:41",
+                                    "text": "Or is it working to sort of make the surfacing insights a lot easier or making the platform easy you are to use for your life sciences customers?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:22:50",
+                                    "text": "Yeah, I mean I think we're always evaluating new data sets and how they can play a role in kind of the data offering."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:22:58",
+                                    "text": "That said, what we have today allows us to kind of fuel the needs of our customers today."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:23:05",
+                                    "text": "And so there's not kind of big gaps in the data -- the interesting thing about the data set is it's constantly updating, right?"
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:23:11",
+                                    "text": "So every time there's therapy or a new guideline like you start to see that kind of flow through the data and our customers need access to kind of the latest data."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:23:19",
+                                    "text": "So it's kind of maintaining that continuous flow of data is obviously important."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:23:24",
+                                    "text": "And we certainly have made tremendous investments in the tool that I mentioned earlier called Lens, which is what researchers are kind of leveraging to access a lot of the data to build their models."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:23:36",
+                                    "text": "And we've invented things like Tempus on there, where before you'd have to go in and kind of manually identify kind of to build your own cohort, you had to understand the data model."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:23:45",
+                                    "text": "Now you can just talk to it and say, build me a cohort with these things and it can know automatically."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:23:49",
+                                    "text": "So that ease of use is incredibly powerful, especially when you're dealing with the amount of data that we're leveraging with our life sciences partners that they're not spending all this time trying to just understand how to get to what they want."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:24:02",
+                                    "text": "Have that be readily available for them so that they could spend their time modelling versus trying to build some of these couple of points."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:24:09",
+                                    "text": "Makes sense."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:24:11",
+                                    "text": "When you acquired Ambry, I know it was noted that they didn't really have much of a data business at all."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:24:16",
+                                    "text": "But there is an opportunity as you integrate it to sort of build products with and leverage that data sort of in the future."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:24:23",
+                                    "text": "What's the product road map look like in this regard?"
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:24:27",
+                                    "text": "And how near term could you start to leverage some of the data from Ambry in that data business overall?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:24:34",
+                                    "text": "Yes, So we've owned AMRI for about a year now, and they've operated largely independently -- what we think as Temps' role and kind of the ecosystem is how do you positively impact patients that comes in the form of intelligent diagnostics to providers also leveraging the identified data sets for purposes of drug discovery."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:24:56",
+                                    "text": "And so we're in the process of kind of evaluating the nature of that data and how it gets incorporated into the data offering."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:25:03",
+                                    "text": "And based on that, that will kind of dictate how quickly or long it takes us to kind of incorporate it into our life sciences partnership."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:25:12",
+                                    "text": "So that is ongoing."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:25:13",
+                                    "text": "That will continue to be ongoing in '26 and into '27, but certainly an area that we think the platform can be very applicable to -- given what we've built in oncology."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:25:24",
+                                    "text": "Yeah, it makes sense."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:25:25",
+                                    "text": "And then with the current sort of forecast, as you think about sort of the growth in the data business, it's not really dependent on integration of Ambry at all, I would imagine, with into that -- into the data centre, any sort of starting of monetization there."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:25:40",
+                                    "text": "Is there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:25:41",
+                                    "text": "Yeah, the vast majority of our data revenues today are within oncology, kind of late-stage oncology and so that is not something that we're, again, having an impact in '26 or '27."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:25:55",
+                                    "text": "I want to shift on the -- and touch at least on the AI applications business as well because I think this is where there's some really interesting sort of long-term future opportunity for Tempus."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:26:05",
+                                    "text": "You continue to validate and gain reimbursement for a number of applications because obviously CG AFL go out there that's gotten some reimbursement on there."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:26:15",
+                                    "text": "I think for you the sort of the framework developing for additional approvals in this portfolio?"
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:26:21",
+                                    "text": "And what do we need to see to sort of hit an inflection point where the AI application business can sort of be a driver of growth and profitability over time."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:26:32",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:26:32",
+                                    "text": "And so when you talk about kind of that flywheel that I mentioned earlier, one of the exciting things is as you start amassing all this data, you can start identifying very interesting insights that kind of get turned into algorithms of their own or algorithmic diagnostics."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:26:45",
+                                    "text": "We have a suite of those in cardiology that you mentioned, two of which have FDA approval, have limited reimbursements."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:26:53",
+                                    "text": "We have some FDA approved offerings in radiology."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:26:57",
+                                    "text": "We have DigPath through the page acquisition."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:26:59",
+                                    "text": "So we have a number of these efforts that are ongoing that have been deployed and are reaching some scale."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:27:07",
+                                    "text": "But to your point, there isn't kind of a strong reimbursement framework."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:27:12",
+                                    "text": "Unfortunately, there's not a great answer on kind of timing of when that changes."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:27:17",
+                                    "text": "But our viewpoint is that it would be very odd for us that the healthcare system wouldn't want to pay for things that can have a positive ROI on kind of overall spend."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:27:28",
+                                    "text": "So if you can identify a patient that's at higher risk for something early on and prevent, a catastrophic event, the math probably works in your failure to reimburse those."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:27:39",
+                                    "text": "Our approach has been to deploy these things, so to develop them, deploy them, start kind of having them run in the clinic and kind of start building, obviously, the evidence of kind of their impact, while simultaneously having discussions with folks in the government about why these types of things should be reimbursed."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:28:01",
+                                    "text": "For us, this is not something that we're building in."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:28:03",
+                                    "text": "We've said it's going to be a multi-year effort, so it's not in our '26 guide or we don't anticipate a significant impact in '27."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:28:11",
+                                    "text": "But the really exciting thing is that they can scale incredibly quickly because we're leveraging a lot of the integrations that we've already built with hospitals."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:28:18",
+                                    "text": "We can deploy these things, they're relatively inexpensive for us to run today."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:28:22",
+                                    "text": "But when reimbursement ultimately does come, which we hope and believe that it will, then they can scale very quickly."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:28:29",
+                                    "text": "And so because we sit on top of this very unique data set, that affords us the ability to kind of identify these insights, turn them into algorithmic diagnostics and deploy them, which."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:28:41",
+                                    "text": "While simultaneously kind of trying to push or move the football on the field in terms of reimbursements has been our approach to today."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:28:49",
+                                    "text": "Yeah, and obviously a lot of work to do on the reimbursement side and sort of getting FDA approvals as you continue to build the portfolio of algorithms."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:28:58",
+                                    "text": "But where is sort of private payer thinking on this right now?"
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:29:03",
+                                    "text": "Is it on their radar?"
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:29:04",
+                                    "text": "How much education are you having to spend and do right now with the private payers?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:29:09",
+                                    "text": "Yeah, I mean, I think the private payers are similar to, some of the government conversations of, there is a recognition that these things can have or add enormous value to the healthcare system, but it's, how do we prove that out before we're willing to reimburse?"
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:29:27",
+                                    "text": "So, I think those are the conversations you're having of, okay, show me how exactly this plays out in reality, such that, we see the value that we think we're going to see."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:29:38",
+                                    "text": "And sort of short of AI applications, sort of obviously being a material revenue driver, margin driver in the business, obviously there's a lot of sort of provider education right now and sort of is the opportunity to sort of attach, the AI applications onto existing tests."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:29:54",
+                                    "text": "Where does that stand today in terms of what do attach rates look like and how does that maybe even just create a retention or, differentiator, relative to the other diagnostics tests in the market?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:30:07",
+                                    "text": "Yeah, so, we have a handful of algorithms within oncology today that are basically add-ons to some of the wet lab procedures that someone may order."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:30:17",
+                                    "text": "Today, it's about 40% of our orders come in with one of the algorithms selected, which gets back to kind of my earlier point of, where we win within oncology therapy selection is one of ease of use and additional insight that we can provide."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:30:32",
+                                    "text": "And I think."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:30:33",
+                                    "text": "Demonstrated by the fact that we've got a large percentage of our orders coming in with these algorithms, just highlights that doctors obviously see, tremendous value."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:30:41",
+                                    "text": "Yeah, makes sense."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:30:43",
+                                    "text": "One of the questions we got in from the audience is around sort of where you see the value in incremental investment within the diagnostics business in terms of sort of investing in sort of new assays or refinement of assays."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:30:56",
+                                    "text": "Versus sort of spending more of your investment on sort of the data side."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:31:00",
+                                    "text": "How do you think about sort of the differentiation relative to the more traditional diagnostics vendors here?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:31:06",
+                                    "text": "Yeah, I mean, if you think you look at the investments that we've made historically, we've taken a slightly different approach than some of the other diagnostic players that are kind of always bringing the first assay to market and kind of first mover."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:31:19",
+                                    "text": "Where we've taken a slightly different approach, where we've been focused on being a very comprehensive sequencer, but then having these additional kind of insights."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:31:26",
+                                    "text": "And so, that's not to say that we don't invest, obviously, in new assays."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:31:30",
+                                    "text": "We're obviously building out our tumour-naive MRB portfolio."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:31:34",
+                                    "text": "We continue to iterate on versions of our core assays as well to add additional features."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:31:40",
+                                    "text": "But we just don't make all of our investments in that space."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:31:43",
+                                    "text": "We also make investments on kind of the data and platform side and on these integrations that allow us to kind of provide that additional kind of insight."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:31:52",
+                                    "text": "And so there's not a right or wrong answer as to kind of where people choose to make those investments."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:31:58",
+                                    "text": "But it just gets back to kind of at our core, we view ourselves as kind of a data technology company, and less so kind of a traditional diagnostic company that's always worried about kind of being the first mover because there's only kind of one transaction, which is what you get paid for the test and what it costs, right?"
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:32:14",
+                                    "text": "Where we have kind of multiple shots on goal through kind of the various offerings that we have."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:32:19",
+                                    "text": "That makes sense."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:32:20",
+                                    "text": "Okay, another question we get from the audience is around sort of this, some of these regulatory proposals around potential for nationalizing MOLDEX and what sort of the implications or change could be going from moving from a regional system to more national."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:32:34",
+                                    "text": "I guess how concerning is that or what sort of process would that sort of results for Tempus to do?"
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:32:40",
+                                    "text": "What kind of disruption could it create?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:32:42",
+                                    "text": "Yeah, so this is similar to the CRUSH RFI discussion kind of earlier."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:32:47",
+                                    "text": "Our view has always been, the reimbursement landscape continues to evolve."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:32:51",
+                                    "text": "It's evolved over the last 10 years that we've been operating a lab."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:32:55",
+                                    "text": "And we always have kind of mitigating strategies to minimize any impact."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:33:00",
+                                    "text": "And that's why we've been bringing things to the FDA to get approval and get under the NCD to the event that there's a change in any of the MAC kind of dynamics."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:33:09",
+                                    "text": "But again, I think we're well positioned to minimize any impact on income."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:33:12",
+                                    "text": "Awesome."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:33:12",
+                                    "text": "Yeah, good questions coming in."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:33:15",
+                                    "text": "And for those who have incremental ones, please let me know."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:33:18",
+                                    "text": "We can get those asked and answered."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:33:20",
+                                    "text": "Jim, I want to shift to obviously, we'll give you a few CFO questions."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:33:24",
+                                    "text": "Why not?"
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:33:26",
+                                    "text": "Talk about there's obviously a very large growth opportunity ahead of Tempest, both, in the diagnostics business, also in the data business and the AI applications, plenty of ways to sort of allocate capital."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:33:38",
+                                    "text": "Can you just sort of."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:33:39",
+                                    "text": "Provide some color on sort of the framework of how you're thinking about growth versus profitability and sort of how you're thinking about sort of reinvestment of gross profit dollars over the next couple of years and then sort of beyond that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:33:54",
+                                    "text": "Yes, so we've told people that if you assume a 25% growth over the next couple of years, our plan is to reinvest two-thirds of the incremental gross profit dollars back into the business, let a third drop down to adjusted EBITDA."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:34:10",
+                                    "text": "We think it's important to demonstrate that there's obviously continued, we've demonstrated leverage, but that there's continued leverage in the business."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:34:16",
+                                    "text": "And so, where there's obviously we're operating at a scale now where that's a fair amount of discretionary, spend that we're choosing to where to invest."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:34:25",
+                                    "text": "And so, as we kind of look across the various offerings, you have diagnostics, which is growing at a healthy rate."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:34:35",
+                                    "text": "We have MRDs still to come, so that's exciting."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:34:37",
+                                    "text": "And so that's an area that's definitely worth, doubling down on."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:34:41",
+                                    "text": "And on the data side, as we mentioned, we've been able to establish a business that operates at scale, but it's still relatively early days with most of our customers there."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:34:50",
+                                    "text": "And so we want to continue to invest so they continue to see that value that leads to kind of that expansion of those relationships."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:34:58",
+                                    "text": "And then the last category is kind of this AI applications, which obviously isn't a near-term revenue driver, but we do think is a worthwhile investment because that will afford us the ability to continue kind of growth long-term."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:35:10",
+                                    "text": "After about three years, we think we can reverse that trend of reinvesting two-thirds, and that can drop down to a third, because at that point, you're generating a lot of gross profit dollars such that your investments, you think that you can sufficiently invest while letting more drop down to the bottom line."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:35:27",
+                                    "text": "So while we're mindful of profitability and kind of continued leverage in the business, we do think it's important, given where we're at in our life cycle, to continue to invest in these initiatives."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:35:37",
+                                    "text": "Sense."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:35:38",
+                                    "text": "And then as you think about, you've talked about the 25% growth, we're trying to sort of work towards multiple years of growing at that consistent rate."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:35:47",
+                                    "text": "How do you think about sort of where to invest to meter that growth?"
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:35:53",
+                                    "text": "In times when, say, last year, you had hereditary that was growing much faster than what you initially expected, this year, data is off to a really hot start, how do you think about sort of balancing and sort of shifting those investments as you're seeing sort of the changes at the end market activity on a year-to-over-year basis?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:36:12",
+                                    "text": "Yeah, I mean, I think there's always going to be periods, you're going to have periods of time where you're going to have a reimbursement uplift, right?"
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:36:17",
+                                    "text": "And that's going to have really downsized growth."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:36:20",
+                                    "text": "And our view is, okay, let's see what is working and where can we double down on those investments."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:36:26",
+                                    "text": "We're very thoughtful in that, when we..."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:36:29",
+                                    "text": "Enter a new disease area, for example."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:36:30",
+                                    "text": "We do so very small to begin with."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:36:32",
+                                    "text": "We don't get ahead of our skis."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:36:34",
+                                    "text": "We want to prove it out before we double down."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:36:37",
+                                    "text": "But then when you're running ahead of plan in a certain area, then you want to identify those areas that are going well and double down on those efforts."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:36:45",
+                                    "text": "And so it's something that we look at on a quarterly basis to identify what are those areas that we should be looking at and then making sure obviously that they end up seeing that ROI down them."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:36:57",
+                                    "text": "Makes sense."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:36:57",
+                                    "text": "And how are you thinking about sort of M&A as a capital allocation strategy moving forward?"
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:37:02",
+                                    "text": "Obviously, historically, been acquisitive over recent years, makes sense with Ambri to sort of build out the portfolio."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:37:10",
+                                    "text": "Page is a nice, interesting asset to add to sort of give more context when, maybe sequencing isn't effective, but how are you thinking about sort of incremental M&A to supplement organic initiatives?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:37:23",
+                                    "text": "Yeah, so we think that on the diagnostic side, we have a pretty well-rounded portfolio at this point."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:37:29",
+                                    "text": "Obviously, Ambri was an outsized acquisition relative to the ones that we typically do."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:37:35",
+                                    "text": "Many of the companies that we look at are kind of smaller, tucked-in acquisitions where somebody has built something very interesting from a technology or integration standpoint, or in Paige's example, a digital pathology kind of offering that we think could be complimentary to the current business, but also has some future growth."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:37:53",
+                                    "text": "Potential as well and so, we evaluate kind of all of these the same way of, how does it fit into the offering?"
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:38:01",
+                                    "text": "Is it something that, ultimately will improve patient care?"
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:38:05",
+                                    "text": "And if it checks and doesn't divert us from our kind of continued leverage in the business, then, we look at kind of tucking some of those folks in."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ryanmacdonald",
+                            "segments": [
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:38:15",
+                                    "text": "Awesome."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:38:17",
+                                    "text": "I'm not seeing any other questions from the audience, so we are going to leave it there."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:38:20",
+                                    "text": "Jim, thank you so much for taking the time today, and thanks for everyone who joined us and for all the interactive questions from the audience."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:38:27",
+                                    "text": "Have a good day, everyone."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesrogers",
+                            "segments": [
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:38:28",
+                                    "text": "Thanks, Ryan."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:38:29",
+                                    "text": "Really appreciate it."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:38:29",
+                                    "text": "Thanks."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

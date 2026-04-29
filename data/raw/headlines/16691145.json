@@ -1,0 +1,64 @@
+{
+    "EventId": 16691145,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Texas Instruments Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T14:50:46.260000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "0A895F55-7E58-4C4F-9ADD-8FFB1FDC8314",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Texas Instruments Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TXN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "18E89817-C81E-4DFF-9D3D-37FED0D76173"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "08F1ACE8-C0D8-4F7E-998E-E33D8085486B"
+    },
+    "Transcript": {
+        "TranscriptId": "5BB8177D-73DC-4F68-803E-ACF6A2909B07",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

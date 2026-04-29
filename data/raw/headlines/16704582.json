@@ -1,0 +1,75 @@
+{
+    "EventId": 16704582,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Alcoa Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T23:30:50.960000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T22:00:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "7F3660C7-6385-4585-9D2D-35860B9BE252",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Alcoa Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AA.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T22:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8778830383",
+        "Password": "6611727",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7BD4DD40-1E6A-45B9-81AF-248334114091"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "83090377-A19D-47E8-BC61-B4F1C80AC7AF"
+    },
+    "Transcript": {
+        "TranscriptId": "23064BCE-C05D-400C-95D3-04A9B5302F7A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

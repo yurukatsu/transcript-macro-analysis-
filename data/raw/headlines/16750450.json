@@ -1,0 +1,60 @@
+{
+    "EventId": 16750450,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Federal National Mortgage Association Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T13:34:15.527000",
+    "Duration": {
+        "StartDateTime": "2026-04-29T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-29T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Federal National Mortgage Association",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FNMA.PK"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-29T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-29T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A7F83812-F64B-4937-89FB-D6FC36E48CCA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-29T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-30T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "367320B6-72B8-41B9-B303-BAD30144A2B8"
+    },
+    "Transcript": {
+        "TranscriptId": "B9CA973E-3C6A-422F-BA4A-D78C2B4A4EA9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

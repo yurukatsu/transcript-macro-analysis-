@@ -1,0 +1,60 @@
+{
+    "EventId": 16721822,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 BankUnited Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T19:12:51.790000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "BankUnited Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BKU.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B5EF51CB-3777-43E3-82D5-5391C51C3558"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8BD8B79D-A464-4146-A090-BFA7D7FA5070"
+    },
+    "Transcript": {
+        "TranscriptId": "9AF189B3-D723-40F5-B39D-9A7849C0D6D8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

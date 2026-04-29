@@ -1,0 +1,71 @@
+{
+    "EventId": 16711285,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Northpointe Bancshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T19:22:52.070000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Northpointe Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NPB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774132414",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0C4010C2-EA12-4C9C-8BBD-3EE44E0B1503"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A074491B-E4C3-4FD7-868F-53E8DFA34373"
+    },
+    "Transcript": {
+        "TranscriptId": "6507A6E1-164A-4D30-A0E8-D6C3D2A391CA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

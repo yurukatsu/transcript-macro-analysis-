@@ -1,0 +1,71 @@
+{
+    "EventId": 16712054,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Phillips Edison & Co Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T21:27:42.670000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Phillips Edison & Co Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PECO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "4551083",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "79E42129-647F-4213-8663-93B910698CC2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "56C0CA2E-29FD-40A1-A0FB-92F82C236E3D"
+    },
+    "Transcript": {
+        "TranscriptId": "E1E72900-F010-4B0B-8B8E-0E0AB3A3EB09",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

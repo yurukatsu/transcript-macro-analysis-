@@ -1,0 +1,75 @@
+{
+    "EventId": 16720235,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Hilton Worldwide Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T17:55:25.810000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "00EE2597-F750-4B07-ADCB-D449A5D2C523",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Hilton Worldwide Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HLT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883176003 ",
+        "Password": "9497198",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9AE6A9AF-7F88-4B3C-96B1-B6318798E363"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C9CE781D-D952-45E3-9FE9-D33C27844015"
+    },
+    "Transcript": {
+        "TranscriptId": "4F754E8C-CC24-4925-A268-6C64A8BDACF8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

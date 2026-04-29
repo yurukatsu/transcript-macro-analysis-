@@ -1,0 +1,71 @@
+{
+    "EventId": 16708461,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Century Communities Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T23:57:27.707000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Century Communities Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CCS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8005498228",
+        "Password": "56727",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "88F2C4ED-F212-4C54-A75A-CD257B7C9D00"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6F713B0A-641E-4064-8F65-EFB80C161D22"
+    },
+    "Transcript": {
+        "TranscriptId": "5EDE3D8A-C757-4EB7-A243-F5A991F99333",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

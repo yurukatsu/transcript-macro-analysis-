@@ -1,0 +1,60 @@
+{
+    "EventId": 16719369,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Mercantile Bank Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T23:22:44.390000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Mercantile Bank Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MBWM.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2608A7E4-9047-498D-ACAA-5F8C1A4DABCA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E3F8F852-420F-4EE7-89CB-DF84B317F27B"
+    },
+    "Transcript": {
+        "TranscriptId": "26BE904D-DDDC-4B14-B24B-0E700B1DA80E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

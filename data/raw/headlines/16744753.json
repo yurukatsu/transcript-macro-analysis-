@@ -1,0 +1,71 @@
+{
+    "EventId": 16744753,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Flagstar Bank NA Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T15:56:08.347000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Flagstar Bank NA",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FLG.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-888 5964144",
+        "Password": "5857240#",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "54DA4642-1169-4A74-A6B2-E982824C7A9A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7C0BBAD3-86D7-4773-89ED-C028FA184C08"
+    },
+    "Transcript": {
+        "TranscriptId": "FDB42833-7D81-48AE-9C45-7ECB470519A4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

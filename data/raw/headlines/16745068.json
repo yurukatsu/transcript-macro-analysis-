@@ -1,0 +1,60 @@
+{
+    "EventId": 16745068,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "Q2 Holdings Inc Investor Briefing",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T06:01:44.507000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T01:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T01:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Q2 Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "QTWO.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T01:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T03:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "001477AC-6483-4F1E-A219-D6A0E8991AA6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T03:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6041C9CA-9E57-4B5A-807D-3F3945DFCFFE"
+    },
+    "Transcript": {
+        "TranscriptId": "72BDED72-B018-4226-9B4C-64AF1E069C76",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

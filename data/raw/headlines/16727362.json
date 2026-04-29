@@ -1,0 +1,60 @@
+{
+    "EventId": 16727362,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Vicor Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T21:30:00.673000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Vicor Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "VICR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5A2EE9DA-758F-4D6E-9770-6AB3956BA2CF"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "19421489-1B0D-4BE2-B0ED-1A6A16FD1DD6"
+    },
+    "Transcript": {
+        "TranscriptId": "433BD137-50AA-4AE2-B12E-DB7D8E488005",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

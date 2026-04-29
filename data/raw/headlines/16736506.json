@@ -1,0 +1,60 @@
+{
+    "EventId": 16736506,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Five Star Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T19:39:25.357000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Five Star Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FSBC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2B99F19C-F28D-4B9F-ABE9-D0E3F01FAE39"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-07-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1E4A41CF-250D-4A82-815F-560AEC8CE517"
+    },
+    "Transcript": {
+        "TranscriptId": "6A2FF619-34B6-44B6-AB1C-CC2FF3ED145C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

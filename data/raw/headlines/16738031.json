@@ -1,0 +1,64 @@
+{
+    "EventId": 16738031,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Las Vegas Sands Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T00:45:27.717000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "8AAFAFCC-35A3-4B38-B3BB-0693E86D6677",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Las Vegas Sands Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LVS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E602AA22-47C3-4B5B-87A1-CE4DABC53AF0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7711722E-C95F-4EFA-AAB5-820E10B205AB"
+    },
+    "Transcript": {
+        "TranscriptId": "775EF06C-F953-409F-9052-853D51C7077D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16746718,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "WEX Inc To Host Virtual Fireside Chat ",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T22:50:33.730000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T19:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T19:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "F43B25A7-6388-42FF-B695-04296AEBE1CB",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "WEX Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WEX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2E82284A-2C4C-470D-A178-031A940F2379"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2D7A01BF-658D-4A4F-87B2-502D13A88117"
+    },
+    "Transcript": {
+        "TranscriptId": "19AC4E5C-2F86-42CB-98BE-9CD88562C2C5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,842 @@
+{
+    "event_id": "16736553",
+    "last_edited": "2026-04-23T08:12:25Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137924875168\nEvent Name: Entera Bio Ltd to Host Key Opinion Leader Webinar\nEvent Date: 2026-04-20T15:00:00 UTC\n\nP: Operator;;\nC: Miranda Toledano;Entera Bio Ltd;Chief Executive Officer, Director\nC: Steven R. Goldstein;Entera Bio Ltd;Professor of Obstetrics and Gynecology\nC: Felicia Cosman;Entera Bio Ltd;Professor of Medicine\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "mirandatoledano": {
+                "id": "mirandatoledano",
+                "first_name": "Miranda",
+                "last_name": "Toledano",
+                "company_name": "Entera Bio Ltd",
+                "position": "Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "stevenr.goldstein": {
+                "id": "stevenr.goldstein",
+                "first_name": "Steven R.",
+                "last_name": "Goldstein",
+                "company_name": "Entera Bio Ltd",
+                "position": "Professor of Obstetrics and Gynecology",
+                "identified": true,
+                "organizer": true
+            },
+            "feliciacosman": {
+                "id": "feliciacosman",
+                "first_name": "Felicia",
+                "last_name": "Cosman",
+                "company_name": "Entera Bio Ltd",
+                "position": "Professor of Medicine",
+                "identified": true,
+                "organizer": true
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Good morning, everyone, and thank you for joining us. My name is Yehuda Liebler from Entera's Investor Relations team, and I will be hosting today's discussion on behalf of the company."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Today's event will focus on the osteoporosis treatment landscape and the clinical perspective on Entera's lead clinical candidate, EB613, an oral PTH 1 through 34 tablet."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Joining us today, we have Miranda Toledano, the Chief Executive Officer of Entera; Dr. Felicia Cosman, Professor of Medicine at Columbia University and a globally recognized authority in osteoporosis and anabolic therapies; and Dr. Steven Goldstein, Professor of Obstetrics and Gynecology at New York University's Grossman School of Medicine and a former President of both the International Menopause Society and the North American Menopause Society."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Before we begin, I'd like to remind our audience that today's discussion may include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding Entera Bio's clinical development programs, development plans, and the potential therapeutic and commercial profile of EB613."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "These statements are subject to risks and uncertainties that could cause actual results to differ materially. For a full discussion of these risks, we refer you to Entera Bio's filings with the U.S. Securities and Exchange Commission."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In addition, today's discussion will include perspectives from participating physicians based on their clinical and research experience. These views are their own and do not constitute medical advice or regulatory guidance. With that, I'll turn it over to Miranda for some opening words."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mirandatoledano",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, Yehuda, and welcome everyone to this roundtable discussion today where we are looking to put a spotlight on the treatment of osteoporosis and specifically on the opportunity for our lead clinical candidate, EB613, which is being developed as the first and only anabolic or bone-forming tablet for patients with osteoporosis."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "For those of you less familiar with Entera, we're a biotechnology company that leverages on a proprietary platform that enables us to develop tablet or pill formats of peptides. And peptides are simply small therapeutic proteins. Our platform and science is focused on large linear hydrophilic peptides specifically, and we have programs across PTH, GLP-1-- glucagon for metabolic and fibrotic diseases, GLP-2 for mucosal diseases of the gastrointestinal tract, such as short bowel syndrome, and we also have a separate long-acting PTH program looking to provide a protein replacement therapy to patients with hypoparathyroidism."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Specifically, all of those --pipeline programs are in preclinical development, and we expect to move the long-acting PTH for hypoparathyroidism and potentially the GLP-1 glucagon metabolic program into clinic-- in potentially 2027."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our mission with EB613 is really to provide potentially millions of women and men, an opportunity to adequately protect their bone health."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Osteoporosis, to date has limitations in terms of the uptake, accessibility, and acceptability of the available anabolics, all three of which require either daily injections or a monthly injection at the clinician's office."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And so, our goal with EB613 is actually to turn that equation on its head and democratize anabolic therapy so that with a simple tablet format, with a well-known mechanism of action, we can actually provide an adequate anabolic to millions of patients, to the majority of patients that are eligible for this type of treatment."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So, without further ado, we have kind of set this up as a roundtable discussion with Dr. Felicia Cosman and Dr. Steve Goldstein."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We're very privileged at ENTERA to have both of these key opinion leaders as our endocrinology and gynecology gurus, and the perspective is really important in terms of our understanding or gaining understanding of the clinician voice, but more important and as important in our thesis is really the patient voice."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And so, thank you so much, and I'll turn it over to you, Yehuda Liebler."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Think what we want to do now is move into a discussion around how osteoporosis is managed in practice today."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Where the key gaps exist and maybe how the field will evolve over time. And so, I thought maybe we could start by giving our audience some context about the current treatment paradigm. From your perspectives, Dr. Goldstein and Dr. Cosman, across clinical practice, research, leadership, do you think there's still a meaningful treatment gap in osteoporosis today?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And what, in your view, are the primary drivers of such a gap?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And maybe we'll start with you, Dr. Goldstein, as a key opinion leader in gynecology, it would be great to hear your thoughts on this."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevenr.goldstein",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Well, thank you, and thank you for having me."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "OB/GYNs, well, at least here in the United States, really function as the primary care physician for bone health for our female patients who are going through the menopause transition and have arrived in menopause."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We did a survey of a large group of doctors, gynecologists recently, and I want to share with you some of the findings 'cause they're really eye-opening."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "92% were ordering DEXA scans."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "71% would treat patients to prevent osteoporosis."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "82% were familiar with the FRAX model."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "64% were treating patients with osteoporosis. And when we asked them what drugs they used, more than 90% would utilize olendronate, known as Fosamax."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "More than 60% used presidronate, Actonel."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Slightly more than 50% would use raloxifene, Avista, and slightly more than 50% were using denosunab as well, Prolia."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But notice all of these are antiresorptives."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "When it came to the anabolic agents, the injectables, only 12% of the gynecologists surveyed were using any injectables. Yet 92% of them said they would treat if an oral anabolic agent were available to use. It was interesting that even 50% of those who don't currently treat, said that they would consider treating if an oral anabolic were available. So clearly, there's a gap."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And the other place that that gap exists is when patients do become severe enough now to need or want an anabolic agent, gynecologists by and large are referring them either to endocrinologists or rheumatologists. And that step of having to refer is one more place where they can fall through the cracks, where they often don't end up in that endocrine or a rheumatology office, or they have difficulty making the appointment."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "It's just, or they don't want to have an injectable to start with, even if they do get there. So, there's a tremendous disconnect here that I think this oral agent would fill that--that space."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "feliciacosman",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I agree with everything that Steve said. And the proof of this is that we've got about 2 million fractures occurring every year due to osteoporosis, at least in part. And those fractures have consequences on both quality of life and mortality."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And our ultimate goal is to try to prevent these and to improve both quality of life and longevity."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevenr.goldstein",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "To jump in and just increase on what Felicia just said, some of the statistics are eye-opening, and I go over this with all of my patients. Do you realize that in the United States, the survival in stage 1 breast cancer is 99%?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And most of my patients are really cognizant of their breast health. I mean, they go for their mammograms religiously, annually, they're scared to death of breast cancer."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But when I tell them that in this country, if a woman fractures a hip, 21% are dead within a year, 25% can end up in a nursing home."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes, sure, they may be a little bit older, but it's said that a 50-year-old woman who doesn't already have cancer or heart disease has a life expectancy of 91."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Women are living so much longer than they did a generation or two ago, that bone health and fracture prevention, in my mind, may be just as important, in fact, if not more important than breast health, especially if you are diligent about your breast imaging, because stage one breast cancer is not a disease it was when some of us were growing up, but fractures are a huge burden, both on, financially, morbidity, and even mortality."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mirandatoledano",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Well, what we've done is really try to survey and understand who are the players and--who are, who's taking care of osteoporosis and where do patients seek help. And this is such a widely dispersed clinical indication."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "It is synonymous with endocrinology and rheumatology, but it is really being treated at the gynecologist's office, at primary care, as well as at the specialist's office. And I would dare to say that the vast majority of patients who are not being treated at the specialist's office, who don't make it there."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I think the other thing that we've noticed doing clinician surveys and kind of look at prescription trends is that this is a conservative group, but the prescriptions are quite consistent across each of the key stakeholders, and we kind of see this globally. We've discussed this with Asian clinicians, and we've discussed this with, clinicians across Europe."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And the vast majority of women are being treated with bisphosphonates. And this was always the case even when Fosamax was not generic."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And I think there's something to be said for silent asymptomatic disease that when a woman understands that she has, low bone mineral density and consistent with that, her skeleton is deteriorating, the go to in a silent disease where she may not have fractured yet, but is clearly high risk, and should be on anabolic is to agree to get onto an oral agent."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And most likely those women, we know statistically stop taking bisphosphonates because of acid reflux and other side effects. And that's something that we're trying to close that gap as well."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So that, it's I think, what we need to talk about is education and empowering women to protect their bone health, but also providing something that they, when looking across to their clinician may actually accept to take. At least that's our goal at Entera for EB 613 to kind of change the conversation. So, a woman and hopefully a man, will be able to protect their bone health and feel comfortable. And I think part of our thesis also with EB613 is that we're not looking to reinvent the wheel."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We're trying to provide a tablet of a drug that's been approved for 24 years that has a very well characterized efficacy and safety, data set and also, sequence data, and we'll get into that a bit more."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And so, we've all touched on this at this point, anabolic therapies specifically. I think it would be good to give some context on how these are different from anti-resorptive treatments and kind of what role they play in managing osteoporosis today."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I also think it would kind of be good to understand a little bit about how they're used in clinical practice and, maybe where adoption sits, barriers, sequencing, as part of the broader treatment pathway."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "feliciacosman",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So, anabolic treatments actually stimulate the growth of bone tissue, in contrast to anti-resorptive, which were primarily by slowing bone loss that's associated with bone remodeling, a process that goes on throughout our lives, but it's accelerated after menopause."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Anabolic medication produces larger and faster increases in bone density, and it can repair the microstructural defects in bone tissue that also contribute to fragility or risk of fracture in patients with osteoporosis."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The anabolic agents that we currently have available are very effective, but we have to either inject them daily or monthly, and the need to inject, to go to a specific center to get this done, for one of the medications, romasozumab, where the need to teach patients how to do this on their own every day."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "These are significant barriers to the use of these medications by many healthcare providers, as well as by patients. And that's one of the reasons that we have such a big treatment gap in this group of individuals."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevenr.goldstein",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Certainly, in clinical medicine, we are seeing a shift in the paradigm for decades. We have treated people with, initially with anti-resorptives to try to maintain their bone mass, and if they become severe enough, then we switch them to an anabolic."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now that we understand that a significant amount of bone is lost during the perimenopausal transition into menopause, and this is especially true for many women who never peaked their bone mass in their 30s where they should have, the concept of using an anabolic first to build bone back, build bone, and then switching to the anti-resorptive to maintain the gain is sort of catching on and I think will only become more and more utilized in the future."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "There's a total shift here in the thinking and the paradigm, and I just see it increasing as time goes forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "feliciacosman",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Well, we know that a history of fracture is the dominant predictor of more fracture risk. And all patients who've had a fracture need to be evaluated for us: Osteoporosis and almost always need to be treated."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In patients who haven't yet had a fracture, the bone density expressed as a T-score is the dominant predictor of future fracture risk."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And for these patients diagnosed either way, high or very high-risk patients, we prefer to use the more potent therapies such as anabolic treatments. Rather than just anti-resorptive therapies that prevent further deterioration."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Right, I think that kind of brings us perfectly to talk a little bit about EB613."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So, given that, based on everything you've said, the effective therapies, they essentially exist, but they're not widely enough used."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Where do you see the opportunity for something like EB613?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Or in other words, how would an oral anabolic be different in terms of access and usability?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And where could that also fit into the patient treatment paradigm that we talked about?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And maybe we'll start off with you for this one, Dr. Cosman."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "feliciacosman",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Well, we've always known that the best approach to treat osteoporosis is to try to repair the underlying bone defects."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And this is best done using anabolic therapy. This concept, though, has been very difficult to implement with the availability only of anabolic agents. And an oral anabolic, EB613, would make it so much easier for doctors to prescribe anabolic therapy and for patients to take bone building therapy."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And we think this could have a big impact on the treatment gap in osteoporosis."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevenr.goldstein",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And Yehuda, I would just repeat what I said in the beginning. I mean, these statistics speak for themselves."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "12% only of gynecologists are using any injectables, and all the anabolics right now are injectable."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "92% said if they had an oral agent, they would utilize it. I mean, that's a huge jump."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And it also would negate the necessity right now that exists for referral to a specialist in endocrinology or rheumatology. To get that anabolic, which the majority of patients, even if they were willing to accept an injectable and many are not, fall through the cracks, have difficulty making that, appointment."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "It's just one more barrier to it that creates that much more of a gap."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mirandatoledano",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The recent feasibility study that we conducted with over 400 potential investigators."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Across 22 countries, which included endocrinologists and gynecologists and other specialists, rheumatologists, and something that that really resonates with them is the fact that they-- they know for tail, and they know what teriparatide is."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And they've had Decades of experience or worked on clinical studies with Forteo."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And so, the conversation and convertibility of them, having a woman across the table and explaining kind of the safety and efficacy is very different from, for example, explaining, the potential safety profile of a novel drug, who's been at the forefront of those clinical."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Studies of anabolics is, Felicia and, the whole sequencing story is how do you turn--How do you turn the table around and get younger women to protect their bones and empower their bone health?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "When in a silent asymptomatic disease where they don't feel their bones degrading, and you're asking them to at the age of, 53 or 55 or 56, without having sustained a fracture, but certainly is a candidate for an anabolic drug, take a daily injection or come in, for-- for in office visits every month. I mean, what's been, your experience with that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "feliciacosman",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Well, I think the concept of treatment sequencing with an anabolic first approach is one that's evolved over the last two decades, in part because we see how much more effective the anabolic agents are when you give them as initial therapy."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And the idea is to try to diagnose a woman with osteoporosis and then fix the osteoporosis, try to get her out of the osteoporosis range, achieving, a BMD level that is associated with minimal or modest risk of future fracture."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And building up the bone structure in addition to the mass, and then sequencing her to a treatment that will help maintain that."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And there are, a variety of different options that can be utilized."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And this approach can help prevent so many of the fractures. That are otherwise occurring for not being proactive about treating patients when they're diagnosed with osteoporosis."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I think, now is the perfect time to maybe talk a little bit about EB613's data. So, Dr. Cosman, from a clinical standpoint, when you look at EB613's Phase 2 data, how do you see it in the context of what you would expect from therapies in this class?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "feliciacosman",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Well, our Phase 2 data show several really important things."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "First, EB613 stimulates bone formation. So, it's anabolic. That's really the definition of anabolic. And at the same time, it suppresses bone breakdown. So, it illustrates a dual mechanism of action at the tissue level."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And the bone density increments that we've seen at six months, in the Phase 2 study are comparable to the BMD increments that we see with injectable PTH at both hip and spine sites."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And we know how effective this early BMD change is at improving bone strength and reducing fracture risk quickly."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now, zooming out a little."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "How do you look at the broader pipeline in osteoporosis evolving?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So, for example, what are the other approaches that you're both watching and how would something like EB613 be positioned in that landscape?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And maybe for this one, we'll start with you, Dr. Goldstein, kind of looking at the broader pipeline. What are your views on that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevenr.goldstein",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Well, Felicia already alluded to the fact that it's sometimes difficult to get women who are early in the menopausal transition, to take any medication for a silent disease."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And what is, in my practice, been the motivating factor has been a T-score on their DEXA scan that scares them."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And whether that's not even yet osteoporotic, if they've got a FRAX number, that's scary."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "These patients sort of wake up and want to do something about it."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The ability to build bone with an anabolic agent that also has some anti-resorptive properties like EB613 would be much more acceptable to most of my patients in that younger, previously silent group who are now becoming much more attuned to bone and bone health."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The National Osteoporosis Foundation, 43-year-old support group, four years ago changed its name, To BHOF; Bone Health and Osteoporosis Foundation."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And I think that the public awareness of bone health being a huge issue as the population ages is just, taking off geometrically and we'll do so more and more as we go forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And Dr. Cosman, I know you already touched on this a little bit earlier, but is there anything you want to add before we move on?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "feliciacosman",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah, I mean, I wanted to say that there are some new osteoporosis medications that are currently in development, and I'm very excited about these."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Some of these products are going to target the very highest risk patients with recent major fractures or multiple fractures or extremely low BMD, and there's a huge need for These additional therapies to come out."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "But our hope for EB613 is different. With EB613, we want to approach, as Steve has said, and I've said, and Miranda, this broader category of patients, who have osteoporosis, but are not yet that severe. Maybe they've had a minor fracture or more remote fracture, T-scores that are in the osteoporosis range, but not terribly low, and including younger patients, that are often not offered anabolic therapy."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We'd like to offer EB613 to this much broader group of patients as an easy, quick fix to rapidly improve BMD resource structure and reduce fracture risk and improve associated quality of life."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So, I think, now maybe it's a good chance to look a little bit ahead and talk a little bit about EB613 and what you think it would need to demonstrate in order to gain acceptance amongst all these clinicians and patients."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "feliciacosman",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Well, I think that the acceptance of EB613 is going to be pretty easy because, this is something that many physicians are used to prescribing and patients are taking, and it doesn't require as much bureaucracy and cost and effort to get patients on a single daily pill versus an injectable therapy. So, it's going to bypass a lot of the resistance that we've seen with the current agents that are out there."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We know that all anabolic therapies need to be followed by use of an anti-resorptive drug. If you take an anabolic agent by itself and then you don't do anything afterwards, you're going to end up losing the gains that you achieved on that medication. So we're always talking about a treatment sequence."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And I think we have a number of different antiresorptive therapies that would be appropriate after a course of EB613. But the idea is to use EB613 upfront for these patients, with new diagnoses of osteoporosis to rapidly repair and reduce risk, and then to maintain the benefits that we achieve with EB613."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And Dr. Goldstein, now turning back to you, so can you talk a little bit about the perspective of gynecologists? On what EB613 would need to show."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stevenr.goldstein",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I couldn't agree more with what Felicia just said. I mean, the paradigm until now, and still among almost all of, the gynecologists that I lecture to, has been to start with anti-resorptive in an attempt to stave off further bone loss."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And if patients get severe enough, they refer, and then they're put on an anabolic."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "It totally makes absolute sense that those patients with low bone mass who are at risk should build backbone with an anabolic and then maintain the gain, as I said very early in this session, with an anti-resorptive."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In terms of accessibility, the fact that it's oral can be administered by that same. Healthcare provider who's made the diagnosis, who has a relationship with the patient, who's not a super specialist and doesn't require a referral and going somewhere else on a different day. I mean, from access, that's access with a capital A."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "That's very helpful."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And I think, we've highlighted really well the challenges in the current treatment landscape and the potential opportunity for an oral anabolic like EB613 now. And I think this is a good point to maybe turn it back to Miranda to give us some closing words."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "mirandatoledano",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you so much, Yehuda."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you so much, Felicia and Steve, I think, our journey that we hope to kind of move forward into this Phase 3 program imminently is to address, try to address this white space. And I think, we've now designed this Phase 3 to answer a few questions, which include, how does EB613 do as we, Monotherapy, right, for up to 24 months or 12 months? And how does it perform when used in sequence as it should be with an anti-resorptive drug?"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I think our goal with this program, hasn't wavered all these years, which is to try to ease patients and help provide a viable anabolic in a format that they might actually agree to take to protect their bone health and deter fractures and hopefully not get to a place where these comorbidities and potential mortality exist."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So anyway, thank you so much for your time today."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hopefully, this can be a series of roundtables that we have on different topics Tara. And thank you so much, Ida, for moderating this discussion."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thanks, Miranda. And thank you again to both of our panelists for a very thoughtful and insightful discussion."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And we appreciate everyone who took the time to join us today. A recording of this event will be available shortly after the event concludes."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you very much."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

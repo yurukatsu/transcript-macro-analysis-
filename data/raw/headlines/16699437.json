@@ -1,0 +1,64 @@
+{
+    "EventId": 16699437,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Interactive Brokers Group Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T14:20:12.047000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "466AE0F4-6B9D-49F2-A944-833EC2FDAA30",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Interactive Brokers Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IBKR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "93C650D1-10B8-4D42-B730-98A29E6BB1FE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4C57871F-E243-4B86-9BE7-297DB4A831E2"
+    },
+    "Transcript": {
+        "TranscriptId": "DDB103B9-F2EA-4388-A036-EF271E9395C9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

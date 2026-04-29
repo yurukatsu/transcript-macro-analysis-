@@ -1,0 +1,71 @@
+{
+    "EventId": 16717961,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Aehr Test Systems Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-07T23:10:02.780000",
+    "Duration": {
+        "StartDateTime": "2026-04-07T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-07T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Aehr Test Systems",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AEHR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-07T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062",
+        "Password": "767066",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-07T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B6AD10C4-9CD9-4F7D-8A50-F8F47AEA18CA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-08T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C60CADBD-8972-409B-A553-7481A82E8EE5"
+    },
+    "Transcript": {
+        "TranscriptId": "C1E2E2C4-DF55-4F06-81F6-9705493A3F3A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

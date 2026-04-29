@@ -1,0 +1,64 @@
+{
+    "EventId": 16694362,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Humana Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T18:26:16.183000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "9C73ED04-4248-4529-AF78-5EB108BFB7ED",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Humana Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HUM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6DAAFC62-899C-4B1A-A976-8D90E3215A52"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "44777AF0-00E8-427D-9219-8790CF6CFC5C"
+    },
+    "Transcript": {
+        "TranscriptId": "79153B19-3503-43A7-8A59-64AB8D262570",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

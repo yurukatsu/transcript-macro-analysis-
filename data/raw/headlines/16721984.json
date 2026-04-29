@@ -1,0 +1,64 @@
+{
+    "EventId": 16721984,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Chemed Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T18:20:42.653000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "9B06D0AF-8D1F-44C4-80AA-02FE2522A45B",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Chemed Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CHE.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2B03AF73-1FAA-4D80-AD6B-ABE0730EFB46"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "80F67621-94BA-40E0-B70B-6C10D87A44EB"
+    },
+    "Transcript": {
+        "TranscriptId": "F70707AE-24BF-4228-B181-23BAE5E434DF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16722172,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Business First Bancshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T17:28:56.530000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Business First Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BFST.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "4364723",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5EA8D2FA-C568-409F-88C4-4671B18E71B0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A9786023-957C-43DF-9F97-14BFB68B0AAF"
+    },
+    "Transcript": {
+        "TranscriptId": "1B7533EA-0C69-4C42-AA89-C6B295AF96A4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

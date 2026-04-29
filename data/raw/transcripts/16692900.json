@@ -1,0 +1,2404 @@
+{
+    "event_id": "16692900",
+    "last_edited": "2026-04-23T09:19:46Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139539476295\nEvent Name: Q1 2026 Prologis Inc Earnings Call\nEvent Date: 2026-04-16T16:00:00 UTC\n\nP: Operator;;\nC: Justin Meng;Prologis Inc;Senior Vice President, Head of Investor Relations\nC: Daniel Letter;Prologis Inc;Chief Executive Officer, Director\nC: Timothy Arndt;Prologis Inc;Chief Financial Officer\nC: Christopher Caton;Prologis Inc;Managing Director, Global Head - Strategy & Analytics\nP: Ronald Kamdem;Morgan Stanley & Co Ltd;Analyst\nP: Michael Griffin;Evercore Inc;Analyst\nP: Nicholas Joseph;Citi Investment Research (US);Analyst\nP: Blaine Heck;Wells Fargo Securities LLC;Analyst\nP: Andrew Berger;BofA Global Research (US);Analyst\nP: Nicholas Yulico;Scotiabank GBM;Analyst\nP: Vikram Malhotra;Mizuho Securities USA LLC;Analyst\nP: Thomas Catherwood;BTIG LLC;Equity Analyst\nP: Caitlin Burrows;Goldman Sachs Group Inc;Analyst\nP: Michael Goldsmith;UBS AG;Analyst\nP: Vince Tibone;Green Street Advisors, LLC;Analyst\nP: Michael Carroll;RBC Capital Markets Inc;Analyst\nP: Nicholas Thillman;Robert W. Baird & Co Inc;Analyst\nP: Michael Mueller;JPMorgan Chase & Co;Analyst\nP: Brendan Lynch;Barclays Services Corp;Analyst\nP: John Kim;BMO Capital Markets (US);Analyst\nP: Todd Thomas;KeyBanc Capital Markets Inc;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "justinmeng": {
+                "id": "justinmeng",
+                "first_name": "Justin",
+                "last_name": "Meng",
+                "company_name": "Prologis Inc",
+                "position": "Senior Vice President, Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "danielletter": {
+                "id": "danielletter",
+                "first_name": "Daniel",
+                "last_name": "Letter",
+                "company_name": "Prologis Inc",
+                "position": "Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "timothyarndt": {
+                "id": "timothyarndt",
+                "first_name": "Timothy",
+                "last_name": "Arndt",
+                "company_name": "Prologis Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "christophercaton": {
+                "id": "christophercaton",
+                "first_name": "Christopher",
+                "last_name": "Caton",
+                "company_name": "Prologis Inc",
+                "position": "Managing Director, Global Head - Strategy & Analytics",
+                "identified": true,
+                "organizer": true
+            },
+            "ronaldkamdem": {
+                "id": "ronaldkamdem",
+                "first_name": "Ronald",
+                "last_name": "Kamdem",
+                "company_name": "Morgan Stanley & Co Ltd",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelgriffin": {
+                "id": "michaelgriffin",
+                "first_name": "Michael",
+                "last_name": "Griffin",
+                "company_name": "Evercore Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "nicholasjoseph": {
+                "id": "nicholasjoseph",
+                "first_name": "Nicholas",
+                "last_name": "Joseph",
+                "company_name": "Citi Investment Research (US)",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "blaineheck": {
+                "id": "blaineheck",
+                "first_name": "Blaine",
+                "last_name": "Heck",
+                "company_name": "Wells Fargo Securities LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "andrewberger": {
+                "id": "andrewberger",
+                "first_name": "Andrew",
+                "last_name": "Berger",
+                "company_name": "BofA Global Research (US)",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "nicholasyulico": {
+                "id": "nicholasyulico",
+                "first_name": "Nicholas",
+                "last_name": "Yulico",
+                "company_name": "Scotiabank GBM",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "vikrammalhotra": {
+                "id": "vikrammalhotra",
+                "first_name": "Vikram",
+                "last_name": "Malhotra",
+                "company_name": "Mizuho Securities USA LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "thomascatherwood": {
+                "id": "thomascatherwood",
+                "first_name": "Thomas",
+                "last_name": "Catherwood",
+                "company_name": "BTIG LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "caitlinburrows": {
+                "id": "caitlinburrows",
+                "first_name": "Caitlin",
+                "last_name": "Burrows",
+                "company_name": "Goldman Sachs Group Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelgoldsmith": {
+                "id": "michaelgoldsmith",
+                "first_name": "Michael",
+                "last_name": "Goldsmith",
+                "company_name": "UBS AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "vincetibone": {
+                "id": "vincetibone",
+                "first_name": "Vince",
+                "last_name": "Tibone",
+                "company_name": "Green Street Advisors, LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelcarroll": {
+                "id": "michaelcarroll",
+                "first_name": "Michael",
+                "last_name": "Carroll",
+                "company_name": "RBC Capital Markets Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "nicholasthillman": {
+                "id": "nicholasthillman",
+                "first_name": "Nicholas",
+                "last_name": "Thillman",
+                "company_name": "Robert W. Baird & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelmueller": {
+                "id": "michaelmueller",
+                "first_name": "Michael",
+                "last_name": "Mueller",
+                "company_name": "JPMorgan Chase & Co",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "brendanlynch": {
+                "id": "brendanlynch",
+                "first_name": "Brendan",
+                "last_name": "Lynch",
+                "company_name": "Barclays Services Corp",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "johnkim": {
+                "id": "johnkim",
+                "first_name": "John",
+                "last_name": "Kim",
+                "company_name": "BMO Capital Markets (US)",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "toddthomas": {
+                "id": "toddthomas",
+                "first_name": "Todd",
+                "last_name": "Thomas",
+                "company_name": "KeyBanc Capital Markets Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Greetings, and welcome to the Prologis Q1 2026 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:07",
+                                    "text": "(Operator Instructions) As a reminder, this conference is being recorded."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:23",
+                                    "text": "It is now my pleasure to introduce Justin Meng, Senior Vice President, Head of Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:29",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:30",
+                                    "text": "You may begin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "justinmeng",
+                            "segments": [
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:31",
+                                    "text": "Thank you, operator, and good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:34",
+                                    "text": "Welcome to our first-quarter 2026 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:38",
+                                    "text": "Joining us today are Dan Letter, CEO; Tim Arndt, CFO; and Chris Caton, Managing Director."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:45",
+                                    "text": "I'd like to note that this call will contain forward-looking statements within the meaning of federal securities laws and including statements regarding our outlook, expectations, and future performance."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:00:55",
+                                    "text": "These statements are based on the current assumptions and are subject to risks and uncertainties that could cause actual results to differ materially."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:03",
+                                    "text": "Please refer to our SEC filings for a discussion of these risks."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:07",
+                                    "text": "We undertake no obligation to update any forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:11",
+                                    "text": "Additionally, during this call, we will discuss certain financial measures such as FFO and EBITDA that are non-GAAP."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:18",
+                                    "text": "And in accordance with Reg G, we have provided a reconciliation to the most directly comparable GAAP measures in our first-quarter earnings press release and supplemental."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:27",
+                                    "text": "Both are available on our website at www.prologis.com."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:32",
+                                    "text": "And with that, I will hand the call over to Dan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielletter",
+                            "segments": [
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:35",
+                                    "text": "Thank you, Justin."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:01:37",
+                                    "text": "Good morning, and thank you for joining us."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:01:39",
+                                    "text": "We entered 2026 with solid momentum, and we saw that continue in our first-quarter results."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:01:46",
+                                    "text": "While the geopolitical backdrop has become more uncertain in recent weeks, our business continues to perform at a very high level, supported by resilient demand, disciplined execution and the strength and scale of our global platform."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:00",
+                                    "text": "Last quarter, we outlined our top three priorities for the business."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:04",
+                                    "text": "Let me highlight how our strategy is translating into results across operations, value creation, and capital formation."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:12",
+                                    "text": "First, we delivered another quarter of record leasing with 64 million square feet of signings supported by both strong retention and healthy new leasing activity."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:23",
+                                    "text": "Occupancy exceeded our expectations, and we are raising our full-year outlook."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:02:29",
+                                    "text": "Second, we are putting our land bank to work across logistics and data centers with $2.1 billion of starts in the quarter, of which $1.3 billion was data center build-to-suits."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:02:40",
+                                    "text": "The depth of customer interest for our data center offerings is significant, and we believe our ability to bring together land, power and development expertise is a key differentiator for our business and positions us to capture a growing share of this opportunity."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:02:55",
+                                    "text": "And third, we are expanding our Strategic Capital platform."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:02:58",
+                                    "text": "We announced a $1.6 billion joint venture with GIC and, subsequent to quarter end, a $1.2 billion joint venture with La Caisse."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:08",
+                                    "text": "These partnerships reflect strong investor demand for our platform and our ability to deploy capital into high-quality opportunities worldwide."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:16",
+                                    "text": "Taken together, these initiatives reinforce a simple point."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:19",
+                                    "text": "We are building a broader, more resilient platform, one that is positioned to compound growth over time."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:03:27",
+                                    "text": "Before I pass the call to Tim, let me briefly address the geopolitical backdrop."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:03:33",
+                                    "text": "The conflict in the Middle East has introduced yet another source of economic uncertainty, most directly through higher energy prices and renewed pressure on inflation and interest rates."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:03:44",
+                                    "text": "Rather than speculate, I'll focus on what we are seeing in our data, what we're hearing from our customers and how we are operating the business."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:03:53",
+                                    "text": "Our lease signings, proposal volume, and build-to-suit pipeline point to continued strength in underlying demand."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:00",
+                                    "text": "In fact, March was a very active month for new leasing."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:04",
+                                    "text": "By comparison, when our business faced abrupt tariff-related uncertainty in April of 2025, the pause in leasing activity was relatively immediate before thawing out in the following weeks and months."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:17",
+                                    "text": "At the same time, our customer insights are grounded in direct ongoing engagement with hundreds of real-time interactions each quarter."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:04:25",
+                                    "text": "Seven weeks into this conflict, most are actively monitoring the situation, and they are telling us 2026 business plans are unchanged."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:04:34",
+                                    "text": "The risk today is that uncertainty slows customer decision-making."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:04:38",
+                                    "text": "We have not seen meaningful evidence of that to date."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:04:42",
+                                    "text": "That said, we're operating with a heightened level of awareness guided by the same discipline that has defined our business for decades."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:04:49",
+                                    "text": "This is a time-tested platform and the structural drivers of growth across logistics, digital infrastructure and energy remain firmly in place."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:04:58",
+                                    "text": "And with that, I'll hand the call to Tim to walk you through our results and outlook."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "timothyarndt",
+                            "segments": [
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:01",
+                                    "text": "Thank you, Dan."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:04",
+                                    "text": "Turning straight to our results."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:05:06",
+                                    "text": "We delivered a solid quarter, executing well against our strategic priorities in a dynamic environment."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:05:13",
+                                    "text": "First-quarter core FFO was $1.50 per share, including net promote expense, and $1.52 per share, excluding this expense, each ahead of our expectations."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:05:24",
+                                    "text": "We ended the quarter with occupancy of 95.3%, reflecting the seasonal drop we telegraphed and typically experience each first quarter. Retention remained very strong at nearly 76%."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:05:38",
+                                    "text": "Net effective rent change was more muted this quarter at 32%, driven primarily by market mix."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:05:44",
+                                    "text": "Our expectation for full-year rent change to approach 40% on a net effective basis remains unchanged."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:05:52",
+                                    "text": "Our lease mark-to-market ended the quarter at 17% on a net effective basis."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:05:57",
+                                    "text": "The rate of decline has slowed meaningfully, due in part by an uptick in market rents this quarter, the first increase in 2.5 years."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:06",
+                                    "text": "Our lease mark-to-market represents approximately $750 million of embedded NOI at spot rents, which, of course, do not reflect the replacement cost rent upside, which should materialize over time as occupancies improve."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:06:21",
+                                    "text": "Same-store NOI growth was 6.1% on a net effective basis and 8.8% on cash."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:06:27",
+                                    "text": "In addition to the year-over-year occupancy increase and the growing contribution of rent change, the period also benefited from unusually low bad debt."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:06:37",
+                                    "text": "In terms of capital deployment, we had a fantastic quarter."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:06:41",
+                                    "text": "We started $2.1 billion of new development, including $850 million in logistics and $1.3 billion in two data center projects."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:06:50",
+                                    "text": "Within logistics, approximately 75% of the starts were speculative, reflecting improving fundamentals and our confidence in the need for new supply across many of our markets."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:07:01",
+                                    "text": "Our data center starts totaled 350 megawatts between one ground-up development at an existing campus and one conversion out of our portfolio."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:07:10",
+                                    "text": "Both projects are pre-leased on a long-term basis to leading technology companies with strong investment-grade credit."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:07:18",
+                                    "text": "Customer interest in our power sites is exceptional with 1.3 gigawatts under LOI and all of our power pipeline in some level of discussion."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:07:29",
+                                    "text": "We ended the quarter with 5.6 gigawatts of energy either secured or in advanced stages which reflects the stabilization of another 150-megawatt facility during the quarter."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:07:40",
+                                    "text": "Simply assuming a power shell format at $3 million per megawatt, our current pipeline could provide well over $15 billion of investment and multiples of that in a turnkey format, creating significant potential for value creation."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:07:56",
+                                    "text": "Continue to scale our solar and storage business, meaning customer demand and completing 42 projects during the quarter, bringing us to a total of 1.3 gigawatts of installed capacity."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:08:08",
+                                    "text": "In terms of capital recycling, we sold or contributed approximately $1.2 billion of assets during the quarter."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:08:15",
+                                    "text": "This included initial activity within the US Agility Fund announced last quarter as well as seed assets for our new venture with GIC."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:08:24",
+                                    "text": "Before turning to our markets, I'd like to take a moment to highlight that we marked the 10-year anniversary of Prologis Ventures, our corporate venture capital arm."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:08:34",
+                                    "text": "We've now invested $300 million across more than 50 companies providing visibility to emerging technologies and solutions in the supply chain to stay ahead of disruption, drive innovation and discover new opportunities."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:08:50",
+                                    "text": "Overall, we progressed further through the stages of inflection with demand strengthening, vacancy topping out and an increase in the number of markets providing positive rent growth."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:01",
+                                    "text": "Our US markets absorbed 45 million square feet, a solid result on a seasonally adjusted basis, slightly ahead of our forecast and consistent with our own leasing experience in the quarter."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:11",
+                                    "text": "The US vacancy rate was flat sequentially at 7.5%, aided by lower completion levels as the construction pipeline remains favorable at just 1.7% of stock compared to a 10-year average of 2.6%."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:09:28",
+                                    "text": "We still expect a relative balance between supply and demand, which would allow vacancy to drift lower over the year."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:09:36",
+                                    "text": "Globally, market rents grew 30 basis points during the quarter."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:09:40",
+                                    "text": "And barring an economic slowdown, we expect growth to continue, although it may be uneven quarter to quarter as conditions firm."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:09:46",
+                                    "text": "In the US, the strongest growth remains in many of our Central and Southeast markets, while Latin America, Western Europe, the UK, and Japan stand out internationally."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:00",
+                                    "text": "Southern California is performing in line with our expectations, which is to say it is improving but will lag other markets."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:10:07",
+                                    "text": "We're seeing stronger leasing activity and a more constructive tone from customers and vacancy has increased modestly and rents have declined slightly, again, both consistent with our outlook as the market continues to progress through its earlier stages of inflection."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:10:24",
+                                    "text": "Moving to our customers."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:25",
+                                    "text": "Our recent leasing has been supported by a broader mix of transactions across both size, category, and geography."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:32",
+                                    "text": "Even after delivering record leasing in the quarter, our pipeline has not only replenished but in fact, reached new highs reflecting strong underlying and ongoing demand."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:10:43",
+                                    "text": "With large space format now essentially sold out in our portfolio, we're seeing activity broaden into other unit sizes alongside strength in our build-to-suit demand where our pipeline continues to be healthy."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:10:56",
+                                    "text": "From a segment perspective, demand remains strong in essential goods and e-commerce, with increasing momentum among data center suppliers."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:05",
+                                    "text": "Decision-making is marginally slower, the leasing activity remains robust, and we have not seen any meaningful evidence of pullback."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:15",
+                                    "text": "In capital markets, transaction volumes have increased with an encouraging amount of product currently in the market across core, core-plus and value-add strategies and spanning both single asset and portfolio transactions."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:28",
+                                    "text": "What stands out is the pricing premium for quality."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:11:31",
+                                    "text": "Assets with strong locations, functionality and credit are attracting the deepest buyer pools with cap rates on market rents around 5% and unlevered IRRs in the mid-7s."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:11:44",
+                                    "text": "Turning to strategic capital."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:11:46",
+                                    "text": "We closed commitments for three additional vehicles, including a new venture with GIC, which will develop and hold US build-to-suit opportunities and an expansion of our relationship with La Caisse through a pan-European venture focused on both development and acquisition strategies."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:12:03",
+                                    "text": "We also launched a new acquisition vehicle in Japan."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:07",
+                                    "text": "Between these ventures as well as the Agility Fund and CRE closings announced last quarter, we've raised over $2.6 billion of third-party equity, aligning capital with growing investment opportunities in a more accretive format."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:23",
+                                    "text": "And finally, on our balance sheet, we raised $5.5 billion in new financing during the quarter at a weighted average rate of approximately 3.75%."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:32",
+                                    "text": "This includes the $3 billion recast of one of our three credit facilities at a spread of just 63 basis points, the lowest of any REIT."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:42",
+                                    "text": "Turning to guidance, which I'll review at our share."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:12:45",
+                                    "text": "We are increasing our forecast for average occupancy to a range of 95% to 95.75%."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:12:52",
+                                    "text": "This increase, together with our first-quarter outperformance, drives our expectations for net effective same-store growth to 4.75% to 5.5% and cash growth to 6.25% to 7%."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:13:06",
+                                    "text": "Strategic capital revenue is now expected to range between $660 million and $680 million, and G&A is expected to range between $510 million and $525 million."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:13:20",
+                                    "text": "As for deployment, we are increasing development starts to $4.5 billion to $5.5 billion, this on an owned and managed basis with approximately 40% allocated to data center build-to-suits."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:34",
+                                    "text": "Acquisitions will continue to range between $1 billion and $1.5 billion, and our combined contribution and disposition activity will range between $3.5 billion and $4.5 billion, all at our share."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:13:47",
+                                    "text": "Putting it together, our strong start has us increasing our outlook on earnings."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:13:52",
+                                    "text": "Net earnings will range between $3.80 and $4.05 per share."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:13:57",
+                                    "text": "Core FFO, including net promote expense will range between $6.07 and $6.23 per share, while core FFO, excluding net promote expense, will range between $6.12 and $6.28 per share an 80-basis-point increase from our prior midpoint."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:14:15",
+                                    "text": "In closing, the strength of our business is evident against the backdrop of ongoing volatility."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:20",
+                                    "text": "We are anchored by a portfolio of irreplaceable assets generating durable and growing cash flows, a disciplined approach to capital deployment, a scaled asset management platform and a fortress balance sheet."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:34",
+                                    "text": "At the same time, we continue to expand in our adjacent businesses in energy and data centers, providing additional avenues for growth."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:42",
+                                    "text": "We're excited by the strong start we've had, are proud of our team's execution and are well positioned to deliver excellent results over the balance of the year."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:14:52",
+                                    "text": "With that, I'll turn the call back to the operator for your questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:15:30",
+                                    "text": "(Operator Instructions) Ronald Kamdem, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ronaldkamdem",
+                            "segments": [
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:15:35",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:15:36",
+                                    "text": "Congrats on the record leasing in the quarter."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:15:38",
+                                    "text": "And I think I heard you mention that the pipeline is also back at record."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:15:43",
+                                    "text": "I guess my question is just on the leasing spread."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:15:46",
+                                    "text": "That looks like slightly decelerating in the quarter."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:15:48",
+                                    "text": "Just any comments there and how you guys are thinking about occupancy versus pricing going forward for the rest of the year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "timothyarndt",
+                            "segments": [
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:15:57",
+                                    "text": "Ron, yes, the quarter, I mentioned there was some mix going on in the numbers."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:16:02",
+                                    "text": "You see about 40% of the roll by happenstance happen to be in our West region in the US where we have some softer conditions and lower lease mark-to-market, as you're aware."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:16:14",
+                                    "text": "So that impacted both rent change and things like free rent that you'll see in the sub."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:16:19",
+                                    "text": "In terms of balancing around occupancy and rent change, it's really not only market by market, it's really deal by deal."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:16:28",
+                                    "text": "I would say out there, we have a pretty wide mix of market conditions, as you know, some exceedingly tight and some still soft, and that can happen at the submarket or even the unit level."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:16:37",
+                                    "text": "So I'd say, in aggregate, we are in a mode of pushing rents in a number of markets and situations, but still preserving for some occupancy."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:16:49",
+                                    "text": "Michael Griffin, Evercore ISI."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelgriffin",
+                            "segments": [
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:16:59",
+                                    "text": "Just wanted to ask on the data center development leasing front."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:17:03",
+                                    "text": "It obviously seems like some good news announced in the quarter."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:17:05",
+                                    "text": "But I mean, is there a worry?"
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:17:07",
+                                    "text": "We've heard things in the news around data center development opportunities around the country getting shelved, there are local municipalities pushing back."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:17:15",
+                                    "text": "Is that a risk for this pipeline?"
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:17:17",
+                                    "text": "Or do you feel for these projects you've got underway even with the secured power that you're able to go forward and lease these and ultimately create that value that you've been talking about?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielletter",
+                            "segments": [
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:17:30",
+                                    "text": "Michael, this is Dan."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:17:31",
+                                    "text": "So our pipeline in the build-to-suits for data centers is very strong."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:17:38",
+                                    "text": "You saw these two starts that we announced this quarter."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:17:42",
+                                    "text": "We've been guiding for the year for the first time on what we expect to see."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:17:47",
+                                    "text": "We've got 1.3 gigawatts of deals under LOI, and we're making further progress converting the pipeline."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:17:57",
+                                    "text": "I feel really good about what we have going."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:18:00",
+                                    "text": "And I think that accounts for the next three years' worth of business and everything we're hearing from our customers is they need the space."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:18:14",
+                                    "text": "Craig Mailman, Citi."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nicholasjoseph",
+                            "segments": [
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:18:19",
+                                    "text": "It's Nick Joseph here with Craig."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:18:22",
+                                    "text": "I appreciate the added disclosure on the data centers."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:18:24",
+                                    "text": "What are the assumed development margins on the new starts this quarter?"
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:18:28",
+                                    "text": "I think in the past, you've talked about 25% to 50% margin."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:18:32",
+                                    "text": "So how do these starts compare to that range?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielletter",
+                            "segments": [
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:18:36",
+                                    "text": "So when you look at our start volume for the quarter, that obviously is a blend of both our logistics that includes build-to-suits."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:18:45",
+                                    "text": "It includes spec."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:18:46",
+                                    "text": "We have more spec going on this quarter than we've had the last several quarters."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:18:50",
+                                    "text": "And then on the data center front, I would keep it within the range that you've heard us talk about the last few years."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:18:55",
+                                    "text": "It's 25% to 50% better or higher than what you see in our typical logistics margins."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:19:10",
+                                    "text": "Blaine Heck, Wells Fargo."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "blaineheck",
+                            "segments": [
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:19:16",
+                                    "text": "It seems as though average occupancy outperformed expectations during the quarter."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:19:21",
+                                    "text": "I know you guys raised the guidance slightly, but given that the occupancy guidance doesn't lead much upside from Q1, is there anything kind of timing related that happened such that we could see some more downside in Q2 than was initially expected?"
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:19:35",
+                                    "text": "Or is there just maybe some conservatism in that guidance since we're still early in the year."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:19:40",
+                                    "text": "And as Dan mentioned, visibility is somewhat more challenged."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "timothyarndt",
+                            "segments": [
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:19:47",
+                                    "text": "Hi, Blaine."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:19:48",
+                                    "text": "We outperformed average occupancy by around 20 basis points in the quarter."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:19:54",
+                                    "text": "You see a lift in our full year using the midpoint of our guidance of around 0.375 points, so in excess of that."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:20:01",
+                                    "text": "That reflects two things."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:20:03",
+                                    "text": "There is one, some pulling forward of occupancy, mainly that's going to manifest in the form of surprise renewals, that kind of thing."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:20:12",
+                                    "text": "And then also reflects the strength of the pipeline."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:20:14",
+                                    "text": "As I mentioned, we had a lot of activity both in signings."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:20:18",
+                                    "text": "That's half of it, but then the overall size of proposals standing today is large enough that gives us the confidence for the rest of the piece of that raise."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:20:32",
+                                    "text": "Andrew Berger, Bank of America."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:20:36",
+                                    "text": "It sounds like 1Q net absorption was a bit ahead of your expectation."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:20:41",
+                                    "text": "Can you just share your latest views on the fundamental outlook for 2026?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christophercaton",
+                            "segments": [
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:20:47",
+                                    "text": "Sure, it's Chris."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:20:49",
+                                    "text": "So our view is unchanged."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:20:51",
+                                    "text": "We're moving through the inflection phase, as Dan and Tim described in the script."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:20:55",
+                                    "text": "There's very little change to our view."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:20:57",
+                                    "text": "That's net absorption on pace to approach 200 million square feet and completions, 190 million square feet this year."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:21:06",
+                                    "text": "So that will see rents and occupancies, market rents and occupancies improving over the year."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:21:12",
+                                    "text": "So like you proposed there, like you described, Q1 was modestly better."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:21:17",
+                                    "text": "But we're going to hold our core assumptions."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:21:21",
+                                    "text": "This is a macro landscape that's going to evolve over the course of the year."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:21:25",
+                                    "text": "It will be shaped by the magnitude and duration of the conflict in the Middle East."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:21:29",
+                                    "text": "And so our outlook is balancing that risk against what we see which is resilient customer demand, as Dan described in his prepared remarks."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:21:38",
+                                    "text": "We also leverage the economic consensus."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:21:43",
+                                    "text": "And they have been marking to market their view, taking it down 20, 30, sometimes 40 basis points in the back half of the year."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:21:50",
+                                    "text": "But look, stepping back, the baseline view is intact, and there is ongoing momentum in the marketplace."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:22:02",
+                                    "text": "Nicholas Yulico, Scotiabank."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nicholasyulico",
+                            "segments": [
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:22:06",
+                                    "text": "I just want to turn back to some of the market commentary on -- which was helpful."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:22:12",
+                                    "text": "Wanted to see if we could get a little bit more details on some of the US laggard markets."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:22:18",
+                                    "text": "I know you already talked about Southern California, but perhaps New York, New Jersey, other markets that maybe aren't outperforming."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:22:26",
+                                    "text": "What kind of needs to change to get better rent growth there?"
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:22:30",
+                                    "text": "And then in terms of the Europe exposure, if you could just also talk about non-UK countries and sort of latest feeling you're hearing from customers since there is a lot of questions about how energy prices in Europe could affect the economy over there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christophercaton",
+                            "segments": [
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:22:51",
+                                    "text": "It's Chris."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:22:51",
+                                    "text": "I'll jump in."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:22:53",
+                                    "text": "So first off, in the US, there are three or four things to reflect on."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:22:58",
+                                    "text": "Number one, there is a growing range of healthy geographies in the US."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:23:03",
+                                    "text": "Places like Texas generally, South Houston and Dallas are either strong or healthy, Atlanta, and increasingly some of the Midwest markets, I'm thinking about Columbus, I'm thinking about Indianapolis."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:23:13",
+                                    "text": "So there's that strength that Tim described in his prepared remarks."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:23:18",
+                                    "text": "Yes, specifically after soft markets, the two softest markets are probably LA County and Seattle in the United States."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:23:26",
+                                    "text": "Those are areas where vacancy rates are very elevated relative to history."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:23:30",
+                                    "text": "The pace of incoming demand is muted."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:23:33",
+                                    "text": "And so the recovery is yet to play out there."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:23:36",
+                                    "text": "In terms of some core markets, you asked after New York, New Jersey, I'd also throw in San Francisco Bay Area."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:23:42",
+                                    "text": "These are areas where we're upgrading our views."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:23:44",
+                                    "text": "In general now, we're entering a phase where we're upgrading our assessment of markets and New York, New Jersey is a great example of it."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:23:52",
+                                    "text": "Is it time for rent growth there?"
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:23:53",
+                                    "text": "No, not quite yet."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:23:55",
+                                    "text": "This is a year where we're going through a transition phase like we've talked about, but it's just worth knowing that we have a bias to upgrading areas."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:24:04",
+                                    "text": "Vacancy rates have peaked are beginning to come down, tone and customer demand is positive."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:24:09",
+                                    "text": "Turning to Europe."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:24:12",
+                                    "text": "So first off, the Western European geographies of like Germany and the Netherlands are leading that marketplace."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:24:19",
+                                    "text": "And we have the dialogue that was described in the prepared remarks, we have it globally, and that includes Europe and the tone there is positive."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:24:28",
+                                    "text": "Business plans are intact and customers are moving forward with their real estate requirements."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielletter",
+                            "segments": [
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:24:33",
+                                    "text": "Maybe one thing I would add on here is just focusing on the unit size or building size, anything over, call it, large format, 500,000 square feet or above, we're nearly sold out."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:24:45",
+                                    "text": "We're 98% leased across the globe at that size."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:24:49",
+                                    "text": "So you'll start seeing rent growth there, certainly."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:24:57",
+                                    "text": "Vikram Malhotra, Mizuho."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vikrammalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:25:01",
+                                    "text": "Congrats on the strong quarter."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:25:03",
+                                    "text": "Just two clarifications."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:25:05",
+                                    "text": "So I think last quarter, you had said as we enter the back half of the year, we'd like to see some markets where annualized rent growth could maybe eclipse your rent bumps."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:25:16",
+                                    "text": "I'm just wondering if you can give us a bit more color, like which markets are you seeing real rent growth on an annualized basis?"
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:25:24",
+                                    "text": "And then if you can just clarify on the same-store NOI outlook, the cash outlook, given the number you had in 1Q, it does suggest a decel."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:25:32",
+                                    "text": "So what's sort of driving that?"
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:25:34",
+                                    "text": "Or I guess, what drove the big pop in 1Q versus the guide?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christophercaton",
+                            "segments": [
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:25:40",
+                                    "text": "Vikram, I'll start with market rent growth, and Tim will take some of the same-store questions."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:25:46",
+                                    "text": "I like the way you worded the question there trying to get really specific numbers out of me."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:25:50",
+                                    "text": "I don't recall that we would have put it that way."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:25:53",
+                                    "text": "But let me just tell you the healthiest geographies included in Atlanta, Dallas, Houston, Columbus, also outside the US places in Latin America like Sao Paulo and the Mexico City, these are the leading geographies for rent growth."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "timothyarndt",
+                            "segments": [
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:26:11",
+                                    "text": "And Vikram, on the cash piece, yes, our guidance reflects our expectations clearly."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:26:16",
+                                    "text": "The first quarter is benefiting from some occupancy comps a bit more favorable on the first quarter."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:26:22",
+                                    "text": "As we think about the cadence of 2025, we built occupancy over the course of that year."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:26:28",
+                                    "text": "So those comps get to be a lesser effect. And then rent change, of course, is powerful rolling through the portfolio."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:26:36",
+                                    "text": "But on a year-over-year basis, as spreads get a little bit more relaxed, that contributes lesser to quarter over quarter -- well, sorry, year over year for the same quarters in terms of same-store."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:26:53",
+                                    "text": "Tom Catherwood, BTIG."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "thomascatherwood",
+                            "segments": [
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:26:57",
+                                    "text": "Excellent."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:26:59",
+                                    "text": "Maybe going back to the data centers for a second."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:27:02",
+                                    "text": "Even when power is secured, it seems like there's a supply chain crunch on the equipment side, which is creating bottlenecks, especially with turnkey developments."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:27:12",
+                                    "text": "Are you able to get ahead of that by preordering material and equipment similar to what you did during the pandemic?"
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:27:20",
+                                    "text": "And if so, is it giving you an advantage when it comes to your build-to-suit negotiations?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielletter",
+                            "segments": [
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:27:27",
+                                    "text": "Thanks, Tom."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:27:29",
+                                    "text": "The short answer is yes, absolutely."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:27:31",
+                                    "text": "Procurement, our fortress of a balance sheet and ability to get out in front of these long lead items is absolutely a differentiator for us."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:27:40",
+                                    "text": "And what I'd say is just overall, this machine we've built and that we focused on so much over the last three years around building these capabilities across this company, whether it be procurement, data center expertise we've built in a big way over the last few years, it's leading to this pipeline that you see and the confidence that we have in putting these numbers out there."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:28:04",
+                                    "text": "And I'll actually correct something I said earlier on today on an earlier question around margins."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:28:11",
+                                    "text": "Margins are actually 25% to 50%, not 25% to 50% better than logistics."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:28:17",
+                                    "text": "And these are very profitable deals."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:28:21",
+                                    "text": "Keeping in mind, our pipeline is built on the foundation of logistics basis, buildings, and land."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:28:30",
+                                    "text": "Caitlin Burrows, Goldman Sachs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "caitlinburrows",
+                            "segments": [
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:28:39",
+                                    "text": "You might have touched on this a bit in the prepared remarks in terms of three points of focus."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:28:43",
+                                    "text": "But Tim, you mentioned the new GIC and La Caisse JVs, the acquisition vehicle in Japan, the Agility Fund."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:28:49",
+                                    "text": "It just seems like a lot."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:28:50",
+                                    "text": "So I'm wondering if there's some new increased focus on the strategic capital business."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:28:55",
+                                    "text": "Are those coincidental timing?"
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:28:57",
+                                    "text": "Or is there some bigger push kind of on the fund side?"
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:29:00",
+                                    "text": "And is there any core differences between these new funds and the existing ones?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "timothyarndt",
+                            "segments": [
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:29:05",
+                                    "text": "Caitlin, look, we're really proud and excited of the number of vehicles we've launch now in the last two quarters, five new vehicles, spanning geographies and formats, but also risk appetite."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:29:17",
+                                    "text": "One thing that you see between the US Agility Fund launched last quarter, as well as the GIC venture announced here is spanning into some development activities."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:29:31",
+                                    "text": "And it's very purposeful."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:29:32",
+                                    "text": "We're getting ahead of what we see as growing deployment volumes."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:29:37",
+                                    "text": "On one part in logistics, you see us ramping up our guidance there as markets are improving."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:29:42",
+                                    "text": "This is a machine that ought to be able to do $5 billion to $6 billion pretty easily, I would say, with our land bank and the size of our platform."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:29:52",
+                                    "text": "But that's being matched up with this incredible data center opportunity that Dan is speaking to."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:29:57",
+                                    "text": "And we are looking at the capital needs there and finding the right ways to get to all of those opportunities actually in a smarter, more capital-efficient format that can yield fees and promotes."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:30:09",
+                                    "text": "So you're seeing that branching out exhibited in the announcement of these vehicles."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:30:23",
+                                    "text": "Michael Goldsmith, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelgoldsmith",
+                            "segments": [
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:30:26",
+                                    "text": "Lease proposal pipelines picked up quite a bit in the first quarter here."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:30:29",
+                                    "text": "So can you provide a little bit more context around it?"
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:30:31",
+                                    "text": "What's driving it?"
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:30:33",
+                                    "text": "What sectors is coming from, what sizes?"
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:30:35",
+                                    "text": "And how should that translate to actual leasing in the current quarters?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christophercaton",
+                            "segments": [
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:30:42",
+                                    "text": "It's Chris."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:30:42",
+                                    "text": "So what's underpinning that is customers have been deferring growth requirements, sitting on their net needs and they're increasingly responding to the growth in their businesses, the opportunity to invest in their supply chains. And as far as slices, it's diverse."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:31:02",
+                                    "text": "So there are a couple of different ways we can look at it, whether it's by size."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:31:06",
+                                    "text": "And so there's growth, say, for example, both above and below 100,000 square foot unit sizes."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:31:12",
+                                    "text": "There's growth, for example, in terms of organizational types."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:31:15",
+                                    "text": "So say international scale customers versus our local scale customers."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:31:20",
+                                    "text": "Those are both growing as well as both renewal and new requirements."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:31:26",
+                                    "text": "So there is diversity there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:31:34",
+                                    "text": "Vince Tibone, Green Street."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vincetibone",
+                            "segments": [
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:31:40",
+                                    "text": "I wanted to follow up on your comment that data center suppliers are increasingly taking down logistics warehouse space."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:31:47",
+                                    "text": "I just wanted to get your perspective on how material this demand driver could be in the coming years and also how sustainable?"
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:31:54",
+                                    "text": "Like is it all tied to construction, and this could be shorter-term leases?"
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:31:59",
+                                    "text": "Or is this about servicing existing data centers as well?"
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:32:02",
+                                    "text": "So I'm trying to get a sense of like how -- is this a new structural demand driver for the space?"
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:32:08",
+                                    "text": "What percentage of new leases maybe is represented in last quarter or two, if you're able to share?"
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:32:14",
+                                    "text": "I just wanted to kind of pick your brain on that kind of seemingly new side of warehouse demand."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christophercaton",
+                            "segments": [
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:32:21",
+                                    "text": "Yes, Vince, you're right."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:32:23",
+                                    "text": "It is a new structural driver of logistics real estate demand."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:32:27",
+                                    "text": "It has gone from, say, less than 5% of new leasing a year ago to now 10% of new leasing, and it's an even greater share of the forward-looking pipeline."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:32:38",
+                                    "text": "So there's absolutely upside over the near term as a consequence of this driver."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:32:44",
+                                    "text": "In terms of the breadth and duration, I suppose, number one, we see them signing deals with really healthy term."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:32:53",
+                                    "text": "There is a shift in their own supply chains going from -- I think you could think about it as unbundling manufacturing and distribution to having distribution, a more regionalized and close to end production of the data centers."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:33:06",
+                                    "text": "And so there's really solid momentum here, and you're right to describe it as a new structural driver for logistics real estate."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:33:15",
+                                    "text": "Michael Carroll, RBC Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcarroll",
+                            "segments": [
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:33:23",
+                                    "text": "With regard to the data center opportunity, how do these tenants discussions progress when deciding between pursuing a power base or a turnkey build-out?"
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:33:32",
+                                    "text": "I'm assuming these are different tenants that would want the power base builds."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:33:36",
+                                    "text": "Is that fair?"
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:33:37",
+                                    "text": "And how much of the opportunity that you kind of quoted in your prepared remarks could potentially be turnkey?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielletter",
+                            "segments": [
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:33:46",
+                                    "text": "Every discussion, every deal is different, let's put it that way."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:33:51",
+                                    "text": "And different users have different mindsets at different periods of time."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:33:56",
+                                    "text": "So what you see from us, we were heavily focused on the powered shell side of this as you start these discussions."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:34:03",
+                                    "text": "And then you've seen us deliver some powered shell-plus."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:34:08",
+                                    "text": "Really, we're trying to just work through the customer what they need from us."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:34:13",
+                                    "text": "And as we talk about how we capitalize this business longer term, maybe you see some more turnkey from us over time."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:34:20",
+                                    "text": "But really, it's just a matter of what customer you're talking to and what's on their mind at the time and"
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:34:31",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "timothyarndt",
+                            "segments": [
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:34:31",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:34:31",
+                                    "text": "And deals, as you know, what is their respective cost of capital is the other thing I see us coming up against because the migration up to turnkey can be expensive."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:34:53",
+                                    "text": "Nick Thillman, Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nicholasthillman",
+                            "segments": [
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:34:54",
+                                    "text": "Tim, I wanted to circle back on some of the commentary you had on the acquisition side and cap rates."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:34:59",
+                                    "text": "Obviously, you have varying degrees of demand from a fundamental standpoint and the leasing side."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:35:05",
+                                    "text": "And I understand your comments on just core portfolio transactions and quality buys."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:35:10",
+                                    "text": "But it seems historically relative to historical trends, just cap rates by market are historically tight."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:35:17",
+                                    "text": "I'm wondering if you guys could provide a little bit more commentary on markets where maybe you're seeing cap rates expand a little bit more? Or maybe you're seeing a little bit more compression on the transaction side."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielletter",
+                            "segments": [
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:35:29",
+                                    "text": "Nick, I would say cap rates certainly expanded over the last few years."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:35:36",
+                                    "text": "They've been holding pretty steady for the last five, six quarters or so."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:35:41",
+                                    "text": "We obviously dive deep into this."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:35:42",
+                                    "text": "Volumes themselves are actually, I would say, normalized."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:35:49",
+                                    "text": "And those cap rates at a market 5 -- it's going to be a range between 5% and 5.5% depending on the location quality."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:36:00",
+                                    "text": "You're seeing more of a divergence of Class B and C than obviously that collapsed during the last cycle."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:36:09",
+                                    "text": "And when we look at it, what we are an IRR-based investor, we're not focused necessarily -- of course, we're focused on it, but we're looking at the total return of these assets, quality, total return location."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:36:23",
+                                    "text": "And so cap rates can be a bit confusing at times or misleading."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:36:36",
+                                    "text": "Mike Mueller, JPMorgan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelmueller",
+                            "segments": [
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:36:40",
+                                    "text": "For GIC and La Caisse, can you give some color on how you determine what developments will be done in those ventures versus on your balance sheet?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "timothyarndt",
+                            "segments": [
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:36:50",
+                                    "text": "Mike. We go through an allocation policy that is long-standing at the company now as you can imagine. Our 40 years as an asset manager, we've had overlapping vehicles with mandates that need to be managed."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:37:04",
+                                    "text": "So we have an allocation policy in that regard that deals [will] cycle through."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:37:10",
+                                    "text": "It could find any of those vehicles, including the balance sheet has been the ultimate developer of some of these assets, and it's dependent on a variety of conditions that are run with good governance."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:37:21",
+                                    "text": "I think that makes your lives difficult if you were left only that, which is a way of saying you're going to be increasingly reliant on the PLD share of these development volumes."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:37:33",
+                                    "text": "So that will cut through all that noise for you because, ultimately, that's the thing that's going to matter economically for the company."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:37:43",
+                                    "text": "Brendan Lynch, Barclays."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brendanlynch",
+                            "segments": [
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:37:51",
+                                    "text": "It looks like turnover costs per square foot are coming down, I think now about 7.3% lease value, but free rent has ticked up a bit."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:37:59",
+                                    "text": "So how should we think about the evolution of concessions going forward?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "timothyarndt",
+                            "segments": [
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:38:05",
+                                    "text": "Well, I'll start."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:38:05",
+                                    "text": "Concessions are still a bit elevated right now."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:38:09",
+                                    "text": "We've seen free rent, as you highlight, stepped up."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:38:13",
+                                    "text": "I said earlier, so I'll say it again, some of that influenced by the greater amount of roll out of the West where those conditions are softer and concessions are a bit more elevated."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:38:24",
+                                    "text": "We do expect concessions to normalize as occupancies build, which on the [fount of] free rent metric would be more in the order of something like 3% of lease value versus a little bit of a bulge that you see at the moment."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:38:43",
+                                    "text": "John Kim, BMO Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnkim",
+                            "segments": [
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:38:49",
+                                    "text": "On data centers, I wanted to see if there's an update on the timing of your data center vehicle."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:38:55",
+                                    "text": "And also if you can just clarify the 5.6 gigawatt of capacity, is that on gross or leasable power?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielletter",
+                            "segments": [
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:39:04",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:39:04",
+                                    "text": "So let me start with the capitalization fees, maybe hand it to Tim for some color."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:39:09",
+                                    "text": "But bottom line is we've had very constructive conversations with global investors over the last 2.5 quarters or so."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:39:18",
+                                    "text": "And interest remains very strong."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:39:21",
+                                    "text": "We feel like we're in a very good position with multiple options."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:39:25",
+                                    "text": "And we're just taking the time to evaluate what makes the most sense for us right now."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:39:28",
+                                    "text": "Our current model of building on the balance sheet and then selling these stabilized assets has worked really well the last couple of years, and we see it working quite well going forward."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:39:41",
+                                    "text": "I'd like to actually step back at this point and realize what we've done over the last few years, and I already mentioned it at the front end of the call, but the pipeline we've built, the capabilities we've built and the progress we've made since we embarked on this officially at, call it, Investor Day 2023 has been tremendous."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:39:58",
+                                    "text": "So feel great about what we're putting in front of these investors and where we're going to take it from here."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:40:03",
+                                    "text": "But Tim may have some additional color on the capitalization piece."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "timothyarndt",
+                            "segments": [
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:40:07",
+                                    "text": "Look, I think you covered it well."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:40:08",
+                                    "text": "Happy to take other questions."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:40:09",
+                                    "text": "I think the second part of your question dealt with clarification on the megawatts that is utility load that we're reporting out, and there's going to be -- probably two-thirds of that will be critical, so you can apply math based on those numbers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:40:29",
+                                    "text": "Todd Thomas, KeyBanc Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "toddthomas",
+                            "segments": [
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:40:34",
+                                    "text": "I just wanted to go back to the discussion on market rent growth, and I appreciate some of the color and good to see the first increase in, I think, 2.5 years, as you said."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:40:43",
+                                    "text": "Do you expect market rent growth to persist just given where conditions are at this point in the cycle?"
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:40:49",
+                                    "text": "And then I know you touched on SoCal, but can you share a little bit more detail on that market and a bit of a real-time read on what you're seeing and how conditions are currently and how the market is performing relative to expectations so far this year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christophercaton",
+                            "segments": [
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:41:05",
+                                    "text": "Yes, it's Chris."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:41:08",
+                                    "text": "I'll start and Dan may add some remarks as well."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:41:11",
+                                    "text": "So first off, on market rent growth, I want to underline the word stability."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:41:16",
+                                    "text": "We did have a bit of growth in the first quarter is pretty incremental."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:41:20",
+                                    "text": "And that is really a market-by-market exercise with most markets enjoying stable to slightly rising, but with there being pockets of real strength like we discussed earlier on the call, as well as some pockets of softness like we also discussed."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:41:35",
+                                    "text": "So I think what you should think about is our call is unchanged, but we're passing through an inflection."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:41:42",
+                                    "text": "Rent growth is still a little bit uneven, and it's just a bit too early for broad-based and sustained growth."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:41:48",
+                                    "text": "I'll offer a few details on Southern California."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:41:53",
+                                    "text": "That is a market that is moving through the bottoming process."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:41:56",
+                                    "text": "We're seeing the demand pick up."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:41:59",
+                                    "text": "Vacancy is near a trough, but it's just a bit too early for rents to increase on a broad base, but there are pockets that are firming."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielletter",
+                            "segments": [
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:42:08",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:42:09",
+                                    "text": "Let me just pile on a little bit here on Southern California."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:42:12",
+                                    "text": "I feel like I've said this quite a bit over the last 1.5 years or so in various meetings."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:42:17",
+                                    "text": "But I think it's really important to emphasize just how big of a market Southern California is and what our MO is in these markets."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:42:26",
+                                    "text": "We're focused on being close to the end consumer."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:42:29",
+                                    "text": "There are 24 million consumers in Southern California."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:42:33",
+                                    "text": "It's a $2 trillion economy down there and it's just getting more and more difficult to build down there."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:42:39",
+                                    "text": "So the supply backdrop is really shaping up for that market quite well."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:42:44",
+                                    "text": "And so we feel good about the projection we've made about Southern California kind of tailing the overall market by two to three quarters."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:42:55",
+                                    "text": "That was the last question."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:42:57",
+                                    "text": "So thank you all for joining the call."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:42:59",
+                                    "text": "Just a big thank you to our colleagues around the world for another exceptional quarter."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:43:05",
+                                    "text": "We look forward to seeing you all at upcoming conferences and speaking again at the next quarterly call."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:43:10",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:43:12",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:43:12",
+                                    "text": "And with that, we conclude today's conference call."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:43:14",
+                                    "text": "All parties may disconnect."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:43:16",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

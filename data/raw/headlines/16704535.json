@@ -1,0 +1,60 @@
+{
+    "EventId": 16704535,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Donegal Group Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T15:19:43.363000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Donegal Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DGICA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B69BA400-164A-478E-B1D7-C54A70A3C2FE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C5E77D94-BE87-4A85-B939-6A055E9C0AEF"
+    },
+    "Transcript": {
+        "TranscriptId": "7C5D556F-FC80-4841-90BF-98C893D5D99A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

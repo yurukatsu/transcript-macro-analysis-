@@ -1,0 +1,60 @@
+{
+    "EventId": 16699793,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Delek US Holdings Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-20T17:27:01.980000",
+    "Duration": {
+        "StartDateTime": "2026-04-20T16:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-20T16:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Delek US Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DK.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-20T18:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "33DB961F-0053-47B6-8735-571E77CAA79D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T18:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-20T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "92A35032-F7CB-4E91-8840-12AAC71047A1"
+    },
+    "Transcript": {
+        "TranscriptId": "EA6B6727-2EDD-46CD-BABF-74CCF8A383E1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

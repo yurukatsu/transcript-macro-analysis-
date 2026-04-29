@@ -1,0 +1,64 @@
+{
+    "EventId": 16704528,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 PVH Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-01T18:15:43.733000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "931C211D-A667-44F7-A7AF-E8B1F0FDF89D",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "PVH Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PVH.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B6B91B61-68C3-43BA-8326-439187B1743D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "31110507-159C-4B91-B8CE-57D0776429BF"
+    },
+    "Transcript": {
+        "TranscriptId": "7BAD9C43-2C57-4ACB-9B02-549322D9515F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

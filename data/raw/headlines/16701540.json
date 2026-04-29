@@ -1,0 +1,60 @@
+{
+    "EventId": 16701540,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Opus Genetics Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-20T22:27:07.217000",
+    "Duration": {
+        "StartDateTime": "2026-04-20T20:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-20T20:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Opus Genetics Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IRD.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-20T22:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7795AD9C-CF35-4BDE-ACC1-BCC080A26B5A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-20T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-20T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8F150826-1B03-4F89-AF8A-41EAB9D5A7FE"
+    },
+    "Transcript": {
+        "TranscriptId": "6EE0BAA5-4FCA-44C6-A8DB-D0C688DF00BC",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

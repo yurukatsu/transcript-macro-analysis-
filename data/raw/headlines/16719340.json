@@ -1,0 +1,64 @@
+{
+    "EventId": 16719340,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Interactive Brokers Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T08:00:40.283000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "31DCECA7-FF9A-473A-8FA5-CC41D82E40B4",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Interactive Brokers Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IBKR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "20D292F3-8C85-4863-82DF-3B0B8635D94A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9675F5C9-7A71-4A09-9040-18CA0E5E066A"
+    },
+    "Transcript": {
+        "TranscriptId": "19D5C9D0-5D07-41CC-939E-99E36D48A619",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16608266,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 American Express Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T03:05:38.357000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "E4186FD6-E397-49F5-8B24-9810635E271F",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "American Express Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AXP.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9FF19AFD-8BA4-40BC-9612-07468F85757D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9BD53C3E-BF5F-48DE-908A-333733460E12"
+    },
+    "Transcript": {
+        "TranscriptId": "1BA8C0AA-9D38-4CBA-8D8A-19E0152618ED",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

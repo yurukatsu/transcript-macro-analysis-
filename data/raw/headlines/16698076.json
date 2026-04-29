@@ -1,0 +1,64 @@
+{
+    "EventId": 16698076,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "International Business Machines Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T21:34:57.680000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "C17D9E55-8102-4DE2-A9F1-781F783CE6B1",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "International Business Machines Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IBM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "157BB7C4-13D0-4F83-9E42-2964C53B816B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-27T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7F38AEE0-9038-4926-B078-134F8533B50B"
+    },
+    "Transcript": {
+        "TranscriptId": "2E2F2FC3-B2DA-4D36-AC72-1B0BD8E4F041",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,1730 @@
+{
+    "event_id": "16714212",
+    "last_edited": "2026-04-08T22:47:06Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   137434871040\nEvent Name: Cue Biopharma Inc to Host Virtual R&D Day Event\nEvent Date: 2026-04-07T14:00:00 UTC\n\nP: Operator;;\nC: Lucinda Warren;Cue Biopharma Inc;Interim President and Chief Executive Officer, Chief Financial and Business Officer\nC: Daniel Baker;Cue Biopharma Inc;Interim Chief Development Officer\nC: Richard DiPaolo;St. Louis University;Professor, Chair - Department of Molecular Microbiology & Immunology\nC: Jonathan Kay;University of Massachusetts Chan Medical School;Timothy S. and Elaine L. Peterson Chair - Rheumatology\nC: Natasha Girgis;Cue Biopharma Inc;Director - Translational Pharmacology\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "lucindawarren": {
+                "id": "lucindawarren",
+                "first_name": "Lucinda",
+                "last_name": "Warren",
+                "company_name": "Cue Biopharma Inc",
+                "position": "Interim President and Chief Executive Officer, Chief Financial and Business Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "danielbaker": {
+                "id": "danielbaker",
+                "first_name": "Daniel",
+                "last_name": "Baker",
+                "company_name": "Cue Biopharma Inc",
+                "position": "Interim Chief Development Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "richarddipaolo": {
+                "id": "richarddipaolo",
+                "first_name": "Richard",
+                "last_name": "DiPaolo",
+                "company_name": "St. Louis University",
+                "position": "Professor, Chair - Department of Molecular Microbiology & Immunology",
+                "identified": true,
+                "organizer": true
+            },
+            "jonathankay": {
+                "id": "jonathankay",
+                "first_name": "Jonathan",
+                "last_name": "Kay",
+                "company_name": "University of Massachusetts Chan Medical School",
+                "position": "Timothy S. and Elaine L. Peterson Chair - Rheumatology",
+                "identified": true,
+                "organizer": true
+            },
+            "natashagirgis": {
+                "id": "natashagirgis",
+                "first_name": "Natasha",
+                "last_name": "Girgis",
+                "company_name": "Cue Biopharma Inc",
+                "position": "Director - Translational Pharmacology",
+                "identified": true,
+                "organizer": true
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Good morning, and welcome to the Cue Biopharma Virtual R&D Day."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:12",
+                                    "text": "(Operator Instructions) Today's call will focus on a review of Cue Biopharma's lead asset, CUE-401, in development for the treatment of autoimmune and inflammatory diseases."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:25",
+                                    "text": "Joining me on today's call is Cue Biopharma's Interim President and Chief Executive Officer, Lucinda Warren; Chief Development Officer, Dr. Daniel Baker; two recognized researchers in T regulatory cells and cytokines, Dr. Richard DiPaolo and Dr. Jonathan Kay, and other members of Cue's management team."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:42",
+                                    "text": "Please note that this presentation and discussion is being recorded and will be available under the Events in the News and Publications section of the company's website at cuebiopharma.com. The webcast will be archived for the next 30 days."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:57",
+                                    "text": "Additionally, some of the statements we make on this call will include forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:06",
+                                    "text": "Actual results could differ materially from those stated or implied by these forward-looking statements due to important risks and uncertainties associated with the company's business, including those set forth in the Risk Factors and in Management's Discussion and Analysis of Financial Condition and Results of Operations section of Cue Biopharma's annual report on Form 10-K for the year ended on December 31, 2025, filed on March 16, 2026, and any other filings that we may make with the SEC."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:35",
+                                    "text": "In addition, any forward-looking statements represent our views as of today, April 7, 2026."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:41",
+                                    "text": "Cue undertakes no obligation to revise or update any forward-looking statements, whether written or oral, that may be made from time to time, whether as a result of new information, future developments or otherwise after the date of this conference call."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:54",
+                                    "text": "Now I would like to hand the call over to Cue Biopharma's Interim President and Chief Executive Officer, Lucinda Warren."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:59",
+                                    "text": "Please go ahead, Lucinda."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucindawarren",
+                            "segments": [
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:03",
+                                    "text": "Thank you, Tara, and good morning, everybody."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:05",
+                                    "text": "Welcome to Cue Biopharma's Virtual R&D Day event."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:08",
+                                    "text": "The agenda for today's call, as shown here on slide 3, will focus on highlighting the significant potential of our lead asset, CUE-401, a potential first-in-class bifunctional molecule, leveraging both TGF-beta and IL-2 pathways for treating autoimmune and inflammatory diseases."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:26",
+                                    "text": "I'll start by providing an update on our current pipeline as well as milestones achieved and upcoming."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:32",
+                                    "text": "I'll then turn the call over to Chief Development Officer, Dr. Dan Baker, who will discuss the unmet need that CUE-401 aims to solve in autoimmune diseases as well as its differentiated design and demonstrated mechanism of action."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:46",
+                                    "text": "He'll also share promising data in multiple animal and in vitro studies."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:50",
+                                    "text": "In addition, we have two immunology key opinion leaders joining us on today's call."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:54",
+                                    "text": "Following Dan Baker, Dr. Rich DiPaolo, a leader in regulatory T cells, will share his perspective on CUE-401's mechanism of action for generating Tregs through the co-delivery of TGF-beta and IL-2, including in vivo data generated from his lab from an autoimmune gastritis disease model."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:13",
+                                    "text": "Following Dr. DiPaolo, Dr. Jonathan Kay will share his perspective on the relevance of cytokine reduction in autoimmune disease and 401's ability to dampen inflammatory responses beyond enhancing immune regulatory mechanisms."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:28",
+                                    "text": "Dr. Kay has three decades of clinical experience treating the broad spectrum of rheumatic diseases."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:33",
+                                    "text": "And as a practicing rheumatologist and immunologist, he will discuss the potential of CUE-401 to change the treatment paradigm for patients suffering with autoimmune diseases."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:43",
+                                    "text": "We'll then conclude with a question-and-answer session, which will include members of the Cue management team."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:03:48",
+                                    "text": "And finally, I'll conclude the call with a few closing remarks."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:53",
+                                    "text": "Before moving into CUE-401, which is the focus of today's call, I want to provide a quick overview of our current pipeline and upcoming milestones."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:02",
+                                    "text": "Our lead candidate and primary business focus is CUE-401, a first-in-class bifunctional molecule, leveraging both TGF-beta and the IL-2 pathways."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:12",
+                                    "text": "We have completed manufacturing and IND activities and plan to file an IND in this second quarter and then move to initiate a Phase 1 trial."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:21",
+                                    "text": "We believe that CUE-401's mechanism of action presents tangible benefits and a novel potential, which we're excited to dive into today."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:30",
+                                    "text": "CUE-501, which was licensed to Boehringer Ingelheim last April, represents a monetized asset with significant value."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:37",
+                                    "text": "The agreement included up to $345 million in potential milestone payments, along with meaningful commercial upside."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:45",
+                                    "text": "And I'm excited to share with you today that this morning, we announced that the first preclinical milestone of this collaboration has been met, and Cue will receive $7.5 million."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:56",
+                                    "text": "Importantly, this partnership also helps derisk and validate the broader CUE-500 series for which we retain full rights outside of B-cell depletion."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:06",
+                                    "text": "Our CUE-100 series was licensed to ImmunoScape at the end of 2025, allowing Cue to focus on our autoimmune disease programs while continuing to advance the Immuno-STAT platform for oncology with ImmunoScape."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:19",
+                                    "text": "The CUE-100 series represents another monetized asset for the company."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:23",
+                                    "text": "This agreement included a total upfront payment of $15 million, along with high single-digit royalties on future sales."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:31",
+                                    "text": "And in addition, Cue received a 40% equity stake in ImmunoScape, further aligning long-term value creation."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:39",
+                                    "text": "ImmunoScape continues to make progress through potential IND submissions for additional trials in 2027."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:45",
+                                    "text": "As a reminder, previous Phase 1 clinical data sets generated by Cue demonstrated clinical activity of several CUE-100 series candidates in multiple metastatic cancers without the significant toxicities that are often caused by traditional immune activating IL-2 delivery."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:06:01",
+                                    "text": "Importantly, the CUE-100 series has been foundational to the evolution of our platform, including the CUE-500 series and CUE-401."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:10",
+                                    "text": "Various key functional components of the CUE-100 series have been deliberately incorporated into these subsequent programs to enable specific mechanistic properties in these molecules."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:20",
+                                    "text": "I'm excited to be driving this next stage of growth for Cue alongside other seasoned members of our leadership team."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:27",
+                                    "text": "Now I'd like to hand the call over to my colleague, Dr. Dan Baker."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:30",
+                                    "text": "Dan?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielbaker",
+                            "segments": [
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:32",
+                                    "text": "Thanks, Cindy."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:34",
+                                    "text": "So to set the stage for a review of the potential of Cue's platform in autoimmune diseases, let me highlight a few aspects of the pathophysiology of these conditions."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:44",
+                                    "text": "In healthy individuals, the immune system maintains tolerance using the regulatory function of T cells, in effect, T regulatory cells or Tregs."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:55",
+                                    "text": "Autoimmunity occurs when the immune system begins to recognize self-antigens as foreign and an inflammatory reaction against those antigens occurs."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:06",
+                                    "text": "Loss of tolerance usually occurs when Tregs either function poorly or are reduced in number or both."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:15",
+                                    "text": "The resulting inflammatory process can further suppress Treg function and exacerbate the autoimmune condition in a cyclic fashion as the inflammation spreads and intensifies."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:30",
+                                    "text": "CUE-401 was designed to restore tolerance in autoimmune diseases by suppressing autoreactivity in several ways, both by directly inhibiting inflammatory pathways and enhancing T cell regulation."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:50",
+                                    "text": "Next slide."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:53",
+                                    "text": "Our molecule 401 was designed to address the challenge of restoring tolerance and controlling autoreactivity by directly modulating autoreactivity at its core."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:08:06",
+                                    "text": "CUE-401 is a highly differentiated bifunctional cytokine therapeutic, leveraging a unique TGF-beta component in combination with a modified interleukin 2."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:08:20",
+                                    "text": "The supporting evidence behind CUE-401 is the findings of researchers such as Sakaguchi, DiPaolo, and others that demonstrated that concurrent signaling through IL-2 and TGF-beta receptors and recently activated T effector cells induces and stabilizes FOXP3 and therefore, converts autoreactive effector cells into autoprotective T regulatory cells."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:08:50",
+                                    "text": "In effect, reducing pathologic inflammatory cells while markedly increasing tolerogenic antigen-specific Tregs; however, we were also determined to understand the direct effects of CUE-401 on other inflammatory immune cell types that express both receptors, which would allow CUE-401 to provide additional support for the Treg response by directly reducing inflammation."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:09:19",
+                                    "text": "Parts of this data will be presented today."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:09:24",
+                                    "text": "While TGF biology is pretty well understood, its therapeutic potential has remained largely untapped for several reasons: poor pharmacokinetics, off-target toxicity, and poor manufacturability."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:09:42",
+                                    "text": "Thanks to the innovative design of our protein developed by our engineering team, we've overcome these limitations."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:09:50",
+                                    "text": "To improve the PK, CUE-401 is built on a sophisticated knob-and-hole Fc backbone structure that combines TGF-beta component with an IL-2 element, both of which have been attenuated."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:10:07",
+                                    "text": "As you will see, alone, these cytokines bind poorly to off-target cells such as fibroblasts."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:10:15",
+                                    "text": "However, not only does the design improve PK, but also promotes concomitant binding to both receptors."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:10:27",
+                                    "text": "In addition, the design allows the avidity that results when both receptors are engaged, allows a biased binding to immune cells that express both TGF and IL-2 receptors."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:10:44",
+                                    "text": "This delivers minimal but sufficient concurrent signaling to achieve the desired biologic effect without overstimulation."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:10:54",
+                                    "text": "It should be noted that recombinant TGF-beta is very hard to produce at clinical scale since it is toxic to the cells that produce it."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:11:05",
+                                    "text": "This toxicity results in very poor yields."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:11:09",
+                                    "text": "In order to improve the manufacturing capability, CUE-401 also incorporates a masked version of the TGF-beta receptor that prevents toxicity to producer cells, allowing efficient and productive cell lines."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:11:26",
+                                    "text": "We will discuss the mask in more detail in the following slides."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:11:31",
+                                    "text": "The IL-2 component is well validated."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:11:34",
+                                    "text": "The extensive clinical experience in over 150 patients as part of our clinical trials with the CUE-100 series."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:11:44",
+                                    "text": "IL-2 plays a critical role in promoting the generation of regulatory T cells."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:11:51",
+                                    "text": "When combined with TGF-beta signaling, this approach not only expands natural Tregs, but also drives the formation of induced antigen-specific memory Tregs from cells that would otherwise become inflammatory autoreactive cells."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:12:11",
+                                    "text": "Mechanistically, this creates a powerful trifecta of effects that builds on IL-2-based approaches."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:12:19",
+                                    "text": "As we have discussed, by incorporating TGF-beta in combination with IL-2, CUE-401 unlocks additional mechanisms to regenerate tolerance by generating induced Tregs with specificity."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:12:35",
+                                    "text": "In addition, CUE-401 directly suppresses T effector function and cytokine production, NK cell activity, and suppresses pathologic B cell functions."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:12:50",
+                                    "text": "Together, these mechanisms position CUE-401 to comprehensively rebalance the immune system in a targeted and highly effective way."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:13:03",
+                                    "text": "This slide describes the attenuation of cytokine affinities for both TGF-beta and IL-2."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:13:11",
+                                    "text": "The red line represents CUE-401, while the black lines show the unmodified molecules."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:13:18",
+                                    "text": "The attenuation for both is up to 10,000-fold and so enhances safety by reducing the potential of off-target effects on nonimmune cells while preserving some targeted biologic function."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:13:35",
+                                    "text": "The safety and efficacy of CUE-401 have been demonstrated in multiple animal models and toxicologic studies."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:13:45",
+                                    "text": "Additionally, the function of the mask has been confirmed since CUE-401 has successfully completed production of 2,000-liter batches using a master cell bank with a production titer of approximately 8 grams per liter."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:14:05",
+                                    "text": "And the half-life of CUE-401 in nonhuman primates is about three days, but the PD effect, i.e., the number of Tregs lasts much longer, allowing for intermittent therapy."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:14:21",
+                                    "text": "On the left, this slide emphasizes the benefit of coupling TGF-beta with IL-2 and how the mask works."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:14:29",
+                                    "text": "The mask is a shortened and attenuated TGF-beta 2 receptor that covers the TGF-beta on CUE-401 when it is in its soluble form."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:14:43",
+                                    "text": "Importantly, the interaction between the receptor mask and the TGF-beta on CUE-401 is attenuated so that it has a lower affinity interaction compared with the binding of TGF-beta to the wild-type receptor on the cell surface."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:15:03",
+                                    "text": "As a result, when CUE-401 encounters the wild-type TGF beta receptor on the cell surface, the mask can open and allow the TGF-beta and CUE-401 to bind and signal through that higher affinity interaction with the normal TGF-beta receptor."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:15:26",
+                                    "text": "It is important to note that despite the attenuation of the individual components, the ability of CUE-401 to bind to both IL-2 and TGF-beta receptors concurrently results in avidity, so there is increased functional affinity at the cell surface."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:15:46",
+                                    "text": "Thus, the innovative design allows preferential binding to immune cells containing both IL-2 and TGF-beta receptors while avoids off-target binding."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:16:01",
+                                    "text": "On the right, we emphasize the difference between CUE-401 and simple IL-2-driven Treg expansion."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:16:10",
+                                    "text": "As noted previously, immune tolerance to self-antigens is primarily maintained by the body's regulatory T cell system."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:16:19",
+                                    "text": "Bluestone and others have suggested that a strong inflammatory environment can destabilize Tregs and convert them into pro-inflammatory effector cells."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:16:31",
+                                    "text": "So efficient restoration of immune balance, therefore, requires both induction of Tregs and suppression of effector T cell-driven inflammation."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:16:43",
+                                    "text": "The uniqueness of CUE-401 lies in its multiple mechanisms of action."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:16:48",
+                                    "text": "As you will hear from Dr. Kay, CUE-401 suppresses T effector function and has direct anti-inflammatory effects, targeting multiple components of the inflammatory cascade."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:17:01",
+                                    "text": "This combination of mechanisms makes CUE-401 a powerful tolerizing agent."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:17:10",
+                                    "text": "How do these findings translate into in vivo models?"
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:17:13",
+                                    "text": "The next part of the discussion will emphasize the effect of CUE-401 in in vivo biology."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:17:21",
+                                    "text": "We evaluated CUE-401 both in vitro and in vivo across multiple clinical models -- preclinical models of autoimmunity."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:17:30",
+                                    "text": "In all studies, the molecule consistently modulated immune responses as expected, suggesting potential applicability across multiple autoimmune indications."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:17:45",
+                                    "text": "This slide demonstrates the effect of three early doses of CUE-401 on survival in a model of graft-versus-host disease."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:17:56",
+                                    "text": "On the left, you can see that with just three doses of CUE-401 given early in the experiment."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:18:04",
+                                    "text": "As shown in the blue line, 50% of animals survived out to the last evaluation at day 95, while as seen in the purple line, all the control animals died by day 62."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:18:20",
+                                    "text": "The CUE-401 treated animals showed the expected increase in Tregs in the spleen and other targeted tissues, as shown in the middle graph."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:18:31",
+                                    "text": "Of interest, as shown on the far right, donor human T cells survived out to day 95, indicating the generation of tolerance of those cells to the host."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:18:46",
+                                    "text": "Here on the left, we see how CUE-401 extends disease-free survival in a commonly used model of multiple sclerosis."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:18:57",
+                                    "text": "The blue line reflects the survival of animals treated with CUE-401 and is compared with animals treated with vehicle in purple."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:19:10",
+                                    "text": "In this model, generation of Tregs and suppression of relevant cytokines were demonstrated as well as the increased survival."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:19:19",
+                                    "text": "On the right, we show suppression of T cell-driven inflammation in a model of delayed-type hypersensitivity."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:19:28",
+                                    "text": "In this model, only a single dose of CUE-401 was administered on day 1, as shown in blue and was compared to daily treatment with the immunosuppressant cyclosporine shown in yellow."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:19:43",
+                                    "text": "A single dose of CUE-401 was as effective as cyclosporine in suppressing immune activity in this model."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:19:56",
+                                    "text": "So let me now introduce Dr. Richard DiPaolo, Professor and Chair of the Department of Molecular Biology and Immunology at St. Louis University."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:20:05",
+                                    "text": "Dr. DiPaolo will share some of his data demonstrating the biologic activity of CUE-401."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:20:12",
+                                    "text": "For those of you who are interested in more detailed experimental methods and data, these can be found in his manuscript, which is recently updated to bioRxiv."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:20:24",
+                                    "text": "Rich?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richarddipaolo",
+                            "segments": [
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:20:26",
+                                    "text": "Thank you, Dan."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:20:27",
+                                    "text": "Good morning, everyone."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:20:28",
+                                    "text": "Today, I'm excited to share our work on a fundamental question in immunology."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:20:32",
+                                    "text": "How can we selectively activate and stabilize regulatory T cells or Tregs in vivo without broadly stimulating conventional T cells."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:20:41",
+                                    "text": "This question sits at the heart of treating autoimmune disease, transplant rejection, and chronic inflammation."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:20:47",
+                                    "text": "And while we've known for years that IL-2 and TGF-beta are essential for Treg biology, coordinating these signals pharmacologically in vivo has remained a major challenge."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:20:56",
+                                    "text": "This work represents a collaboration between members of my lab at St. Louis University and the folks at Cue Biopharma."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:21:03",
+                                    "text": "Autoimmune diseases arise when peripheral tolerance breaks down."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:21:06",
+                                    "text": "Regulatory T cells play a critical role in maintaining this tolerance, but selectively activating them in vivo has remained a major challenge."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:21:14",
+                                    "text": "Although IL-2 and TGF-beta are both essential for Treg biology, delivering these cytokines in a way that specifically activates Tregs has proven difficult."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:21:23",
+                                    "text": "The rationale for combining IL-2 and TGF-beta is well established."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:21:27",
+                                    "text": "IL-2 promotes STAT5 activation and supports Treg activation and survival, while TGF-beta induces SMAD signaling drives FOXP3 expression and stabilizes the Treg lineage."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:21:39",
+                                    "text": "In vitro, the combination of these two cytokines efficiently generates potent induced Tregs."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:21:45",
+                                    "text": "However, translating this approach in vivo is challenging due to their short half-lives, potential toxicity, and the difficulty of ensuring coordinated delivery to the same cell."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:21:55",
+                                    "text": "To address this, a strategy was needed to deliver both signals simultaneously to individual cells."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:22:01",
+                                    "text": "CUE-401 was designed to overcome these limitations."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:22:05",
+                                    "text": "Now I'd like to introduce CUE-401."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:22:07",
+                                    "text": "CUE-401 is an Fc-based fusion protein that links an attenuated IL-2 to a receptor masked TGF-beta3 variant."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:22:16",
+                                    "text": "Both cytokine components are human-derived and cross-react with mouse receptors."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:22:20",
+                                    "text": "The IL-2 mutein is engineered to reduce off-target activation, while the masked TGF-beta3 prevents constitutive signaling."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:22:28",
+                                    "text": "This Fc scaffold enables coordinated cell-associated delivery of both signals, extends the molecule's half-life, and enhances manufacturability."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:22:38",
+                                    "text": "In terms of mechanism of action, the combination of attenuated IL-2 and the masked TGF-beta3 creates a coordinated signaling environment that's hypothesized to induce a distinct regulatory program, one that preferentially supports Treg expansion and function while limiting effector T cell activation."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:22:55",
+                                    "text": "In the next few minutes, I will highlight key results demonstrating the biological activities of CUE-401."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:23:02",
+                                    "text": "And for those that are interested in a more detailed experimental methods and data, these can be found in a recently updated manuscript to bioRxiv."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:23:10",
+                                    "text": "In vitro, extensive testing of CUE-401 produced three major outcomes."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:23:15",
+                                    "text": "First, it induced FOXP3-positive iTregs from naive FOXP3 negative CD4 T cells at very high efficiently."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:23:23",
+                                    "text": "Second, it expanded endogenous Tregs that maintained FOXP3 expression."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:23:28",
+                                    "text": "And third, it reprogrammed effector memory T cells towards a less inflammatory state, reducing cytokine production."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:23:35",
+                                    "text": "Next, we tested the activities of CUE-401 in vivo."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:23:38",
+                                    "text": "A single dose of CUE-401 expanded Tregs dramatically six days post administration from about 20% to over 60% of the CD4 T cell compartment."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:23:49",
+                                    "text": "Importantly, this expansion was selective."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:23:51",
+                                    "text": "Conventional CD4 T cells showed minimal activation."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:23:55",
+                                    "text": "We next test whether these Tregs were stable."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:23:57",
+                                    "text": "Sorted CD4 positive, FOXP3-positive Tregs from CUE-401 treated mice showed full demethylation of the FOXP3 TSDR, identical to natural Tregs."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:24:08",
+                                    "text": "Furthermore, they maintained FOXP3 expression even after reactivation for seven days in vitro."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:24:14",
+                                    "text": "This indicates that CUE-401 expands lineage committed stable Tregs."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:24:19",
+                                    "text": "These Tregs weren't just stable, they were activated."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:24:22",
+                                    "text": "Multiparameter flow cytometry showed CUE-401 expanded Tregs expressed higher levels of CD25, CTLA-4, GITR, CD103 and Ki-67 compared to Tregs from vehicle-treated mice."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:24:36",
+                                    "text": "RNA sequencing confirmed upregulation of several genes associated with Treg suppressive functions, including CD103, LAG-3, GITR, genes associated with tissue residency and genes associated with IL-2 responsiveness."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:24:50",
+                                    "text": "This is a robust Treg activation program."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:24:54",
+                                    "text": "To determine the role of TGF-beta3, we compare CUE-401 to an IL-2 only variant of CUE-401 without TGF-beta3."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:25:02",
+                                    "text": "After a single injection, the IL-2 alone variant expanded Tregs, but failed to produce a subset of genes and Tregs compared to the TGF-beta3 containing CUE-401."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:25:12",
+                                    "text": "Those are highlighted here in red."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:25:14",
+                                    "text": "Importantly, the IL-2-only variant also activated conventional FOXP3 negative CD4 T cells and induced proliferation and effector-associated genes like KLRG1, Ki-67, granzyme B highlighted here in blue, whereas CUE-401 did not induce these genes."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:25:31",
+                                    "text": "Therefore, coordinated signaling of IL-2 and TGF-beta with the CUE-401 induced TGF-beta-dependent regulatory genes and Tregs and prevented effector activation, demonstrating that TGF-beta3 is essential for Treg selectivity."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:25:46",
+                                    "text": "Next, we assessed CUE-401 in a stringent Treg deficiency model of autoimmune gastritis, including Treg depletion and cell transfer models that were also used in studies by recent Nobel Prize winner, Dr. Shimon Sakaguchi, to identify the role of Tregs in suppressing autoimmunity."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:26:01",
+                                    "text": "Mice received CUE-401 only twice on days 1 and 14 after cell transfer. 60 days later, autoreactive T cells in the stomach were reduced from 44% to 10%."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:26:14",
+                                    "text": "Furthermore, disease scores, which assess the severity of inflammation and tissue damage were cut in half in mice administered CUE-401."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:26:21",
+                                    "text": "In fact, some of the CUE-401 treated mice showed complete protection."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:26:26",
+                                    "text": "This demonstrates that early administration of CUE-401 induced a durable immune tolerance long after treatment."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:26:33",
+                                    "text": "To address the mechanism by which CUE-401 treatment was inducing immune tolerance in this autoimmune model, we performed single-cell RNA sequencing on immune cells from vehicle and CUE-401-treated mice."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:26:43",
+                                    "text": "This analysis revealed that Tregs in CUE-401-treated mice were present at twice the frequency, expressed higher levels of CD25, the high-affinity IL-2 receptor and expressed enhanced IL-2 STAT5 signature genes."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:26:56",
+                                    "text": "They also express enhanced activation receptors like 4-1BB and survival genes like BCL-XL."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:27:02",
+                                    "text": "These features suggest that early establishment of regulatory dominance in the autoimmune setting."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:27:08",
+                                    "text": "To summarize, coordinated IL-2 and TGF-beta3 signaling with CUE-401 induces, expands, and stabilizes Tregs, avoids effector activation and produces durable immune tolerance."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:27:22",
+                                    "text": "This represents a pharmacologic strategy for in vivo Treg programming."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:27:26",
+                                    "text": "We believe this approach has broad potential applications in autoimmunity, transplantation, and chronic inflammation."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:27:33",
+                                    "text": "Lastly, I'd like to thank our collaborators and those of you listening today."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:27:36",
+                                    "text": "And I'll now turn the call back to you, Dr. Baker."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielbaker",
+                            "segments": [
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:27:43",
+                                    "text": "Thanks, Rich."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:27:45",
+                                    "text": "In addition, we are pleased to have Dr. Jonathan Kay with us today to discuss our findings in multiple relevant immune cell types."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:27:54",
+                                    "text": "Dr. Kay is the Timothy S. and Elaine L. Peterson Chair of Rheumatology at University of Massachusetts Chan Medical School."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:28:04",
+                                    "text": "He is Professor of Medicine and Population and Quantitative Health Sciences."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:28:10",
+                                    "text": "Take it away, Jon."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jonathankay",
+                            "segments": [
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:28:12",
+                                    "text": "Thank you for the introduction, Dan."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:28:14",
+                                    "text": "As you've just heard, we've demonstrated the powerful effect of CUE-401 on both the expansion of naturally occurring Tregs and the induction of stable antigen-specific Tregs, thereby restoring immune balance and enabling tolerance."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:28:27",
+                                    "text": "However, it has long been known that TGF-beta can have tolerizing effects on multiple immune cell types, independent of Treg generation."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:28:36",
+                                    "text": "We studied the direct effects of CUE-401 on a variety of other immune cell types, including conventional effector T cells, NK cells, and B cells."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:28:45",
+                                    "text": "In the following slides, I will present data demonstrating that CUE-401 can inhibit the production of Th1, Th2 and Th17 cytokines and suppress both NK and B cell function."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:28:57",
+                                    "text": "These immunomodulatory capabilities further differentiate CUE-401 from other IL-2 muteins and expand the potential of CUE-401 as a treatment for multiple autoimmune diseases."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:29:11",
+                                    "text": "Cytokine release by activated T effector cells is a major component of the autoimmune response, not only inducing inflammation that causes tissue damage, but also suppressing the effectiveness of immunomodulatory cells such as Tregs."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:29:25",
+                                    "text": "We hypothesized that the TGF-beta component of CUE-401 will directly suppress the production of pro-inflammatory cytokines by CD4-positive T effector memory cells in a dose-dependent manner."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:29:38",
+                                    "text": "To demonstrate this, human CD4-positive memory T cells were isolated from peripheral blood mononuclear cells and were stimulated with anti-CD3 CD28."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:29:49",
+                                    "text": "The stimulated T cells were then restimulated either with one of several concentrations of CUE-401 or with an IL-2 mutein Fc fusion protein."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:29:59",
+                                    "text": "After three days before the generation of Tregs, supernatants were collected and analyzed for multiple relevant cytokines that are listed on the right side of this slide."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:30:09",
+                                    "text": "These include Th1, Th2 and Th17 derived cytokines."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:30:16",
+                                    "text": "Here, we show data demonstrating that CUE-401 inhibits the production of a variety of Th1, Th2 and Th17 cytokines."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:30:25",
+                                    "text": "The blue bars indicate levels of cytokines produced after restimulation with CUE-401, whereas the gray bars indicated cytokine levels after restimulation with an IL-2-mutein Fc fusion protein."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:30:38",
+                                    "text": "CUE-401 clearly suppresses secretion of the Th1 cytokine interferon gamma, the Th2 cytokines, IL-4, and IL-13, the Th17 cytokines, IL-17, mutein 1 and IL-22 and GM-CSF and IL-6."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:30:56",
+                                    "text": "Since these assays were performed on supernatants collected three days after restimulation, which is before the generation of Tregs, these results support a direct suppressive effect of CUE-401 on cytokine production by T effector cells, whereas IL-2 muteins lacking TGF-beta are incapable of such suppression."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:31:19",
+                                    "text": "Natural killer or NK cells play an important role in autoimmunity."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:31:23",
+                                    "text": "NK cells are responsible for antibody-dependent cell cytotoxicity, which results in cell death and tissue damage."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:31:30",
+                                    "text": "IL-2 alone induces NK cell proliferation and activation."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:31:35",
+                                    "text": "Thus, without a counterbalance, treatment with IL-2 alone can result in unwanted effects of NK cells on the immune response."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:31:44",
+                                    "text": "Since TGF-beta is known to inhibit NK cell function, we designed two experiments to study the effect of CUE-401 on NK cells in vitro."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:31:55",
+                                    "text": "In the first experiment, peripheral blood mononuclear cells were obtained from healthy volunteers and exposed to a range of concentrations of either CUE-401 or an IL-2 mutein Fc fusion protein."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:32:07",
+                                    "text": "TGF-beta alone was not studied because IL-2 is necessary for NK cell survival."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:32:14",
+                                    "text": "After five days, NK cell proliferation, NKp30 and NKG2D receptor activation and granzyme B expression were measured."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:32:24",
+                                    "text": "Granzyme B is relevant because it contributes to barrier dysfunction and inflammation and its levels are elevated in a variety of diseases, including atopic dermatitis and psoriasis."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:32:36",
+                                    "text": "The results of this experiment are shown in the graphs on the left in the middle of this slide."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:32:40",
+                                    "text": "At doses as low as 10 nanomolar, CUE-401 markedly inhibited both IL-2-induced NK cell proliferation and granzyme B production."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:32:51",
+                                    "text": "In the second experiment, purified NK cells from healthy volunteers were incubated with either CUE-401 or an IL-2 mutein Fc fusion protein as in the first experiment."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:33:02",
+                                    "text": "After 18 hours, the proportion of NK cells producing the cytokines interferon gamma and TNF was assessed."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:33:09",
+                                    "text": "As shown in the graph on the right of this slide, CUE-401 resulted in a significant dose-dependent reduction in the proportion of cytokine producing NK cells."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:33:19",
+                                    "text": "These findings support the conclusion that in contrast to simple IL-2-based therapies, CUE-401 promotes selective Treg expansion and should protect against the unwanted effects of NK cell expansion."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:33:36",
+                                    "text": "The important role of B cells in autoimmunity has been well described."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:33:41",
+                                    "text": "We studied the effect of CUE-401 on B-cell differentiation and subsequent antibody production."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:33:46",
+                                    "text": "B cells were isolated from healthy volunteers and activated in vitro followed by treatment with either CUE-401 or an IL-2 mutein Fc fusion protein."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:33:56",
+                                    "text": "After five days in culture, the number of differentiated B cells were counted by FACS analysis."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:34:02",
+                                    "text": "As shown in the graph on the left of this slide, CUE-401 had little effect on mature B cells."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:34:08",
+                                    "text": "However, as shown in the middle graph, the number of B cells that were differentiated into plasmablasts was markedly reduced."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:34:16",
+                                    "text": "In addition, CUE-401 markedly suppressed antibody production in these cultures, as is shown in the graph on the right of this slide."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:34:24",
+                                    "text": "These data support the conclusion that although CUE-401 has minimal effects on mature B cells, it suppresses the differentiation of plasmablasts into plasma cells, thereby reducing antibody production."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:34:37",
+                                    "text": "These findings further support the potential for CUE-401 to both suppress ongoing inflammation and regulate overall immune balance."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:34:46",
+                                    "text": "To summarize, I now return to the slide that I showed first."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:34:51",
+                                    "text": "The ability of CUE-401 to suppress inflammation by inhibiting T effector NK and B cell function has unique implications for the treatment of autoimmune diseases."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:35:02",
+                                    "text": "Although IL-2 by itself can stimulate proliferation of existing T regulatory cells and Tregs, it can also induce the proliferation and activation of T effector NK and B cells."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:35:15",
+                                    "text": "The additional TGF-beta signaling provided by CUE-401 not only stimulates proliferation of nTregs, but also promotes the transformation of autoreactive T effector cells into antigen-specific iTregs."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:35:30",
+                                    "text": "By doing so, CUE-401 suppresses the activation by IL-2 of other cell types involved in autoimmunity."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:35:38",
+                                    "text": "This broader suppression of the inflammatory response by CUE-401 both protects against tissue damage and enhances maintenance of cell tolerance by the T regulatory cellular compartment."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:35:51",
+                                    "text": "I view CUE-401 as a unique therapeutic agent that combines TGF-beta and IL-2 signaling to both suppress inflammation and maintain cell tolerance by regulating immune balance."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:36:03",
+                                    "text": "Thus, CUE-401 has great potential to treat the wide spectrum of autoimmune diseases and positively impact the lives of the many patients who suffer with these disorders."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:36:15",
+                                    "text": "Thanks."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:36:16",
+                                    "text": "I will now turn the call back to Dr. Baker."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:36:23",
+                                    "text": "Dan?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielbaker",
+                            "segments": [
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:36:23",
+                                    "text": "Thanks, Jon."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:36:25",
+                                    "text": "Well, CUE-401 is rapidly approaching its first-in-human trial."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:36:31",
+                                    "text": "All IND-enabling studies are completed, including the four-week GLP toxicology study."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:36:41",
+                                    "text": "The IND is in preparation for submission in June and the first-in-human Phase 1 program in healthy volunteers is scheduled to begin shortly after with results of the single ascending dose study expected the end of 2026 and the results of the multiple ascending dose study expected in the first half of 2027."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:37:08",
+                                    "text": "This slide shows the design of the Phase 1 trials."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:37:13",
+                                    "text": "The SAD study is a blinded, randomized, placebo-controlled trial, which will enroll 40 subjects over five dose levels as five cohorts."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:37:26",
+                                    "text": "We will then move to the MAD study, also a blinded randomized placebo-controlled trial, which will enroll 32 subjects over two dose levels as part of four cohorts."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:37:40",
+                                    "text": "This trial will be pharmacodynamically marker heavy and will inform us about the best clinical doses that can be used in patient trials."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:37:51",
+                                    "text": "Those trials will start rapidly following our understanding of the likely dosing regimens."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:37:59",
+                                    "text": "So in closing, we believe 401 provides an opportunity to make a difference for patients with multiple autoimmune conditions."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:38:08",
+                                    "text": "The choice of a lead indication will be made to provide early proof of concept while providing pharmacodynamic data that will inform dosing and the best fit for adjacent indications."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:38:22",
+                                    "text": "CUE-401 may provide a unique paradigm of treatment options, both alone and in combination with other drugs."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:38:32",
+                                    "text": "And let me say that the Cue team is very excited for the potential to bring life-changing therapies to patients."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:38:40",
+                                    "text": "So let me pass it back to Cindy."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "lucindawarren",
+                            "segments": [
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:38:52",
+                                    "text": "Thank you, Dan."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:38:53",
+                                    "text": "We'll now conduct a question-and-answer session with the management team who's currently on the line."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:39:01",
+                                    "text": "So we had a question come in, and I'd like to introduce Dr. Natasha Girgis, who's joined us as the Director of Translational Pharmacology."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:39:09",
+                                    "text": "The question that's come in is about the TGF-beta mask."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:39:14",
+                                    "text": "It seems to be a reduced avidity binder, not a true conditional mask that turns on in the presence of IL-2."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:39:21",
+                                    "text": "Have you done -- what have you done to derisk the TGF-beta toxicity concerns at high enough doses?"
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:39:27",
+                                    "text": "Tasha?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "natashagirgis",
+                            "segments": [
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:39:28",
+                                    "text": "Thank you, Cindy."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:39:30",
+                                    "text": "That's a great question."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:39:31",
+                                    "text": "So there are a couple of points, I think, that are important to point out."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:39:35",
+                                    "text": "First, that's correct."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:39:36",
+                                    "text": "Our TGF-beta is a very reduced affinity binder to the TGF-beta receptor, and the mask is not conditionally activated by proteases or in specific tissues."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:39:51",
+                                    "text": "That said, there are a couple of things that do derisk CUE-401 in terms of the risk of continuous TGF-beta signaling."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:40:00",
+                                    "text": "First, the mask does significantly reduce affinity up to 10,000-fold, resulting in very attenuated TGF-beta signaling."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:40:09",
+                                    "text": "Given the roughly three-day half-life of CUE-401, this also means that direct TGF-beta signaling also occurs for a short period of time after dosing."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:40:20",
+                                    "text": "This is part of the reason the addition of IL-2 is important, and there are a number of reasons for that."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:40:26",
+                                    "text": "IL-2 increases the avidity of CUE-401, which has the potential to bias binding of the TGF-beta component towards IL-2 receptor positive cells because that TGF-beta interaction on its own is so reduced in affinity."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:40:43",
+                                    "text": "Second, because the combination of IL-2 with TGF-beta induces and expands Tregs, that allows for CUE-401 to be dosed intermittently as we've seen with other IL-2-based Treg expander approaches, most prominently Nektar."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:41:02",
+                                    "text": "And what that means is that TGF-beta signaling is not activated by CUE-401 for long periods of time."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:41:08",
+                                    "text": "It means that when you induce and expand those Tregs, they take over immune control, allowing for intermittent dosing."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:41:17",
+                                    "text": "In terms of derisking, we have performed multiple repeat dose studies in nonhuman primates with more intensive dosing than we're anticipating using in the clinic."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:41:27",
+                                    "text": "And in these repeat dose toxicity studies in NHPs, repeated dosing with CUE-401 did not result in any evidence of organ fibrosis."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucindawarren",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:41:41",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:41:42",
+                                    "text": "Thanks, Tasha."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:41:44",
+                                    "text": "So we have a question here for Dr. Jonathan Kay."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:41:47",
+                                    "text": "From a rheumatologist standpoint, what would make this mechanism clinically differentiated versus existing immunology drugs, better durability, cleaner safety, steroid-sparing potential, or activity in hard-to-treat patients."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:42:03",
+                                    "text": "Where do you think CUE-401 can make the most impact?"
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:42:06",
+                                    "text": "Dr. Kay?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jonathankay",
+                            "segments": [
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:42:08",
+                                    "text": "The mechanism whereby CUE-401 increases Tregs as well as converts the T effector cells into Tregs increases the efficacy."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:42:22",
+                                    "text": "Certainly, this molecule is going to have tremendous effect in all autoimmune diseases by increasing immune tolerance."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:42:33",
+                                    "text": "It certainly has potential to be steroid sparing as well as a direct therapy for diseases such as atopic dermatitis, systemic lupus erythematosus, inflammatory bowel disease, inflammatory arthritis."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:42:51",
+                                    "text": "This unique mechanism certainly has potential to reduce toxicity and increase efficacy."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucindawarren",
+                            "segments": [
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:43:02",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:43:03",
+                                    "text": "Thank you, Dr. Kay."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:43:06",
+                                    "text": "So I have a question for Dr. Baker."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:43:09",
+                                    "text": "The preclinical data shows that CUE-401 induces both natural Tregs and induced Tregs, which is the core differentiation from pure IL-2 muteins."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:43:19",
+                                    "text": "How durable is this effect in your view after you stop dosing?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielbaker",
+                            "segments": [
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:43:26",
+                                    "text": "What we know is that the peak generation of iTregs -- of Tregs basically is about seven days."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:43:36",
+                                    "text": "Those Tregs stay around for at least 28 days and in PB -- in peripheral blood and may stay around longer in peripheral tissues."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:43:51",
+                                    "text": "It's well known that it doesn't take a lot of specific Tregs to maintain a tolerogenic response."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:43:58",
+                                    "text": "So we think that, that response will last up to months and will lead to some intermittent dosing."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucindawarren",
+                            "segments": [
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:44:11",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:44:12",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:44:14",
+                                    "text": "So we had a question as well about the upcoming IND filing, how it's coming together."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:44:19",
+                                    "text": "So I think that I can answer that one."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:44:21",
+                                    "text": "As Dan had mentioned earlier, the IND-enabling studies have been completed, including the four-week GLP toxicology, and we're preparing the submission right now for June."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:44:33",
+                                    "text": "So our first-in-human Phase 1 program in healthy volunteers is scheduled to begin just shortly after with the single ascending dose study expected to end at the end of 2026 and the multiple ascending dose study expected in the first half of 2027."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:44:53",
+                                    "text": "Let's see."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:44:54",
+                                    "text": "We have one other question here."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:44:58",
+                                    "text": "Perhaps Natasha, again, the TGF-beta component is the most novel part of the molecule."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:45:05",
+                                    "text": "How are you thinking about its safety profile in humans?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "natashagirgis",
+                            "segments": [
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:45:10",
+                                    "text": "Thanks, Cindy."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:45:11",
+                                    "text": "So I think that also relates to the first question that I answered about derisking."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:45:19",
+                                    "text": "So I think that it has the potential for an excellent safety profile for a number of reasons."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:45:25",
+                                    "text": "It is highly attenuated."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:45:27",
+                                    "text": "So keep in mind that wild-type TGF-beta is produced any time you have tissue injury or immune activation, and it's much more potent than our TGF-beta."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:45:38",
+                                    "text": "The major benefit is that by combining with IL-2, we induce regulatory T cells for long-term immune control."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:45:47",
+                                    "text": "In terms of -- if we had to continuously agonize TGF-beta, I don't think that that would be a very safe approach."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:46:01",
+                                    "text": "But because we combine with IL-2 and both of the cytokines are extremely attenuated, we allow for immune control and suppression of inflammation over the short term and then induction of regulatory T cells for long-term immune control."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:46:18",
+                                    "text": "Does that answer the question?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lucindawarren",
+                            "segments": [
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:46:20",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:46:20",
+                                    "text": "Thank you, Tasha."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:46:21",
+                                    "text": "So it looks like that concludes our questions."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:46:28",
+                                    "text": "So I want to just thank all the participants of today's call, Dr. Jonathan Kay, Dr. Rich DiPaolo, Dr. Daniel Baker, and Dr. Natasha Girgis."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:46:40",
+                                    "text": "I also want to thank all of those of you who are listening in today's call and express my sincere appreciation and gratitude for your continued interest and support of our important work at Cue."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:46:50",
+                                    "text": "Cue is committed to progress forward to help patients suffering from debilitating autoimmune diseases."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:46:57",
+                                    "text": "So once again, I want to thank you all very much and have a pleasant day."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:47:02",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:47:03",
+                                    "text": "Thank you, Lucinda."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:47:04",
+                                    "text": "So yes, this concludes our call for today."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:47:06",
+                                    "text": "Thank you, everyone, for joining."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:47:08",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

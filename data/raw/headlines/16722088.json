@@ -1,0 +1,71 @@
+{
+    "EventId": 16722088,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Camden National Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T22:29:58.743000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T19:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T19:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Camden National Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CAC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T19:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334615787",
+        "Password": "616576518",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "70CB07D1-5DE6-4CBA-97CD-A6DD91B2469A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "693D362A-846C-49A3-A7CD-8DE6B243E3D1"
+    },
+    "Transcript": {
+        "TranscriptId": "E9081253-753E-4A57-AD33-1FFDFB00A487",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

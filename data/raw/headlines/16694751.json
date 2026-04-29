@@ -1,0 +1,60 @@
+{
+    "EventId": 16694751,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Lee Enterprises Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-07T16:46:55.807000",
+    "Duration": {
+        "StartDateTime": "2026-04-06T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-06T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Lee Enterprises Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LEE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-06T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-06T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "44573E72-518B-473F-8A72-DB5BDBA77E6B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-06T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-06T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C2065BE4-63E2-4CCE-B2DE-B96DD8094ED8"
+    },
+    "Transcript": {
+        "TranscriptId": "A25D057A-F33B-4E2B-8950-D37E0E54A6E5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

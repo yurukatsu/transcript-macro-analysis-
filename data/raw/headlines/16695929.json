@@ -1,0 +1,60 @@
+{
+    "EventId": 16695929,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Cue Biopharma Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-13T16:10:39.620000",
+    "Duration": {
+        "StartDateTime": "2026-04-13T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-13T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Cue Biopharma Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CUE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-13T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "20976F05-805B-4ECA-8DAF-00F4CB197FF6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-13T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "99B99153-6D65-441F-8B01-0E1D5D279EAE"
+    },
+    "Transcript": {
+        "TranscriptId": "4B972789-D462-4E9B-A262-92A156F2618A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

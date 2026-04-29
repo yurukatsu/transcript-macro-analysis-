@@ -1,0 +1,71 @@
+{
+    "EventId": 16736346,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Hope Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T18:50:54.790000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T16:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T16:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Hope Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HOPE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T16:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8662359917",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T18:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B4CFE5B5-776B-4C57-9065-42540AA250DC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T18:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D1E123A4-A049-47FC-BA01-8E06851F40B8"
+    },
+    "Transcript": {
+        "TranscriptId": "E82828A6-8F82-4F36-B2C7-4A65B60F171B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

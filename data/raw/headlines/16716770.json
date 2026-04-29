@@ -1,0 +1,60 @@
+{
+    "EventId": 16716770,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Acme United Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T16:08:25.540000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Acme United Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ACU.A"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5D4F00CC-E457-468A-AF7B-EC413EBE5C49"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-27T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A5145217-761F-42CF-937A-2E339CE4746C"
+    },
+    "Transcript": {
+        "TranscriptId": "D636B9ED-9E12-455F-BFFB-2A691EA8BE59",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

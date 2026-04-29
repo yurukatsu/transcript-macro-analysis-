@@ -1,0 +1,64 @@
+{
+    "EventId": 16731699,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 3M Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T00:03:57.743000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "65388FA5-A511-4B52-B1B0-317F0B754654",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "3M Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MMM.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F75A820A-B153-4143-BB34-8F74DEBEEF07"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0E714758-5147-46DD-838A-B360B66A651E"
+    },
+    "Transcript": {
+        "TranscriptId": "669CE6D1-EC5B-45F7-B781-298A90E167A3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

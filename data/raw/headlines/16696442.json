@@ -1,0 +1,64 @@
+{
+    "EventId": 16696442,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Fifth Third Bancorp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T17:35:27.510000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T15:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T15:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "EDBD6772-D15E-407C-8B51-C810BF84BD76",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Fifth Third Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FITB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T17:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "401F67ED-3C1A-46A1-BE9D-945D593B6DE9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T17:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-21T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "60FDBBE4-A041-4E9D-A8E6-390C999F7B2A"
+    },
+    "Transcript": {
+        "TranscriptId": "317767A9-3EF4-4AC6-94E6-0C32796F5A43",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

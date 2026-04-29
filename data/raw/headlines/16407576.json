@@ -1,0 +1,64 @@
+{
+    "EventId": 16407576,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Regions Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T13:50:46.603000",
+    "Duration": {
+        "StartDateTime": "2026-04-17T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-17T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "A9D6D193-D212-428C-A24A-7A5088A46C5C",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Regions Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3567F7EF-4B3B-4855-9C8F-9FA6A83B0B0C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-18T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F0392460-3C08-400A-AA1F-6B8FD5A343B9"
+    },
+    "Transcript": {
+        "TranscriptId": "9325B853-8358-4519-B016-4A6CA5FC0461",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

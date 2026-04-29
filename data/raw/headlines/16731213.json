@@ -1,0 +1,71 @@
+{
+    "EventId": 16731213,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Cohen & Steers Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-17T17:04:37.327000",
+    "Duration": {
+        "StartDateTime": "2026-04-17T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-17T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Cohen & Steers Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CNS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871 ",
+        "Password": "8494569",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BE5F0226-9E2B-4C62-99D0-84A827D4B365"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-18T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7A03FA52-C748-4828-93EB-E38D25200922"
+    },
+    "Transcript": {
+        "TranscriptId": "9D87B691-354A-4210-8664-5C4FAF46D15A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

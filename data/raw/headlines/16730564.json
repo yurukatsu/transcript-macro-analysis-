@@ -1,0 +1,64 @@
+{
+    "EventId": 16730564,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 SLM Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T00:15:51.463000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "49EE88D3-C4D2-4FB8-9F84-028B8471E3D5",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "SLM Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SLM.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "10A54E0D-BBEE-4E34-BB4D-E71041FBE0D8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3C3DCD8A-FD78-4750-B34D-07B2F887AF34"
+    },
+    "Transcript": {
+        "TranscriptId": "2267E6DA-41A8-48D1-B1C0-CC196E223036",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16708179,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 PEDEVCO Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-01T17:20:12.567000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "PEDEVCO Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PED.A"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CE4ED358-7AE1-4EC8-83BD-CC1BBE8CB75E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A0B71422-7C0C-48A3-AADB-EF0044724C78"
+    },
+    "Transcript": {
+        "TranscriptId": "DD26FD6F-B954-49CE-B155-E968AE8F4590",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

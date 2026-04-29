@@ -1,0 +1,71 @@
+{
+    "EventId": 16727152,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Neogenomics Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T02:35:02.940000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Neogenomics Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NEO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062",
+        "Password": "750346",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EECF96B9-86F9-424F-8519-4BCDA0EF55E6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "203AD061-C309-4C1E-9677-F750A2C9816D"
+    },
+    "Transcript": {
+        "TranscriptId": "CAA21E33-3B9B-40CD-8D8D-A4F9F7C37727",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16731542,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "USA Rare Earth Inc Analyst Conference Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T15:08:10.343000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "USA Rare Earth Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "USAR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8666525200",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8C7FBF4A-10EC-45B8-B0CC-B85C84CD26A6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CDF5E6D9-C601-45C9-BF44-EE4CF3730821"
+    },
+    "Transcript": {
+        "TranscriptId": "270F17C6-CF3A-40B8-ABCE-F1DDA8487D7F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

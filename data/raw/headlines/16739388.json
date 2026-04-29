@@ -1,0 +1,64 @@
+{
+    "EventId": 16739388,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Fair Isaac Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T00:35:30.923000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "40D39A6C-FBF3-4CAF-8A2D-E27D1CF97B87",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Fair Isaac Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FICO.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2E5DF757-1AF0-4618-BDCD-5D7089769785"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FF48E4DB-F2A8-43F9-8C4D-3671F7770848"
+    },
+    "Transcript": {
+        "TranscriptId": "9DBF49FB-19BC-42A1-93FE-8D5B5E55A99A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

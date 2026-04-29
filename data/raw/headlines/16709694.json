@@ -1,0 +1,75 @@
+{
+    "EventId": 16709694,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 CBRE Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T17:53:45.190000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "74C315A4-D36E-40CA-B3E3-C4942DCFD7A2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "CBRE Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CBRE.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774078037",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1C0265F7-9CD5-4143-8D87-C719E7DAA01E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "08540E28-C316-42E2-BE21-123151139E75"
+    },
+    "Transcript": {
+        "TranscriptId": "75A9599E-F45D-4BB6-A69A-0C0B50192C4F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

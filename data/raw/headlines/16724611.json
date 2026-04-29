@@ -1,0 +1,71 @@
+{
+    "EventId": 16724611,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Byline Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T16:15:07.327000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Byline Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BY.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "5666320",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5387E766-20D0-423D-A4D9-425142FDC138"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BEB61889-335A-455B-9F73-EDA7F3D2EDD4"
+    },
+    "Transcript": {
+        "TranscriptId": "E7582BE3-4130-4561-A38A-723C8AC11B05",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

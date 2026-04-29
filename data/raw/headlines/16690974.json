@@ -1,0 +1,64 @@
+{
+    "EventId": 16690974,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Super Micro Computer Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-15T22:50:28.293000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "F6E36D39-446E-498A-B2D7-AAB9C16D53DB",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Super Micro Computer Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SMCI.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1A69CDCE-85F0-42D0-94AB-A0BFA5E385A6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-15T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8FB2CDCD-0507-436F-B532-EE47126136FF"
+    },
+    "Transcript": {
+        "TranscriptId": "9E280E6F-313E-4AF3-8C39-995372952201",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16726117,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 USCB Financial Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T17:48:33",
+    "Duration": {
+        "StartDateTime": "2026-04-24T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "USCB Financial Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "USCB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8338161416",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8A65F602-C7D6-4A69-BA2B-17F0751DA598"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8357D476-B7BF-4EF5-9A68-A4C9D152F028"
+    },
+    "Transcript": {
+        "TranscriptId": "8DACF8F1-7321-4BE9-9AE7-C236E13A5B36",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

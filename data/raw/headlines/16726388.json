@@ -1,0 +1,64 @@
+{
+    "EventId": 16726388,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 MSCI Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T18:00:27.413000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "35BE02FC-CEF7-456B-A023-3A266C202AAA",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "MSCI Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MSCI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D842FF3E-EA34-4190-84DF-62C27C5FABAD"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CA259BD4-684E-459C-B31A-32A4903536DE"
+    },
+    "Transcript": {
+        "TranscriptId": "D33FB306-7F56-4221-8475-947D1F234BD1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

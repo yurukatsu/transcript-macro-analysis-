@@ -1,0 +1,3196 @@
+{
+    "event_id": "16714242",
+    "last_edited": "2026-04-28T20:24:33Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138371602609\nEvent Name: Q1 2026 Spotify Technology SA Earnings Call\nEvent Date: 2026-04-28T12:00:00 UTC\n\nP: Operator;;\nC: Bryan Goldberg;Spotify Technology SA;Head of Investor Relations\nC: Alex Norstrom;Spotify Technology SA;Co-Chief Executive Officer, Director\nC: Gustav Soederstroem;Spotify Technology SA;Co-President, Chief Product and Technology Officer\nC: Christian Luiga;Spotify Technology SA;Chief Financial Officer\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "bryangoldberg": {
+                "id": "bryangoldberg",
+                "first_name": "Bryan",
+                "last_name": "Goldberg",
+                "company_name": "Spotify Technology SA",
+                "position": "Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "alexnorstrom": {
+                "id": "alexnorstrom",
+                "first_name": "Alex",
+                "last_name": "Norstrom",
+                "company_name": "Spotify Technology SA",
+                "position": "Co-Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "gustavsoederstroem": {
+                "id": "gustavsoederstroem",
+                "first_name": "Gustav",
+                "last_name": "Soederstroem",
+                "company_name": "Spotify Technology SA",
+                "position": "Co-President, Chief Product and Technology Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "christianluiga": {
+                "id": "christianluiga",
+                "first_name": "Christian",
+                "last_name": "Luiga",
+                "company_name": "Spotify Technology SA",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:01:46",
+                                    "text": "(Operator Instructions) At this time, I would like to turn the conference over to Bryan Goldberg, Head of Investor Relations."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:01:51",
+                                    "text": "Please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:52",
+                                    "text": "Thanks, operator, and welcome to Spotify's First Quarter 2026 Earnings Conference Call."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:58",
+                                    "text": "Joining us today will be our co-CEOs, Alex Norstrom and Gustav Soderstrom; and our CFO, Christian Luiga."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:02:04",
+                                    "text": "We'll start with opening comments from the team and, afterwards, we'll be happy to answer your questions."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:02:10",
+                                    "text": "We will be taking questions today via Slido."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:02:24",
+                                    "text": "Questions can be submitted by going to slido.com, and using the code number SpotifyEarningsQ126."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:02:33",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:02:33",
+                                    "text": "Before we begin, let me quickly cover the safe harbor."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:02:36",
+                                    "text": "During this call, we'll be making certain forward-looking statements, including projections or estimates about the future performance of the company."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:42",
+                                    "text": "These statements are based on current expectations and assumptions that are subject to risks and uncertainties."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:47",
+                                    "text": "Actual results could differ materially because of factors discussed on today's call in our shareholder deck and in filings with the Securities and Exchange Commission."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:55",
+                                    "text": "During this call, we'll also refer to certain non-IFRS financial measures."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:03:00",
+                                    "text": "Reconciliations between our IFRS and non-IFRS financial measures can be found in our shareholder deck, in the financial section of our Investor Relations website and also furnished today on Form 6-K."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:03:10",
+                                    "text": "And with that, I'll turn it over to Alex."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:03:13",
+                                    "text": "Thank you, Bryan."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:03:15",
+                                    "text": "Hey, everyone, and thank you for joining us. 2026 is off to a strong start, with performance reflecting solid execution, healthy growth and the kind of engagement trends that give Gustav, myself and the team confidence in building Spotify for the future."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:31",
+                                    "text": "In Q1, we saw results that were in line or better across the board."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:35",
+                                    "text": "We surpassed 760 million MAU, delivered on the subscriber growth we aimed to achieve, and we saw healthy engagement from existing users, reactivations and new users alike."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:47",
+                                    "text": "Since the global rollout of our more personalized free experience, users in key markets like the U.S. are now listening and watching more days per month."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:57",
+                                    "text": "Now for a business as established as ours, did I mention, by the way, that we're celebrating 20 years this month, this is an exciting development."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:04:04",
+                                    "text": "And I'll share more about why in just a moment."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:04:07",
+                                    "text": "And we also netted our second highest gross margin ever."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:04:11",
+                                    "text": "All that reinforces this confidence in sustained user and subscriber growth, low churn and then also continued progress on revenue and margin."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:22",
+                                    "text": "Now for over two decades, we have worked hard to forge strong relationships with our industry partners and the artists and the creators that we support."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:32",
+                                    "text": "You've watched these relationship evolved in the last 20 years. but we have never been in a better position to innovate and to grow, thanks to the progress we're making together."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:43",
+                                    "text": "So the trust that we have built is rooted in our collective desire to deliver results and expand the overall opportunity."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:51",
+                                    "text": "We will have some new things to share on that front soon."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:55",
+                                    "text": "We just released our annual report on the health and growth of the industry."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:59",
+                                    "text": "It's worth noting that Spotify remains the only platform offering this level of visibility into how the music industry actually works."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:07",
+                                    "text": "Loud and clear show that in 2025, we paid out a record $11 billion plus to rights holders while continuing to outpace the growth of others."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:19",
+                                    "text": "And year-over-year, we expect that outperformance to continue."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:22",
+                                    "text": "Now on top of the streaming success, there's no doubt that artists, songwriters, musicians and fans are just always seeking stronger connections."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:34",
+                                    "text": "Song DNA and About the Song were introduced this quarter to pull back the curtain on the remarkable talent behind our favorite tracks and offer more insights into a song."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:45",
+                                    "text": "But we didn't stop there."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:46",
+                                    "text": "Live experiences are one of the most impactful ways for artists and fans to Connect."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:51",
+                                    "text": "So this winter, we took Spotify's most streamed global artist, Bad Bunny, to Tokyo to perform in Asia for the first time in front of some of his biggest super fans."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:06:01",
+                                    "text": "And then we turned around and broadcast that iconic moment to the world."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:05",
+                                    "text": "This went beyond the concept."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:07",
+                                    "text": "It was a real opportunity to amplify culture."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:12",
+                                    "text": "Now all of this drives retention."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:15",
+                                    "text": "So let me take a minute to just explain how we think about retention."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:20",
+                                    "text": "Importantly, it acts as a proxy for how users value their time on Spotify."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:25",
+                                    "text": "And we look at many metrics, but the three that drive retention are more days in a month, more [devices for context] and more content types or verticals."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:36",
+                                    "text": "I've already told you we've been growing today's users' spend with us each month."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:40",
+                                    "text": "Engagement really is the lifeblood of Spotify."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:42",
+                                    "text": "And I've been super excited to see this expand over the years and now too."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:47",
+                                    "text": "Engaging with us then on more devices and also across our three content types just compounds this."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:06:54",
+                                    "text": "This is how we grow the lifetime value of users."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:57",
+                                    "text": "Users who engage in this way, they stay longer or perhaps never leave."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:02",
+                                    "text": "These three levers are rooted in our personalization efforts and act to reinforce one another."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:09",
+                                    "text": "And AI just takes this to a whole new level."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:12",
+                                    "text": "Essentially, we are unlocking your Spotify, your way for 0.75 billion users around the world."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:22",
+                                    "text": "Yesterday's announcement around fitness is a natural extension of this strategy."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:07:27",
+                                    "text": "Spotify is already a trusted resource for wellness and fitness."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:31",
+                                    "text": "Nearly 70% of premium users work out monthly and our users have created more than 150 million workout standard playlists, with many also turning to prompted playlists for support."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:07:46",
+                                    "text": "So to meet this need more directly, we are launching a fitness hub on Spotify."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:07:50",
+                                    "text": "And as we just announced, this hub features Peloton's premium subscriber content in an ad-free experience."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:07:57",
+                                    "text": "And of course, this content will be a very strong complement to what has already been working, including content like Yoga with Cassandra, [Jordan Jo] and"
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:09",
+                                    "text": "[Chloe Ting]."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:09",
+                                    "text": "I know we continue to talk about our ads business as a work in progress, but the key point is that 1.5 years of rebuilding, the foundation is now in place."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:20",
+                                    "text": "Brands have always valued Spotify for its high user engagement, its beloved brand and its high-quality content."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:27",
+                                    "text": "But the market shifted with advertisers now favoring biddable buying."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:31",
+                                    "text": "We had to evolve to capture that TAM."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:33",
+                                    "text": "So we've rebuilt our stack end to end."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:08:36",
+                                    "text": "Now while this creates some short-term pressure, it unlocks a much larger opportunity."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:08:42",
+                                    "text": "And we are making solid progress."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:08:44",
+                                    "text": "Today, Biddable represents more than one-third of ad revenue, and it's growing quickly."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:08:48",
+                                    "text": "So with Biddable expanding and also our active advertisers growing, coupled with improvements in our measurement and performance, we can now innovate in the way in new ways the old stack never allowed."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:08:59",
+                                    "text": "This finally lets us better capture the value of our audience."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:04",
+                                    "text": "This is exactly how we wanted to start the year of raising ambition."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:08",
+                                    "text": "We're now growing at scale, generating significant cash and reinvesting to capture the opportunities that matter the most."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:09:15",
+                                    "text": "What you're now seeing is the beginning of a much larger next chapter, and we're excited to go deeper on that at our upcoming Investor Day with you all."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:09:24",
+                                    "text": "With that, I'll hand over to Gustav."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gustavsoederstroem",
+                            "segments": [
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:09:27",
+                                    "text": "Thanks, Alex."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:09:28",
+                                    "text": "Now I'll pick up a little bit on what comes next, because that's where much of our focus is right now."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:09:33",
+                                    "text": "So if you zoom out, the way we think about Spotify is pretty straightforward."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:09:38",
+                                    "text": "With AI expanding our opportunities, we're building a system that understands our deeply engaged, passionate 0.75 billion users, one that adapts to them and improves the more they use it."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:09:49",
+                                    "text": "It's also increasingly a platform that puts control directly in users' hands, with their ideas, logic and creativity, a platform that's deeply personal, increasingly interactive and evolving from a solo experience into something inherently multiplayer."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:10:04",
+                                    "text": "As I shared last quarter, and more recently at South by Southwest, AI isn't new for us."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:10:09",
+                                    "text": "Machine learning and personalization have long been core to Spotify, from discovery to recommendations."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:10:15",
+                                    "text": "What's changing is what the technology is now allowing us to better understand, develop and deliver: creating differentiation and unlocking a very different experience and a new level of personalization."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:10:26",
+                                    "text": "From our earliest days, Spotify has been a technology company, and we've always seen ourselves as the R&D department for the music industry."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:10:34",
+                                    "text": "And that mindset has helped us embrace new technologies to accelerate product development and create unique value."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:10:40",
+                                    "text": "Combined with our ads plus subscription model, deep expertise in personalization and scale operations, we think this positions us very strongly for the AI era."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:10:51",
+                                    "text": "We're integrating AI across every part of Spotify, accelerating how we build and deliver at a pace we haven't seen before."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:10:58",
+                                    "text": "We're shipping more, faster and with greater efficiency, lowering the cost per feature while increasing the impact."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:11:05",
+                                    "text": "You can see some of the inference costs behind that acceleration in our OpEx."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:11:09",
+                                    "text": "But we have tremendous confidence in what we're building, and I will share more about that soon."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:11:14",
+                                    "text": "IDJ is now used by 94 million subscribers, closing in on 100 million, driving billions of hours of engagement."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:11:22",
+                                    "text": "In this quarter, we've continued to push the boundaries of the user experience with new AI-powered features."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:11:27",
+                                    "text": "As always, early adoption and deep usage is coming from our power users."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:11:32",
+                                    "text": "But what's changed is how quickly we can learn from that behavior, refine the experience and scale it to a broader audience, delivering improvements faster and at a fraction of the historical cost."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:11:43",
+                                    "text": "And all of this benefits LTV."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:11:46",
+                                    "text": "We're particularly excited about [Taste Profile] now in beta."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:11:49",
+                                    "text": "It gives users a clear view of how Spotify models they are listening across music, podcasts and audiobooks, and puts them in the driver's seat, allowing them to directly edit and refine their profile."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:12:01",
+                                    "text": "So imagine telling Spotify to include more songs by those two artists my kids are obsessed with, or maybe the opposite, actually exclude those two artists, or add a classical tab to my home page."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:12:12",
+                                    "text": "This level of nuanced control empowers users like never before."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:12:17",
+                                    "text": "We've also significantly expanded prompted playlist, enabling users to act as their own algorithmic curators."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:12:24",
+                                    "text": "You can write prompts to generate playlist-specific moods activities or cultural trends across music, but now also podcasts."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:12:32",
+                                    "text": "So together, these features point to something bigger, a transition from a world where Spotify recommends things to you, to a world where you can actively shape, guide and interact with our platform, from passive to interactive, from static to adaptive, and from single player to multiplayer."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:12:50",
+                                    "text": "And we think that's really important, not just for Spotify, but for how people experience media."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:12:56",
+                                    "text": "We're already seeing this more interactive, multiplayer Spotify take off with features like Jam, where usage has doubled year-over-year and now exceeds 100 million monthly listening hours."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:13:06",
+                                    "text": "And there is also Blend, Messaging, Mixing and, of course, Wrapped Party."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:13:11",
+                                    "text": "So we're just getting started here."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:13:13",
+                                    "text": "We're well positioned because of our large engaged user base, our deep create relationships and years of investment in personalization and infrastructure scale to arrive at this agentic moment."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:13:24",
+                                    "text": "Together, these create a platform that can take advantage of this moment and unlock entirely new growth vectors that will enable us to climb to new mountains previously unimaginable."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:13:35",
+                                    "text": "This connects to the broad opportunity ahead."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:13:37",
+                                    "text": "We see significant room to grow across users, formats and engagement, and to really expand what Spotify is and come to come over time."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:13:46",
+                                    "text": "We're at a pivotal moment building towards something even bigger."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:13:50",
+                                    "text": "And on May 21, we'll show you why we're so excited about what comes next."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:13:54",
+                                    "text": "So we'll hope that you'll join us there at our Investor Day."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:13:58",
+                                    "text": "Now I'll turn it over to Christian to take you through the numbers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christianluiga",
+                            "segments": [
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:14:01",
+                                    "text": "Thank you, Gustav, and thanks, everyone, for joining us today."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:14:04",
+                                    "text": "Let me cover the quarter one results and then I will provide some perspective on our outlook."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:14:09",
+                                    "text": "Unless otherwise noted, all referenced growth metrics are presented on a year-on-year constant currency basis."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:14:15",
+                                    "text": "Additionally, this quarter, we have implemented a minor reclassification of non-advertising activities from our Ad Supported segment to Premium."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:14:23",
+                                    "text": "This is to better reflect the performance of our core advertising business."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:14:27",
+                                    "text": "Just for reference, in quarter one last year, we [shifted] EUR12 million in revenue, EUR7 million in gross profit from our Ad-Supported segment to Premium."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:14:35",
+                                    "text": "Any comments on the segment growth rates are on a like-for-like basis."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:14:40",
+                                    "text": "So overall, we were very pleased with how the business performed in the quarter."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:14:45",
+                                    "text": "MAU grew by 10 million to 761 million in total, surpassing our guidance by 2 million."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:14:51",
+                                    "text": "Our growth rate accelerated 12% year-over-year, up from 11% in quarter four."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:14:56",
+                                    "text": "Outperformance was led by rest of the world and North America where we continued to benefit from our enhanced free tier rollout."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:15:03",
+                                    "text": "We added 3 million net subscribers during the quarter, finishing at 293 million, in line with our guidance."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:15:10",
+                                    "text": "We saw no surprises with respect to price increase related churn following our January U.S. price increase."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:15:16",
+                                    "text": "Total revenue was EUR4.5 billion, growing 14% year-over-year, which was an acceleration from 13% we delivered in quarter four."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:15:25",
+                                    "text": "Premium revenue rose approximately 15% year-over-year versus 14% last quarter."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:15:30",
+                                    "text": "This was driven by subscriber growth and ARPU expansion of 5.7% year over year."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:15:36",
+                                    "text": "Our Ad-Supported revenue grew approximately 3% year-over-year."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:15:40",
+                                    "text": "Our new automated sales channel continued to grow fast and now represents over 30% of our Ad-Supported revenue in quarter one."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:15:47",
+                                    "text": "We also saw some continued choppiness in our legacy direct sales channel."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:15:52",
+                                    "text": "While this dynamic will likely continue in the near term, we still expect improved growth in the second half of 2026 as our billable channels continue to scale."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:16:02",
+                                    "text": "Gross margin came in at 33%, surpassing guidance by approximately 20 basis points, which year-over-year -- with a year-over-year expansion of approximately 133 basis points."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:16:15",
+                                    "text": "Favorability versus guidance was driven by better other cost of revenue and revenue mix."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:16:21",
+                                    "text": "Other operating income."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:16:23",
+                                    "text": "The operating income of EUR715 million was EUR55 million above our guidance of EUR660 million, delivering an operating margin of 15.8%."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:16:34",
+                                    "text": "Our outperformance was driven primarily by social charges, which had a positive impact approximately of EUR49 million relative to our forecast due to share price movements in the quarter."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:16:45",
+                                    "text": "Excluding the non forecasted associated charge favorability, we came in approximately EUR6 million above guidance, driven by the gross margin outperformance."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:16:55",
+                                    "text": "Finally, free cash flow was EUR824 million in the quarter."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:16:59",
+                                    "text": "Performance here was a bit stronger than our typical quarter 1 due to some timing factors, which will likely reverse in quarter two."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:17:08",
+                                    "text": "On capital allocation, we repurchased $361 million in shares during quarter one, continuing our focus on opportunistically offsetting dilution from employee equity programs."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:17:19",
+                                    "text": "We also settled our $1.5 billion in exchangeable note, and that was due in March, with cash on hand, rather than issuing new shares."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:17:31",
+                                    "text": "As of the close of the quarter, we had EUR8.8 billion in cash and cash equivalents and no debt other than lease liabilities."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:17:38",
+                                    "text": "So then if we look ahead into quarter two, we see continued momentum and healthy global funnel that is -- and are forecasting MAU of 778 million, an increase of 17 million from quarter one."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:17:53",
+                                    "text": "On subscribers, we are forecasting 299 million for quarter two or a net addition of 6 million."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:18:00",
+                                    "text": "This is modestly below the significant outperformance we saw in the prior year quarter, which benefited from items such as favorable adjustment to our iOS app in the US."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:18:11",
+                                    "text": "We reiterate our previous statement that we expect another full year of healthy subscriber growth, weighted more towards the back half of the year."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:18:20",
+                                    "text": "We are also forecasting total revenue of approximately EUR4.8 billion in quarter two or 15% growth."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:18:26",
+                                    "text": "This reflects the ARPU increase of 7% to 7.5% year-on-year as we see additional benefit from the recently announced pricing action, partially offset by the lapping of pricing actions last year in the Benelux region."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:18:41",
+                                    "text": "We anticipate the quarter two gross margin of 33.1%, approximately 160 basis points above the prior year."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:18:49",
+                                    "text": "Our gross margin outlook incorporates continued strengthening in our core business alongside with the reinvestments into new products and initiatives that we believe set us up well for future monetization potential."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:19:00",
+                                    "text": "Moving to the operating income."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:19:02",
+                                    "text": "We are guiding to EUR630 million in quarter two."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:19:05",
+                                    "text": "This reflects the above along with the timing of marketing of our latest features."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:19:10",
+                                    "text": "This also reflects R&D related to strategic AI initiatives that we already drive -- that is already driving engagement."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:19:18",
+                                    "text": "We expect operating expenses to remain at these levels for the next quarter or two, and we are confident that it will enable healthy LTV returns."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:19:28",
+                                    "text": "Although we do not provide full year guidance for gross margin and operating margin, we continue to expect both to improve in 2026 on a full year basis, with quarterly progression being variable and dependent on the timing of our investments."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:19:42",
+                                    "text": "We also continue to expect meaningful year-over-year growth in free cash flow in 2026, reflecting our improved profitability and working capital profile, while we're also progressing towards a normalized tax rate in 2027."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:19:56",
+                                    "text": "In conclusion, quarter one was a strong start to 2026."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:20:00",
+                                    "text": "Revenue growth accelerated and profitability improved as we continue to reinvest our future growth potential."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:20:06",
+                                    "text": "We remain really well positioned to continue compounding growth and profitability."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:20:11",
+                                    "text": "With that, I hand it back to you, Bryan."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:20:14",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:20:15",
+                                    "text": "Thanks, Christian."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:20:15",
+                                    "text": "And again, if you've got any questions, please go to slido.com, number SpotifyEarningsQ126."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:20:29",
+                                    "text": "(Operator Instructions) And our first question today is going to come from Ben Black -- oops."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:20:34",
+                                    "text": "I apologize, Ben, I just accidentally resolved it."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:20:40",
+                                    "text": "We'll get that question back in the queue."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:20:45",
+                                    "text": "One sec."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:20:46",
+                                    "text": "We're going to go to Rich Greenfield."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:20:51",
+                                    "text": "I apologize."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:20:55",
+                                    "text": "Slight technical issue here."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:20:56",
+                                    "text": "We're going to start with Jessica Reif Ehrlich's question on operating expenses."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:21:03",
+                                    "text": "Q1 had higher marketing cloud and AI spend."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:21:06",
+                                    "text": "Can you discuss the pace of investment for the balance of the year and how you would define a successful outcome for this investment spend?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gustavsoederstroem",
+                            "segments": [
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:21:14",
+                                    "text": "Jessica, this is Gustav."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:21:15",
+                                    "text": "Thanks for sneaking an AI question right at the top there."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:21:18",
+                                    "text": "They usually take longer to get to."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:21:20",
+                                    "text": "So I'm going to take the opportunity."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:21:22",
+                                    "text": "So we did spend a little bit more on OpEx."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:21:25",
+                                    "text": "And the way to think about it is we have not increased our headcount, actually we slightly decreased our headcount, but we are spending more compute per employee."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:21:34",
+                                    "text": "And that is because we're seeing tremendous return in terms of productivity."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:21:38",
+                                    "text": "We talked about accelerating our ability to ship products already during the late fall; that has only accelerated since then."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:21:46",
+                                    "text": "So we're simply doing much more, and we're getting a very good return on that investment."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:21:51",
+                                    "text": "But as we ship more features, in order to get the true return on that investment, we also need to tell our users about those features, which is why we're seeing some more sales and marketing spend as we market these features to users."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:22:03",
+                                    "text": "But the way to think about it is we see tremendous opportunity here."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:22:09",
+                                    "text": "I usually make the analogy to in 2009 when the iPhone came out and the App Store came up, and believe it or not, I was actually here back in 2009, so I lived through that."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:22:18",
+                                    "text": "It was a time of tremendous opportunity."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:22:20",
+                                    "text": "Some people sat around and waited."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:22:22",
+                                    "text": "Spotify did not, we took the opportunity."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:22:24",
+                                    "text": "And we drastically accelerated first our conversion to Premium and then our free user growth."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:22:29",
+                                    "text": "We think this opportunity is as big or possibly bigger."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:22:33",
+                                    "text": "So we're taking that opportunity."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:22:34",
+                                    "text": "But we are very diligent and very disciplined about those investments."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:22:38",
+                                    "text": "So we are seeing these returns."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:22:39",
+                                    "text": "I talked in my prepared remarks about the DJ closing in on 100 million users."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:22:44",
+                                    "text": "Also something we released only four weeks ago, Song DNA, is now up to 52 million users, in just four weeks."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:22:52",
+                                    "text": "So we are seeing the kind of growth and return on these future investments that we want to see."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:22:57",
+                                    "text": "Obviously, we think that usage is a good proxy for retention and retention is a good proxy for revenue long term."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:23:09",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:23:10",
+                                    "text": "Our next question is going to come from Rich Greenfield on the state of the ads business."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:23:14",
+                                    "text": "Growth is still slowing after the meaningful investments in ad tech in 2025 and absorbing the impact from changes to podcast advertising for Premium subs."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:23:23",
+                                    "text": "Why is increased engagement not translating to accelerating ad revenue growth?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:23:29",
+                                    "text": "Rich, my friend."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:23:30",
+                                    "text": "This is Alex."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:23:31",
+                                    "text": "I hope you're doing well."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:23:33",
+                                    "text": "I just wanted, before I expand on the question, I do want to just mention to Jessica."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:23:40",
+                                    "text": "We do -- we -- you should check out Prompted Playlist, global campaign just came online yesterday."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:23:47",
+                                    "text": "It's just a terrific campaign that explains how basically we give you back more control over your Spotify with us using AI."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:23:55",
+                                    "text": "And this is a good point to sort of back up what Gustav just said, it's out there in a while right now and it's performing."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:24:03",
+                                    "text": "So let's get back to the ad business."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:24:06",
+                                    "text": "The ad business, Rich, has been seeing very steady progress more recently."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:24:12",
+                                    "text": "But if you take it back 1.5 years or two years almost, we observed that there was a gap."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:24:19",
+                                    "text": "What was the gap?"
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:24:19",
+                                    "text": "Well, essentially, we saw us missing out on a TAM where people were putting a lot of money."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:24:26",
+                                    "text": "And this time was programmatic, it was automated sales and it was biddable exchanges."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:24:31",
+                                    "text": "And the decision we made back then was a pretty tough one because we had to essentially rebuild the entire stack."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:24:39",
+                                    "text": "And we did that knowing that we would face a bunch of short-term pressure, but that it would unlock meaningfully a much bigger market for us in the long term."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:24:49",
+                                    "text": "Now that transition is done."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:24:52",
+                                    "text": "So now it's about execution."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:24:54",
+                                    "text": "It's about patience."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:24:55",
+                                    "text": "And really, what you have to believe for this is to work out for us are a couple of different things."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:25:00",
+                                    "text": "But mainly, it's whenever we have seen increased time spent on Spotify, and quality time to boot, right, then -- and then there's a gap to monetization, typically, that gap will close."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:25:15",
+                                    "text": "It's a question of time, whether it's like you're thinking about it as like advertising as a category, whether it's inside the company, the gap will close."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:25:25",
+                                    "text": "It's just a matter of time."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:25:26",
+                                    "text": "The other things you need to believe in is that really this rebuilt new stack that we have, it actually gives us more opportunity to do new things that we couldn't do before."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:25:33",
+                                    "text": "And obviously, that our measurement and performance shows that Spotify delivers as a brand."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:25:40",
+                                    "text": "What hasn't changed, I'll end with that, is that advertisers, they come to Spotify, marketers, they come to Spotify for three different reasons."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:25:48",
+                                    "text": "Our beloved brand that they want to associate themselves with, our high user engagement and also, of course, our high-quality content."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:25:59",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:25:59",
+                                    "text": "Our next question is going to come from Benjamin Black on gross margin."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:26:04",
+                                    "text": "First quarter Premium gross margin was very strong despite only one month of US pricing."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:26:08",
+                                    "text": "Can you highlight some of the key drivers of the outperformance?"
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:26:11",
+                                    "text": "And also dig a bit deeper into the 2Q gross margin guide."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:26:15",
+                                    "text": "Could you talk about the investments you're making that may be weighing on gross margin upside?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:26:20",
+                                    "text": "Benjamin, Alex here."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:26:21",
+                                    "text": "I was looking forward to answering this question, but I don't know what Bryan did there when he sort of hit it."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:26:26",
+                                    "text": "But it's now back up again, I was happy to see that."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:26:29",
+                                    "text": "I mean it's cool that you called it out because both Gustav and Christian are very pleased with the gross margin progression, not just for this quarter but also consistently in the last three years."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:26:43",
+                                    "text": "And really, the underlying reason for this is a very healthy core that actually spans both music and podcast and audio books."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:26:53",
+                                    "text": "Now Christian will give you technicalities of that."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:26:57",
+                                    "text": "As far as going forward, I think the important thing is to understand how we think about gross margin."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:27:02",
+                                    "text": "And like Gustav said, this is a time of tremendous opportunity for us."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:27:06",
+                                    "text": "And the muscle that we've built during the past three years -- actually even four years, is that we think about reinvestments using cost of revenue, using gross margin in a very disciplined way."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:27:19",
+                                    "text": "We do that."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:27:20",
+                                    "text": "We try to strike a balance between that and margin progression."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:27:23",
+                                    "text": "And again, I think we have a pretty good track record of striking a good balance between these two things."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christianluiga",
+                            "segments": [
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:27:31",
+                                    "text": "Should I just give you a little bit more flavor on the second quarter gross margin guide as you asked about that."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:27:38",
+                                    "text": "I mean we do have a very strong growth [margin expansion] and we do invest in the same time on the base -- on the top of our core that is going really well."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:28:20",
+                                    "text": "And that we do in quarter two in smaller, minor investments in different things."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:28:25",
+                                    "text": "And some of them you will you will see today and some of them you will see when we get to Investor Day, and some of them you maybe will see later."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:28:31",
+                                    "text": "But it's a good flow we have right now, and we are very disciplined and working very hard in our weekly bets board to actually update ourselves to see what we want to do."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:28:46",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:28:46",
+                                    "text": "Our next question is going to come from Doug Anmuth on AI products."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:28:50",
+                                    "text": "Can you update us on your progress towards new AI products that would empower users to create new content and enable derivatives of existing music?"
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:28:57",
+                                    "text": "What are the hurdles to launching these products?"
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:28:59",
+                                    "text": "And do you expect that they would impact your cost structure or margin trajectory in any meaningful way?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gustavsoederstroem",
+                            "segments": [
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:29:04",
+                                    "text": "Doug, this is Gustav."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:29:05",
+                                    "text": "I'll take this."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:29:07",
+                                    "text": "I'll talk about this a little bit before."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:29:09",
+                                    "text": "So for now, I'll mostly reiterate how we actually think about this opportunity."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:29:14",
+                                    "text": "The way to think about it is that the generative market, for example, for music is really two things."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:29:20",
+                                    "text": "It's net new music, which is happening at scale and quickly increasing the catalog."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:29:25",
+                                    "text": "And that, we think, is good for a company that aggregates content, because it makes the recommendation prompt even more important."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:29:32",
+                                    "text": "I think it's worth thinking about, I just mentioned, reveal my age here, saying that I joined Spotify in 2008."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:29:38",
+                                    "text": "When I joined, I think the music catalog was about 2 million tracks, and now something like 250 million tracks."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:29:43",
+                                    "text": "So the growth of the catalog is not new."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:29:46",
+                                    "text": "We think it's going to keep increasing."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:29:48",
+                                    "text": "And that means that the recommendation prompt gets more important for consumers."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:29:52",
+                                    "text": "But what we think there is a unique opportunity is that, right now, existing creators are largely left out of the AI opportunity altogether."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:30:00",
+                                    "text": "Many creators are using AI to make new music, but existing creators cannot join."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:30:04",
+                                    "text": "That's because the copyright problem is much more complicated to [solve well] and the attribution problem of who should get paid what is much harder."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:30:11",
+                                    "text": "But we love hard problems."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:30:12",
+                                    "text": "So that's the problem we want to go after."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:30:14",
+                                    "text": "We want to take this opportunity to existing creators as well, with derivatives of existing IP."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:30:21",
+                                    "text": "So as I've said before, we have the capabilities and technologies we need."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:30:25",
+                                    "text": "We are the right company to solve this problem."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:30:27",
+                                    "text": "And we think that existing creators should participate in AI just as well as new creators."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:30:36",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:30:37",
+                                    "text": "Our next question comes from Justin Patterson on productivity."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:30:40",
+                                    "text": "We're seeing many companies wrestle with headcount investment versus rising AI costs."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:30:45",
+                                    "text": "How is Spotify approaching this problem in gauging employee productivity?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christianluiga",
+                            "segments": [
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:30:48",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:30:49",
+                                    "text": "So this is Gustav again."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:30:50",
+                                    "text": "Thank you, Justin."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:30:51",
+                                    "text": "I kind of mentioned this, I snuck this point in before, but I'll reiterate that we are seeing tremendous productivity growth."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:31:00",
+                                    "text": "You can translate that into different things."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:31:02",
+                                    "text": "You could translate it straight into cost savings and cut headcount, which some companies out there are doing."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:31:08",
+                                    "text": "The other thing you could do is to say we're going to be roughly the same amount of people."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:31:11",
+                                    "text": "We're just going to do more."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:31:12",
+                                    "text": "The third thing you could do, which you also see many companies doing is saying we should invest like crazy because there's so much opportunity."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:31:17",
+                                    "text": "Right now, we're going for the middle approach."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:31:19",
+                                    "text": "We're keeping our headcount roughly flat and just doing much more, shipping more value to consumers."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:31:24",
+                                    "text": "And then on the question on how we measure this."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:31:27",
+                                    "text": "You have many proxies on the way."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:31:29",
+                                    "text": "So one proxy for this would be something very technical, like pull request, what amount of code is getting written, and maybe better proxies, how much we actually ship."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:31:38",
+                                    "text": "We have something called DODs, definitions of done, for any feature that we build."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:31:42",
+                                    "text": "So how many DODs are getting done?"
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:31:44",
+                                    "text": "How many bets do we have on this bets board that I think Christian mentioned and I talked about before."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:31:50",
+                                    "text": "And all of these keep increasing."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:31:51",
+                                    "text": "And they're increasing several times."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:31:54",
+                                    "text": "They're not increasing 10%."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:31:56",
+                                    "text": "They're increasing -- they're doubling, that kind of increase."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:32:00",
+                                    "text": "So we're seeing all of these metrics."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:32:02",
+                                    "text": "Now we are starting to see these things ship."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:32:04",
+                                    "text": "And as I mentioned, with things like Song DNA [IDJ] starting to see them translate into usage."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:32:09",
+                                    "text": "And usage, as Alex mentioned, is a really good predictor of retention, and retention is a predictor of revenue."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:32:16",
+                                    "text": "And as Alex mentioned as well, we have three different modes of monetizing features."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:32:20",
+                                    "text": "There is the free tier, where you can maximize the reach, we are one of the world's largest subscription where you can bundle things."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:32:25",
+                                    "text": "And then as of recently, we've also shown that we can do top-ups like within audiobooks, which we are very excited about the progress on and the numbers that we are seeing."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:32:35",
+                                    "text": "So we feel very good."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:32:38",
+                                    "text": "What I'm trying to convey is that we are diligent and disciplined, but we are not sitting around waiting for this opportunity to go past us."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:32:46",
+                                    "text": "We are taking the opportunity."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:32:48",
+                                    "text": "So that's where we are right now."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:32:49",
+                                    "text": "And just to give a little bit of historical flavor on that, I just want to add and remind us that, some years ago, we did a resizing of the organization."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:32:57",
+                                    "text": "And since then, as you've seen, we haven't increased our employees, and we have been very diligent in keeping the overall platform stable."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:33:05",
+                                    "text": "And as of last quarter, we decreased with 65 people."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:33:09",
+                                    "text": "So it's not like we are growing people and doing that, and we haven't done that -- we haven't done that for three years."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:33:15",
+                                    "text": "It's been a very disciplined approach to this."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:33:17",
+                                    "text": "I think, yes, Alex here is probably too humble to state himself, so I'll say it for him, Alex is actually the one who set this plan about three years ago to get Spotify to be profitable, and we've been executing on this plan."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:33:27",
+                                    "text": "So we are very diligent with our cost."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:33:31",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:33:31",
+                                    "text": "That wasn't planned, giving me that much praise."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:33:34",
+                                    "text": "It's both of us, of course."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:33:36",
+                                    "text": "It's both of us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:33:40",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:33:40",
+                                    "text": "Our next question is going to come from Deepak Mathivanan on our Ubiquity strategy."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:33:45",
+                                    "text": "You have integrated Spotify and leading AI applications already, ChatGPT last year and Claude more recently."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:33:51",
+                                    "text": "Can you talk about what type of traffic you're seeing and how consumers are using Spotify in AI applications at this time?"
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:33:58",
+                                    "text": "And how are AI applications helping KPIs such as MAUs and time spent?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gustavsoederstroem",
+                            "segments": [
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:34:05",
+                                    "text": "It's really all about AI today."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:34:07",
+                                    "text": "That's great."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:34:08",
+                                    "text": "So we are -- there are a few ways to think about this."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:34:15",
+                                    "text": "As you know, Spotify has had a few core pillars, one being [freemium] and other being personalization and the third being ubiquity."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:34:22",
+                                    "text": "So one way to think about this is"
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:34:26",
+                                    "text": "[just ubiquity]."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:34:26",
+                                    "text": "Spotify was always going to be everywhere, right?"
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:34:29",
+                                    "text": "This has been a counter strategy to some of our competitors who favor their own ecosystems."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:34:33",
+                                    "text": "So this goes for ChatGPT, Claude, et cetera as well."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:34:37",
+                                    "text": "We just want to be wherever users are."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:34:40",
+                                    "text": "And so that's a simple way to think about it."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:34:43",
+                                    "text": "And I also mentioned that we track usage and engagement and costs very diligently, and we are seeing what we want to see."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:34:54",
+                                    "text": "In terms of the type of traffic, it depends on the future, but what Alex mentioned upfront is we have, for the first time in the Spotify history, this ability for users to actually tell us in plain English or actually whatever language they want, what they want."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:35:11",
+                                    "text": "We were always guessing."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:35:13",
+                                    "text": "Old-school machine learning was a statistical activity based on clicks and streams."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:35:17",
+                                    "text": "Now people are telling us in English that they're going for a run and they want this BPM and that cadence and so forth."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:35:23",
+                                    "text": "So we're getting this treasure trove of data that we are capturing, training on it."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:35:27",
+                                    "text": "And this builds a unique advantage for us."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:35:29",
+                                    "text": "I talked last time about the large personalization model, which is a model that we're training from based on open source models."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:35:37",
+                                    "text": "But it's trained on our proprietary data."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:35:38",
+                                    "text": "This is not something that we rent from someone."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:35:40",
+                                    "text": "This is something we're building in-house."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:35:43",
+                                    "text": "And the casual name for the large personalization model is a taste model."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:35:48",
+                                    "text": "Why is that important?"
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:35:49",
+                                    "text": "It is because it turns out that taste is actually not a fact."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:35:53",
+                                    "text": "It is an opinion, and it differs between people, between markets, between use cases and activities."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:35:59",
+                                    "text": "So that is the kind of usage that we were hoping to see in Prompted Playlist in IDJ, and that's exactly what we are seeing, very advanced usage that is giving us a type of data we never had before."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:36:12",
+                                    "text": "And now we're just heads-down serving those use cases better than anyone else."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:36:16",
+                                    "text": "Let me jump in on the action here a little bit, Gustav."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:36:19",
+                                    "text": "So you -- I think it's important that you're hearing Gustav say this and I say sometimes about how we think."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:36:26",
+                                    "text": "I think as a general approach, it's good for us to explain to you how we think about things so that you can understand how it applies to other things as well."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:36:36",
+                                    "text": "I think when Gustav said earlier on -- in response to another question that when the music catalog grows and when our content platform grows in volume, it's always been good."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:36:50",
+                                    "text": "It's good for users, it's good for the industries that we're in and so on."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:36:53",
+                                    "text": "But then the second thing that happens is something we've also said for a long time, and Daniel broached this many times in these calls, that we optimize for the long term, and we talk about optimizing for lifetime value."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:37:05",
+                                    "text": "So how do you bridge these two things, with an ever-increasing catalog of content and lifetime value?"
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:37:11",
+                                    "text": "Well, it turns out that the number 1 reason for why people actually engage more with Spotify is personalization."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:37:26",
+                                    "text": "And how we track that is if AI increases engagement for us, it generally means that it increases personalization for us, right?"
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:37:36",
+                                    "text": "And increased personalization engagement, to Gustav's points, are going to lead to -- well, they are going to be the best proxies for the increase in retention that we're going to see over time with these investments."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:37:46",
+                                    "text": "And if that happens, then we know that that will eventually translate to a longer lifetime value, which in turn translates to more enterprise value."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:37:54",
+                                    "text": "So that's how we think about the investments."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:38:00",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:38:00",
+                                    "text": "Our next question is going to come from Eric Sheridan on operating expenses."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:38:04",
+                                    "text": "Can you frame the key platform and product initiatives that are driving incremental operating expense trends?"
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:38:10",
+                                    "text": "How should investors think about the trajectory of operating margins going forward?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gustavsoederstroem",
+                            "segments": [
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:38:14",
+                                    "text": "I'll start with them, and then Christian can talk about the trajectory."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:38:18",
+                                    "text": "So I've kind of mentioned it already in terms of the OpEx spend, that it's a mix of increased compute, not increased headcount, and sales and marketing, to make sure that we capture the value of the features that we're now launching."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:38:32",
+                                    "text": "To give you a bit more detail in what do we mean with compute, well, it's a few different things, actually."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:38:38",
+                                    "text": "One is just using things like code, codecs, et cetera, to accelerate our development pace, and building some proprietary systems around that."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:38:48",
+                                    "text": "I talked a little bit about [Honk] last time."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:38:51",
+                                    "text": "I have many more exciting things to talk about if you guys want to go there, that we are doing."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:38:55",
+                                    "text": "But that's just one type, accelerating our productivity of writing code."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:38:58",
+                                    "text": "But then as I also mentioned briefly, we are training rather large models in-house, because we have lots and lots of unique data that no one else has."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:39:09",
+                                    "text": "For example, the large personalization model, which is not something that you can rent or buy off the Internet."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:39:14",
+                                    "text": "You literally need 700 million plus people every day using the platform to be able to say what is trending in a certain region in India right now."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:39:25",
+                                    "text": "So a lot of it is training -- or some of it is training cost, and that's upfront."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:39:30",
+                                    "text": "And we'll capture that value when those products roll out."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:39:35",
+                                    "text": "And some of it is this direct productivity in terms of development costs."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:39:40",
+                                    "text": "So think of part of it's strategic investment, part of it as a productivity investment."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:39:45",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:39:45",
+                                    "text": "And when we see product market fit with the features that we launch, it just leads to an opportunity for us to talk more about it, meaning we can start telling compelling marketing stories around it to scale it even further, on top of this healthy core that we have."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:40:01",
+                                    "text": "It's all about awareness and (inaudible) and part market fit."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christianluiga",
+                            "segments": [
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:40:05",
+                                    "text": "And what we highlighted, and I did in my script, was that the next two quarters will be a little bit elevated from this."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:40:14",
+                                    "text": "And we do have a different pattern on our launches this year of products, and that's what Alex talked about."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:40:22",
+                                    "text": "And the R&D, of course, is extremely important for building the tech stack that we are delivering to our customers."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:40:30",
+                                    "text": "So I just want to say with that also that what we did say and we reiterate is that the operating margin will improve year over year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:40:43",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:40:44",
+                                    "text": "Our next question comes from Justin Patterson on the new free tier."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:40:48",
+                                    "text": "For Alex and Christian, how are you judging the higher cost of the free tier versus subscriber conversion and your LTV framework?"
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:40:55",
+                                    "text": "How does this compare to your expectations when rolling this out last September?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:40:58",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:40:59",
+                                    "text": "Justin, good question."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:41:00",
+                                    "text": "I'll start and then Christian will fill in."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:41:02",
+                                    "text": "So you heard me in the remarks saying that we, in particular, pay a lot of attention to the number of days in a month that users spend on Spotify."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:41:12",
+                                    "text": "So I'd much rather someone spent many days in a month rather than many hours per day."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:41:18",
+                                    "text": "Of course, you would want both, but if you have to prioritize, it's the many days in a month."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:41:22",
+                                    "text": "And really, we -- internally, we talk about it as the lifeblood of our system."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:41:30",
+                                    "text": "And if you look back on the development of the free tier, the new more enhanced free tier that we launched, I can't remember, is it a little bit more than a year ago now, we have seen consistently that the free tier users have increased in the active days in a month."
+                                },
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:41:48",
+                                    "text": "Now what does that mean?"
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:41:49",
+                                    "text": "Well, we've had this consistent increase for many years, basically from like '21, '22, '23 and so on."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:41:57",
+                                    "text": "But when we launched new improved free tier globally, we saw this just step change, which essentially means that people are liking the free tier much more, right?"
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:42:07",
+                                    "text": "It's satisfaction and more usage and more days in a month."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:42:10",
+                                    "text": "So that is always going to downstream lead to more subscriber conversion and eventually lifetime value."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:42:17",
+                                    "text": "I mean it's just blown up my expectations fully since we launched this last summer."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christianluiga",
+                            "segments": [
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:42:25",
+                                    "text": "So just chiming in."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:42:26",
+                                    "text": "I guess you also have then read the numbers and maybe a little bit surprised that, in the quarter, was one of the few times we've had a negative development on the yearover-year gross margin on the ads business."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:42:42",
+                                    "text": "But that is really coming back to the great engagement we have, and the engagement is driving more content cost right now than the income on top line."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:42:50",
+                                    "text": "But the beauty in that and the healthy thing with that is that, of course, that means that we will be able to monetize that as we go into the future quarters and that will be then a positive push going forward."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:43:04",
+                                    "text": "So that is really a short-term issue."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:43:10",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:43:11",
+                                    "text": "Our next question is from Rich Greenfield on fitness."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:43:14",
+                                    "text": "Fitness will undoubtedly drive increased video engagement on Spotify, particularly on TV screens."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:43:21",
+                                    "text": "How does this impact your video ad business?"
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:43:23",
+                                    "text": "And how should we think about the cost impact you will bear within the Premium business from adding this content?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:43:31",
+                                    "text": "I know you love your TV and Apple TV, Rich, so hopefully, we'll see you using Spotify pumping iron in front of the TV or maybe doing some stretching."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:43:46",
+                                    "text": "You should think about this launch as a launch in fitness that basically is something that's happening organically already on Spotify."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:43:56",
+                                    "text": "This is something we're doubling down on."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:43:59",
+                                    "text": "And much like we did when we launched podcast at first and also audio books, we saw the behavior organically happening on the platform."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:44:09",
+                                    "text": "And if you think about the TAM here, the demand here, in our research, we have this staggering number that says that 70% of our premium users actually train or work out or go to the gym or do yoga every month."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:44:23",
+                                    "text": "And you can also see it in the numbers, hundreds of millions of playlists are being created to do yoga, to go to the gym and so on and so forth, right?"
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:44:32",
+                                    "text": "So this is us doubling down on that trend."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:44:36",
+                                    "text": "And little did we know when about 1.5 years ago when we launched [SBP], the ad-free video experience for Spotify Premium users, we saw a lot of fitness in structures and fitness creators just, unprompted, upload a lot of videos to Spotify."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:44:54",
+                                    "text": "And if you think about it, this is really what we do, right?"
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:44:56",
+                                    "text": "This is -- we use our platform to bridge the demand between creatives, like a fitness instructor, and users."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:45:06",
+                                    "text": "We connect them using our trimodal economic engines like ads, subscriptions and top-ups."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:45:14",
+                                    "text": "And we do that between creatives."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:45:17",
+                                    "text": "And this is what we're seeing with fitness right now for us."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:45:20",
+                                    "text": "So we do look forward to this expanding even more."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:45:25",
+                                    "text": "And I'll just give you the highlight of how I'm using it."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:45:28",
+                                    "text": "We're seeing some tennis content come online."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:45:30",
+                                    "text": "I play tennis, not that I'm very good at all, but I still play a lot."
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:45:34",
+                                    "text": "So when I'm sort of gearing up for a bit of a tournament, then, it's an amateur tournament, then I'll see recommendations in the future coming up with podcast videos telling me how to stretch and relax before I go into that week."
+                                },
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:45:51",
+                                    "text": "Maybe there's some instructional videos that tell me how to improve my (inaudible) backhand."
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:45:55",
+                                    "text": "Maybe I'll get an audio book recommendation on how to think about tennis playing."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:46:00",
+                                    "text": "So this is really something that we're happy to invest in."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:46:03",
+                                    "text": "This is a demand trend that's happening right now in Spotify."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:46:12",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:46:13",
+                                    "text": "Our next question comes from Jessica Reif Ehrlich on ARPU."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:46:18",
+                                    "text": "Have you seen anything unusual in subscriber reaction to your recent price increase?"
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:46:24",
+                                    "text": "And could you talk about tools for further ARPU expansion from here?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:46:29",
+                                    "text": "You saw us increase price around the world at -- in the last quarter of last year."
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:46:34",
+                                    "text": "And then you saw us increase in the U.S. in this most recent quarter."
+                                },
+                                {
+                                    "sync_id": "L452",
+                                    "time": "00:46:39",
+                                    "text": "No surprises at all for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christianluiga",
+                            "segments": [
+                                {
+                                    "sync_id": "L453",
+                                    "time": "00:46:46",
+                                    "text": "(inaudible) tools, I mean how do we feel about increasing ARPU over time?"
+                                },
+                                {
+                                    "sync_id": "L454",
+                                    "time": "00:46:51",
+                                    "text": "I mean I think one of the things we have talked about is when you bring engagement and more verticals, you can actually monetize on that."
+                                },
+                                {
+                                    "sync_id": "L455",
+                                    "time": "00:46:59",
+                                    "text": "But on top of that, I think we've proven with the model with audio books and top-ups, that that is a way to bring more monetization on our platform from our subscribers."
+                                },
+                                {
+                                    "sync_id": "L456",
+                                    "time": "00:47:11",
+                                    "text": "And we continue to look at those kind of elements."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gustavsoederstroem",
+                            "segments": [
+                                {
+                                    "sync_id": "L457",
+                                    "time": "00:47:15",
+                                    "text": "I'll just jump in here."
+                                },
+                                {
+                                    "sync_id": "L458",
+                                    "time": "00:47:16",
+                                    "text": "Alex talked a little bit about us explaining how we think."
+                                },
+                                {
+                                    "sync_id": "L459",
+                                    "time": "00:47:19",
+                                    "text": "And I think one useful model to think about, not just Spotify, actually all consumer products, is that people talk about averages, your average usage and so forth, but almost nothing is an average."
+                                },
+                                {
+                                    "sync_id": "L460",
+                                    "time": "00:47:30",
+                                    "text": "It's almost always a"
+                                },
+                                {
+                                    "sync_id": "L461",
+                                    "time": "00:47:32",
+                                    "text": "[power law]."
+                                },
+                                {
+                                    "sync_id": "L462",
+                                    "time": "00:47:32",
+                                    "text": "You have a long tail of users who use something a little and then you have a head of people who use it a lot."
+                                },
+                                {
+                                    "sync_id": "L463",
+                                    "time": "00:47:38",
+                                    "text": "And so Spotify always had the business model to capture the long tail, which requires a free tier, and to capture a bunch of the averagely engaged users in premium."
+                                },
+                                {
+                                    "sync_id": "L464",
+                                    "time": "00:47:50",
+                                    "text": "But until we launched audio books add-on, we didn't really have a tool to capture the head, the people who want to read for hundreds of hours a month."
+                                },
+                                {
+                                    "sync_id": "L465",
+                                    "time": "00:47:59",
+                                    "text": "We had a clear theory that we could capture the entire [power law], but we haven't proven it to ourselves until recently."
+                                },
+                                {
+                                    "sync_id": "L466",
+                                    "time": "00:48:05",
+                                    "text": "Now we have those three tools."
+                                },
+                                {
+                                    "sync_id": "L467",
+                                    "time": "00:48:06",
+                                    "text": "So we feel very good about just getting more usage on the platform and use these three tools to monetize it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L468",
+                                    "time": "00:48:17",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L469",
+                                    "time": "00:48:17",
+                                    "text": "Next question from Steven Cahall on AI music."
+                                },
+                                {
+                                    "sync_id": "L470",
+                                    "time": "00:48:21",
+                                    "text": "Does Spotify believe in an AI music creation tier?"
+                                },
+                                {
+                                    "sync_id": "L471",
+                                    "time": "00:48:24",
+                                    "text": "And if so, what are the sticking points with content partners and how might it be priced to Premium users?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gustavsoederstroem",
+                            "segments": [
+                                {
+                                    "sync_id": "L472",
+                                    "time": "00:48:31",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L473",
+                                    "time": "00:48:31",
+                                    "text": "So this is Gustav."
+                                },
+                                {
+                                    "sync_id": "L474",
+                                    "time": "00:48:32",
+                                    "text": "I've touched on this a little bit."
+                                },
+                                {
+                                    "sync_id": "L475",
+                                    "time": "00:48:36",
+                                    "text": "What we do believe in is that there is a lot of opportunity out there for creators who want to use AI tools, but there is an opportunity that no one is addressing right now for existing artists."
+                                },
+                                {
+                                    "sync_id": "L476",
+                                    "time": "00:48:47",
+                                    "text": "And we really want to address that part."
+                                },
+                                {
+                                    "sync_id": "L477",
+                                    "time": "00:48:48",
+                                    "text": "We don't think existing artists should be left out of AI."
+                                },
+                                {
+                                    "sync_id": "L478",
+                                    "time": "00:48:52",
+                                    "text": "We think that may actually be the most interesting part of music."
+                                },
+                                {
+                                    "sync_id": "L479",
+                                    "time": "00:48:56",
+                                    "text": "If you look at other industries, existing IP is actually the most valuable IP, not the least valuable."
+                                },
+                                {
+                                    "sync_id": "L480",
+                                    "time": "00:49:01",
+                                    "text": "But because of our AI music works right now, that is not addressable."
+                                },
+                                {
+                                    "sync_id": "L481",
+                                    "time": "00:49:05",
+                                    "text": "That's the problem we want to solve."
+                                },
+                                {
+                                    "sync_id": "L482",
+                                    "time": "00:49:06",
+                                    "text": "We think there's a big opportunity for creators and for Spotify and for investors there."
+                                },
+                                {
+                                    "sync_id": "L483",
+                                    "time": "00:49:11",
+                                    "text": "And so we think that there's a big opportunity to expand the music catalog, and that is obviously good for us, but we think there is also a big opportunity for existing artists that isn't addressed yet."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L484",
+                                    "time": "00:49:28",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L485",
+                                    "time": "00:49:29",
+                                    "text": "Back to Benjamin Black with another question on fitness."
+                                },
+                                {
+                                    "sync_id": "L486",
+                                    "time": "00:49:32",
+                                    "text": "Yesterday, you announced a partnership with Peloton."
+                                },
+                                {
+                                    "sync_id": "L487",
+                                    "time": "00:49:35",
+                                    "text": "Could you highlight the strategic rationale?"
+                                },
+                                {
+                                    "sync_id": "L488",
+                                    "time": "00:49:37",
+                                    "text": "And also, could you talk about the cost structure of this deal?"
+                                },
+                                {
+                                    "sync_id": "L489",
+                                    "time": "00:49:41",
+                                    "text": "And how does this compare to audio books or the Spotify Partner Program spending?"
+                                },
+                                {
+                                    "sync_id": "L490",
+                                    "time": "00:49:46",
+                                    "text": "And is it reasonable to think that monetization will follow a similar strategy to audio books back in 2024/2025?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L491",
+                                    "time": "00:49:55",
+                                    "text": "Benjamin, good question."
+                                },
+                                {
+                                    "sync_id": "L492",
+                                    "time": "00:49:57",
+                                    "text": "I like our partnership with Peloton."
+                                },
+                                {
+                                    "sync_id": "L493",
+                                    "time": "00:50:00",
+                                    "text": "Although we don't talk about the specific deals, you know that, I can let you know that this is content that's ad-free."
+                                },
+                                {
+                                    "sync_id": "L494",
+                                    "time": "00:50:08",
+                                    "text": "It's high-quality content that normally resides within subscriptions that retail at a much higher price."
+                                },
+                                {
+                                    "sync_id": "L495",
+                                    "time": "00:50:14",
+                                    "text": "So we're putting that on Premium inside the fitness category."
+                                },
+                                {
+                                    "sync_id": "L496",
+                                    "time": "00:50:20",
+                                    "text": "And so your question is how does this compare to audio books?"
+                                },
+                                {
+                                    "sync_id": "L497",
+                                    "time": "00:50:23",
+                                    "text": "Well, in that sense, it actually is similar to audio books and SBP."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L498",
+                                    "time": "00:50:26",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L499",
+                                    "time": "00:50:31",
+                                    "text": "A question from Maria Ripps on advertising."
+                                },
+                                {
+                                    "sync_id": "L500",
+                                    "time": "00:50:35",
+                                    "text": "Higher engagement among ad-supported users is clearly a positive."
+                                },
+                                {
+                                    "sync_id": "L501",
+                                    "time": "00:50:38",
+                                    "text": "What needs to happen for that engagement to start translating into gross margin tailwinds?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L502",
+                                    "time": "00:50:45",
+                                    "text": "I think just to continue the work on the steady progress that we've had so far with the new ad stack, getting not just more programmatic ad sales on top, which is growing very, very fast right now, but also sort of looking holistically at the whole system, including direct sales."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "christianluiga",
+                            "segments": [
+                                {
+                                    "sync_id": "L503",
+                                    "time": "00:51:04",
+                                    "text": "I just want to reiterate that the Q1 gross margin that we had was a very small one and that was a short-term issue."
+                                },
+                                {
+                                    "sync_id": "L504",
+                                    "time": "00:51:14",
+                                    "text": "And we reiterate what we have said now for six months, that we see that the second half of 2026 is where we see the growth picking up."
+                                },
+                                {
+                                    "sync_id": "L505",
+                                    "time": "00:51:24",
+                                    "text": "And I just want to say that again, as there were a lot of questions around it today."
+                                },
+                                {
+                                    "sync_id": "L506",
+                                    "time": "00:51:31",
+                                    "text": "We have said for quite a long time now that it is the second half where you see the progress coming through."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L507",
+                                    "time": "00:51:41",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L508",
+                                    "time": "00:51:41",
+                                    "text": "We've got another question from Doug Anmuth on tiering."
+                                },
+                                {
+                                    "sync_id": "L509",
+                                    "time": "00:51:46",
+                                    "text": "You've recently shifted tiers to feature and product sets in a handful of markets, essentially enabling good, better, and best versions of Spotify."
+                                },
+                                {
+                                    "sync_id": "L510",
+                                    "time": "00:51:55",
+                                    "text": "What have been the early learnings with this move?"
+                                },
+                                {
+                                    "sync_id": "L511",
+                                    "time": "00:51:58",
+                                    "text": "And how could they apply to more mature or established markets?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gustavsoederstroem",
+                            "segments": [
+                                {
+                                    "sync_id": "L512",
+                                    "time": "00:52:03",
+                                    "text": "I love that you paid attention to this, Doug."
+                                },
+                                {
+                                    "sync_id": "L513",
+                                    "time": "00:52:05",
+                                    "text": "This is one of my personal favorites."
+                                },
+                                {
+                                    "sync_id": "L514",
+                                    "time": "00:52:09",
+                                    "text": "It's very, very early, and I can't say much about it."
+                                },
+                                {
+                                    "sync_id": "L515",
+                                    "time": "00:52:13",
+                                    "text": "But the early indications are that when we deploy these types of value proposition frameworks, we do see a structural increase in ARPU."
+                                },
+                                {
+                                    "sync_id": "L516",
+                                    "time": "00:52:20",
+                                    "text": "But it may be too early to talk about specifics just now."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L517",
+                                    "time": "00:52:26",
+                                    "text": "We're positive about it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L518",
+                                    "time": "00:52:31",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L519",
+                                    "time": "00:52:32",
+                                    "text": "Our next question comes from Sean Diffley on conversion."
+                                },
+                                {
+                                    "sync_id": "L520",
+                                    "time": "00:52:36",
+                                    "text": "How should we think about the conversion of free-to-paid subs in 2026 relative to prior years given the enhancements to the mobile free tier?"
+                                },
+                                {
+                                    "sync_id": "L521",
+                                    "time": "00:52:43",
+                                    "text": "And how much of the increase in marketing spend is related to this versus other features that are on the app now or coming later this year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexnorstrom",
+                            "segments": [
+                                {
+                                    "sync_id": "L522",
+                                    "time": "00:52:51",
+                                    "text": "Maybe Gustav can comment on other features on the app and so on, but I'll start by responding to your first question."
+                                },
+                                {
+                                    "sync_id": "L523",
+                                    "time": "00:53:01",
+                                    "text": "I've said it many times before: engagement and really the free tier is the best leading indicator to how our system spins."
+                                },
+                                {
+                                    "sync_id": "L524",
+                                    "time": "00:53:11",
+                                    "text": "If you have more engagement and if you have a free tier that's thriving and growing fast, that will eventually translate to more retention, to someone converting over to subscriptions, and thereby also generating lifetime value for the company."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gustavsoederstroem",
+                            "segments": [
+                                {
+                                    "sync_id": "L525",
+                                    "time": "00:53:29",
+                                    "text": "And in terms of the spend, it's spread among many features."
+                                },
+                                {
+                                    "sync_id": "L526",
+                                    "time": "00:53:33",
+                                    "text": "We are trying to market the features that are differentiated."
+                                },
+                                {
+                                    "sync_id": "L527",
+                                    "time": "00:53:37",
+                                    "text": "A lot of them are focused on the Premium tier, maybe more so than on the free tier."
+                                },
+                                {
+                                    "sync_id": "L528",
+                                    "time": "00:53:41",
+                                    "text": "The free tier is sort of selling itself because it's free."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L529",
+                                    "time": "00:53:49",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L530",
+                                    "time": "00:53:49",
+                                    "text": "And our last question today is going to come from William Packer on AI."
+                                },
+                                {
+                                    "sync_id": "L531",
+                                    "time": "00:53:56",
+                                    "text": "Investor concerns over AI disruption have increased."
+                                },
+                                {
+                                    "sync_id": "L532",
+                                    "time": "00:53:59",
+                                    "text": "Could you outline the key moats for Spotify that limit the risk from one, stand-alone low-cost free AI music alternatives; two, large platform peers that offer free AI music services; and three, competition from AI-first alternatives which integrate label content?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gustavsoederstroem",
+                            "segments": [
+                                {
+                                    "sync_id": "L533",
+                                    "time": "00:54:16",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L534",
+                                    "time": "00:54:16",
+                                    "text": "This is Gustav."
+                                },
+                                {
+                                    "sync_id": "L535",
+                                    "time": "00:54:17",
+                                    "text": "Thanks, William."
+                                },
+                                {
+                                    "sync_id": "L536",
+                                    "time": "00:54:18",
+                                    "text": "So there's a bunch of questions in here."
+                                },
+                                {
+                                    "sync_id": "L537",
+                                    "time": "00:54:21",
+                                    "text": "I don't really like the word moats."
+                                },
+                                {
+                                    "sync_id": "L538",
+                                    "time": "00:54:24",
+                                    "text": "I think there are fair advantages that you've earned because you worked really hard."
+                                },
+                                {
+                                    "sync_id": "L539",
+                                    "time": "00:54:29",
+                                    "text": "Some of our fair advantages are that we have almost 20 years of listening history."
+                                },
+                                {
+                                    "sync_id": "L540",
+                                    "time": "00:54:38",
+                                    "text": "Some things in the world are facts that can be easily commoditized by LLMs, such as the capital of Texas."
+                                },
+                                {
+                                    "sync_id": "L541",
+                                    "time": "00:54:47",
+                                    "text": "Other things are not as easily commoditized, and it turns out luckily for us, taste is not easily commoditized because it's not a fact, it's an opinion."
+                                },
+                                {
+                                    "sync_id": "L542",
+                                    "time": "00:54:55",
+                                    "text": "It differs between people, regions, and use cases, and it changes weekly with culture."
+                                },
+                                {
+                                    "sync_id": "L543",
+                                    "time": "00:55:06",
+                                    "text": "For this reason, we invest quite a lot in our large personalization model basically our own taste model."
+                                },
+                                {
+                                    "sync_id": "L544",
+                                    "time": "00:55:12",
+                                    "text": "We use a bunch of third-party services, but not with our core data."
+                                },
+                                {
+                                    "sync_id": "L545",
+                                    "time": "00:55:17",
+                                    "text": "We are training proprietary models for that."
+                                },
+                                {
+                                    "sync_id": "L546",
+                                    "time": "00:55:20",
+                                    "text": "That gives us a well-earned and durable advantage."
+                                },
+                                {
+                                    "sync_id": "L547",
+                                    "time": "00:55:24",
+                                    "text": "Even if someone could snapshot all of our user data across 700 million-plus users and train a model on it, that model would be useless after two or three weeks as culture moves on."
+                                },
+                                {
+                                    "sync_id": "L548",
+                                    "time": "00:55:45",
+                                    "text": "You need scale to keep these models valuable, so we feel good about that."
+                                },
+                                {
+                                    "sync_id": "L549",
+                                    "time": "00:55:54",
+                                    "text": "Regarding stand-alone low-cost free AI music alternatives, you may be thinking about what's happening in China with services like Soda."
+                                },
+                                {
+                                    "sync_id": "L550",
+                                    "time": "00:56:02",
+                                    "text": "That's a fundamentally different market where content was gated between free and paid, and AI challenged that gate."
+                                },
+                                {
+                                    "sync_id": "L551",
+                                    "time": "00:56:17",
+                                    "text": "Spotify has never gated on content, and in most Western markets, services are not gated on content."
+                                },
+                                {
+                                    "sync_id": "L552",
+                                    "time": "00:56:22",
+                                    "text": "So we don't have that same risk."
+                                },
+                                {
+                                    "sync_id": "L553",
+                                    "time": "00:56:25",
+                                    "text": "That said, we do think AI can benefit us, both in expanding the catalog and in serving existing creators."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L554",
+                                    "time": "00:56:38",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L555",
+                                    "time": "00:56:38",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L556",
+                                    "time": "00:56:38",
+                                    "text": "Thanks, everyone, for the questions."
+                                },
+                                {
+                                    "sync_id": "L557",
+                                    "time": "00:56:41",
+                                    "text": "I'd like to turn the call back over to Gustav for some closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "gustavsoederstroem",
+                            "segments": [
+                                {
+                                    "sync_id": "L558",
+                                    "time": "00:56:46",
+                                    "text": "Thanks, Bryan."
+                                },
+                                {
+                                    "sync_id": "L559",
+                                    "time": "00:56:47",
+                                    "text": "This month marked our 20th anniversary 20 years of building what once seemed impossible, innovating for the greatest artists, creators, and authors, and shipping the best and most valuable experience for the world’s most passionate and engaged fans."
+                                },
+                                {
+                                    "sync_id": "L560",
+                                    "time": "00:57:02",
+                                    "text": "And there is still a lot more to come from us."
+                                },
+                                {
+                                    "sync_id": "L561",
+                                    "time": "00:57:05",
+                                    "text": "We hope you'll join us for our upcoming Investor Day on May 21 in New York."
+                                },
+                                {
+                                    "sync_id": "L562",
+                                    "time": "00:57:11",
+                                    "text": "We can't wait to show you what it all means for the next chapter of Spotify's growth."
+                                },
+                                {
+                                    "sync_id": "L563",
+                                    "time": "00:57:16",
+                                    "text": "Thank you everyone for joining."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bryangoldberg",
+                            "segments": [
+                                {
+                                    "sync_id": "L564",
+                                    "time": "00:57:18",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L565",
+                                    "time": "00:57:20",
+                                    "text": "And that concludes today's call."
+                                },
+                                {
+                                    "sync_id": "L566",
+                                    "time": "00:57:21",
+                                    "text": "A replay will be available on our website and on the Spotify app under Spotify Earnings Call Replays."
+                                },
+                                {
+                                    "sync_id": "L567",
+                                    "time": "00:57:27",
+                                    "text": "Thanks, everyone, for joining."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L568",
+                                    "time": "00:57:32",
+                                    "text": "This concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L569",
+                                    "time": "00:57:34",
+                                    "text": "Thank you for your participation."
+                                },
+                                {
+                                    "sync_id": "L570",
+                                    "time": "00:57:35",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16725672,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Erie Indemnity Co Earnings Call (Pre-recorded)",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T16:57:08.123000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Erie Indemnity Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ERIE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "98D43B99-6156-489B-B3CD-283E7695F972"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3626C48F-23E2-40A2-8AAE-AA59ADBD0AEC"
+    },
+    "Transcript": {
+        "TranscriptId": "2C27984C-7F74-47F0-BD2F-F050DDAA9B27",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16731397,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 United Rentals Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T19:41:19",
+    "Duration": {
+        "StartDateTime": "2026-04-23T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "2E53764A-9ADE-4ECC-AED5-A161DE0FEB18",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "United Rentals Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "URI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0827B3F9-9793-4AA6-8A09-565BC4063E04"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "47B12542-757A-46F2-BCFB-CA9EBA9D38C0"
+    },
+    "Transcript": {
+        "TranscriptId": "9CA32554-ECF1-4D6C-B655-63CF6F22EF27",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

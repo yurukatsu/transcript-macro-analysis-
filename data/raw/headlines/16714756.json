@@ -1,0 +1,75 @@
+{
+    "EventId": 16714756,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Slb NV Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T23:57:33.593000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "3E9BA2D3-5213-4AA0-8750-C10B1233F1D7",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Slb NV",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SLB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428 ",
+        "Password": "742955",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BB27E83D-A2A5-4CF8-A279-54A4A369A912"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F49D5D1B-CCAC-4115-BD85-30336F8742FA"
+    },
+    "Transcript": {
+        "TranscriptId": "5553CB36-5D14-4784-96DD-13A12A5E4B55",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

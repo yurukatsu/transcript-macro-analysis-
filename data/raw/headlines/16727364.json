@@ -1,0 +1,71 @@
+{
+    "EventId": 16727364,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Community Health Systems Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T17:29:50.263000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Community Health Systems Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CYH.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8336301961",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "76EF5247-AB5F-4735-900B-003629C309BC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EEA490C8-5B09-48B8-8866-0ADAD334F3FD"
+    },
+    "Transcript": {
+        "TranscriptId": "0CC14051-BDA3-4636-A747-7683E6E82819",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

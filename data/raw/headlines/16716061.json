@@ -1,0 +1,71 @@
+{
+    "EventId": 16716061,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 SB Financial Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T18:00:09.207000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "SB Financial Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SBFG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883389469",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "49F2FC55-B7CC-4E95-BCA6-4C1ECD0EE525"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "54940DF3-7719-4062-B704-8C0936D9FC49"
+    },
+    "Transcript": {
+        "TranscriptId": "70F42880-3153-4D69-9D00-69EBA4BAF156",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16700899,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Huntington Bancshares Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T20:05:52.830000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "402652A3-A91B-4704-B13C-BFECD0CCD98D",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Huntington Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HBAN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4A26795D-1D45-470B-8016-42BE7B04944A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "56B70F01-F73D-4DA8-87D5-EFCC43F076CE"
+    },
+    "Transcript": {
+        "TranscriptId": "BB1517C4-0BF6-45A0-97B5-96F71C2F80F6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

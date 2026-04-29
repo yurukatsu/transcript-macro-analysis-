@@ -1,0 +1,60 @@
+{
+    "EventId": 16687121,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Flushing Financial Corp Extraordinary Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-03T16:20:56.520000",
+    "Duration": {
+        "StartDateTime": "2026-04-02T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-02T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Flushing Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FFIC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-02T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3062AE17-326D-42CA-B8AD-614547463788"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F9603CFE-0E54-4125-B886-80BD1F8A0630"
+    },
+    "Transcript": {
+        "TranscriptId": "5B86D93A-4820-472A-8C57-B88A708D7794",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

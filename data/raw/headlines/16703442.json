@@ -1,0 +1,64 @@
+{
+    "EventId": 16703442,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "Adobe Inc Summit Investor Session",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T06:15:39.073000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "A9D6061C-2D66-45DF-BDFE-8CE483A363F8",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Adobe Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ADBE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E57EF83E-9562-497E-A87A-F102E3575C4C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T06:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EDC22306-2547-4345-A8BA-98A1B704D728"
+    },
+    "Transcript": {
+        "TranscriptId": "2968C278-35FA-4F72-B430-C4CD6295255B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

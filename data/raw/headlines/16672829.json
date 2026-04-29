@@ -1,0 +1,60 @@
+{
+    "EventId": 16672829,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "iPower Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-13T15:03:06.960000",
+    "Duration": {
+        "StartDateTime": "2026-04-13T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-13T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "iPower Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "IPW.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-13T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A29A78B1-A22F-4D92-962C-CB89A1D3C5F6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-13T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "878E96C2-BE04-41E7-AC3D-D613CE1F62E3"
+    },
+    "Transcript": {
+        "TranscriptId": "72F50A7D-8599-43EF-8A99-D65C0AABC165",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16719422,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Knowles Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T05:40:57.107000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Knowles Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "94862528-7574-437C-B206-BF74B326DA58"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9E2A0F87-51A2-4DCB-B0A7-62EE23A95365"
+    },
+    "Transcript": {
+        "TranscriptId": "BF8B73CC-4C46-45D7-8545-31A3A2899F8B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

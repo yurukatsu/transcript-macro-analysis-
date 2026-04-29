@@ -1,0 +1,64 @@
+{
+    "EventId": 16736671,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Starbucks Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T23:40:29.887000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T20:15:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T20:15:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "E1983C2D-1F28-482D-99E9-73A20DC0D005",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Starbucks Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SBUX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T22:15:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "77A495E1-C6F8-4E47-B2D4-F5C8B00F7060"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T22:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-06-13T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E689B2C9-1B63-4FE2-B36B-F27F7489231F"
+    },
+    "Transcript": {
+        "TranscriptId": "7DB92D74-BAE5-4874-A17C-43D70BEF5440",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

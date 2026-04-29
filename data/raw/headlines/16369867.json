@@ -1,0 +1,64 @@
+{
+    "EventId": 16369867,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 KeyCorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T19:05:46.737000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "1F55E725-CDB8-4F21-8E40-4250B5C50C58",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "KeyCorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KEY.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D3EC4137-A28D-48FB-9910-8132FBD46D15"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "581A7FE6-1149-4EB7-BB5D-71B1DA7B6CC9"
+    },
+    "Transcript": {
+        "TranscriptId": "BA255134-01BB-45C0-A6F6-10008887141F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

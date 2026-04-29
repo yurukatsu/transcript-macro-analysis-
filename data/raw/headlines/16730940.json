@@ -1,0 +1,71 @@
+{
+    "EventId": 16730940,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 FRP Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-10T22:37:07.807000",
+    "Duration": {
+        "StartDateTime": "2026-04-10T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-10T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "FRP Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FRPH.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-10T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-10T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062",
+        "Password": "751153",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-10T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-10T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C57E8212-E1D0-4B59-AA15-67C2AC9C1944"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-10T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9C9AE48E-3186-4E5D-9763-2AFEDD6C33E5"
+    },
+    "Transcript": {
+        "TranscriptId": "4F92EA6C-D99A-4D72-B792-7BA121F81523",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

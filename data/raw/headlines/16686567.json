@@ -1,0 +1,64 @@
+{
+    "EventId": 16686567,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Acuity Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-02T20:30:38.260000",
+    "Duration": {
+        "StartDateTime": "2026-04-02T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-02T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "20308774-8450-4368-A0CE-85006E30CA36",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Acuity Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AYI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-02T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "08BDF0F1-AC52-41D3-8B2F-4C59B3BD38E3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-03T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B6970597-A78E-4025-A4F3-FF25334AD156"
+    },
+    "Transcript": {
+        "TranscriptId": "2A47149F-5ACA-409D-BBCD-8A5494066DAA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

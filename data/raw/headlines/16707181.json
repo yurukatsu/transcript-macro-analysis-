@@ -1,0 +1,60 @@
+{
+    "EventId": 16707181,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Franklin Covey Co Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-02T00:11:19.080000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Franklin Covey Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "53C4318F-3FC2-4947-AAE7-23480130F398"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DF34D617-2CED-44B9-959B-02F8B9C4157D"
+    },
+    "Transcript": {
+        "TranscriptId": "F6CB50F3-8A30-44DA-A513-3E3E06A6B538",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

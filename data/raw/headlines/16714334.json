@@ -1,0 +1,60 @@
+{
+    "EventId": 16714334,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Biomx Inc Extraordinary Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-14T13:43:58.503000",
+    "Duration": {
+        "StartDateTime": "2026-04-10T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-10T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Biomx Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PHGE.A"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-10T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-10T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "69CB0799-7D13-447E-B7FF-6A940DA2270A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-10T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-10T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "92CACFC1-020A-4415-83D6-C3D7A57AD6F2"
+    },
+    "Transcript": {
+        "TranscriptId": "048FD2F2-47AC-4368-9A7D-7E542D4DCED1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

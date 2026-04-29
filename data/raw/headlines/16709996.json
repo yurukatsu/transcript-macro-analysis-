@@ -1,0 +1,64 @@
+{
+    "EventId": 16709996,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Capital One Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T03:00:35.750000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "C925DA2C-1836-44B2-9EC1-E08632725FF3",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Capital One Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "COF.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "004FCC77-621B-4D20-8801-EF6A18E5DBAA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-05T21:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6CCF67C9-2E11-4168-BD36-D660E2020F8E"
+    },
+    "Transcript": {
+        "TranscriptId": "13F3261A-5BCE-4622-9EE7-79BB7FA6314C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

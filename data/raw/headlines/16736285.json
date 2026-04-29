@@ -1,0 +1,60 @@
+{
+    "EventId": 16736285,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 CVB Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T18:35:46.690000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "CVB Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CVBF.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AE8AB523-B141-4E0F-812C-0BBC01275D5D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7520785C-A956-40CD-AA9A-F7F56FA151E6"
+    },
+    "Transcript": {
+        "TranscriptId": "68F43C94-5CE5-490D-891B-209E49E650C4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

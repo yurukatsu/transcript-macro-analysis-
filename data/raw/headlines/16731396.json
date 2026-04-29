@@ -1,0 +1,75 @@
+{
+    "EventId": 16731396,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Crown Castle Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T00:15:27.497000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "20C8DBB8-AB70-404E-9AC8-677AAEDDB41D",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Crown Castle Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CCI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8338161115",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C9E310B2-2D5A-4CB5-B12D-1AF954D9B6D6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B6C00303-BB8D-4FB7-B313-EF27F8214D00"
+    },
+    "Transcript": {
+        "TranscriptId": "6822BADC-B1CF-4ACE-8EFD-AA93903C7C9E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

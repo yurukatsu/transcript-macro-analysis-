@@ -1,0 +1,803 @@
+{
+    "event_id": "16721957",
+    "last_edited": "2026-04-26T00:47:03Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   141079452072\nEvent Name: Q1 2026 SES AI Corp Earnings Call\nEvent Date: 2026-04-23T21:00:00 UTC\n\nP: Operator;;\nC: Kyle Pilkington;SES AI Corp;Chief Legal Officer\nC: Qichao Hu;SES AI Corp;Chairman of the Board, Chief Executive Officer\nC: Jing Nealis;SES AI Corp;Chief Financial Officer\nP: Derek Soderberg;Cantor Fitzgerald LP;Analyst\nP: Winnie Dong;Deutsche Bank AG;Analyst\nP: Dave Storms;Stonegate Capital Markets Inc;Analyst\nP: Sean Milligan;Needham & Company LLC;Equity Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "kylepilkington": {
+                "id": "kylepilkington",
+                "first_name": "Kyle",
+                "last_name": "Pilkington",
+                "company_name": "SES AI Corp",
+                "position": "Chief Legal Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "qichaohu": {
+                "id": "qichaohu",
+                "first_name": "Qichao",
+                "last_name": "Hu",
+                "company_name": "SES AI Corp",
+                "position": "Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "jingnealis": {
+                "id": "jingnealis",
+                "first_name": "Jing",
+                "last_name": "Nealis",
+                "company_name": "SES AI Corp",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "dereksoderberg": {
+                "id": "dereksoderberg",
+                "first_name": "Derek",
+                "last_name": "Soderberg",
+                "company_name": "Cantor Fitzgerald LP",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "winniedong": {
+                "id": "winniedong",
+                "first_name": "Winnie",
+                "last_name": "Dong",
+                "company_name": "Deutsche Bank AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "davestorms": {
+                "id": "davestorms",
+                "first_name": "Dave",
+                "last_name": "Storms",
+                "company_name": "Stonegate Capital Markets Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "seanmilligan": {
+                "id": "seanmilligan",
+                "first_name": "Sean",
+                "last_name": "Milligan",
+                "company_name": "Needham & Company LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hello, and thank you for standing by. My name is Tiffany, and I will be your conference operator today. At this time, I would like to welcome everyone to the SES AI first-quarter 2026 earnings call. (Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I would now like to turn the call over to Kyle Pilkington, Chief Legal Officer. Kyle, please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kylepilkington",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hello, everyone, and welcome to our conference call covering our first-quarter 2026 results. Joining me today are Qichao Hu, Founder and Chief Executive Officer; and Jing Nealis, Chief Financial Officer. We issued our shareholder letter just after 4:00 PM today, which provides a business update as well as our financial results. You'll find a press release with a link to our shareholder letter in today's conference call webcast in the Investor Relations section of our website at SES.ai."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Before we get started, this is a reminder that the discussion today may contain forward-looking information or forward-looking statements within the meeting of applicable securities legislation. These statements are based on our predictions and expectations as of today."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Such statements involve certain risks, assumptions, and uncertainties, which may cause our actual or future results and performance to be materially different from those expressed or implied in these statements. The risks and uncertainties that could cause our results to differ materially from our current expectations include, are not limited to, those detailed in our latest earnings release and in our SEC filings."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "On this call, we will discuss non-GAAP financial measures as a supplement to our GAAP results. These non-GAAP measures are not prepared in accordance with generally accepted accounting principles but are intended to illustrate alternative measures of the company's operating performance that may be useful."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "These non-GAAP measures should not be considered in isolation or as a substitute for any GAAP measure, and our definitions may differ from those used by other companies reporting similarly titled measures. Reconciliation of the non-GAAP financial measures to most directly comparable GAAP measures can be found in our latest earnings release."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With that, I'll pass it over to Qichao."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thanks, Kyle. Thanks, everyone, for joining today. We had a strong start for 2026. The first-quarter revenue came in at $6.7 million, a 47% increase over the fourth quarter and well above published consensus estimates. We are reaffirming our full-year 2026 revenue guidance of $30 million to $35 million, with contributions expected from all three of our revenue-generating business units. We are executing on plan, and we like the momentum we have heading into the rest of the year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Before I get into the business update, I want to take a moment to acknowledge Jing Nealis, who is on this call with us today. As we announced today, Jing will be transitioning from her role as Chief Financial Officer, effective April 27. On behalf of the entire team and our Board, I want to thank her for her contributions and wish her well."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We have appointed Ray Liu as our new CFO, effective April 27. Ray is a seasoned finance executive with over 20 years of experience in FP&A, strategic finance, and SEC reporting at companies including Ayden and MetLife Investment Management. He is a CFA charter holder and CPA, and we are confident he will be an excellent partner as we scale the business. More details on this transition are in the separate press release we issued today."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now let me walk through each of our business units, starting with Energy Storage Systems. ESS remains our largest near-term revenue driver and was responsible for the majority of our first-quarter revenue through UZ Energy. We continue to see growing demand for our commercial and industrial energy storage solutions, and our global footprint is expanding."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Earlier this month, we provided a business update that highlighted our strong start to the year. Today, I want to add some additional context on the commercial traction we are seeing. We have now entered the North American market through our multi-year distribution agreement with ATG EPower, a leading North American distributor of renewable energy and energy storage solutions that has been operating in the clean energy sector since 2001."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This contract, valued at approximately $20 million over three years, gives us immediate access to ATG EPower's established distribution network across residential, commercial, and industrial customer segments. This new contract builds on UZ Energy's existing customer base in Australia, the Middle East, and Europe, and reflects our strategy to grow the ESS business, both geographically and through the on-premises integration of our Molecular Universe predict capabilities into the hardware offering and Edgebox."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Energy Storage Systems are financial assets for our customers. The value depends on delivering consistent, long-term performance. Our ability to provide both the hardware and an intelligent operating system that predicts battery health and reduces maintenance costs is a key differentiator."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Turning to drones, we made progress in our drone cell business during the first quarter that I want to walk through. I am pleased to report that we have completed the conversion of our manufacturing line at our Chungju, South Korea facility from EV power cells to drone-format power cells."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This facility, which produced the world's first 100-amp-power lithium metal cell back in 2021 has been NDAA-compliant since 2021. Our plans are for the converter line to gradually ramp up to an annual capacity of over 1 million drone cells and incorporates our AI for manufacturing capabilities to ensure quality and cost-effectiveness."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Early this month, we began shipping NDAA-compliant cells produced in our Chungju factory to prospective defense and commercial drone customers for evaluation and qualification testing. Customer interest has been strong, and we are encouraged by the engagement we are seeing."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The US Defense drone market, in particular, continues to be where we see the most consequential near-term opportunity, and our NDAA-compliant manufacturing capability in Korea positions us well relative to competitors who lack NDAA-compliant supply chains. We continue to explore additional NDAA-compliant manufacturing capacities in Southeast Asia and expect to have more to update on this front later this year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "On materials, our pipeline continues to build. Through the Molecular Universe platform, both SES and our customers have been discovering new electrolyte materials for applications beyond our current cell production. We now have approximately half a dozen customers who have progressed through second-phase testing of materials discovered through the platform, and the overall number of customers in our pipeline has increased."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The progression of existing customers through the testing pipeline represents positive momentum. We remain on track with the Hisun joint venture to leverage their 150,000-ton annual global capacity to produce these materials at commercial scale as demand materializes."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And on the Molecular Universe, we recently introduced version 2.5 of the platform, which represents our fifth major iteration since we launched in 2024. Version 2.5 delivers upgraded capabilities across our six AI-powered workflows: app, search, formulate, design, predict, and manufacture, along with expanded enterprise on-premise deployment options and covering both lithium and now sodium chemistries."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "During the quarter, a major global battery manufacturer committed to a multi-year subscription of our Molecular Universe Search-in-the-Box product, which we view as a validation of the platform's value to the world's leading battery companies."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "While the direct on-premise revenue from the molecular universe continues to build and is expected to make a modest direct contribution in 2026, its biggest impact remains the IT and competitive advantages it drives across our ESS, drone, and materials businesses. We will continue to explore how best to demonstrate and unlock the molecular universe's value over the course of the year."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As we look to the remainder of 2026, our priorities remain clear, execute on the ESS opportunity through UZ Energy and our growing distribution network, advance our drone cell business toward commercial-scale customer engagement, deliver on the materials pipeline, and continue developing the molecular universe as both a revenue stream and a competitive advantage. I want to thank the team for their continued execution and thank all of you for your continued interest in SES AI."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And now, here's Jing for financial updates."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jingnealis",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, Qichao. I will walk through our financial results for the first quarter of 2026. Given that our current three-business unit structure took shape in the fourth quarter of 2025 with the integration of UZ Energy and the launch of our drone cells and materials initiative, we will present our first-quarter results on a sequential basis compared to the fourth quarter of 2025, which we believe provides the most meaningful view of our operating trajectory."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Revenue for the first quarter of 2026 was $6.7 million, representing a 47% increase over the $4.6 million in the fourth quarter of 2025. As a reminder, the fourth quarter of 2025 was impacted by approximately $1.5 million of revenue that was pushed into the first quarter, which benefited Q1 results."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our revenue growth reflects the continued growth from UZ Energy's ESS product revenue and early contributions from our drone sales and MU subscription revenue. We're reaffirming our full-year 2026 revenue guidance of $30 million to $35 million."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our Q1 gross margin on a GAAP basis was 18.1%, compared to 11.3% in the fourth quarter of 2025. On a non-GAAP basis, which excludes stock-based compensation as well as depreciation and amortization allocated to cost of revenue, our Q1 non-GAAP gross margin was 18.3% compared to 11.7% in the fourth quarter of 2025. The sequential improvement from Q4 2025 reflects margin improvements from the UZ ESS business and higher margin from sample drone cells and MU subscription revenue."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Turning to operating expenses, our GAAP operating expenses for the fourth quarter of 2026 were $19.1 million, compared to $18.2 million for the fourth quarter of 2025. On a non-GAAP basis, which excludes stock-based compensation as well as depreciation and amortization, first-quarter operating expenses were $14.3 million, compared to $13.5 million for the fourth quarter of 2025."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our GAAP net loss for the first quarter was $12.1 million, a $0.04 loss per share, compared to a GAAP net loss of $17 million or $0.05 loss per share in the fourth quarter of 2025. I want to remind everyone that our GAAP net loss in any given quarter can be meaningfully impacted by non-cash mark-to-market movements in the fair value of our sponsor earnout liabilities, which are required to be remeasured each reporting period under GAAP."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In Q1 2026, we recorded a $4.2 million non-cash gain related to these liabilities. These non-cash gains or losses are not reflective of our underlying operating performance, and we believe excluding them provides a clearer picture of the progress we're making in the business."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Excluding stock-based compensation, depreciation, and amortization, change in fair value of sponsor earn-out liabilities, and including interest income, our non-GAAP net loss for the first quarter was $11.1 million, or $0.03 loss per share, compared to a non-GAAP net loss of $11.8 million or $0.04 loss per share in the fourth-quarter of 2025."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Adjusted EBITDA for the first quarter of 2026 was a loss of $12.8 million compared to a loss of $13.8 million in the fourth quarter of 2025. We believe this continued progress reflects the positive operating leverage beginning to emerge in our business as revenue scales, combined with our sustained focus on financial discipline and cost management across the organization."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We remain on track to deliver the approximately 15% reduction in full-year operating expenses that we guided on our last call. A detailed reconciliation of GAAP net loss to adjusted EBITDA and non-GAAP net loss per share is included in the financial tables at the end of the shareholder letter."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We utilized approximately $20 million in cash for operations during the first quarter, consistent with our operating plan. We exited the first quarter with a strong liquidity position of approximately $178 million. Our CapEx-light business model remains a core financial discipline, and we are confident our current liquidity provides a strong runway to fund operations and execute on our 2026 growth initiatives."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "On a housekeeping note, we expect to file a new S-3 shelf frustration statement concurrent with our 10-Q, as our current shelf expires on April 28. This is a routine administrative filing to maintain our financial flexibility. We believe the first quarter demonstrates steady execution against the plan we laid out. Revenue is unplanned, costs are coming down, and our multi-revenue stream platform is taking shape. We are well capitalized, financially disciplined, and positioned to deliver on our full-year outlook."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Lastly, on a personal note, this is my last earnings call with SES. I am grateful for the opportunity to have helped build SES's financial foundation during the past five transformative years of the company. SES is well positioned to capitalize on the momentum it has built, and I look forward to seeing the growth story unfold. Thank you to Qichao, my colleagues, our Board, and our shareholders for the trust and support along the way."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you. With that, I'll hand the call back to the operator."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "(Operator Instructions) Derek Soderberg, Cantor Fitzgerald."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dereksoderberg",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah, hey, everyone. Thanks for taking the questions. And Jing, it's been a pleasure working with you on this one. So just on the evaluation and qualification tests, can you talk about the typical timeline? How long might it take to transition those into firm purchase orders?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hey, Derek, are you referring to drones' qualification or electrolyte? Which one?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dereksoderberg",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Drones."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Drones' qualification, typically one to two quarters. And then we've started those last year, so most of the qualifications actually have been completed. And now it's just making those in our Korea facility and have the customers come in and then do the supply chain audit, making sure all the capital powder, the annual powder, the processing actually take place in Korea."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dereksoderberg",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got it. That's helpful. And then on the on-premise solution, I think you said you're going to have some contribution this year. Is there any chance you can quantify that all for us?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Probably in the next quarter, and then until this last quarter, we did have one of the largest battery companies that actually signed up to the Molecular Universe to Search-in-a-Box, so only one of the six features. And then we have a few more in the pipeline that are interested in Formulate-in-a-Box, Predict-in-a-Box, and also other features of the tool."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dereksoderberg",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got it, and then one final one for me. On the drones, again, what's sort of the split between defense and commercial interest? Can you maybe break that out for us at all? Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "It's mostly defense. Even though almost all the customers come to us, we'll say it's dual use, like the same drones could be used for defense, police, commercial. In reality, the customers that come in, so we focus a lot on customers that want NDA compliance. And then only the customers that actually want to get defense contracts would really push for NDA compliance, so we don't have a specific breakdown between defense and non-defense, but -- because also the customers don't tell us that, but we know it's actually predominantly defense."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dereksoderberg",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Perfect. Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thanks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Winnie Dong, Deutsche Bank."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "winniedong",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hi, thanks so much for taking my question. And Jing, thank you so much. It was a great pleasure working with you. My first question is on the multi-year distribution agreement with ATG EPower. I was wondering if you can help us understand the relationship, if this is like a wholesale relationship and of the $20 million order over three years? What kind of shipment cadence we should be thinking about?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Similar to what I just mentioned, it's a wholesale distribution, and then they help us bundle the UZ products with solar and then distribute that to their customers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "winniedong",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got it. So essentially, once you ship it to them, you would be able to book revenue. That's how the setup is?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In terms of revenue recognition, the timing, Jing, is that correct?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jingnealis",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah, yes. So it's based on shipment, yes. Once we ship it, based on the income term, we will be able to recognize the product revenue. That's correct."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "winniedong",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got you. Okay. And then on UZ, you've achieved close to $7 million, I think somewhere spilled over from 4Q. What is the typical seasonality of this business? I understand that maybe it can be a little difficult since you're spreading across all different regions, but holistically, is there a seasonality that we should be looking at for this business?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Do you want to?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jingnealis",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Maybe I can. Yeah, I think overall the energy storage isn't globally have some sort of seasonality depending on the region. And Q2, Q3 usually are higher than Q4, but it also depends on the local incentives available. Like Australia, everybody is trying to secure something to be installed before the incentives go away. And in Europe, there are a lot of incentives going on before it goes away."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So there are certainly seasons based on the region. However, because UZ sells to many regions globally, it is not tied to a particular place. So I think for this year, at least, we see growth quarter over quarter with some seasonality, but I wouldn't put a lot of emphasize on that. The Q2 or Q3 are probably higher."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "winniedong",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got it. And then maybe just a follow up. I guess within the $30 million to $35 million, what is baked in in terms of contribution from materials and some of the other efforts that you guys have in place."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "What's the breakdown?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "winniedong",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I think we expect this year to come predominantly from ESS, and then rest is split between drones and materials."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "winniedong",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got it. Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Dave Storms, Stonegate."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davestorms",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Good evening and thank you for taking my questions. I wanted to start maybe with ESS and your mention of the hardware offering, Edgebox. I was hoping you could maybe take a little time speaking about how that leads into the sales cycle and maybe what some of the benefits of our updates are."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Can you ask the last part of the question again, the sales cycle and then the part after that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davestorms",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah, just maybe some of the benefits of adding Edgebox to your offering and maybe helping the sales cycle."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah, so the hardware is pretty competitive and it's basically you purchase cells and you integrate those into a container. And then in the industry, the accuracy, the error is typically 7% or even as high as 10%, so not so accurate. And then as a result of that, for example, if your project only needs 10 kilowatts, you will buy 14 kilowatts hours to basically allow for that error."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So by having this Edgebox -- this Edgebox does two things. One is you can very accurately tell the state of charge, the state of health, safety, energy, power, basically what we call SLX, and then there's six of them. And it can give a really accurate estimation of that. So instead of the error being 7%, 10%, now we're talking about 3% or even less."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And then the other benefit is that it's instead of on the cloud, which a lot of customers don't like, it's totally secure. It's in a box that we actually put on premise, so you also have data security. So the main benefit of that is now that instead of buying more capacity to allow for the inaccurate estimation, you can buy less. So the customers can save cost."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And for some of the customers that want to participate in a virtual power plant, basically associate trading and then sell back to the grid, because you have a more accurate estimation than your peers, you can bid in a more competitive price. And also, you can -- when you make the decision of whether or not to participate and that trade-off versus sacrificing the battery health, you can have a more accurate estimation of that trade-off."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davestorms",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Understood, very helpful. Thank you. And then maybe just turning to materials, it was mentioned that there's several companies completing their second phase, maybe just pause around timing through this next step, this third phase, as they advance towards commercial scale supply discussions."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So typically, it's two to three rounds of testing, each round about one quarter. So we took about six to nine months of testing. And towards the end of the last round of testing, then the customer will go through what's called commercial qualification."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Basically, they will check for the plant and also check for all the toxicity, the special chemical permits needed for any special materials inside this formulation, and then making sure it's compliant to all the necessary local environmental toxicity chemical regulation. And then, so overall, the testing six to nine months, and then another quarter for the commercial qualification. But again, we started a lot of this last year. So now we are -- with a lot of these customers, we are towards the end of second round of qualification."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davestorms",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Understood. And maybe just one more quick modeling one for me. You reiterated 15% expense reduction throughout the year. Should we expect that to kind of go on a linear glide path throughout the year? Maybe just any thoughts on the cadence of those expense reductions?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Jing, do you want to take that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jingnealis",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah, I'll take that. So we are taking a lot of actions to further reduce our operating expenses starting from Q1, so you should be able to see the full-quarter impact starting from Q3. There will be a little bit of a reduction in Q2, but not full quarter. But starting Q3, the full-quarter impact should be coming in. So then Q4, maybe slightly lower than Q3."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "davestorms",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Understood. Thank you for all the commentary."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "(Operator Instructions) Sean Milligan, Needham."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "seanmilligan",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Hey, thank you for taking the questions. In terms of the 1 million units that you're targeting for the drone cell business, can you talk to what that potentially represents from a revenue standpoint? And then the second question is, you've mentioned that you've been testing cells or qualifying cells with potential customers there. Is there any context you can give us to the pipeline and maybe kind of sizing of initial orders that you would expect to see?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sure. So the 1 million is still not the full capacity. That Korea factory could go up too much higher. All that investment we made for EV, and then turned out we accidentally built one of the largest drone power cell manufacturing factories outside China. So we have a lot of customers that want NDAA-compliant cells come to us."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And the market price for NDAA-compliant cells, obviously, depending on the specific cell format, ranges between $25 to $35 as the market price. So 1 million units, it's about $25 million to $35 million. That's just 1 million. And then we could, again, go to much higher if needed."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And then in terms of the qualification process, again, we did -- we started most of the testing last year. So now we're doing -- so the performance and the product testing have been completed. And then now a lot of that is actually supply chain audit and qualification."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "seanmilligan",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay, is there any way to talk about the pipeline, like the number? So if you look at the revenue guidance this year, I think you said some of that comes from the drone business, but it's obviously -- could be a much bigger piece of business. I'm just trying to understand how the pipeline looks, like number of customers that you're testing with. Any kind of stats that can help us kind of gain some sense of potential momentum?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So we have a pipeline of a few dozen customers. And again, we focus on customers that want NDAA-compliant cells. And then really -- so we actually had some shipment recently, so we expect revenue in Q2 for the NDAA-compliant cells and then start to pick up Q3 and then Q4. And then really, next year, 2027, is going to be a full year when we actually have the ability to deliver a full year of these NDAA-compliant cells."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "seanmilligan",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Great. Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "qichaohu",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "There appear to be no further questions at this time. Ladies and gentlemen, this concludes the SES AI first-quarter 2026 earnings call. Thank you all for joining. You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

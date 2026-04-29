@@ -1,0 +1,92 @@
+import pydantic
+
+from transcript_macro_analysis.core.sentiment import (
+    BaseSentimentTopic,
+    Sentiment,
+    SentimentMention,
+)
+from transcript_macro_analysis.topics.pricing_power import (
+    PricingPowerMention,
+    PricingPowerTopic,
+)
+
+
+def test_topic_is_a_sentiment_topic() -> None:
+    """Pricing-power must inherit the rubric machinery."""
+    assert issubclass(PricingPowerTopic, BaseSentimentTopic)
+    assert issubclass(PricingPowerMention, SentimentMention)
+
+
+def test_score_rubric_covers_all_five_anchors() -> None:
+    """Every score in [-2, +2] must have a non-empty anchor — otherwise the
+    LLM gets no guidance for that score and will drift."""
+    rubric = PricingPowerTopic().score_rubric()
+    assert set(rubric.keys()) == {-2, -1, 0, 1, 2}
+    for v in rubric.values():
+        assert isinstance(v, str) and v.strip()
+
+
+def test_mention_schema_carries_topic_specific_fields() -> None:
+    fields = PricingPowerMention.model_fields
+    for f in (
+        "cost_driver",
+        "pass_through_mode",
+        "lag_months",
+        "elasticity_signal",
+        "is_quantitative",
+    ):
+        assert f in fields
+    # Sentiment must be inherited from SentimentMention.
+    assert "sentiment" in fields
+
+
+def test_mention_can_round_trip_with_sentiment() -> None:
+    m = PricingPowerMention(
+        speaker_id="spk_001",
+        quote="we took two list-price actions this quarter",
+        sentiment=Sentiment(
+            score=2,
+            reason="multiple proactive list-price increases retained",
+            citations=["two list-price actions this quarter"],
+            confidence=4,
+        ),
+        cost_driver="oil/energy",
+        pass_through_mode="preemptive",
+        lag_months=1.0,
+        elasticity_signal="no_volume_impact",
+        is_quantitative=True,
+    )
+    again = PricingPowerMention.model_validate_json(m.model_dump_json())
+    assert again.sentiment.score == 2
+    assert again.pass_through_mode == "preemptive"
+    assert again.elasticity_signal == "no_volume_impact"
+
+
+def test_pass_through_mode_is_constrained_literal() -> None:
+    """The Literal type must reject values outside the allowed set."""
+    try:
+        PricingPowerMention(
+            speaker_id="s",
+            quote="q",
+            sentiment=Sentiment(score=0, reason="r", confidence=2),
+            pass_through_mode="passing_through",  # type: ignore[arg-type]
+        )
+    except pydantic.ValidationError:
+        return
+    raise AssertionError(
+        "PricingPowerMention.pass_through_mode should reject 'passing_through'"
+    )
+
+
+def test_elasticity_signal_is_constrained_literal() -> None:
+    """elasticity_signal Literal must reject values outside the allowed set."""
+    try:
+        PricingPowerMention(
+            speaker_id="s",
+            quote="q",
+            sentiment=Sentiment(score=0, reason="r", confidence=2),
+            elasticity_signal="strong",  # type: ignore[arg-type]
+        )
+    except pydantic.ValidationError:
+        return
+    raise AssertionError("PricingPowerMention.elasticity_signal should reject 'strong'")

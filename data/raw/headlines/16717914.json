@@ -1,0 +1,71 @@
+{
+    "EventId": 16717914,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Neogen Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T14:19:07.710000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Neogen Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NEOG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8886606264",
+        "Password": "70064#",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A17D8808-35A9-41D7-81C0-C89767E0A962"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "BCE436C9-A23B-4D98-9058-33276D9A9373"
+    },
+    "Transcript": {
+        "TranscriptId": "F4F3F08A-CCF5-45C1-8CA9-708526A73A51",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16686376,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Genuine Parts Co Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T17:55:27.137000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "2E48F588-F143-4302-9462-1080CB5516A1",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Genuine Parts Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "GPC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "75A76D2D-99F4-4D29-A215-FE4F4B2A74BB"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-27T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1851ADE0-07B3-4C3E-8291-FB6506FFE756"
+    },
+    "Transcript": {
+        "TranscriptId": "A768B053-B4BD-42FB-B539-2CDFEF163FFE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

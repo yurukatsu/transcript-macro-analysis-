@@ -1,0 +1,75 @@
+{
+    "EventId": 16725293,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Manhattan Associates Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T06:50:46.913000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "0E042A03-CE54-4754-9C3A-4FC7B3C08C85",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Manhattan Associates Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MANH.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8776606853",
+        "Password": "13759471",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "46E51919-E42E-4B9B-8DE5-88627C853163"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3E6C4E4F-853E-400A-A1B6-D3B11804F5DE"
+    },
+    "Transcript": {
+        "TranscriptId": "18EFF809-6A87-42E4-A207-AEB3BE33AA70",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

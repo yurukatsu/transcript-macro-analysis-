@@ -1,0 +1,1485 @@
+{
+    "event_id": "16708156",
+    "last_edited": "2026-04-02T18:14:33Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138629152609\nEvent Name: Q3 2026 AngioDynamics Inc Earnings Call\nEvent Date: 2026-04-02T12:00:00 UTC\n\nP: Operator;;\nC: James Clemmer;AngioDynamics Inc;President, Chief Executive Officer, Director\nC: Stephen Trowbridge;AngioDynamics Inc;Chief Financial Officer, Executive Vice President\nP: John Young;Canaccord Genuity Corp;Equity Analyst\nP: Frank Takkinen;Lake Street Capital Markets LLC;Senior Research Analyst\nP: Unidentified Participant;;\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "jamesclemmer": {
+                "id": "jamesclemmer",
+                "first_name": "James",
+                "last_name": "Clemmer",
+                "company_name": "AngioDynamics Inc",
+                "position": "President, Chief Executive Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "stephentrowbridge": {
+                "id": "stephentrowbridge",
+                "first_name": "Stephen",
+                "last_name": "Trowbridge",
+                "company_name": "AngioDynamics Inc",
+                "position": "Chief Financial Officer, Executive Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "johnyoung": {
+                "id": "johnyoung",
+                "first_name": "John",
+                "last_name": "Young",
+                "company_name": "Canaccord Genuity Corp",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "franktakkinen": {
+                "id": "franktakkinen",
+                "first_name": "Frank",
+                "last_name": "Takkinen",
+                "company_name": "Lake Street Capital Markets LLC",
+                "position": "Senior Research Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:01:32",
+                                    "text": "Good morning, and welcome to the AngioDynamics fiscal year 2026 third-quarter earnings call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:01:40",
+                                    "text": "(Operator Instructions) As a reminder, this conference call is being recorded."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:50",
+                                    "text": "The news release detailing AngioDynamics' fiscal 2026 third-quarter results crossed the wire earlier this morning and is available on the company's website."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:02:00",
+                                    "text": "This conference call is also being broadcast live over the internet at the Investors section of the company's website at www.angiodynamics.com. A webcast replay of the call will be available at the same site approximately one hour after the end of today's call."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:02:18",
+                                    "text": "Before we begin, I'd like to caution listeners that during the course of this conference call, the company will make projections or forward-looking statements regarding future events, including statements about expected revenue, adjusted earnings, and gross margins for fiscal year 2026 as well as trends that may continue."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:02:37",
+                                    "text": "Management incurs encourages you to review the company's past and future filings with the SEC, including, without limitation, the company's Form 10-Q and 10-K, which identify specific factors that may cause the actual results or events to differ materially from those described in the forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:02:55",
+                                    "text": "The company will also discuss certain non-GAAP and pro forma financial measures during this call."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:03:02",
+                                    "text": "Management uses these measures to establish operational goals and review operational performance and believes that these measures may assist investors in analyzing the underlying trends in the company's business over time."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:03:16",
+                                    "text": "Investors should consider these non-GAAP and pro forma measures in addition to, not a substitute for or as superior to serve to financial reporting measures prepared in accordance with GAAP."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:03:30",
+                                    "text": "A slide package offering insight into the company's financial results is also available in the Investors section of the company's website under Events and Presentations."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:03:41",
+                                    "text": "This presentation should be read in conjunction with the press release discussing the company's operating results and financial performance during this morning's conference call."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:03:52",
+                                    "text": "Unless otherwise noted, all metrics and growth rates mentioned during today's call are on a pro forma basis, which exclude the results of the Dialysis and BioSentry businesses that were divested in June 2023."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:04:05",
+                                    "text": "The PICC and Midline products that were divested in February 2024 and the Radiofrequency Syntrax support catheter products that we discontinued in February 2024."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:04:18",
+                                    "text": "Also, unless otherwise noted, all comparisons will be the third fiscal quarter of 2026 versus the third fiscal quarter of 2025."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:04:30",
+                                    "text": "Now I would like to turn the call over to Jim Clemmer, AngioDynamics' President and Chief Executive Officer."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:04:37",
+                                    "text": "Mr. Clemmer?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesclemmer",
+                            "segments": [
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:04:39",
+                                    "text": "Thank you, operator."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:04:40",
+                                    "text": "Good morning, everyone, and thank you for joining us for AngioDynamics' fiscal 2026 third-quarter earnings call."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:04:49",
+                                    "text": "Joining me on today's call is Steve Trowbridge, AngioDynamics' Executive Vice President and Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:04:59",
+                                    "text": "Our third quarter was strong across the board, and I am proud of how our team continues to execute."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:05:06",
+                                    "text": "We maintained our trend of driving top line growth, led by impressive growth in our Med Tech segment."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:05:15",
+                                    "text": "Beyond the top line, we continued to deliver strong profitability by expanding our adjusted EBITDA."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:05:24",
+                                    "text": "Our performance continues to show that our strategy to drive profitable growth in our high-margin, large Med Tech markets is working."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:05:35",
+                                    "text": "Based on that, we are once again raising our full year guidance for net sales and adjusted EBITDA."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:05:44",
+                                    "text": "That is our third consecutive quarter of raised guidance, and Steve will touch upon the details shortly."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:05:52",
+                                    "text": "I am very proud of the resilience we have built into the business."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:05:56",
+                                    "text": "We've developed this company around cardiovascular and oncology markets with three product portfolios that we are really excited about."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:06:06",
+                                    "text": "Along the way, we've had to work through a manufacturing transition, deal with tariffs and manage through a lot of macro uncertainty."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:06:16",
+                                    "text": "None of that has slowed us down."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:06:20",
+                                    "text": "That is because we have great people who know how to get the job done and the results we are putting up are not because one thing went right, it is years of work coming together."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:06:32",
+                                    "text": "Within our Med Tech business, Auryon continued its strong momentum with the 19th consecutive quarter of double-digit year-over-year growth, which is a track record we are very proud of."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:06:47",
+                                    "text": "We have consistently driven revenue growth by leveraging our superior technology to take share and our push into the hospital market keeps paying off driving both top line growth and better economics."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:07:05",
+                                    "text": "And it is not just about taking share with our AMBITION BTK study, we are not only winning in the current market, we are working to make the market larger."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:07:17",
+                                    "text": "Internationally, we are seeing continued traction following our CE Mark approval."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:07:26",
+                                    "text": "Turning to our Mechanical Thrombectomy business."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:07:29",
+                                    "text": "We loved what we saw this quarter."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:07:31",
+                                    "text": "Our combined portfolio of AlphaVac and AngioVac grew approximately 18% over the prior year, demonstrating the superior clinical performance of this portfolio."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:07:46",
+                                    "text": "AlphaVac in particular, had an outstanding quarter, delivering strong year-over-year growth and driving the largest sequential revenue increase we have seen since its launch."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:08:00",
+                                    "text": "New accounts are coming on, more hospitals are bringing us through the VAC process and into inventory."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:08:08",
+                                    "text": "And utilization within existing accounts keeps increasing."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:08:13",
+                                    "text": "The physician feedback on this product is consistently strong."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:08:18",
+                                    "text": "Our training and clinical education programs continue to be well received, and we are seeing strong demand from physicians who want to learn how to use this technology and bring it into their practice."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:08:33",
+                                    "text": "On the regulatory front, we have enrolled our first patients in the APEX-Return pivotal trial, evaluating the AlphaReturn Blood Management System when used with the AlphaVac for treating acute PE."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:08:50",
+                                    "text": "That is an important milestone, and we expect it to be a catalyst for accelerating adoption."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:08:57",
+                                    "text": "We continue to strive to complete the approval process during the first quarter of calendar 2027."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:09:07",
+                                    "text": "AngioVac continues to see strong demand."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:09:10",
+                                    "text": "Together, these two products give us a differentiated position that we believe is unmatched in Mechanical Thrombectomy and the portfolio selling approach keeps paying off."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:09:24",
+                                    "text": "Our sales teams are doing a great job positioning both products based on clinical need and physician preference, and we expect to see continued strong growth from the combined thrombectomy portfolio going forward."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:09:43",
+                                    "text": "Finally, NanoKnife."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:09:44",
+                                    "text": "We had a very strong quarter for both disposables and capital."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:09:51",
+                                    "text": "As you know, our CPT 1 Code became effective on January 1."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:09:57",
+                                    "text": "And what we have seen thus far has been positive."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:10:02",
+                                    "text": "There is continued opportunity to broaden coverage across both public and private payers, and our market access team remains focused on that."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:10:14",
+                                    "text": "With respect to the patients being treated, what our physicians are seeing in practice lines up with what our PRESERVE Study showed, in particular, excellent quality of life outcomes."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:10:29",
+                                    "text": "We continue to see lots of organic interest in NanoKnife."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:10:33",
+                                    "text": "And as a result, more patients are being treated each month."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:10:38",
+                                    "text": "During the quarter, we also announced expanded European indications for NanoKnife to include soft tissue ablation for tumors of the liver, pancreas, kidney and prostate."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:10:53",
+                                    "text": "This expanded indication supports our broad-based market in Europe and positions NanoKnife as a true multi-organ platform internationally."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:11:06",
+                                    "text": "Our Med Device segment keeps delivering as expected, and the team running this business does a terrific job competing across multiple markets simultaneously."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:11:19",
+                                    "text": "I am really proud of where this company is today."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:11:22",
+                                    "text": "Five years ago, we set out to transform AngioDynamics into a faster growing, more profitable company by getting into larger markets with better products."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:11:34",
+                                    "text": "We've reshaped the portfolio, built the teams to support it and figured out how to make it all work."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:11:42",
+                                    "text": "And that is what you're seeing in our numbers."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:11:45",
+                                    "text": "Three consecutive quarters of raised guidance does not happen by accident."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:11:49",
+                                    "text": "It is the right people doing the right things every day, and we are just getting started."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:11:57",
+                                    "text": "With that, I'll turn the call over to Steve Trowbridge, our Executive Vice President and Chief Financial Officer, to review the quarter."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrowbridge",
+                            "segments": [
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:12:09",
+                                    "text": "Thanks, Jim, and good morning, everybody."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:12:11",
+                                    "text": "As always, before I begin, I'd like to direct everyone to the presentation on our Investor Relations website summarizing the key items from our quarterly results."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:12:20",
+                                    "text": "Unless otherwise noted, all metrics and growth rates mentioned during today's call are on a pro forma basis, which exclude the results of the Dialysis and BioSentry businesses that we divested in June 2023, the PICC and Midline products that we divested in February 2024 and and the Radiofrequency and Syntrax support catheter products that we discontinued also in February of '24."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:12:43",
+                                    "text": "Additionally, unless otherwise noted, all comparisons will be the third fiscal quarter of 2026 versus the third fiscal quarter of 2025."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:12:52",
+                                    "text": "Company top line revenue performance was strong again in the quarter."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:12:56",
+                                    "text": "Revenue increased 8.9% to $78.4 million, driven by growth across both our Med Tech and Med Device segments."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:13:05",
+                                    "text": "Med Tech revenue was $37.3 million, a 19% increase."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:13:10",
+                                    "text": "Year to date, our Med Tech segment is up 19.1%."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:13:15",
+                                    "text": "For the third fiscal quarter, our Med Tech platforms comprised 48% of our total revenue compared to 44% of total revenue a year ago, reflecting the ongoing shift in our business mix."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:13:27",
+                                    "text": "When digging into our Med Tech segment, our Auryon platform contributed $16.3 million in revenue, growing 17.9% compared to last year."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:13:36",
+                                    "text": "Auryon has now delivered double-digit year-over-year growth for 19 consecutive quarters."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:13:42",
+                                    "text": "Beyond what Jim mentioned, we have continued to invest in product line extensions based on what we are hearing directly from our physicians including our radio access and 1.7 millimeter catheters."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:13:52",
+                                    "text": "That focus on listening to our customers and improving the platform is a big part of why Auryon keeps winning."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:13:59",
+                                    "text": "Mechanical thrombectomy revenue, which includes AngioVac and AlphaVac sales, increased 17.9% year-over-year with revenue of $11.5 million."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:14:09",
+                                    "text": "In the quarter, AlphaVac revenue was $4.4 million, a 47.4% year-over-year increase and a greater than 24% sequential increase over Q2 of this year."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:14:21",
+                                    "text": "AngioVac revenue was $7.2 million, a 5% year-over-year increase."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:14:26",
+                                    "text": "In Mechanical Thrombectomy, we are seeing strong adoption driven by new accounts, increasing utilization within existing accounts and the continued expansion of our dedicated sales force."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:14:37",
+                                    "text": "AngioVac revenue returned to growth in the quarter, and we remain pleased with the sustained procedure volumes and demand for this product."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:14:45",
+                                    "text": "Total NanoKnife revenue was $7.6 million an increase of 21% with probes growing 20%."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:14:52",
+                                    "text": "Probe sales are primarily driven by demand for NanoKnife in prostate care."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:14:58",
+                                    "text": "NanoKnife capital sales grew 24.9% and were bolstered by strong demand for new systems as new physicians and providers adopt the technology."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:15:07",
+                                    "text": "As these systems are placed and new physicians and providers experience the improved patient outcomes our technology enables, we expect them to drive increased probe utilization going forward."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:15:16",
+                                    "text": "The leading indicators are encouraging."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:15:19",
+                                    "text": "Demand for our training programs is strong and the procedural trends we track give us confidence in where this business is headed."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:15:27",
+                                    "text": "In the third quarter, our Med Device segment increased 1.1% year over year."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:15:31",
+                                    "text": "Year to date, our Med Device segment is up 3%."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:15:35",
+                                    "text": "This business generates consistent cash and profitability, allowing us to keep investing in the growth of our Med Tech platforms."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:15:42",
+                                    "text": "Now moving down the income statement."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:15:44",
+                                    "text": "Our gross margin for the third quarter of FY26 was 52.9%, a 110 basis point decrease from the third quarter of FY 2025."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:15:53",
+                                    "text": "As we discussed during our last earnings call for our Q2 results, the year-over-year decrease was primarily driven by the impact and timing of tariffs, inflation and certain costs associated with our manufacturing transition."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:16:06",
+                                    "text": "These expected structure elements were partially offset by continued product mix shift towards Med Tech sales and pricing initiatives across both Med Tech and Med Device."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:16:17",
+                                    "text": "Total operating expenses in the quarter were $54.4 million, representing 69% of sales compared to $48.8 million or 68% of sales last year."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:16:29",
+                                    "text": "Turning to R&D."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:16:30",
+                                    "text": "Our research and development expense was $7.1 million or 9% of sales compared to $6.9 million or 10% of sales a year ago."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:16:39",
+                                    "text": "We remain committed to investing in R&D initiatives to support the long-term growth of our Med Tech segment and are targeting approximately 10% of sales going forward."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:16:48",
+                                    "text": "SG&A expense for the third quarter of FY 2026 was $38.2 million, representing 49% of sales compared to $36 million or 50% of sales a year ago."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:17:00",
+                                    "text": "This result illustrates our strategy of simultaneously investing in sales and marketing to support sustained growth, while driving operating leverage."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:17:09",
+                                    "text": "Our adjusted net loss for the third quarter of FY 2026 was $3 million or an adjusted loss per share of $0.07 compared to an adjusted net loss of $3.1 million or an adjusted loss per share of $0.08 in the third quarter of last year."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:17:24",
+                                    "text": "Adjusted EBITDA in the third quarter of FY26 was $1.8 million compared to adjusted EBITDA of $1.3 million in the third quarter of '25."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:17:33",
+                                    "text": "This year-over-year improvement is largely attributable to our Med Tech revenue growth and the success of our gross margin and operating efficiency initiatives."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:17:41",
+                                    "text": "We've done all this while absorbing tariff costs that were not there a year ago."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:17:45",
+                                    "text": "Now touching briefly on tariffs."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:17:47",
+                                    "text": "Tariff expense of $1.3 million in Q3 was again in line with our expectations."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:17:53",
+                                    "text": "As we discussed last quarter, while the tariff landscape remains dynamic, we continue to expect to incur between $4 million and $6 million of tariff expenses for the full fiscal year 2026."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:18:03",
+                                    "text": "As a reminder, there were no tariff-related expenses in our fiscal third quarter last year."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:18:09",
+                                    "text": "At February 28, '26, we had $37.8 million in cash compared to $41.6 million in cash at November 30, 2025."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:18:18",
+                                    "text": "In the third quarter of fiscal '26, the company used $3.1 million of cash, slightly better than our expectations."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:18:25",
+                                    "text": "Turning now to guidance."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:18:27",
+                                    "text": "Based on another strong quarter and our expectations for the balance of the year, we are raising multiple components of our full year fiscal 2026 guidance."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:18:36",
+                                    "text": "We now expect net sales to be in the range of $313.5 million to $315.5 million raised from our previously issued range of $312 million to $314 million."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:18:48",
+                                    "text": "This increased range represents growth of between 7.1% and 7.8% over fiscal 2025 revenue of $292.7 million."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:18:59",
+                                    "text": "On a segment basis, we are raising Med Tech net sales growth to 15% to 17% and now expect Med Device sales to grow at approximately 1%."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:19:10",
+                                    "text": "For fiscal 2026, we continue to expect gross margin to be in the range of 53.5% to 55.5%."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:19:19",
+                                    "text": "This is inclusive of our reiterated estimate of $4 million to $6 million tariff impact for the full year."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:19:26",
+                                    "text": "We now expect adjusted EBITDA to be in the range of $10 million to $12 million, up from prior guidance of $8 million to $10 million, again, inclusive of our estimated tariff impact."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:19:38",
+                                    "text": "As a reminder, adjusted EBITDA will be lower in the second half of the year than the first as our planned investments in clinical data development hit the P&L as well as the structural gross margin impacts I previously discussed."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:19:50",
+                                    "text": "We now expect adjusted loss per share in the range of $0.30 to $0.23, improving from our prior guidance of a loss of $0.33 to $0.23."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:20:01",
+                                    "text": "Turning to cash."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:20:03",
+                                    "text": "We remain on course to illustrate that our business model will be cash flow positive as we expect to generate substantial cash in the fourth fiscal quarter, in line with historical trends."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:20:13",
+                                    "text": "During the third fiscal quarter, we were advised by our sterilization vendors of their plan to implement two upcoming temporary shutdowns to perform maintenance activities during the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:20:24",
+                                    "text": "To proactively address this and avoid any potential commercial disruptions, we are planning to increase inventory levels for certain products during the fourth quarter."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:20:35",
+                                    "text": "The net result will be the acceleration of the use of approximately $3 million to $5 million of cash to build inventory in the back half of this fiscal year, which normally would have been used in future periods."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:20:46",
+                                    "text": "Now this may result in cash flow for FY26 being slightly negative, but there is literally no modification to the positive cash generation pathway we have been on in the cash generation profile of our business."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:20:58",
+                                    "text": "We maintain a strong balance sheet with 0 debt."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:21:03",
+                                    "text": "With that, I'll turn the call back to Jim."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesclemmer",
+                            "segments": [
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:21:06",
+                                    "text": "Thanks, Steve."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:21:07",
+                                    "text": "And looking to the fourth quarter, we remain focused on finishing the year strong."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:21:12",
+                                    "text": "We have built this company with a new portfolio aligned with the market and where the market is growing."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:21:19",
+                                    "text": "We have built tremendous technologies."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:21:22",
+                                    "text": "Every day, we bring value to our customers and the patients they serve."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:21:27",
+                                    "text": "We are committed to grow our company in a really important way."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:21:31",
+                                    "text": "We are committed to our shareholders to grow our value along the way."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:21:37",
+                                    "text": "Before turning the call over to Q&A, I want to provide a quick update on the leadership transition."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:21:44",
+                                    "text": "The Board has formed a search committee and has engaged a leading executive search firm."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:21:49",
+                                    "text": "The process is moving forward on the timeline we laid out until my successor is appointed."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:21:57",
+                                    "text": "Steve and I will continue leading the team, driving the company's strategic and financial initiatives, and I am committed to making sure we have a seamless transition."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:22:10",
+                                    "text": "With that, I'll turn the call back for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:22:22",
+                                    "text": "John Young, Canaccord Genuity."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnyoung",
+                            "segments": [
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:22:48",
+                                    "text": "Congratulations on the quarter."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:22:51",
+                                    "text": "I first want to start on AlphaVac, the sequential growth there was really impressive."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:22:56",
+                                    "text": "Any additional color on the drivers?"
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:22:58",
+                                    "text": "I know it was a bit subsequent to the quarter, but are you seeing any benefit today from the PE guidelines that were released in February?"
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:23:05",
+                                    "text": "And maybe just how do you expect that to benefit the company in fiscal Q4 and in the following fiscal year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesclemmer",
+                            "segments": [
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:23:13",
+                                    "text": "Thanks, John."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:23:14",
+                                    "text": "Good question."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:23:15",
+                                    "text": "John, it's really going through according to what we expected."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:23:19",
+                                    "text": "Each quarter that goes by, we're able to get our product into new hands or hands of a physician who heard from his partner another KOL, how well the product performs."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:23:28",
+                                    "text": "You saw the APEX data that was generated to get our product on label."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:23:31",
+                                    "text": "What we do is remove more faster and in a safe, really safe manner."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:23:36",
+                                    "text": "So that's becoming more exposed day-to-day, John."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:23:38",
+                                    "text": "This is normal business cycle that we expect to grow our share."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:23:42",
+                                    "text": "Two primary ways we're doing that are more hospitals approving us through their VAC process or VAC, for everybody knowing, is value analysis committee or term, whatever each hospital uses."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:23:54",
+                                    "text": "That basically means we pass their test to get into inventory, get on the shelf to be utilized and usually with one or two of the other products in the market, let physicians choose."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:24:04",
+                                    "text": "And then second, John, also, we're getting physicians who have now used it a few times getting really comfortable in the innovative features we've built into the product and getting more comfortable and choosing it over the other competitive products."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:24:15",
+                                    "text": "So John, we expect the product to grow sequentially going forward because it's a great design, and it's a really good market."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:24:23",
+                                    "text": "We have two good competitors, as you know, but we'll win more than our share going forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "johnyoung",
+                            "segments": [
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:24:28",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:24:29",
+                                    "text": "And then Steve, just on the guidance, given the climate we're in, I think investors are probably also curious, have you baked in any impact from higher energy costs?"
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:24:38",
+                                    "text": "Are you seeing any impact yet in terms of rising supplier costs?"
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:24:41",
+                                    "text": "And are you giving any specific buffer for that, for the fiscal fourth quarter?"
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:24:46",
+                                    "text": "And if costs do rise, what's the ability for Angio to pass on those costs to customers?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrowbridge",
+                            "segments": [
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:24:53",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:24:53",
+                                    "text": "Thanks, John."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:24:54",
+                                    "text": "Absolutely."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:24:55",
+                                    "text": "We're living in a dynamic environment, as you know that."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:24:57",
+                                    "text": "You talked about inflation, you talked about energy costs."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:24:59",
+                                    "text": "We mentioned tariffs in the prepared markets."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:25:01",
+                                    "text": "All of those elements definitely have an impact on the business, and they're all very hard to predict."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:25:06",
+                                    "text": "We have built into our guidance, our expectations of the best we know today of how we're going to manage all of those different dynamic elements."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:25:14",
+                                    "text": "So if you think about the guidance that we have, both in terms of EBITDA, profitability, as well as gross margin, we're expecting that we're going to have an impact that's embedded in there, both in terms of inflationary costs, which could include the energy increases that you've talked about as well as tariffs."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:25:30",
+                                    "text": "And again, that remains dynamic, but it's our best guess of where things are going today."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:25:35",
+                                    "text": "In terms of rising prices and passing on to our customers, I did mention in the prepared remarks around gross margin, we are seeing a benefit from our ability to raise prices in certain areas."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:25:46",
+                                    "text": "That is not specifically tied the dynamics of inflation or tariffs."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:25:51",
+                                    "text": "It's more our ability, which is within the natural course of the commercial dealing to be able to take price with some of our superior products, both in Med Tech as well as in Med Device."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:26:01",
+                                    "text": "We'll continue to take price where we can, but we haven't been able to explicitly take price related to some of those rising costs."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:26:09",
+                                    "text": "So that's really up to -- it's up to us to continue to manage through the way that we have been."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:26:22",
+                                    "text": "Frank Takkinen, Lake Street Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "franktakkinen",
+                            "segments": [
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:26:30",
+                                    "text": "I was also a follow-up on AlphaVac, just given how strong the number was there."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:26:35",
+                                    "text": "As we think about future quarters and any gyrations in ordering patterns, should we kind of view this $4.4 million as a new baseline to grow off of?"
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:26:44",
+                                    "text": "Or was there potentially some pull ahead into the quarter that could have that number step back as we go forward?"
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:26:51",
+                                    "text": "I know historically, we've seen it pretty consistently grow sequentially."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:26:55",
+                                    "text": "Just curious if that is expected to continue to be the trend going forward for the last quarter as well as into '27?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrowbridge",
+                            "segments": [
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:27:01",
+                                    "text": "Frank, thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:27:03",
+                                    "text": "We expect AlphaVac to continue to grow sequentially."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:27:05",
+                                    "text": "As we've talked about, we think this is one of the the drivers of growth for AngioDynamics this year as well as heading into future periods."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:27:12",
+                                    "text": "We're very excited about the product that we have."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:27:14",
+                                    "text": "We're very excited about being in this market."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:27:16",
+                                    "text": "It's a huge market that's going to continue to grow."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:27:19",
+                                    "text": "We're going to continue to take share as well as grow along with the market."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:27:23",
+                                    "text": "So I would expect you would see AlphaVac continue to grow sequentially heading into the future periods."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "franktakkinen",
+                            "segments": [
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:27:30",
+                                    "text": "Perfect."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:27:30",
+                                    "text": "Very helpful."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:27:31",
+                                    "text": "And then just for my second one, I was hoping to follow up on Auryon a little bit more."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:27:35",
+                                    "text": "Any color you can provide on volume versus price and progress hospital versus OBL would be really helpful."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrowbridge",
+                            "segments": [
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:27:44",
+                                    "text": "Yes.As we've mentioned over the last number of quarters, moving into the hospital site of care has been a strategic imperative of our company."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:27:52",
+                                    "text": "It helps us, as you mentioned, on price, it helps us on the nature of the customers, but it also helps us on setting the stage for the future."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:27:59",
+                                    "text": "We talked about Auryon as a platform technology moving into areas like coronary."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:28:03",
+                                    "text": "And so it's important for us to be in the hospital setting."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:28:06",
+                                    "text": "Our team has done a great job, changing that dynamic of moving from being very OBL centric, which is where we started due to the time frame when we launched this product."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:28:14",
+                                    "text": "That was during COVID."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:28:15",
+                                    "text": "We can get into the OBLs, you couldn't get into the hospitals."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:28:17",
+                                    "text": "But now making that shift and focusing on the hospital side of care."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:28:20",
+                                    "text": "But they've also done a great job making sure that we continue to grow that OBL business."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:28:24",
+                                    "text": "So if you look at the Auryon results, it's being driven by both elements."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:28:28",
+                                    "text": "The price that we're seeing by having a higher percentage of our overall revenue base in the hospital, but also by driving additional procedure volume in the OBL."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:28:38",
+                                    "text": "We expect to continue to do that."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:28:40",
+                                    "text": "Now we expect to continue to do that because of the product that we have, the versatility that the Auryon laser has in treating calcification, both above and below the knee."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:28:48",
+                                    "text": "It can do things that no other product can do."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:28:50",
+                                    "text": "So we're excited about the continued future, which is why we said we expect Auryon to be a grower as we continue to head into future years, even though we're getting to much larger revenue base than we had when we first started launching the product."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:29:04",
+                                    "text": "Yi Chen, HC Wainwright."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:29:15",
+                                    "text": "This is Katie on for Yi."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:29:20",
+                                    "text": "I had two quick follow-on questions for supply chain, things that have come up."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:29:27",
+                                    "text": "Could you give us a sense of what proportion of Med Tech cost of goods are still exposed to China sourcing of components?"
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:29:34",
+                                    "text": "And how much of that is kind of addressed by the Costa Rica transition?"
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:29:40",
+                                    "text": "And then if you could also provide a little color on how continuous the sterilization shutdowns might be."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:29:47",
+                                    "text": "Is that something that will happen annually?"
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:29:50",
+                                    "text": "Just something how we can think about that in terms of the supply chain?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "stephentrowbridge",
+                            "segments": [
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:29:54",
+                                    "text": "Kate, thanks for your questions."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:29:55",
+                                    "text": "On the first one on the supply chain, we haven't historically had a significant risk to component sourcing coming from China."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:30:04",
+                                    "text": "So over the years, we didn't necessarily get some of the benefit that you may have expected in three, four years ago, but we don't have the risk as we sit here today."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:30:12",
+                                    "text": "So we don't identify component sourcing out of China as a big risk for us, either in Med Tech or our Med Device products."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:30:21",
+                                    "text": "Inflationary impacts, we have talked about in terms of the supply chain, but it's not necessarily what I would call a China exposure."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:30:29",
+                                    "text": "On your question around the sterilization shutdown, is it continuous."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:30:33",
+                                    "text": "Look, these happen."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:30:34",
+                                    "text": "It's not something that happens all the time."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:30:36",
+                                    "text": "The reason we called it out was more because there was a little bit of a stack tolerance going into our inventory buildups as we were finishing the supply manufacturing agreement with Spectrum, which is who we sold the PICC and Midline business to, while we were continuing to our move from the rest of the products that we had out of Queensbury down to Costa Rica."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:30:55",
+                                    "text": "So you had a couple of things that were stacking on top of this."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:30:58",
+                                    "text": "The reason we bring it up is it is going to be a little bit of a use of cash ahead of our expectations in the quarter."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:31:03",
+                                    "text": "But we're doing exactly what you expect us to do."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:31:05",
+                                    "text": "We're managing the business."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:31:06",
+                                    "text": "That's why we have a very strong balance sheet to start with, with really good quick and current ratios."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:31:10",
+                                    "text": "If you go through the assets and the liabilities that we have, we have a significant net cash position."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:31:14",
+                                    "text": "We're going to generate significant cash in the fourth quarter, along with historical trends and along with our current business model updates."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:31:21",
+                                    "text": "It allows us to be able to do what we're talking about doing and mitigate any potential disruption from sterilization shutdowns."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:31:29",
+                                    "text": "They happen, we're going to stay close to our sterilizers."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:31:31",
+                                    "text": "I wouldn't think of it as something that is going to be derailing in the future."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:31:34",
+                                    "text": "We're just calling it out because we're managing our business."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:31:37",
+                                    "text": "We're doing what everyone would expect us to do, and we're making sure there's no disruptions because of the strong position that we're in."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:31:50",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:31:50",
+                                    "text": "Ladies and gentlemen, this concludes our question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:31:54",
+                                    "text": "I'll turn the floor back to Mr. Clemmer for any final comments."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesclemmer",
+                            "segments": [
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:31:58",
+                                    "text": "Thank you, and thanks for joining us today and hope you got insight to what makes AngioDynamics special and shows how we can compete win in this marketplace today, tomorrow, and going forward for a long period of time."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:32:10",
+                                    "text": "I'd like to thank our employees for really making this happen."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:32:12",
+                                    "text": "We have a great team of people at work."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:32:14",
+                                    "text": "But I also want to mention here at Angio this week, we lost an important member of our team."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:32:18",
+                                    "text": "We want to recognize Jim Culhane for his work as a leader one of our research and development leaders."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:32:25",
+                                    "text": "Jim really lived our culture of patients first."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:32:27",
+                                    "text": "Jim helped to build products like the AlphaVac."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:32:30",
+                                    "text": "His great design work, the team he led really enables patients today to get better and get healthier due to our products."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:32:38",
+                                    "text": "Jim Culhane was an important leader here, and we express our condolences to his family and friends with his recent passing."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:32:45",
+                                    "text": "Thank you for joining us today."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:32:49",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:32:50",
+                                    "text": "This concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:32:51",
+                                    "text": "You may disconnect your lines at this time."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:32:53",
+                                    "text": "Thank you for your participation."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

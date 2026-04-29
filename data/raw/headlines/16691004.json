@@ -1,0 +1,64 @@
+{
+    "EventId": 16691004,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "PNC Financial Services Group Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T17:06:11.157000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "F4D96A32-C58B-4064-B78D-DD443DE38636",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "PNC Financial Services Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PNC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "41357ECD-D5B8-4507-A54D-8C980DE28B83"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B59F7AF3-D7BD-4C0D-83BA-8133E20606AD"
+    },
+    "Transcript": {
+        "TranscriptId": "26E830EB-8E0F-4B2E-9B6E-C8D1D4BD8127",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16704572,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "WesBanco Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T09:42:37.253000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "WesBanco Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WSBC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "23358A55-E45E-4158-B5E2-768AC1C10747"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-15T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "60B8CE4F-BD3A-4817-B079-B198D9599A7B"
+    },
+    "Transcript": {
+        "TranscriptId": "E80A8CD1-D9F3-4BCA-8761-F03C34F1C70C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

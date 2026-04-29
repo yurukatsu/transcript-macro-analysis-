@@ -1,0 +1,71 @@
+{
+    "EventId": 16749601,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "Compass Therapeutics Inc. Data Call to Review Topline Secondary Endpoints",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T18:03:57.293000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Compass Therapeutics Inc.",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CMPX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774079716",
+        "Password": "13760371",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F9231745-B7A7-4EEC-A89D-95DCE0187FF0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7DE2A4A5-52F6-48F0-8CDD-2C371E936F5A"
+    },
+    "Transcript": {
+        "TranscriptId": "E8C655D6-BE7D-47B7-A66B-9FA455675C1F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

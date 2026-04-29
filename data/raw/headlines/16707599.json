@@ -1,0 +1,71 @@
+{
+    "EventId": 16707599,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Full Year 2025 Sealsq Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-01T17:41:12.907000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Sealsq Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LAES.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774459755",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "68994E2A-0906-4466-97CD-A6C8B8B9F6B2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B9FCE078-208F-4AE7-BE76-D37A39A81BCE"
+    },
+    "Transcript": {
+        "TranscriptId": "8B065FE2-01B3-40A2-B66B-1EEB99446BA3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

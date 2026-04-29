@@ -1,0 +1,1933 @@
+{
+    "event_id": "16711767",
+    "last_edited": "2026-04-01T17:30:27Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140403291532\nEvent Name: Q4 2025 Bit Digital Inc Earnings Call\nEvent Date: 2026-04-01T14:00:00 UTC\n\nP: Operator;;\nC: Cameron Schnier;Bit Digital Inc;Head of Investor Relations\nC: Sam Tabar;Bit Digital Inc;Chief Executive Officer\nC: Erke Huang;Bit Digital Inc;Chief Financial Officer, Director\nP: Nick Giles;B. Riley Securities Holdings Inc;Analyst\nP: George Sutton;Craig-Hallum Holdings LLC;Analyst\nP: Kevin Dede;H C Wainwright & Co LLC (Pre-Merger);Analyst\nP: Michael Grondahl;Northland Securities Inc;Equity Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "cameronschnier": {
+                "id": "cameronschnier",
+                "first_name": "Cameron",
+                "last_name": "Schnier",
+                "company_name": "Bit Digital Inc",
+                "position": "Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "samtabar": {
+                "id": "samtabar",
+                "first_name": "Sam",
+                "last_name": "Tabar",
+                "company_name": "Bit Digital Inc",
+                "position": "Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "erkehuang": {
+                "id": "erkehuang",
+                "first_name": "Erke",
+                "last_name": "Huang",
+                "company_name": "Bit Digital Inc",
+                "position": "Chief Financial Officer, Director",
+                "identified": true,
+                "organizer": true
+            },
+            "nickgiles": {
+                "id": "nickgiles",
+                "first_name": "Nick",
+                "last_name": "Giles",
+                "company_name": "B. Riley Securities Holdings Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "georgesutton": {
+                "id": "georgesutton",
+                "first_name": "George",
+                "last_name": "Sutton",
+                "company_name": "Craig-Hallum Holdings LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "kevindede": {
+                "id": "kevindede",
+                "first_name": "Kevin",
+                "last_name": "Dede",
+                "company_name": "H C Wainwright & Co LLC (Pre-Merger)",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelgrondahl": {
+                "id": "michaelgrondahl",
+                "first_name": "Michael",
+                "last_name": "Grondahl",
+                "company_name": "Northland Securities Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:01:51",
+                                    "text": "Hello, and welcome to the Bit Digital fourth quarter and full-year 2025 earnings conference call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:01:58",
+                                    "text": "We'll begin shortly."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:02:13",
+                                    "text": "(Operator Instructions) As a reminder, today's call is being recorded."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:02:17",
+                                    "text": "I'll now turn the call over to your host, Cameron Schnier, Head of Investor Relations at Bit Digital."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:02:23",
+                                    "text": "Cameron, please go ahead."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "cameronschnier",
+                            "segments": [
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:02:26",
+                                    "text": "Thank you, and welcome to Bit Digital's fourth quarter and full-year 2025 earnings call."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:02:30",
+                                    "text": "Joining me today are Sam Tabar, our Chief Executive Officer; and Erke Huang, our Chief Financial Officer."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:02:36",
+                                    "text": "Before we begin, I'd like to remind everyone that certain statements made during today's call may be considered forward-looking."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:02:42",
+                                    "text": "These statements are subject to risks and uncertainties that could cause actual results to differ materially."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:02:48",
+                                    "text": "For a discussion of these risks, please refer to our SEC filings, included in our Form 10-K filed March 27, 2026."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:56",
+                                    "text": "We will also refer to non-GAAP financial measures."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:58",
+                                    "text": "Reconciliations to the most directly comparable GAAP measures can be found in our earnings materials available on our website."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:03:05",
+                                    "text": "Following our prepared remarks, we'll open the line for questions."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:03:08",
+                                    "text": "With that, I'll turn the call over to Sam."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:03:10",
+                                    "text": "Sam?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:03:12",
+                                    "text": "Thank you, Cam, and thank you for everyone for joining."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:03:16",
+                                    "text": "I'll start with our progress in 2025 and how we are positioning the business."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:22",
+                                    "text": "We repositioned the company as a Strategic Asset Company, or SAC, centered on Ethereum and AI infrastructure."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:32",
+                                    "text": "We began exiting Bitcoin mining, built a scaled ETH position, and established WhiteFiber as a core asset."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:42",
+                                    "text": "Let me start with our Ethereum strategy."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:46",
+                                    "text": "We view ETH as core infrastructure, a productive asset, not a passive holding."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:54",
+                                    "text": "It allows us to participate directly in in-network activity through staking within a disciplined risk framework."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:04:04",
+                                    "text": "For investors, Bit Digital provides a yield-generating way to gain productive exposure to the broader Ethereum network."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:04:13",
+                                    "text": "We combine treasury ownership and staking income and disciplined capital allocation."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:22",
+                                    "text": "Our focus is on increasing ETH per share, not just growing the balance."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:28",
+                                    "text": "We are not optimizing for short-term scale."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:32",
+                                    "text": "We are optimizing for long-term compounding."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:04:36",
+                                    "text": "We approach this through a risk-adjusted lens, prioritizing security, liquidity, and counterparty quality while identifying opportunities to enhance returns."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:04:50",
+                                    "text": "The recipe includes capital efficiency, yield generation, and long-term compounding."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:58",
+                                    "text": "Our ETH position has grown more deliberately than some others in the market."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:03",
+                                    "text": "That is intentional."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:05",
+                                    "text": "We believe this approach allows us to scale over time without compromising the balance sheet."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:05:13",
+                                    "text": "We have also been deliberate in how we deploy capital across market conditions."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:05:20",
+                                    "text": "We are not accumulating ETH at any price."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:05:24",
+                                    "text": "We are disciplined with how we use equity with a focus on long-term value per share."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:33",
+                                    "text": "We are seeing more opportunities to deploy capital, but we will only do so if it's accretive per share."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:44",
+                                    "text": "We continue to believe Ethereum is foundational infrastructure for digital assets and on-chain financial activity and that its role will expand over time."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:55",
+                                    "text": "We expect staking income to become a meaningful and recurring contributor to cash flow."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:06:01",
+                                    "text": "Staking revenue grew nearly 300% in 2025."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:06:05",
+                                    "text": "Nearly half of our full-year staking revenue was generated in the fourth quarter, reflecting the scaling of our ETH position over the course of the year."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:06:18",
+                                    "text": "Turning briefly to Bitcoin mining, we continue to wind down the business in a deliberate manner."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:06:24",
+                                    "text": "As of year-end, our active hash rate was approximately 1.5 exahash."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:06:30",
+                                    "text": "We are not allocating growth or replacing capital to this segment."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:06:35",
+                                    "text": "Exposure will continue to decline, and mining is no longer a strategic focus, but it does continue to generate cash flow as we complete the transition."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:06:50",
+                                    "text": "Hash rate will continue to decline gradually, while efficiency improves as old miners retire first."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:59",
+                                    "text": "Turning now to WhiteFiber."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:07:01",
+                                    "text": "Our ownership in WhiteFiber provides key exposure to AI infrastructure, where demand for compute continues to outpace supply."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:07:11",
+                                    "text": "We view this as a long-term decision aligned with structural growth in the market."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:07:19",
+                                    "text": "Our focus is on supporting the platform as it scales."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:07:24",
+                                    "text": "We have also been clear on our intentions with respect to our ownership."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:07:29",
+                                    "text": "We do not intend to monetize our WhiteFiber position in 2026."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:07:35",
+                                    "text": "We view it as a core long-term strategic asset and a key part of our exposure to AI infrastructure."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:46",
+                                    "text": "This ownership stake is a key differentiator for Bit Digital."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:51",
+                                    "text": "It is a high-quality, liquid asset on our balance sheet that provides differentiated flexibility as we scale the business."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:08:03",
+                                    "text": "Over time, this flexibility can support capital allocation across the platform while reducing reliance on dilutive sources of capital."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:08:14",
+                                    "text": "As we look ahead, our priorities are evolving."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:08:19",
+                                    "text": "The next phase of the SAC model is building durable cash flow."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:08:26",
+                                    "text": "This is critical to supporting continued investment and compounding across the platform."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:33",
+                                    "text": "We expect to expand our operating footprint through disciplined investments."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:38",
+                                    "text": "Our focus is on acquiring or building assets that fit our framework and generate consistent returns."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:47",
+                                    "text": "Across Ethereum and AI infrastructure, our approach is consistent, capital efficiency, discipline, long-term compounding."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:58",
+                                    "text": "We have operated through multiple market cycles as a public company."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:09:04",
+                                    "text": "Volatility is not new to us."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:09:08",
+                                    "text": "Our focus remains on execution and long-term value creation."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:09:14",
+                                    "text": "I'll now hand the line to Erke to discuss our financials."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "erkehuang",
+                            "segments": [
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:09:21",
+                                    "text": "Thank you, Sam."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:09:23",
+                                    "text": "I'll walk through our fourth quarter and full-year 2025 results."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:29",
+                                    "text": "Our 2025 results include WhiteFiber, which we continue to consolidate following its IPO."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:37",
+                                    "text": "A portion of the results is attributable to non-controlling interests."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:44",
+                                    "text": "Fourth-quarter revenue was $32.3 million, up from $25.8 million in the same period last year."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:55",
+                                    "text": "Full-year revenue was $113.6 million, a 5% increase compared to 2024."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:10:05",
+                                    "text": "Results reflect growth in cloud, colocation, and staking alongside the wind-down of Bitcoin mining."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:14",
+                                    "text": "Fourth-quarter results were also impacted by digital asset revaluation, similar to the full year."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:23",
+                                    "text": "I will now break down revenue by segment."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:30",
+                                    "text": "Revenue from digital asset mining was $27.3 million for the year, down 53% compared to 2024, reflecting the continued wind-down of the business."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:46",
+                                    "text": "Cloud services revenue was $68.8 million, up 50% year over year."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:55",
+                                    "text": "Colocation services revenue was $8.9 million, up from $1.4 million in the prior year."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:11:04",
+                                    "text": "Ethereum staking revenue was $7 million, up from $1.8 million in 2024."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:11:12",
+                                    "text": "At the year-end, the majority of our ETH holdings were actively staked, supporting ongoing yield generation."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:11:21",
+                                    "text": "Overall, our revenue mix continues to shift away from mining and towards staking and infrastructure-related revenue."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:11:32",
+                                    "text": "Now turning to profitability."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:11:35",
+                                    "text": "Gross profit for the fourth quarter was approximately $18 million, representing a gross margin of approximately 56% compared to approximately 40% in the same period last year."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:50",
+                                    "text": "Net loss attributable to Bit Digital shareholders was $84.9 million for 2025, compared to a net income of $28.3 million in 2024."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:12:05",
+                                    "text": "This change was largely driven by a less favorable year-over-year impact from digital asset revaluation."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:12:14",
+                                    "text": "Adjusted EBITDA for the year was negative $24.9 million compared to a positive $73 million in 2024."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:12:24",
+                                    "text": "A change reflects the same dynamic, where non-cash digital asset revaluation offset improvements in our operating businesses."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:12:35",
+                                    "text": "Now turning to the balance sheet."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:12:39",
+                                    "text": "The end of the year was $118.4 million in cash and cash equivalents, compared to $95.2 million at the end of 2024."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:12:51",
+                                    "text": "This balance primarily reflects cash held at WhiteFiber, which is consolidated in our financial statements."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:13:01",
+                                    "text": "Total digital assets were $415.7 million at year-end, up from $161.4 million in the prior year."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:13:11",
+                                    "text": "This reflects ETH accumulation, partially offset by lower year-end ETH prices."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:13:18",
+                                    "text": "During the year, we issued $150 million of convertible notes, which are reflected on our year-end balance sheet."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:13:28",
+                                    "text": "Proceeds were used to increase our ETH holdings."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:13:33",
+                                    "text": "Overall, 2025 reflects a transition in our business and financial profile."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:13:39",
+                                    "text": "We reduced the exposure to Bitcoin mining, scaled newer revenue streams, and we positioned the balance sheet around Ethereum and our ownership in WhiteFiber."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:51",
+                                    "text": "Looking ahead, we expect our results to increasingly reflect recurring revenue and cash flow, with less contribution from legacy mining and reduced exposure to volatility over time."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:14:08",
+                                    "text": "With that, I'll turn it back to Sam for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:14:13",
+                                    "text": "Thank you, Erke."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:14:14",
+                                    "text": "I'd like to close with a few thoughts on where we're heading."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:14:18",
+                                    "text": "We've made significant progress repositioning Bit Digital as a Strategic Asset Company."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:14:24",
+                                    "text": "Today, we are a business built around two core pillars, an Ethereum treasury and staking platform and a majority ownership stake in WhiteFiber, which gives us exposure to AI infrastructure."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:14:39",
+                                    "text": "We believe that combination is differentiated."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:14:44",
+                                    "text": "We believe it is difficult to replicate at scale."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:48",
+                                    "text": "And we do not think it is fully reflective on how the company is valued today."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:55",
+                                    "text": "We are not standing still."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:58",
+                                    "text": "We are not trying to be a vehicle that simply raises capital to buy ETH."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:15:02",
+                                    "text": "We do not believe that creates long-term value."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:15:06",
+                                    "text": "Our objective is to build a business that can generate cash, deploy that capital efficiently, and compound value over time."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:15:16",
+                                    "text": "That is the next phase of the SAC model."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:15:19",
+                                    "text": "We believe adding a durable cash flow engine is critical to that evolution."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:15:28",
+                                    "text": "It allows us to grow our ETH position in a more sustainable way and reduces reliance on external capital."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:15:37",
+                                    "text": "M&A is part of that strategy."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:15:43",
+                                    "text": "We are actively evaluating opportunities to acquire or build operating businesses that align with our framework and can generate consistent returns."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:15:56",
+                                    "text": "We're focused on assets we understand."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:16:00",
+                                    "text": "We will prioritize long-term value creation over speed."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:16:05",
+                                    "text": "Importantly, we also have flexibility that many others do not."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:16:13",
+                                    "text": "Our ownership in WhiteFiber is a high-quality, liquid asset that provides flexibility as we scale the business."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:16:22",
+                                    "text": "It supports growth without relying on dilutive capital and gives us exposure to AI infrastructure alongside our Ethereum strategy."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:16:34",
+                                    "text": "At the same time, we remain fully aligned with WhiteFiber's long-term success."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:16:39",
+                                    "text": "As we've said, we do not intend to monetize that position in 2026."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:16:44",
+                                    "text": "The goal is simple."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:16:48",
+                                    "text": "Build a business that generates cash, deploy that capital into high-conviction assets like Ethereum, and continue compounding value per share over time."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:17:01",
+                                    "text": "We have evolved the business significantly over the past year, and we expect that evolution to continue."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:17:09",
+                                    "text": "We have operated through multiple market cycles, and our focus remains always on discipline, execution, and long-term value creation."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:17:22",
+                                    "text": "With that, operator, we can open the line for questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:17:26",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:17:26",
+                                    "text": "Nick Giles, B. Riley Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nickgiles",
+                            "segments": [
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:17:31",
+                                    "text": "Good morning, guys."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:17:34",
+                                    "text": "Appreciate the update."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:17:37",
+                                    "text": "Sam, I'm intrigued to hear that M&A may be of increased focus."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:18:03",
+                                    "text": "Can you just give us a sense for what that could entail?"
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:18:07",
+                                    "text": "Would potential targets be other DATCOs that may have a lower MNAV than yours?"
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:18:13",
+                                    "text": "Kind of what would be the rough break we should be thinking about?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:18:16",
+                                    "text": "No."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:18:17",
+                                    "text": "It would not be other DATs."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:18:20",
+                                    "text": "It would be a business that is generating cash or is on its way to generating cash, so we can deploy that capital and invest it into Ethereum."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:18:33",
+                                    "text": "We think that's the better way."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:18:35",
+                                    "text": "In some ways, we have that already, but we're sunsetting a business, which is Bitcoin mining, so that is generating cash."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:18:43",
+                                    "text": "That's another differentiator that other DATCOs don't have, but that is not a business of the future, Bitcoin mining."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:18:52",
+                                    "text": "And we've known that for a long time."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:18:54",
+                                    "text": "In fact, we're the first ones, or one of the first ones, to announce that publicly."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:18:58",
+                                    "text": "So we are looking -- we are actively in the market right now, quite active, looking at M&A opportunities."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:19:05",
+                                    "text": "They could be crypto-adjacent businesses aligned with Ethereum, aligned even potentially with agentic AI that has an intersection with Ethereum."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:19:18",
+                                    "text": "There is an intersection between agentic AI and Ethereum."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:19:21",
+                                    "text": "And so if we can find a business that has a very clear path towards cash flow related to those workstreams, those two sectors, we are very, very much interested."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:19:35",
+                                    "text": "And so we've been actively in the market."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:19:37",
+                                    "text": "We've already spoken to many candidates, actually."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:19:41",
+                                    "text": "You got to kiss a lot of toads before you find that prince or princess."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:19:46",
+                                    "text": "And so, in our case, it's a matter of time when we find it."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:19:51",
+                                    "text": "We have been very successful in M&A in the past, and that being for WhiteFiber when we acquired any of them, but that's for WhiteFiber."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:20:00",
+                                    "text": "Today is about Bit Digital, and we intend to make a successful acquisition as we've done for WhiteFiber, but this time for Bit Digital."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nickgiles",
+                            "segments": [
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:20:10",
+                                    "text": "Sam, that's super helpful."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:20:11",
+                                    "text": "That's exactly what I was looking for."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:20:14",
+                                    "text": "My second question was just, can you speak to some of the trends you're seeing across the Ethereum network?"
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:20:20",
+                                    "text": "I think in the past you've spoken about stablecoins being built on top and number of developers that are using the Ethereum network, just anything you're seeing out there that's kind of away from the price pressures that we see on our screen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:20:40",
+                                    "text": "Yeah, I mean, with respect to the price pressures, it's difficult to avoid talking about that."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:20:44",
+                                    "text": "I think there's been a lot of macro movements."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:20:46",
+                                    "text": "I think two things happened with respect to price pressure."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:20:51",
+                                    "text": "I know you're not asking about that, but I do want to make a comment about it."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:20:54",
+                                    "text": "I think there was a rotation into gold."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:20:56",
+                                    "text": "We're now seeing that rotation out of gold and coming back into crypto."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:21:00",
+                                    "text": "I also think that there is obviously macro pressure such as the war that's happening that's caused a darker mood, but that is coming to an end."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:21:13",
+                                    "text": "So I think those price pressures were not helpful, the movement towards gold and the war, but we're surfacing out of those two trends and now coming back into crypto."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:21:24",
+                                    "text": "So I'm glad to see that happen."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:21:26",
+                                    "text": "But with respect to Ethereum and the blockchain itself, I think it was Jamie Dimon that said the era of experimentation is now over."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:21:34",
+                                    "text": "Let's start using these technologies."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:21:37",
+                                    "text": "And I fully agree with that comment."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:21:41",
+                                    "text": "The era of sandboxing this technology, the era of experimenting is over, and it's just the old world is now just changing, especially with AI."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:21:54",
+                                    "text": "People are seeing that you just can't hold things together in the old way."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:21:58",
+                                    "text": "And so all these intermediaries and all these -- it can be all streamlined through blockchain and agentic AI, and I think we're really living in an era where that old world is breaking down quite rapidly now, the two battering rams being blockchain and then AI."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:22:19",
+                                    "text": "And so it's bound to happen."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:22:23",
+                                    "text": "It's not if, it's when."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:22:24",
+                                    "text": "And I agree with the sentiment that the era of experimentation is over."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:22:29",
+                                    "text": "Let's get out of the sandbox."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:22:31",
+                                    "text": "The regulations are becoming more clear, and we should be seeing more of a golden age in Ethereum, and I think it's going to be Ethereum in particular because it doesn't have any downtime, and I don't think institutions can deal with a protocol that has uptime issues."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nickgiles",
+                            "segments": [
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:23:02",
+                                    "text": "I really appreciate it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:23:07",
+                                    "text": "George Sutton, Craig Hallum."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "georgesutton",
+                            "segments": [
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:23:09",
+                                    "text": "So could you just walk a little in more detail around your recipe that you mentioned, the things that you are contemplating relative to building that ETH per share?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:23:23",
+                                    "text": "Yeah, I mean, we have a pretty unique recipe."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:23:26",
+                                    "text": "A lot of people classify us as a DAT."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:23:28",
+                                    "text": "That's a sub-strategy that we have."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:23:33",
+                                    "text": "We're very different."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:23:34",
+                                    "text": "If you look at our peers, we have, believe it or not, a profitable Bitcoin mining business that, of course, we are sunsetting."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:23:41",
+                                    "text": "We have a 70% majority stake in WhiteFiber."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:23:49",
+                                    "text": "And WhiteFiber isn't the topic of the conversation today, but I mean, just there's obviously a lot of misprice."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:23:56",
+                                    "text": "I can't comment on the price of particular stocks, but I can comment certain facts that, for example, WhiteFiber has an $865 million contract and has a hyperscaler that is attached to the end of that contract with respect to its North Carolina site."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:24:15",
+                                    "text": "Again, this is about Bit Digital, but my point is, there aren't many companies that are positioned to have an infrastructure investment in the digital space, that being Ethereum, that we have an investment at a real business with incredible contracts attached to it with respect to WhiteFiber."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:24:38",
+                                    "text": "We have, oh, by the way, an ongoing business with Bitcoin mining that we are sunsetting, but there are revenues, it's still profitable, and now we are in the market very actively in M&A."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:24:51",
+                                    "text": "And what we want to do with that business is take the cash flow from that business and create a flywheel that we take the money from that business, and it has to be a high-growth business, and pour that into Ethereum."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:25:04",
+                                    "text": "And by the way, we also have a non-dilutive source of capital through WhiteFiber in the future."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:25:11",
+                                    "text": "So if you take -- if you have a source of capital, all these levers that other DATs don't have, the WhiteFiber lever, the business that we intend to acquire in the future with its cash flow, these are real businesses, and we take that and we pour that into buying Ethereum."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:25:30",
+                                    "text": "We think that is the way forward instead of just being a shell company that you just shove a bunch of Ethereum on and you're just basically doing that, which we don't think is really the best way forward."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:25:43",
+                                    "text": "And I think it's also highly dilutive."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:25:46",
+                                    "text": "You need different levers."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "georgesutton",
+                            "segments": [
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:25:50",
+                                    "text": "I understand."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:25:51",
+                                    "text": "So that's the recipe?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "georgesutton",
+                            "segments": [
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:25:53",
+                                    "text": "Just on the agentic AI that you mentioned this morning relative to Ethereum, I believe the last number was something like 11,000 agents operating through 402 protocols."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:26:07",
+                                    "text": "Can you just give us a picture of how well positioned ETH is versus other blockchains relative to the agentic AI token side?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:26:18",
+                                    "text": "Can you rephrase that question?"
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:26:20",
+                                    "text": "Are you asking basically what's the intersection between agentic AI and -- well, it has a lot to do with identification, but I'm not sure that's your question."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:26:29",
+                                    "text": "Are you asking about the activity?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "georgesutton",
+                            "segments": [
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:26:32",
+                                    "text": "Well, you mentioned for the first time today that you're contemplating an agentic AI-related acquisition, and"
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:26:41",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:26:41",
+                                    "text": "It's definitely one of the -- just to be clear, it's a possibility."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:26:47",
+                                    "text": "It's something we're looking into where we've always called out the trends before they happen in the mainstream."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:26:54",
+                                    "text": "And we were the first DAT, basically."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:26:57",
+                                    "text": "We got out of Bitcoin mining."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:26:59",
+                                    "text": "We're the first ones."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:27:00",
+                                    "text": "We did the AI infrastructure company."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:27:02",
+                                    "text": "We believe that agentic AI is a huge future."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:27:07",
+                                    "text": "And what we're interested in are businesses, blockchain businesses, that have an intersection with agentic AI."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:27:13",
+                                    "text": "We think the agentic AI economy is going to blow up in a major way, and we want to participate in the agentic economy."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:27:23",
+                                    "text": "That's our thesis."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "georgesutton",
+                            "segments": [
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:27:24",
+                                    "text": "I understand."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:27:26",
+                                    "text": "Just one other quick question with respect to the Clarity Act."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:27:29",
+                                    "text": "I'm just curious your thoughts on that, your thoughts on likelihood of that getting through, and as it's currently constructed, how do you think it would influence the ETH assets that you own?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:27:42",
+                                    "text": "This is almost more of a political question."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:27:45",
+                                    "text": "I'm happy to go there."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:27:46",
+                                    "text": "So I think that there are going to be, I think the November elections are very much in play, and whoever controls Congress is going to have obviously some influence on whether certain legislation gets passed."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:28:00",
+                                    "text": "I think the Democrats have a choice to make."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:28:04",
+                                    "text": "If they're going to try to weaponize technology like they did in the last election, that's going to be very problematic."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:28:11",
+                                    "text": "I hope that they've learned their lesson, and I hope that they do not go the way of Elizabeth Warren, and they're more enlightened in their posture toward new technologies like blockchain."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:28:22",
+                                    "text": "And if they do that, if the Democrats have learned their lesson from the last election cycle, then I do believe that the Clarity Act will have a chance to pass."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:28:32",
+                                    "text": "It all depends on political parties not weaponizing and politicizing technologies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "georgesutton",
+                            "segments": [
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:28:42",
+                                    "text": "Thanks for your thoughts."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:28:43",
+                                    "text": "Kevin Dede, HC Wainwright."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevindede",
+                            "segments": [
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:28:54",
+                                    "text": "Would you mind digging in a little bit on the Ethereum yield strategy you're considering?"
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:29:09",
+                                    "text": "I know at one point you had Wrapped ETH or Liquid ETH."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:29:12",
+                                    "text": "I'm wondering if you're considering lending or borrowing on Aave."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:29:18",
+                                    "text": "What sort of DeFi applications or initiatives might you consider in building your Ethereum returns?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:29:29",
+                                    "text": "I'd love to pass that question over to our CFO, Erke."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "erkehuang",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:29:37",
+                                    "text": "Hi, Kevin."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:29:38",
+                                    "text": "So far, the majority of our ETH has stayed native."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:29:45",
+                                    "text": "And in the past, we had explored restaking, liquid staking, and all those strategies."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:29:53",
+                                    "text": "But to make it very simple, majority is native."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:30:01",
+                                    "text": "And we are exploring some strategies around enhancing the return."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:30:09",
+                                    "text": "But so far, we think native staking provides the most, I would say, way justified returns until we see other opportunities we might pursue."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:30:26",
+                                    "text": "That's the strategy right now."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevindede",
+                            "segments": [
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:30:30",
+                                    "text": "The press release, Erke, the press release talked to 89% of your balance staked."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:30:38",
+                                    "text": "Are you running all of that staking on your own validator nodes?"
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:30:43",
+                                    "text": "And what would it take for you to go to a full 100% staking?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "erkehuang",
+                            "segments": [
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:30:52",
+                                    "text": "Yeah, we worked with Figment for native staking."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:30:57",
+                                    "text": "That's through the partnerships, and they run a lot for us."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:31:02",
+                                    "text": "And with respect to the 10%, that's with our third-party fund managers."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:31:11",
+                                    "text": "We deploy with them."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:31:13",
+                                    "text": "That's generating about 3% to 4%, which is higher than a 3% native staking reward, working with a number of external fund managers to get the enhanced yield."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:31:32",
+                                    "text": "And our target is to increase that, let's say, from 10% to 20%, but really it depends on what the strategies are and what the size of the strategy that would allow to generate such returns from the market, especially on the risks associated with deploying those strategies."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:31:58",
+                                    "text": "So we're super careful about working and selective, working with different counterparties."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevindede",
+                            "segments": [
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:32:08",
+                                    "text": "You nipped my last question in the bud on counterparty risk."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:32:12",
+                                    "text": "So I'll flip over to Sam."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:32:14",
+                                    "text": "A lot of discussion on M&A activity."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:32:18",
+                                    "text": "Can you offer a timeline?"
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:32:20",
+                                    "text": "Is this something you hope to close before the end of the year?"
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:32:23",
+                                    "text": "I know you want to keep it -- you want to keep yourselves open and not hold yourself to any obligation, but you just kind of give us something to look forward to."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:32:33",
+                                    "text": "Appreciate it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:32:35",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:32:35",
+                                    "text": "I mean, the last time I spoke about timeline, I got into some hot water, so I want to make sure I don't discuss timelines too aggressively, and I don't want to be optimistic."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:32:44",
+                                    "text": "I prefer to be much more conservative when it comes to timelines, but I could tell you what is happening."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:32:49",
+                                    "text": "We've been on calls with M&A candidates for the past couple of months since early this year."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:32:57",
+                                    "text": "In fact, we started that process, yeah, I think early January."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:33:02",
+                                    "text": "And it's a long process because, frankly, there's a lot of trash out there."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:33:07",
+                                    "text": "So we want to make sure that we buy a business we really love and is aligned with our philosophy and the future."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:33:17",
+                                    "text": "And we don't want to buy some sort of impaired business or some business where it's just not for us."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:33:25",
+                                    "text": "So in terms of when that'll happen, I can't give you a timeline, although I do hope for it to happen."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:33:34",
+                                    "text": "I believe, don't hold me to it, that'll happen this year."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:33:39",
+                                    "text": "But I want to make sure, I want to make it clear that it's more important that we do the right acquisition, and we don't rush anything and buy the wrong business because that will end in tears for everybody."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:33:55",
+                                    "text": "So we have to be really careful on who we acquire."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:33:58",
+                                    "text": "And we have a very -- we have a fantastic track record in M&A, and we intend to use that talent in spotting the right acquisition candidate to provide and leave some value for BTBT."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevindede",
+                            "segments": [
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:34:16",
+                                    "text": "Yeah, so, Sam, on that topic of being careful and in the due diligence process, do you think you need to supplement your headcount in analyzing where you think agentic AI software development is and how legitimate the targets you're looking at are?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:34:39",
+                                    "text": "Yeah, I mean, again, it could be agentic AI."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:34:41",
+                                    "text": "It could be more of an ETH-adjacent play."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:34:44",
+                                    "text": "We're still looking at the various candidates."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:34:46",
+                                    "text": "But if your question is, just to be clear, if we're to acquire that company, they will have headcount."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:34:54",
+                                    "text": "So that headcount will automatically increase when we acquire X."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevindede",
+                            "segments": [
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:34:59",
+                                    "text": "Yeah, no, I understand that."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:35:01",
+                                    "text": "Yeah, I understand that, Sam."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:35:02",
+                                    "text": "I was just wondering if you think you need new people now to help you in the review process?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:35:08",
+                                    "text": "Yeah, I mean, we are going through -- we are."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:35:11",
+                                    "text": "There is actually an active process going on in hiring a headcount that is going to be looking at this, although we have a number of executives looking at this very closely as well."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:35:33",
+                                    "text": "All the candidates, all the M&A candidates that we have been speaking with, we're all -- there's a bunch of us on the call, and we are screening people out, and some there have been some interesting candidates, by the way, and those conversations continue."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:35:47",
+                                    "text": "But to answer your question directly, Kevin, we are hiring another person to help with the due diligence process of all this."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:35:54",
+                                    "text": "And of course, once we figure out our top three candidates, we'll have to go through a more even deeper dive process, and then we'll be hiring the bankers, the lawyers, and so on."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "kevindede",
+                            "segments": [
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:36:10",
+                                    "text": "Perfect."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:36:10",
+                                    "text": "Perfect."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:36:11",
+                                    "text": "Thank you so much, Sam."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:36:12",
+                                    "text": "Appreciate all the color."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:36:18",
+                                    "text": "Mike Grondahl, Northland Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelgrondahl",
+                            "segments": [
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:36:27",
+                                    "text": "Hey, guys."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:36:28",
+                                    "text": "Another question on the acquisitions you're looking at for BTBT."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:36:33",
+                                    "text": "It sounds like you're looking to buy an acquisition that generates cash."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:36:40",
+                                    "text": "Can you talk a little bit about the size of acquisition and how you would finance it?"
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:36:49",
+                                    "text": "And then secondly, if we could get kind of an update on the financing for WhiteFiber, that would be great."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:36:58",
+                                    "text": "So the financing for WhiteFiber, that was -- We did do the WhiteFiber earnings call the other day, and I believe that script and the audio recording of that is posted on our website."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:37:12",
+                                    "text": "We'll have that sent to you."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:37:14",
+                                    "text": "So it's a much longer conversation, although it's an exciting one for WhiteFiber with respect to financing."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:37:24",
+                                    "text": "And going back to your first question, with respect to the sizing, it depends on the candidate."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:37:31",
+                                    "text": "It depends on -- of course, we do still have a balance sheet, and perhaps there are ways to finance it off the balance sheet, but I think we do have a healthy balance sheet still, and we'll be using that to acquire the candidate we will have in mind as part of our overall strategy for Bit Digital."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:37:51",
+                                    "text": "And again, I want to remind everybody on this call that no one is doing these things."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:37:56",
+                                    "text": "I just see DATs just pressing the button, having one lever, and I don't think that's the way to go."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:38:04",
+                                    "text": "Even Strategy this week stops doing that."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:38:08",
+                                    "text": "It's not -- it's kind of a dumb strategy to just buy the digital asset and that's it."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:38:13",
+                                    "text": "I mean, what kind of headcount do you need for that strategy?"
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:38:15",
+                                    "text": "Not many people."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:38:17",
+                                    "text": "So we're trying to put some intellectual heft and differentiate ourselves."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:38:22",
+                                    "text": "And we've done that so far with our exposure to AI infrastructure."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:38:27",
+                                    "text": "We've done that."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:38:29",
+                                    "text": "We already have a Bitcoin mining business that continues to throw cash."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:38:33",
+                                    "text": "And we're buying ETH not at any price."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:38:38",
+                                    "text": "And so now, with respect to acquiring a business that's throwing off cash or has a promising path towards throwing off lucrative cash, that's going to be an additional lever for us to buy Ethereum in a non-dilutive manner, which I think is the way forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:39:05",
+                                    "text": "And sir, do you have any further questions?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelgrondahl",
+                            "segments": [
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:39:09",
+                                    "text": "No."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:39:11",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:39:12",
+                                    "text": "And at this time, there are no further questions."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "samtabar",
+                            "segments": [
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:39:17",
+                                    "text": "Thank you, everybody."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:39:17",
+                                    "text": "Thank you very much for attending this call and listening to us."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:39:22",
+                                    "text": "We really look forward to the future and how we'll continue to differentiate ourselves."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:39:28",
+                                    "text": "And we're really excited by it."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:39:29",
+                                    "text": "So we look forward to the next quarterly call."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:39:31",
+                                    "text": "And thank you very much for today."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:39:36",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:39:37",
+                                    "text": "That does conclude today's conference."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:39:38",
+                                    "text": "We do thank you for your participation."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:39:41",
+                                    "text": "Have an excellent day."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

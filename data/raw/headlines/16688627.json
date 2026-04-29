@@ -1,0 +1,64 @@
+{
+    "EventId": 16688627,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Parsons Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-14T16:40:31.260000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "B01BE1CF-C085-4C81-81A8-0A18DCBD49E8",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Parsons Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PSN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "09DCFF0C-3A84-44E3-87E9-031FAA551191"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-14T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "36866846-6474-469E-A4B7-D32FD8244E55"
+    },
+    "Transcript": {
+        "TranscriptId": "AEF66124-AA46-49A6-8154-9AE3DD8A5DAA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

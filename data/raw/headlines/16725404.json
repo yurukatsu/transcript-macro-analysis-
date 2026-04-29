@@ -1,0 +1,71 @@
+{
+    "EventId": 16725404,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2026 Lakeland Industries Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-17T00:31:51.753000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Lakeland Industries Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LAKE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774079208",
+        "Password": "13758334",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8B2B28FF-156A-402C-860E-86936991500D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "24D0B8B2-1964-4437-AFC8-4752CD60773C"
+    },
+    "Transcript": {
+        "TranscriptId": "AED966EE-1DEA-492F-9A1D-49C0584C6BAF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16712069,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Simmons First National Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T07:24:04.407000",
+    "Duration": {
+        "StartDateTime": "2026-04-17T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-17T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Simmons First National Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SFNC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8444812779 ",
+        "Password": "10207627",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5FBB2599-EB85-4459-9144-EC7EE707DAA7"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-18T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "52BD4F41-5BB1-4D7C-95C0-50B361D5914F"
+    },
+    "Transcript": {
+        "TranscriptId": "A64A7177-8C0C-488E-BB83-2AE0FA9D9E9B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

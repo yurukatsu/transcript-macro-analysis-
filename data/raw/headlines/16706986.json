@@ -1,0 +1,64 @@
+{
+    "EventId": 16706986,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Primo Brands Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T17:40:23.353000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "E38B4AB7-2CC6-469C-AFB3-E267EAA25B87",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Primo Brands Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PRMB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "399CFF6C-57CE-4601-999A-FC9F7455F364"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CE8938B3-A219-4227-BFC1-8DC3081F7806"
+    },
+    "Transcript": {
+        "TranscriptId": "BA729259-928D-4F70-85DD-08251301C197",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

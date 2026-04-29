@@ -1,0 +1,71 @@
+{
+    "EventId": 16704635,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Home BancShares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-18T01:28:45.403000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Home BancShares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HOMB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T18:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "493634",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E0FEE525-4AFC-4CA0-8E68-E911DC0CA88F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5092CBA0-7D8C-4DD0-A9FD-DD1F091E9EE5"
+    },
+    "Transcript": {
+        "TranscriptId": "FEFC006D-E929-4817-B258-F0DBAB6E93D9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

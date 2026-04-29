@@ -1,0 +1,60 @@
+{
+    "EventId": 16703287,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "LCNB Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T15:53:25.097000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "LCNB Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LCNB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3D62F197-5D85-4036-A189-0221B69C755B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-27T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "69A22A06-DA24-411C-930E-70C637E3DBDA"
+    },
+    "Transcript": {
+        "TranscriptId": "17A91E6F-3B8B-4347-A9F1-6562190530FB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

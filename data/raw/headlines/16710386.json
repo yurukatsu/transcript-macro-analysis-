@@ -1,0 +1,64 @@
+{
+    "EventId": 16710386,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Exelon Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T15:35:52.357000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "43BA7825-F5BD-48C1-B8EC-5C1AB046DAE3",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Exelon Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "EXC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "16220643-98AD-4685-B0D7-F4ED31D3A364"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F77E3A40-C05F-4E6A-8415-1DA0C524F5D2"
+    },
+    "Transcript": {
+        "TranscriptId": "A0093565-CF47-4EA4-8147-6BCEC7432658",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

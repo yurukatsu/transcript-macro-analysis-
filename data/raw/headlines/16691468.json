@@ -1,0 +1,64 @@
+{
+    "EventId": 16691468,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Celanese Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T19:30:47.143000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "379D9A79-9BFD-434A-A918-79CC477D3BA5",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Celanese Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CE.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AB23B3E0-8FE4-4921-9401-C76770A5D6B2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F98D2A84-FAB9-4199-8294-82C0335E28EA"
+    },
+    "Transcript": {
+        "TranscriptId": "AE401A4D-7713-4798-A227-7BC0F99E6179",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

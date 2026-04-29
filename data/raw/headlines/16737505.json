@@ -1,0 +1,71 @@
+{
+    "EventId": 16737505,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Acme United Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T12:16:33.763000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Acme United Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ACU.A"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774070784",
+        "Password": "13759878",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1F700D7D-5367-49CC-AC78-6419EE845DC3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8CA41D8E-AE60-4FD3-9D73-BF6CAAB6A28D"
+    },
+    "Transcript": {
+        "TranscriptId": "26361C6F-AFE4-4C16-8A85-5B934261A015",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

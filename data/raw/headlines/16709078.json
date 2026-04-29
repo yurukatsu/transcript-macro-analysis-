@@ -1,0 +1,71 @@
+{
+    "EventId": 16709078,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Civista Bancshares Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T18:51:40.163000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Civista Bancshares Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CIVB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T17:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8008368184",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EF5C4492-EE16-4A7A-800F-BAE22947E440"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "09B9A68B-FE2B-4246-BAC0-DF8305965C6D"
+    },
+    "Transcript": {
+        "TranscriptId": "EA776B24-87D5-43DF-867B-90E4CA18EE68",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

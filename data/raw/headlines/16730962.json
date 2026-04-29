@@ -1,0 +1,71 @@
+{
+    "EventId": 16730962,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Preferred Bank Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T21:22:54.237000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Preferred Bank",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PFBC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T18:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8448263037",
+        "Password": "Preferred Bank",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F62152E3-C237-47BF-B5D2-C1C993C169D4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B65AD41D-8DF3-451D-9643-C3901EEE0F97"
+    },
+    "Transcript": {
+        "TranscriptId": "2FD117C6-342D-4798-B59E-62F009909883",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

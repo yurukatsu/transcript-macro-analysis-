@@ -1,0 +1,64 @@
+{
+    "EventId": 16714243,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Abbott Laboratories Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T22:00:31.927000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "CE9B597E-BF8B-4C75-A5A2-45A10CF995EC",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Abbott Laboratories",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ABT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C98A4AAA-D983-4DA6-8293-69118A3DDE3C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "800EE407-4C35-47F0-B062-25E509A62F85"
+    },
+    "Transcript": {
+        "TranscriptId": "5A4C0A59-63B9-4DB9-8E1F-D4C2E26A6507",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

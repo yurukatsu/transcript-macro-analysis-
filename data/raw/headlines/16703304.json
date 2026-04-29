@@ -1,0 +1,60 @@
+{
+    "EventId": 16703304,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Silvaco Group Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T20:58:53.650000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Silvaco Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SVCO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A1F6CA82-AA1A-43F6-B85E-8E838B161C1F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "515E33B4-A47E-4C7B-A327-E24440511EF6"
+    },
+    "Transcript": {
+        "TranscriptId": "C76F44C6-9D43-48BF-BBBF-8C1FBE221A77",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16727748,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Primis Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T18:13:39.310000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Primis Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FRST.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883303573",
+        "Password": "4440924",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "87493F07-779D-4052-926A-4B8E7FBED0EE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C8D68A4A-3D81-4BA0-A952-E28335FE1350"
+    },
+    "Transcript": {
+        "TranscriptId": "B963B70C-65A6-45ED-B88B-74B4B0E51A70",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

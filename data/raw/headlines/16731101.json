@@ -1,0 +1,59 @@
+{
+    "EventId": 16731101,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 National Bank Holdings Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T18:01:03",
+    "Duration": {
+        "StartDateTime": "2026-04-22T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "National Bank Holdings Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NBHC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8003306710",
+        "Password": "5153785 ",
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A7B03C49-AA43-457D-B9F9-568DA46C9E65"
+    },
+    "Transcript": {
+        "TranscriptId": "0F920AB2-E084-46D1-8177-A830F268B6D1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

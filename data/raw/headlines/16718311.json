@@ -1,0 +1,71 @@
+{
+    "EventId": 16718311,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Financial Institutions Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T17:15:08.550000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Financial Institutions Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FISI.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334701428",
+        "Password": "416712",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FFB968EC-4AFF-42B5-9CA7-6C72EA0E073E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6330130F-7F64-4A06-BE08-233CF50CB7BA"
+    },
+    "Transcript": {
+        "TranscriptId": "3E349A06-D004-448E-9040-70F49417EA62",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

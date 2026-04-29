@@ -1,0 +1,75 @@
+{
+    "EventId": 16710045,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Danaher Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-25T13:33:29.830000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "97DCEC09-7B08-4EFD-A6D3-56487F8FDE83",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Danaher Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DHR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8002676316",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "91459DF3-C4A1-44CC-B0E1-BF0D8634CF4B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FABE0249-4D8C-4081-88C5-8E9F888F7C4F"
+    },
+    "Transcript": {
+        "TranscriptId": "E25A94DF-47CA-477F-A684-70B18A531BD7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

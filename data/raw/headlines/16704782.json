@@ -1,0 +1,60 @@
+{
+    "EventId": 16704782,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Trustmark Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T18:40:54.557000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Trustmark Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TRMK.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4B83929E-0C8C-4914-8096-872A7182CF08"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3A4CE1AE-0B49-410C-AD2F-71CC51041A30"
+    },
+    "Transcript": {
+        "TranscriptId": "85F11040-27B8-4839-9E07-FDB289FF3DD0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

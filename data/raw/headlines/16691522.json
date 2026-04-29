@@ -1,0 +1,64 @@
+{
+    "EventId": 16691522,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Moody's Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-15T15:59:03.780000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "98C47B62-8DBD-49B4-BD99-F46429043E0E",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Moody's Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MCO.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "44C9E96C-8389-495B-9ACD-6B5360D0EE24"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-14T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7B9616C7-F43A-4D41-9423-B6B7936633C1"
+    },
+    "Transcript": {
+        "TranscriptId": "3183B3B6-22E2-403B-B510-4016FB112AE3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

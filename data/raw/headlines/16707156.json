@@ -1,0 +1,60 @@
+{
+    "EventId": 16707156,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Udemy Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T16:59:40.190000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Udemy Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UDMY.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AFD0DB0F-AA86-4252-B5BA-BA160D1ED72A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-09T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C15D969C-E8F3-46C5-BEDC-27AC4340B9EA"
+    },
+    "Transcript": {
+        "TranscriptId": "317E27D7-0DEC-4C1E-BD1E-13F7D9DECB68",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

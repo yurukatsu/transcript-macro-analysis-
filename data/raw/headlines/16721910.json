@@ -1,0 +1,64 @@
+{
+    "EventId": 16721910,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 ManpowerGroup Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T21:40:49.163000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "6D447755-7D72-43B7-A67C-4538D932006A",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "ManpowerGroup Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MAN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AC808EAF-6064-4973-9368-A87C6C77EEB6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "571B8219-FC26-49CD-AF1A-5D6853EB2EE4"
+    },
+    "Transcript": {
+        "TranscriptId": "216A2F05-093A-4B6E-80D3-91B6B51AAA1C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

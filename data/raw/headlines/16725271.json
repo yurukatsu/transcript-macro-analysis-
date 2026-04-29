@@ -1,0 +1,60 @@
+{
+    "EventId": 16725271,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Streamex Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T02:57:57.603000",
+    "Duration": {
+        "StartDateTime": "2026-04-08T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-08T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Streamex Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "STEX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-08T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7575560E-A01C-43DD-A5E1-950E42F1302F"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-09T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0640A397-EAE2-4900-A4F5-C818229F553E"
+    },
+    "Transcript": {
+        "TranscriptId": "62E51A92-D621-478D-9238-A112BB2228C7",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

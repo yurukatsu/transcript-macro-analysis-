@@ -1,0 +1,71 @@
+{
+    "EventId": 16724366,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Ameris Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T15:21:06.530000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Ameris Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ABCB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8444812939",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E164D797-1051-41DB-AF40-538B24F85FB0"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "29A7A196-2103-499C-99B8-ECB39F0ED690"
+    },
+    "Transcript": {
+        "TranscriptId": "5ECAB339-408B-4138-97BE-A5CDB82AFD3B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

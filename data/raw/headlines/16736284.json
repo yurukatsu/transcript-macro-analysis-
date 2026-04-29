@@ -1,0 +1,60 @@
+{
+    "EventId": 16736284,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "MeiraGTx Holdings PLC KOL Event",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T18:26:16.163000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "MeiraGTx Holdings PLC",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MGTX.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FDEC31D8-BB12-40B2-8EFE-7B5CC8C20F0D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1459170E-87B5-4E0B-9FA0-4B4392AD0E60"
+    },
+    "Transcript": {
+        "TranscriptId": "67E826D0-CD9F-472F-904F-28AE2FD05CFE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

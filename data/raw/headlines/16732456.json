@@ -1,0 +1,60 @@
+{
+    "EventId": 16732456,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 WSFS Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T19:11:40.337000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "WSFS Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WSFS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4B3EC096-D196-4BCA-8882-A20B5F4C7BC6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D69B0F41-421C-49F5-AA04-73433D59D057"
+    },
+    "Transcript": {
+        "TranscriptId": "1F887042-F0A0-4B0E-AA9C-3A5AB7446851",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

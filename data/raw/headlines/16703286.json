@@ -1,0 +1,64 @@
+{
+    "EventId": 16703286,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "New York Times Co Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T18:15:50.980000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "02605B2F-E20D-427C-9DD7-1FC8FDC8AE22",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "New York Times Co",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NYT.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F19A3654-F8DB-4259-B033-AD0C41B02BCE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F5FB2710-E1DB-4316-BE85-7434B8318FDC"
+    },
+    "Transcript": {
+        "TranscriptId": "CF87263F-FF46-4DEC-AEBE-C1DB85752026",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

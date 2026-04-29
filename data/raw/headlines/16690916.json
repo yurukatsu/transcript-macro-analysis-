@@ -1,0 +1,60 @@
+{
+    "EventId": 16690916,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "H.B. Fuller Company Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T16:36:44.620000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "H.B. Fuller Company",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FUL.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0F0790F4-0F73-45DE-BA69-571A4EF5EEBA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6EA598E3-C609-486E-9E3E-55A797A3D6DA"
+    },
+    "Transcript": {
+        "TranscriptId": "B6EA85FE-6270-4E13-98DA-B47CC8B4C83B",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

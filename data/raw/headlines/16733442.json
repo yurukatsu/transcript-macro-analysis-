@@ -1,0 +1,71 @@
+{
+    "EventId": 16733442,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Full Year 2025 Marti Technologies Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-25T13:01:31.660000",
+    "Duration": {
+        "StartDateTime": "2026-04-13T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-13T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Marti Technologies Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MRT.A"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-13T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774853103",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-13T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "97A5E372-9D69-4A20-8043-534321897157"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-14T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5301D879-8023-44DD-9D0F-A3E233240243"
+    },
+    "Transcript": {
+        "TranscriptId": "DF270C26-2A4D-4B0B-A770-4CA453FC651D",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

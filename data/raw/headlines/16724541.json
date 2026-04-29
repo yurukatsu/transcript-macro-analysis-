@@ -1,0 +1,75 @@
+{
+    "EventId": 16724541,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 SouthState Bank Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T17:45:38.900000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "4E5D4165-2E3F-446D-90A0-7B9935A05FC0",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "SouthState Bank Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SSB.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883503899",
+        "Password": "4200408",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9111C0C8-FD82-4752-953E-DEEA529016AE"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EE9380AD-9C7D-447B-845B-A615C6295DF4"
+    },
+    "Transcript": {
+        "TranscriptId": "E96EE0CE-C330-4CD6-886F-2A7AAC5690C8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

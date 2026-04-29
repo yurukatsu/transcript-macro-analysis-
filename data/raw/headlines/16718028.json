@@ -1,0 +1,71 @@
+{
+    "EventId": 16718028,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Calix Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T08:58:10.337000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Calix Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CALX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774074019",
+        "Password": "13759279",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "36AF7FCC-FE3C-4AE2-9B6E-9DBA7FBF42C2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A25189BA-D9F5-4B99-B8A3-B42533D3EC70"
+    },
+    "Transcript": {
+        "TranscriptId": "A6E9F8DE-78EA-40F3-B3B7-F893D0867EDD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

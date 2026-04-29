@@ -1,0 +1,71 @@
+{
+    "EventId": 16727827,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Rush Street Interactive Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T06:21:43.183000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T22:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T22:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Rush Street Interactive Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RSI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T22:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8334615787",
+        "Password": "722298233",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-29T00:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "3049C540-DBDC-4C97-98F6-8061AC9D24AA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-29T00:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-06-01T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C3FCAD79-CF35-438F-8AFC-51E7EA5ACECA"
+    },
+    "Transcript": {
+        "TranscriptId": "2679BE9B-59C8-4918-9447-05424CA07AD8",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

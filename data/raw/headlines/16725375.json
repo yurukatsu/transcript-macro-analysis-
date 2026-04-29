@@ -1,0 +1,60 @@
+{
+    "EventId": 16725375,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "Decoy Therapeutics Inc to Participate in Virtual Investor Closing Bell Event",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-10T00:23:47.050000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T20:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T20:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Decoy Therapeutics Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DCOY.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T22:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CBD2482F-7CA7-44BD-9202-14A9188A95C6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-07-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FD9DFB36-FD77-448D-8D59-6673C2223226"
+    },
+    "Transcript": {
+        "TranscriptId": "CA18A949-2FA5-4062-A4E5-FA1EF376D7E4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

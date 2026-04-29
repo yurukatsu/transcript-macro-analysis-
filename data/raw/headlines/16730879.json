@@ -1,0 +1,60 @@
+{
+    "EventId": 16730879,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Triumph Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T08:53:36.760000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Triumph Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TFIN.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "95E19C01-DB64-4665-A7F0-AD882972A38C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2BD713B1-3BEC-448C-A0C2-E5786E488E3D"
+    },
+    "Transcript": {
+        "TranscriptId": "859C39D6-1CEF-409E-A609-A592C759B970",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

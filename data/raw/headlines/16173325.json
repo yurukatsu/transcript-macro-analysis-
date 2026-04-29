@@ -1,0 +1,64 @@
+{
+    "EventId": 16173325,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Fifth Third Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-17T17:36:37.850000",
+    "Duration": {
+        "StartDateTime": "2026-04-17T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-17T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "7040FFC2-D6DD-4AA3-B536-CEF09B585663",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Fifth Third Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FITB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F1C9C17A-834F-49C7-9212-252085FB1378"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-18T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A63043C1-8E3D-4BDE-9D52-FF1F80A39539"
+    },
+    "Transcript": {
+        "TranscriptId": "6EAB0709-E07E-483A-BD3D-B3DEDE8F1D9C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

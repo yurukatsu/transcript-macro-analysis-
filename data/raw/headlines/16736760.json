@@ -1,0 +1,64 @@
+{
+    "EventId": 16736760,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "Harley-Davidson Inc Investor Discussion HDFS",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T05:09:10.673000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T14:45:00",
+        "EndQualifier": "DateTime",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "75E0ABA9-4AB5-4B5B-8FF9-ED09DFA38634",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Harley-Davidson Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HOG.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9C9658DA-F09E-4DF8-93AA-6805C6B9F2C9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "27253150-7146-4B82-8A1B-7AFA54D25479"
+    },
+    "Transcript": {
+        "TranscriptId": "11CED559-1A9E-4A06-ACE3-A6EBE3494AAD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

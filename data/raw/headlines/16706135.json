@@ -1,0 +1,60 @@
+{
+    "EventId": 16706135,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "First Financial Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-15T15:58:52.160000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "First Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "THFF.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2C7F399F-76CB-4528-9DD3-F1CA98CC6DA4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-15T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6C2D2667-DC9B-4D09-956A-2F5404E4B13F"
+    },
+    "Transcript": {
+        "TranscriptId": "B03C1635-BC39-4B04-A779-A560CF91673A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,59 @@
+{
+    "EventId": 16694993,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 PriceSmart Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-10T15:02:04.010000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "PriceSmart Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PSMT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T16:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E4DEDA7D-3D8B-45E9-B9B8-84F6B7099CE3"
+    },
+    "Transcript": {
+        "TranscriptId": "E8BA86BD-0922-4E7B-B290-A4B66C0AFAAA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,2464 @@
+{
+    "event_id": "16721953",
+    "last_edited": "2026-04-07T19:01:53Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138929938494\nEvent Name: Dell Technologies Inc at Bank of America View from the Top CEO Series\nEvent Date: 2026-04-07T15:30:00 UTC\n\nC: Michael Dell;Dell Technologies Inc;Chairman of the Board, Chief Executive Officer\nP: Wamsi Mohan;Bofa Merrill Lynch Asset Holdings Inc;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "michaeldell": {
+                "id": "michaeldell",
+                "first_name": "Michael",
+                "last_name": "Dell",
+                "company_name": "Dell Technologies Inc",
+                "position": "Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "wamsimohan": {
+                "id": "wamsimohan",
+                "first_name": "Wamsi",
+                "last_name": "Mohan",
+                "company_name": "Bofa Merrill Lynch Asset Holdings Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:00",
+                                    "text": "Well, hello and good morning to you all."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:03",
+                                    "text": "Welcome to our View from the Top CEO Call Series."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:07",
+                                    "text": "I'm honored to welcome back Founder, Chairman, and CEO of Dell Technologies, Michael Dell, on this View from the Top Series call."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:15",
+                                    "text": "Michael's joining us again for the third time, so we're especially privileged to have him on this call."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:21",
+                                    "text": "Before we get started, I do need to mention that conflict disclosures as related to the individual companies and securities discussed on the call today can be found on the call invitation."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:30",
+                                    "text": "Additionally, this presentation contains forward-looking statements based on Dell Technologies' current expectations."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:35",
+                                    "text": "These statements involve risk and uncertainties that could cause actual results to differ materially."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:39",
+                                    "text": "Factors that could cause results to differ are discussed in Dell Technologies' periodic reports on Forms 10-K or 10-Q filed with the SEC."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:46",
+                                    "text": "Any forward-looking statements made today are based on assumptions as of today, and Dell Technologies undertakes no obligation to update them."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:00:53",
+                                    "text": "We have a lot of ground to cover over here today."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:00:55",
+                                    "text": "We're going to talk through, hopefully, a broad breadth of topics, including AI, memory, PCs, cap allocation, lots of exciting stuff to cover over here with Michael."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:03",
+                                    "text": "So as you all know, and Michael really needs no introduction, but Michael really started and founded Dell Technologies with $1,000 in 1984 at the age of 19."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:14",
+                                    "text": "He became the youngest CEO ever to earn a ranking on Fortune 500."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:18",
+                                    "text": "He's navigated many cycles, lots of portfolio changes, including the acquisition of EMC, the go-private transaction back in 2013, spinning out VMware in 2021, Perle Systems, buying and selling somewhere in there, and now re-architecting the company for the age of AI."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:38",
+                                    "text": "And beyond sort of the success in business, Michael, alongside his wife, Susan, founded the Michael & Susan Dell Foundation in '99 based on really expanding opportunity through initiatives spanning education, health, and family economic stability."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:55",
+                                    "text": "And most recently, I'm sure you've all seen, the foundation announced a $6.25 billion, that's with a B, philanthropic commitment to help seed investment accounts for 25 million US children."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:02:09",
+                                    "text": "And that was incredibly generous, Michael, and we hope many others will follow your lead here to lead this next generation to success."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:17",
+                                    "text": "That's just really incredible."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:19",
+                                    "text": "So we're really fortunate to have you here."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:22",
+                                    "text": "Welcome, Michael."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:22",
+                                    "text": "We really appreciate you taking the time to be with us here today."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:27",
+                                    "text": "Well, thank you, Wamsi."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:28",
+                                    "text": "Great to be with you."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:29",
+                                    "text": "And thank you for the kind introduction."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:02:31",
+                                    "text": "Happy to discuss all this."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:02:35",
+                                    "text": "Well, thank you so much, Michael."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:02:36",
+                                    "text": "So to get started, you have reinvented Dell from PCs and peripherals to server storage, networking, and now AI."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:02:46",
+                                    "text": "And you seem pretty all in on AI, now with revenues going to a third of the company in just three years."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:02:52",
+                                    "text": "So how do you see AI changing the tech landscape, and what do you see as Dell's opportunity here?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:02:57",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:02:59",
+                                    "text": "I think you have to step back and understand that we're shifting from calculating and computing to thinking and intelligence, which is just a fundamental change."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:03:11",
+                                    "text": "And the value of that and the opportunity for that is enormous."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:03:18",
+                                    "text": "And certainly, if you look at our AI server business, it went from $2 billion to $10 billion to $25 billion, we're expecting $50 billion this year."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:03:33",
+                                    "text": "We're still in the steep part of the S-curve adoption of the technology."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:03:39",
+                                    "text": "We have 4,000-plus customers using these AI factories."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:03:48",
+                                    "text": "And I think if you think about sort of this thinking intelligence platform, you've got $114 trillion economy."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:03:57",
+                                    "text": "If you get a little bit of productivity improvement with AI tools, it's worth an enormous amount."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:03",
+                                    "text": "And so while there's a ton of investing going on here, it's at least possible that the world is underinvesting in this, given its potential."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:04:20",
+                                    "text": "And it turns out that you need a lot of what Dell Technologies has built over 42 years in terms of infrastructure, capability, server storage, networking, and the support and services and supply chain, et cetera, to be able to deliver that."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:04:39",
+                                    "text": "And I think maybe 10% of customers, maybe 15%, sort of understand what this can do, and the rest of them are still figuring it out."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:04:54",
+                                    "text": "It takes time for all this to kind of happen in the real world."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:04:59",
+                                    "text": "I also think there are distinct phases of it."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:01",
+                                    "text": "There's kind of the tools phase, which is what most people are doing."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:07",
+                                    "text": "They're adding a tool here and there, and it helps people do their job and be more productive."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:13",
+                                    "text": "That's great."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:15",
+                                    "text": "There's a whole nother phase of this, which is really reimagining the workflows in companies."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:05:22",
+                                    "text": "And this is very, very different than tools."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:05:25",
+                                    "text": "It involves really rethinking how you get to a given outcome."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:05:35",
+                                    "text": "And in many cases, this is just a big change inside companies."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:05:41",
+                                    "text": "Again, doesn't happen quickly, not easily, but you sort of go from a 10% or 20% or 30% improvement with tools to a 10 or 20 or 30x improvement."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:05:56",
+                                    "text": "And there's certainly sightings of hundreds of x improvement in various processes and outcomes where you're just doing it very differently with agents and recursive self-improvement and all of that."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:10",
+                                    "text": "So super exciting time, and certainly, there's a lot of demand for what we do."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:18",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:19",
+                                    "text": "No, that's incredible, and so many things to touch on over there."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:06:22",
+                                    "text": "Maybe let's start with sort of the comment you made about potentially underinvesting."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:06:29",
+                                    "text": "I mean, a lot of investors are worried about hyperscaler CapEx budgets that probably exceeded anyone's forecast from two or three years ago."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:06:38",
+                                    "text": "And these companies have gone from a capital-light to capital-heavy model, which is pressuring their own cash flows at the moment."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:06:44",
+                                    "text": "So how do you see the sustainability of this CapEx cycle?"
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:06:47",
+                                    "text": "And how do you position Dell if the spending on AI was to either accelerate or decelerate?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:06:57",
+                                    "text": "Well, it's certainly not decelerating."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:07:02",
+                                    "text": "I can tell you that."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:07:05",
+                                    "text": "We took $64 billion in orders in the past year."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:07:12",
+                                    "text": "The opportunity and the pipeline keeps growing."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:07:16",
+                                    "text": "And to be clear, we're not putting it on our balance sheet."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:07:22",
+                                    "text": "We're still operating with a capital-light model."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:07:28",
+                                    "text": "But when I talked to the hyperscalers, each of them view this as an existential issue for their business."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:07:39",
+                                    "text": "And so they're all investing super aggressively."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:07:45",
+                                    "text": "And again, I sort of go back to the size of the services economy and the demand, what I can tell you is that when we deploy this infrastructure, time to first token is incredibly important because they're putting the infrastructure to work immediately and it gets consumed."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:08:09",
+                                    "text": "And so there's just a ton of demand here."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:08:13",
+                                    "text": "I still think we're in the early stages of the adoption of all this."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:08:20",
+                                    "text": "And we haven't even gotten to agents and the physical AI and recursive self-improvement."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:08:31",
+                                    "text": "And so certainly, there are going to be ups and downs here, but we feel we're well positioned."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:08:41",
+                                    "text": "I mean, we don't actually make any commitments until we have actual orders."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:08:48",
+                                    "text": "And I think we've been pretty careful in managing our capital commitments and demand supply to make sure that we're ultimately converting this into free cash flow, which is what we focus on every day."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:09:09",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:09:09",
+                                    "text": "No, that's very clear."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:09:11",
+                                    "text": "In some ways, there's this unprecedented CapEx and demand for AI data center buildout."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:09:17",
+                                    "text": "It's just creating a lot of tightness across the supply chain, whether it be from labor to cooling equipment to memory, just to mention a few."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:09:25",
+                                    "text": "So where do you see the biggest bottlenecks?"
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:09:27",
+                                    "text": "And what are some of the opportunities and risks associated with these from Dell's standpoint?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:09:34",
+                                    "text": "So we kind of love it when there's a supply chain challenge because that's kind of like -- it's kind of like the super rule for us."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:09:45",
+                                    "text": "We're ready for that."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:09:49",
+                                    "text": "So yeah, I mean, you have to understand that while you can easily identify 10 or 20 suppliers that work with Dell, there's actually thousands and thousands of them."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:10:05",
+                                    "text": "And so it's a complex thing."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:10:11",
+                                    "text": "We have built a supply chain machine and it's built on relationships."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:10:21",
+                                    "text": "Obviously, we took our guidance up a lot."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:10:23",
+                                    "text": "We have the supply for our guidance."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:10:25",
+                                    "text": "We're out looking for more supply."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:10:29",
+                                    "text": "And if you just get back to what's going on here, there is extraordinary demand growth across the industry."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:10:41",
+                                    "text": "And so you've got all sorts of constraints."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:10:45",
+                                    "text": "One way I would describe the memory issue is -- I would say memory in advanced silicon, it's kind of the 25 times 25."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:10:56",
+                                    "text": "And what do I mean by that?"
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:10:58",
+                                    "text": "So when NVIDIA came out with the H100, it had 80 gigabytes of high bandwidth memory."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:11:09",
+                                    "text": "The current part has 288 gigabytes."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:11:12",
+                                    "text": "Next year, you'll hear about parts with 1 terabyte."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:11:15",
+                                    "text": "And the year after that, you'll hear about parts with 2 terabytes."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:11:19",
+                                    "text": "So from 80 gig to 2 terabytes is 25 times more memory per accelerator."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:11:29",
+                                    "text": "And in that timeframe, you'll have about 25 times more accelerators."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:11:35",
+                                    "text": "So 25 times 25 is 625 times."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:11:39",
+                                    "text": "I know most of you are pretty good at math."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:11:42",
+                                    "text": "And it also takes about four years to build a new memory plant, assuming you don't have shells already built."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:11:53",
+                                    "text": "And if you wanted to have memory capacity in 2027, you would have made the investments in 2023."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:12:04",
+                                    "text": "Now, if we dial back the clock to 2023, you might recall it was a horrible year for semiconductors, particularly memory."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:12:15",
+                                    "text": "Micron, in particular, had negative gross margin percentage."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:12:21",
+                                    "text": "Their sales went in half from 2022 to 2023, and the industry collectively lost $40 billion."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:12:32",
+                                    "text": "A lot of them still have PTSD from that."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:12:34",
+                                    "text": "And they're like scared little puppies."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:12:40",
+                                    "text": "Some of them almost went bankrupt."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:12:42",
+                                    "text": "And so they're sort of very careful about investing."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:12:49",
+                                    "text": "And then if you go to the logic side, TSMC didn't increase its CapEx in '23 from '22, didn't increase it in '24."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:12:58",
+                                    "text": "In '25, they started to increase it, but not enough."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:13:01",
+                                    "text": "They're pretty conservative and they're sold out."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:13:05",
+                                    "text": "And so yeah, there's big supply constraints."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:13:09",
+                                    "text": "The good news is that we are not a monoline company."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:13:14",
+                                    "text": "We can sort of move wafers around across multiple product families."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:13:20",
+                                    "text": "And again, we've had relationships."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:13:23",
+                                    "text": "I mean, Jeff Clarke's relationships and my relationships with these companies go back literally to the 1980s."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:13:32",
+                                    "text": "And it turns out a lot of these companies are quite relationship oriented, particularly some of the Asian ones."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:13:42",
+                                    "text": "So we feel that the environment advances us."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:13:49",
+                                    "text": "And of course, scale -- I mean, if you look at our scale, our server and storage business is four times larger than any single competitor generally."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:14:02",
+                                    "text": "And we're larger than number two, number three, number four, all combined together."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:14:07",
+                                    "text": "And we've also gotten really good in terms of our reaction time in dealing with the changes in cost."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:14:17",
+                                    "text": "And customers also know that we have a supply chain that works."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:14:23",
+                                    "text": "Now, nobody likes it when the price goes up, but even worse is if you can't get supply."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:14:31",
+                                    "text": "And so we feel we're well positioned for this kind of environment."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:14:41",
+                                    "text": "No, that's great."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:14:42",
+                                    "text": "And yeah, you guys have demonstrated time and time again when there is supply chain disruption, you guys just somehow managed to out-navigate everyone else."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:14:51",
+                                    "text": "And that's just a testament to a very strong supply chain legacy that you've built at the company."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:14:59",
+                                    "text": "I want to come back to memory, Michael, but staying on AI."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:15:04",
+                                    "text": "Your AI revenues have just grown extremely fast, like from almost nothing to $50 billion in just a few years."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:15:11",
+                                    "text": "Most of this is Tier 2 CSPs."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:15:13",
+                                    "text": "So when you talk to Boards and CEOs, CFOs, how are they framing the ROI for AI?"
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:15:20",
+                                    "text": "And when do you see enterprises start to maybe more broadly leverage AI and start to hit an inflection point?"
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:15:29",
+                                    "text": "And really like maybe roped into that, how does this change the margin and ROIC profile for Dell as you think about those moving pieces?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:15:38",
+                                    "text": "Well, I would say we're seeing it, Wamsi."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:15:41",
+                                    "text": "I mean, there's substantial uptake in enterprise and it's continuing to grow."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:15:50",
+                                    "text": "Certainly, the margin profiles will be more attractive than the CSPs because they're smaller deals that tends to be more services and storage and networking."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:16:11",
+                                    "text": "And the lowest-cost token is the one that's generated closest to where the data is."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:16:20",
+                                    "text": "And enterprises have figured out that it's a hybrid world and these tokens are pretty expensive."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:16:30",
+                                    "text": "And again, we haven't even gotten to the whole agent activity."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:16:37",
+                                    "text": "But inference is definitely taking off."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:16:42",
+                                    "text": "And a lot of the use cases are not super complicated."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:16:49",
+                                    "text": "And a lot of the smaller models or open models work super effectively."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:16:54",
+                                    "text": "And you probably know that the open models are not that far behind, maybe six months behind, depending on who you ask."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:17:05",
+                                    "text": "And so we see robust growth in the enterprise."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:17:14",
+                                    "text": "And I think companies are going through an understanding here where I would say there's sort of different kinds of companies."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:17:28",
+                                    "text": "There's companies that have said, wow, this stuff is total game changer and we better do this or we're going to have a big problem if our competitors do it and we don't."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:17:43",
+                                    "text": "And then, there's other companies or organizations that say, well, okay, this is our budget and it doesn't really matter what's happening in the outside world, we're sticking with our budget."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:17:56",
+                                    "text": "I mean, that'll kind of work until it doesn't work."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:17:59",
+                                    "text": "But I think over time, there's going to be fewer of those if you really believe that this is a game changer."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:18:07",
+                                    "text": "And put me down for that."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:18:11",
+                                    "text": "We see it in our own organization."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:18:14",
+                                    "text": "We see it in our own productivity."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:18:17",
+                                    "text": "If you look at our own ROI, if you want to measure free cash flow per person or revenue per person or gross margin per person or however you want to measure it, there's a ton of ROI here."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:18:34",
+                                    "text": "And it's -- we're, I believe, still at the beginning of this."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:18:40",
+                                    "text": "Also, you need to think about, in the past, each of us processed data and tasks and we had projects and tasks and emails and things, and we sort of do those at human speed and we pass them off to the next person."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:19:06",
+                                    "text": "And organizations and technology that are -- in organizations are a function of what was available at the time they were established."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:19:19",
+                                    "text": "And they get updated from time to time."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:19:21",
+                                    "text": "So now, fast forward to 2027, we have these agents that are able to process all these tasks and they work way faster than humans."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:19:35",
+                                    "text": "They're way more accurate, they never sleep."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:19:38",
+                                    "text": "And so you can supervise tens or hundreds of those agents and fundamentally change the way work is done."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:19:47",
+                                    "text": "And so there's just a whole rethinking and reimagining going on inside companies, but that will happen at very different speeds."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:19:58",
+                                    "text": "Not every organization is going to be AI-pilled and just throw out everything and redo their company immediately, kind of like we are, but I think you'll see more and more of that over time."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:20:16",
+                                    "text": "And you'll see a stark contrast in the performance of companies based on the rate and pace that they do this."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:20:30",
+                                    "text": "I mean, we're kind of already seeing that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:20:34",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:20:34",
+                                    "text": "No, it seems like the deluge of sort of usage of agents is just starting now, and we're starting to explore what these agents could do."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:20:47",
+                                    "text": "And especially after OpenClaw and other recent developments, there's obviously a lot more focus on it."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:20:55",
+                                    "text": "How do you think"
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:20:55",
+                                    "text": "--?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:20:55",
+                                    "text": "Yeah, that's right."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:20:56",
+                                    "text": "We've gone from LLMs to reasoning to agents, and now, we have this recursive self-improvement."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:21:02",
+                                    "text": "And if you think it's going to end there, you would be sadly mistaken."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:21:08",
+                                    "text": "It's going to keep going."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:21:09",
+                                    "text": "And a way to think about it is we have this platform for thinking and intelligence, and you're going to see a significant number of innovations on top of that."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:21:26",
+                                    "text": "And can somebody predict exactly what those are going to be?"
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:21:32",
+                                    "text": "Not a chance, but hold on, it's going to be exciting."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:21:38",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:21:39",
+                                    "text": "No, that sounds very much like -- I think when we first entered either the cloud era or the internet or cloud or mobile, like each of these, we did not know this whole ecosystems that would form on top of that, which kicked off like many multimillion-dollar businesses."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:21:56",
+                                    "text": "So seems like there is a lot of innovation yet in store and you guys are going to be obviously part of that."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:22:04",
+                                    "text": "Maybe, Michael, to switch gears a little bit, unfortunately, world is a little bit on a tumultuous place, and with the Middle East turmoil, do you see any sovereign buildouts that are potentially slowing?"
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:22:18",
+                                    "text": "Or do you think that now with sort of maybe more of each country looking to secure its own infrastructure, there's more of an urgency to become self-reliant and actually the demand is becoming even stronger from a sovereign perspective?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:22:35",
+                                    "text": "Well, geopolitical tension is sort of the root cause for sovereign AI demand."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:22:44",
+                                    "text": "And so let's suppose there's a scenario where there's tension in the transatlantic partnership."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:22:58",
+                                    "text": "Who knows?"
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:22:58",
+                                    "text": "Maybe that would be a thing."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:23:01",
+                                    "text": "Well, all these countries in Europe, they don't want to be reliant on US AI or US anything actually."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:23:13",
+                                    "text": "And so now, we remind them that, well, actually, we can't make these things without ASML and there's all these companies in Japan that make all sorts of gases and chemicals in South Korea and Taiwan and it's not just the US."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:23:35",
+                                    "text": "And so dear customers, we're dependent on the world to make these things."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:23:42",
+                                    "text": "It's not just the US involved, but we have extensive factories in Europe."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:23:50",
+                                    "text": "And yeah, I think sovereign demand continues to grow some really good partnerships like with Palantir, and customers are looking for the ability to run AI inside their country with their own private data for all sorts of applications."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:24:19",
+                                    "text": "And we've had some great wins there."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:24:22",
+                                    "text": "And think of it as any country in the top 25 of GDP, there's some sovereign thing going on there, whether it's the government themselves or a telco or a separate company that is somehow affiliated or connected back to the government, there's definitely demand for sovereign AI."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:24:50",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:24:51",
+                                    "text": "No, that makes a lot of sense."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:24:53",
+                                    "text": "Maybe, Michael, just looking at your AI server business, historically, Dell has had fairly significant negative cash conversion cycle."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:25:02",
+                                    "text": "And you kind of engineered that whole concept across the whole PC industry to start with."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:25:10",
+                                    "text": "But as you think about AI becoming such a sizable part, almost as large as the PC business, probably going to exceed it very soon here, how do you think about whether or not it's important to have this negative cash conversion cycle across your company?"
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:25:29",
+                                    "text": "Or does it matter in your long-term calculus on how you manage this business as you think about maybe the different sort of capital requirements associated -- working cap requirements associated with the business?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:25:42",
+                                    "text": "It absolutely matters and we're super focused on cash flow."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:25:49",
+                                    "text": "Last quarter, our cash conversion cycle was flat sequentially."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:25:54",
+                                    "text": "And we're taking all the best practices that we have and applying that to the AI business."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:26:00",
+                                    "text": "And we're, as I said, pretty careful."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:26:05",
+                                    "text": "We don't buy material until we have a PO from customers."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:26:11",
+                                    "text": "And there's some CapEx on our part, but it's pretty limited."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:26:20",
+                                    "text": "And we feel very good about our ability to generate strong cash in this environment."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:26:31",
+                                    "text": "Okay, amazing."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:26:32",
+                                    "text": "Maybe one of the questions we get often asked is just around the competitive differentiation in the AI market."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:26:42",
+                                    "text": "You guys have just really taken this to a new level."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:26:47",
+                                    "text": "I mean, you've sort of beyond anyone what anyone could have expected."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:26:51",
+                                    "text": "The amount of revenue acceleration that you've shown your order book, you just had very strong performance."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:26:58",
+                                    "text": "So what is it that's driving that differentiation?"
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:27:02",
+                                    "text": "I know, Jeff, sometimes you talk about level 11, 12 and deployment in sort of data centers."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:27:10",
+                                    "text": "You just mentioned time to first token."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:27:13",
+                                    "text": "It just seems as though you're doing something different."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:27:17",
+                                    "text": "And there is something that stands you apart from a lot of your competitors who are going through several issues of their own, not just execution issues, but other issues beyond that."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:27:28",
+                                    "text": "So as you think about, A, where your differentiation is, and B, what are some of the opportunities given maybe some of the missteps and other issues that are there with other companies, how do you think about that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:27:43",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:27:43",
+                                    "text": "I would say we keep getting repeat orders from the same customers, and we keep winning over the customers that were earlier reluctant or had decided to go with somebody else."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:28:00",
+                                    "text": "And there could be many reasons for that."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:28:03",
+                                    "text": "I don't think it's like just one thing."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:28:08",
+                                    "text": "Certainly, we would start with our engineering."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:28:11",
+                                    "text": "I mean, we actually do it and lots of it."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:28:17",
+                                    "text": "And it's not just in the compute space; obviously, storage is a big element of what we do."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:28:28",
+                                    "text": "And we now have our Lightning File System, our PowerScale and ObjectScale are doing super well."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:28:37",
+                                    "text": "And building the whole system -- building all these systems to be reliable, the networking, then you get into the deployment installation, we learned a long time ago that if you just ship these things to the customer, bad things happen."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:28:56",
+                                    "text": "So we show up with an army of people and deploy them and install them."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:29:01",
+                                    "text": "And by the way, we get paid for that."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:29:03",
+                                    "text": "And then you have service and support, incredibly important."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:29:09",
+                                    "text": "And these things are deployed all sorts of places around the world, wherever there's power."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:29:17",
+                                    "text": "We have broad ecosystem of partners, obviously our supply chain, DFS comes into play."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:29:25",
+                                    "text": "And we've been first to market now with the GB200, with the GB300."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:29:32",
+                                    "text": "And I think the proof is in our consistent execution and customers coming back for more."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:29:45",
+                                    "text": "Jeff Clarke and I, at GTC, we had a dinner with a bunch of the neoclouds and CSPs."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:29:57",
+                                    "text": "Maybe all of them actually were there."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:30:01",
+                                    "text": "They said it was the first time they were all at the same place at one time."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:30:08",
+                                    "text": "And the demand from those customers is very strong and they're happy."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:30:16",
+                                    "text": "They're happy with what they're getting."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:30:17",
+                                    "text": "I spoke with one of the largest ones this morning and orders are -- their business is very strong."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:30:26",
+                                    "text": "And they know they can rely on us."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:30:29",
+                                    "text": "I mean, I mentioned time to first token."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:30:31",
+                                    "text": "I mean, we build these things ahead of time."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:30:34",
+                                    "text": "These things are unbelievably complicated."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:30:37",
+                                    "text": "And we've sort of perfected the precision logistics and supply chain engineering where we can deliver hundreds of these racks in a given week, like clockwork, and have them show up."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:30:56",
+                                    "text": "And within 24 or 36 hours, they're up and running and they're generating money for the customer."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:31:04",
+                                    "text": "So our competitors don't seem to be able to do that reliably."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:31:10",
+                                    "text": "And I would also tell you that Jensen, at his various performances, he does a great job on stage and things come up and it's like here come all the servers and everything looks fantastic."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:31:31",
+                                    "text": "But it actually doesn't quite work that easily."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:31:37",
+                                    "text": "They have these things called reference designs, and the reference designs, I'll let you know a little secret, they don't actually work."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:31:49",
+                                    "text": "And there's a lot of bugs in them."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:31:54",
+                                    "text": "And we find all the bugs, and some of the bugs only they can fix and we tell them about those because only they can fix them."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:32:13",
+                                    "text": "And the rest of the bugs that we find that we can fix ourselves without them, we don't tell them about those."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:32:24",
+                                    "text": "And I think that's why we keep winning because we're building a more reliable product at the end of the day."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:32:33",
+                                    "text": "And that comes down to engineering and discipline inside our whole engineering organization."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:32:44",
+                                    "text": "And I think it's very different from other."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:32:48",
+                                    "text": "And we do what we say we're going to do."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:32:50",
+                                    "text": "We don't overpromise."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:32:52",
+                                    "text": "When we say we're going to deliver it, we deliver it."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:32:56",
+                                    "text": "And it works and it's reliable and you can count on it."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:33:00",
+                                    "text": "And apparently, the other guys, not so much."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:33:06",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:33:06",
+                                    "text": "No, that's a super interesting point, Michael."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:33:08",
+                                    "text": "So when you think about maybe an analogy to industry standard servers where, I think, maybe the level of complexity is definitely lower and the level of differentiation might be lower, so the ODMs actually have meaningful share in sort of the -- at least at the hyperscalers for industry standard servers."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:33:30",
+                                    "text": "It sounds like the differentiation and the engineering could be so different here with AI servers that maybe the ODMs don't have the same kind of foothold."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:33:39",
+                                    "text": "So the Hanhais and the Quantas of the world perhaps don't actually take as much share of the AI server market potentially."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:33:47",
+                                    "text": "Would that be something that you foresee as likely in the future?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:33:56",
+                                    "text": "Well, the way I would describe it is slightly differently, Wamsi."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:33:59",
+                                    "text": "What I would say is that, if you're a hyperscaler, you can afford to build a massive engineering organization to go and do some version of the kind of work that we're doing."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:34:20",
+                                    "text": "And those companies do work directly with the ODMs, but I don't think there's a whole lot of companies that can do that."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:34:35",
+                                    "text": "And certainly, it would not include the neoclouds."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:34:40",
+                                    "text": "You've got also hundreds of these now cloud-native businesses that are consuming enormous numbers of tokens."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:34:51",
+                                    "text": "No enterprise customer's ever going to try to do that."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:34:54",
+                                    "text": "I mean, you're talking about an enormous engineering effort to do that."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:35:03",
+                                    "text": "And we still have some business with the hyperscalers although that's not our main priority."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:35:13",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:35:13",
+                                    "text": "No, that makes sense."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:35:15",
+                                    "text": "From a share perspective, you clearly have been growing very, very fast in AI servers."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:35:21",
+                                    "text": "How do you think about sort of a natural state of share for Dell in AI servers?"
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:35:28",
+                                    "text": "And there's been some disruption definitely at some of the other larger peers, so to speak, who kind of struggled with various issues beyond execution."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:35:43",
+                                    "text": "In times past, has Dell been able to capture incremental share because of those sorts of worries and not just sort of on a temporary basis but more structurally over time?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:35:57",
+                                    "text": "Yeah, we've gotten some phone calls recently -- panic phone calls from some customers."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:36:08",
+                                    "text": "I think in the enterprise, we're certainly advantaged there and we just don't see the other competitors as much there."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:36:22",
+                                    "text": "And I don't really know on the share."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:36:28",
+                                    "text": "I mean, we're often asking the question how high is up in terms of the size of the opportunity because we just keep seeing incredible waves of demand and the lead times keep getting longer and the orders keep coming in."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:36:46",
+                                    "text": "So we're basically seeing some super robust forecast for future demand and responding accordingly."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:37:04",
+                                    "text": "But in core servers and storage, as I said earlier, we are quite a bit larger than others and we seem to be growing."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:37:22",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:37:23",
+                                    "text": "No, for sure."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:37:25",
+                                    "text": "And going back to"
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:37:25",
+                                    "text": "--"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:37:25",
+                                    "text": "And again, I think we're still in the early stages of agents and multi-agent systems and recursive self-improvement that will drive demand even further."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:37:39",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:37:39",
+                                    "text": "No, that makes a lot of sense."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:37:42",
+                                    "text": "Going back maybe to, Michael, your point earlier about sort of the near-death experiences memory companies have and had in like back a few years ago, two years ago, and now looking at sort of where we are with memory price inflation, sounds like not much new capacity is going to come online."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:38:00",
+                                    "text": "I think overnight, Samsung reported some preliminary numbers extremely strong, memory price increases both in DRAM and NAND for Q1, Q2 expected."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:38:11",
+                                    "text": "So can you maybe -- I think people were very surprised to see your fiscal year guidance because people felt like with this memory price escalation, I mean, there was no way that anyone can navigate that to not have a down year on year for earnings."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:38:30",
+                                    "text": "You had sort of committed to a long-term framework of 15%-plus EPS growth."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:38:36",
+                                    "text": "And frankly, you've driven higher than that now."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:38:40",
+                                    "text": "We're talking about 25% earnings growth in this fiscal year, which is just astounding."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:38:45",
+                                    "text": "So is it -- maybe you can help explain to investors the secret sauce behind your ability here to overcome this intense margin pressure that the rest of the industry is seeing?"
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:39:00",
+                                    "text": "And I'm sure you're seeing increased costs as well, but you're somehow able to navigate it much better than others."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:39:06",
+                                    "text": "So what's actually happening behind the covers?"
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:39:11",
+                                    "text": "What are some of the levers that you are using in maybe across your business lines that is helping more than offset the challenges of memory price increase?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:39:22",
+                                    "text": "Well, so it shouldn't be super surprising that we're raising prices to protect gross margins and we're very agile in doing that."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:39:37",
+                                    "text": "So we're able to execute that very quickly."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:39:41",
+                                    "text": "And we kind of saw what was happening and we made appropriate changes."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:39:49",
+                                    "text": "The other thing is, going back to what I said earlier, we're in a good spot in terms of supply."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:40:02",
+                                    "text": "Everyone is subject to the price increases."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:40:08",
+                                    "text": "But again, let's say you're at Bank of America or whatever bank you want to pick or whatever customer, it would be bad if the price of memory went up, but it'd be worse if you couldn't get any."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:40:27",
+                                    "text": "And so we've translated that situation into a successful outcome."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:40:40",
+                                    "text": "I'll say there's probably some trade craft in there that I'm not going to explain, but we're doing very well in this environment."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:40:50",
+                                    "text": "Michael, you mentioned sort of price increases, and obviously, some of this is pretty visible externally."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:40:56",
+                                    "text": "There's -- industry standards overpricing has gone up 30% to 100% in some SKUs."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:41:00",
+                                    "text": "There's been significant price increases across the board."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:41:03",
+                                    "text": "So when you think about the impact of these price increases on customers, what sort of buying activity are you thinking?"
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:41:12",
+                                    "text": "How does that change the buying activity of these customers?"
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:41:15",
+                                    "text": "Do we anticipate a pull forward of demand, or is the demand so strong and the value proposition of replacing the server is so great that we're going to see continued demand?"
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:41:26",
+                                    "text": "Or is it like, given your secret sauce and trade craft, like you're able to take share?"
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:41:31",
+                                    "text": "So even though there might be a pull forward in the first half, your share gains in the second half will let you do better than the rest of the industry."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:41:38",
+                                    "text": "Can you frame how to think about how the customer demand might be changing and the seasonality of that could be changing because of what's happening with memory prices and your price increases?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:41:50",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:41:51",
+                                    "text": "I am sure there's some pull forward, but we don't know how much."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:41:56",
+                                    "text": "We also know that there are some customers who will say, oh, the price has gone up too fast."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:42:08",
+                                    "text": "I think I'm going to wait for it to come down."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:42:10",
+                                    "text": "And who knows, maybe it will come down."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:42:13",
+                                    "text": "I mean, I'm sure at some point it will, but probably not."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:42:16",
+                                    "text": "Doesn't look like it's happening anytime soon."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:42:19",
+                                    "text": "So the problem, of course, is you can delay the purchases for a while and there is some demand disruption, certainly in low-end phones and low-end PCs."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:42:32",
+                                    "text": "But there are about a third -- about 500 million of the 1.5 billion PCs in the world are four years old or older."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:42:46",
+                                    "text": "And so if you work at a company with knowledge workers, and now you've got a four-year-old PC, this is a bad situation."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:42:57",
+                                    "text": "And so you're paying somebody $100,000 or whatever to do their job and they've got this decrepit tool that doesn't work very well and they know it."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:43:09",
+                                    "text": "And so yeah, maybe you don't like that the price went up, but eventually you're just going to pay the price."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:43:18",
+                                    "text": "I mean, you can delay, you can defer, but -- so yeah, it's almost a question of when are they going to buy not if they're going to buy."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:43:30",
+                                    "text": "And then with servers, we still have the majority of our installed base of servers are 14G or older."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:43:38",
+                                    "text": "We're on 17G now, so that's a seven-to-one consolidation benefit."
+                                },
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:43:44",
+                                    "text": "And so I think customers are starting to figure out you're going to -- your budget for tokens has to go up."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:43:59",
+                                    "text": "And so this just costs money."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:44:04",
+                                    "text": "I mean, obviously, we've put all this into our guidance with respect to the second half, but yeah, I mean, I do think these are the kind of environments where we tend to gain share."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:44:26",
+                                    "text": "And I also think different from the kind of 2020, 2021 cycle, you've also seen us scale our cost structure in some pretty extraordinary ways."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:44:41",
+                                    "text": "So we're kind of fit to fight here for the future."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:44:49",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:44:49",
+                                    "text": "No, great points."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:44:51",
+                                    "text": "Michael, you mentioned, obviously some of your relationships with these memory companies go back four decades."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:44:59",
+                                    "text": "When you think about what the hyperscalers are doing, they're starting to try to have long-term agreements with a lot of these parts of the supply chain, whether it be components, whether it's memory, whether it be optical."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:45:15",
+                                    "text": "And they're investing aggressively into these companies in some ways."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:45:18",
+                                    "text": "And so you've obviously done a phenomenal job."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:45:22",
+                                    "text": "You're just saying that, hey, you've got enough supply to take care of your guidance and you're trying to get more supply."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:45:28",
+                                    "text": "So is there -- as you think about your discussions with these suppliers, is that changing in any way because of what these hyperscalers are trying to do, which is just really go in and try to lock up as much supply as possible?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:45:43",
+                                    "text": "I mean, what I would say is we have had long-term agreements with a lot of these companies going back decades and we continue to."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:45:58",
+                                    "text": "Obviously, the nature of those adjust given the environment and the demand from the overall industry."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:46:09",
+                                    "text": "Also, I think you have to understand this whole intelligence thinking platform, it just uses memory in a very different way."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:46:21",
+                                    "text": "And so that's a big change here."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:46:27",
+                                    "text": "It's a lot less expensive to take a token that's already been generated and store it and pull out of memory than to regenerate it."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:46:42",
+                                    "text": "And so you end up with a much faster growing sort of pyramidal system of memory from SRAM inside the logic to high bandwidth memory, to DRAM, to SSDs, to ultimately rotating storage still around."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:47:05",
+                                    "text": "And so yeah, we have agreements with them."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:47:11",
+                                    "text": "The demand is extraordinary."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:47:14",
+                                    "text": "We have the supply for the demand -- for the guidance that we've provided for the year and working on getting more."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:47:26",
+                                    "text": "And generally from your perspective, the flavor of these long-term agreements that you have had is generally where there is a supply guarantee for Dell and then pricing could be some variable nature."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:47:37",
+                                    "text": "Is that the right way to understand sort of most of these longer-term agreements?"
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:47:41",
+                                    "text": "Or would you characterize that as not right?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:47:44",
+                                    "text": "Yeah, that's generally right."
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:47:46",
+                                    "text": "I mean, I think also, while some of them can be very opportunistic in periods like this, they're also quite concerned with the long-term health of their business and who the off-takers are over time."
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:48:07",
+                                    "text": "So what do I mean by that?"
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:48:09",
+                                    "text": "These guys are investing tens of billions of dollars in these plants and they want to know how they're going to sell their parts in the next quarter or two, sure."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:48:20",
+                                    "text": "But they really want to know how they're going to sell them in the next 3, 5, 7, 10 years."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:48:26",
+                                    "text": "And we've always been a predictable, reliable, low-volatility customer."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:48:36",
+                                    "text": "We don't show up when there's a disaster and say, oh, we've got to have a whole bunch of memory."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:48:42",
+                                    "text": "We're there all the time."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:48:44",
+                                    "text": "And we've been there all the time."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:48:45",
+                                    "text": "And so that I think is super helpful."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:48:48",
+                                    "text": "And also, just the breadth of our demand signal and the quality of our demand signal is appreciated."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:48:58",
+                                    "text": "And these guys have been whipsawed in the past by the hyperscalers where they overbuild and the hyperscalers turn everything off and stop buying."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:49:08",
+                                    "text": "That does not happen with our demand."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:49:10",
+                                    "text": "Our demand is a lot more stable, and that's appreciated and that's part of the relationship."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:49:17",
+                                    "text": "And also, we've treated them like long-term partners and they've generally reciprocated."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:49:26",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:49:26",
+                                    "text": "No, that's a great point."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:49:29",
+                                    "text": "Time's flying."
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:49:30",
+                                    "text": "We only have five more minutes here and there's so much more to talk about."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:49:33",
+                                    "text": "So maybe quickly here, I do want to touch upon what Dell is doing internally with AI."
+                                },
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:49:40",
+                                    "text": "You mentioned agentic AI, mentioned sort of productivity, different metrics, whether you look at it on a per employee, per profit metric, revenue metric."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:49:49",
+                                    "text": "What are you doing with agentic AI within the organization?"
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:49:54",
+                                    "text": "And where are you in that deployment like sort of cycle?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:50:00",
+                                    "text": "So I would say we're rapidly hurling toward it."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:50:07",
+                                    "text": "And if you look at our modernization, we've been on this theme for several years; you've been hearing us talk about it."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:50:19",
+                                    "text": "Our OpEx has come down for four years in a row, which is pretty unusual."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:50:25",
+                                    "text": "And this kind of started going in 2023, and we think there's still more to go and significant scaling benefits."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:50:41",
+                                    "text": "And we've guided OpEx to a single-digit percent of revenue that hasn't happened in 20 years."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:50:48",
+                                    "text": "And of course, we have an even more R&D-intensive business than we did 20 years ago."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:50:57",
+                                    "text": "It's 100% structural, there's tons of opportunity, and we're doing this while we're investing in our R&D, in our sales capacity, in our support, and in our supply chain."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:51:13",
+                                    "text": "So I would say I'm super bullish on our ability to generate productivity."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:51:20",
+                                    "text": "And ultimately, that makes us a much more competitive company, opens up paths to profitable growth kind of as you've been seeing."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:51:32",
+                                    "text": "So stay tuned."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:51:33",
+                                    "text": "Yeah, quite amazing."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:51:34",
+                                    "text": "I mean -- yeah, no, adding $30 billion more on top line with very little incremental OpEx, so quite amazing."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:51:42",
+                                    "text": "Maybe in the few minutes that we have left, on a prior call, I think, with me, you said you are the ultimate long-term investor."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:51:51",
+                                    "text": "How do you define success for Dell in the next 10 years?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:51:58",
+                                    "text": "I would say, the last five years, we outperformed the Mag 7 with the exception of NVIDIA, but in aggregate, we outperformed the Mag 7, including NVIDIA, but we outperformed every component except NVIDIA."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:52:21",
+                                    "text": "Certainly, we look at our relative performance to the S&P IT Index, and we see tremendous opportunities to continue to grow, generate strong cash flow."
+                                },
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:52:39",
+                                    "text": "You've seen our capital return policy has been super shareholder friendly."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:52:45",
+                                    "text": "Buying back stock, we bought back 54 million shares of our stock."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:52:50",
+                                    "text": "We increased the dividend by 20%."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:52:54",
+                                    "text": "And I think you'll see us continue to generate strong revenue earnings growth, free cash flow, and the business should be a whole lot more valuable."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:53:09",
+                                    "text": "And certainly, we would endeavor to outperform all the relevant benchmarks by a lot."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:53:23",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:53:23",
+                                    "text": "You've been -- you are continue to be a technologist at heart and you have taken this company from basically you starting it to this amazing scale of now $140 billion a year in revenue with very fast earnings growth."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:53:38",
+                                    "text": "So I can see you're very excited about the future of Dell."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:53:42",
+                                    "text": "Any final thoughts for investors why they should be just as excited as you are?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:53:48",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:53:48",
+                                    "text": "So in the last five years, we doubled EPS, 15% EPS growth."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:53:58",
+                                    "text": "And we talked about that as our long-term framework for the next five years."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:54:06",
+                                    "text": "ISG is super well positioned."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:54:10",
+                                    "text": "Obviously, you know about our guidance for this year."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:54:13",
+                                    "text": "Our portfolio has never been in better shape."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:54:15",
+                                    "text": "Our operating model is super strong."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:54:20",
+                                    "text": "We've got relationships with customers and supply chain, and we have a ton of levers in this business to drive EPS and cash flow and shareholder return."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:54:34",
+                                    "text": "So I feel very good about the future opportunities for our company."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:54:40",
+                                    "text": "Amazing."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:54:42",
+                                    "text": "Well, Michael, we really appreciate your time."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:54:44",
+                                    "text": "This has indeed been a great discussion."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:54:48",
+                                    "text": "Always love your insights, love the work you're doing for our country, for the future."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:54:54",
+                                    "text": "Just incredible always to speak with you."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:54:57",
+                                    "text": "And it's been an honor and a pleasure."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:54:59",
+                                    "text": "Look forward to catching up with you again."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:55:01",
+                                    "text": "And thank you so much for all your time and your insights."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:55:04",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:55:04",
+                                    "text": "Thank you, Wamsi."
+                                },
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:55:05",
+                                    "text": "Thanks, everyone, for joining us today."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:55:07",
+                                    "text": "Take care."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:55:07",
+                                    "text": "Bye-bye."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:55:09",
+                                    "text": "Thank you, everyone."
+                                },
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:55:16",
+                                    "text": "Thank you so much, Michael."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:55:17",
+                                    "text": "I really appreciate it."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:55:18",
+                                    "text": "That was amazing."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaeldell",
+                            "segments": [
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:55:20",
+                                    "text": "Sure thing."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:55:21",
+                                    "text": "Happy to do it, Wamsi."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:55:22",
+                                    "text": "Take care."
+                                },
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:55:23",
+                                    "text": "Bye-bye."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wamsimohan",
+                            "segments": [
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:55:24",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:55:25",
+                                    "text": "Talk to you soon."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:55:25",
+                                    "text": "Bye."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

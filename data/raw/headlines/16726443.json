@@ -1,0 +1,71 @@
+{
+    "EventId": 16726443,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Parade Technologies Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T11:26:14.800000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T06:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T06:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Parade Technologies Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "4966.TWO"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T06:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T06:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8008110860",
+        "Password": "1905029#",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T06:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T08:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "70F1DCD9-891A-459E-830A-EE62F1F838DA"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T08:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T15:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "47BAEBC5-291A-4DEB-9779-CAEAB9394BC8"
+    },
+    "Transcript": {
+        "TranscriptId": "D064DD8C-FDA8-4501-9B91-79621E3A5D8F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,71 @@
+{
+    "EventId": 16723308,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 First Financial Bancorp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T18:59:40.277000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "First Financial Bancorp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FFBC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885505723",
+        "Password": "5048068",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "15225D13-BA9D-4FA8-8C2E-D1702282BF94"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1D38EC0E-82E5-41F1-92E1-F6C7D9C86C11"
+    },
+    "Transcript": {
+        "TranscriptId": "4BF2A153-7644-4EB8-880A-14731B2B08C4",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

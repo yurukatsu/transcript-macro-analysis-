@@ -1,0 +1,71 @@
+{
+    "EventId": 16719439,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2026 Mama's Creations Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-15T01:08:08.483000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Mama's Creations Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MAMA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774516152",
+        "Password": "13759666",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E0845F59-D933-45BA-B104-549E838D1057"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-15T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1E001F12-6769-4C56-B7F3-2EC6FFFF26B0"
+    },
+    "Transcript": {
+        "TranscriptId": "C8AB758C-D5E1-4CF0-B3C4-B79929F69D30",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

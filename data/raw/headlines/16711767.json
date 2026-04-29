@@ -1,0 +1,71 @@
+{
+    "EventId": 16711767,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Bit Digital Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-01T17:32:12.973000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bit Digital, Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BTBT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8003306730",
+        "Password": "832471",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "015B1162-FA34-412B-B9DF-D6D297D83DCC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A19C7E7C-B148-4456-A9F2-57A56757BE3F"
+    },
+    "Transcript": {
+        "TranscriptId": "23FFB353-2479-427A-B70B-AFF80BB3C63A",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

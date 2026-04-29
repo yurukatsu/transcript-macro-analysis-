@@ -1,0 +1,59 @@
+{
+    "EventId": 16731354,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Beam Global Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-15T12:53:25",
+    "Duration": {
+        "StartDateTime": "2026-04-09T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Beam Global",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BEEM.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8447393880",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": null,
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4F9B95DC-28A6-4566-B9D7-74C2A1B24CC9"
+    },
+    "Transcript": {
+        "TranscriptId": "4F5F0041-3506-463E-AD8E-7734AD671008",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

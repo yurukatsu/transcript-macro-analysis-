@@ -1,0 +1,2715 @@
+{
+    "event_id": "16720431",
+    "last_edited": "2026-04-06T19:00:46Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140492507660\nEvent Name: UiPath Inc Product Strategy, Customer Impact, and Fireside Chat\nEvent Date: 2026-04-06T15:30:00 UTC\n\nC: Allise Furlani;UiPath Inc;Vice President of Investor Relations\nC: Daniel Dines;UiPath Inc;Executive Chairman of the Board, Chief Executive Officer, Founder\nC: Raghu Malpani;UiPath Inc;Chief Product and Technology Officer\nC: Mark Rubinstein;UiPath Inc;Director of Product Management, Financial Services Solutions\nC: Jake LaBella;UiPath Inc;Manager of Investor Relations\n  ",
+    "transcript": {
+        "speakers": {
+            "allisefurlani": {
+                "id": "allisefurlani",
+                "first_name": "Allise",
+                "last_name": "Furlani",
+                "company_name": "UiPath Inc",
+                "position": "Vice President of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "danieldines": {
+                "id": "danieldines",
+                "first_name": "Daniel",
+                "last_name": "Dines",
+                "company_name": "UiPath Inc",
+                "position": "Executive Chairman of the Board, Chief Executive Officer, Founder",
+                "identified": true,
+                "organizer": true
+            },
+            "raghumalpani": {
+                "id": "raghumalpani",
+                "first_name": "Raghu",
+                "last_name": "Malpani",
+                "company_name": "UiPath Inc",
+                "position": "Chief Product and Technology Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "markrubinstein": {
+                "id": "markrubinstein",
+                "first_name": "Mark",
+                "last_name": "Rubinstein",
+                "company_name": "UiPath Inc",
+                "position": "Director of Product Management, Financial Services Solutions",
+                "identified": true,
+                "organizer": true
+            },
+            "jakelabella": {
+                "id": "jakelabella",
+                "first_name": "Jake",
+                "last_name": "LaBella",
+                "company_name": "UiPath Inc",
+                "position": "Manager of Investor Relations",
+                "identified": true,
+                "organizer": true
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "allisefurlani",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:10",
+                                    "text": "(technical difficulty) future products, features or enhancements described today."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:13",
+                                    "text": "Additionally, we would like to note that this is a product webinar and we will not be taking any financial questions."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:20",
+                                    "text": "With that, I would like to hand it over to Daniel to begin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danieldines",
+                            "segments": [
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:24",
+                                    "text": "Thank you so much, Allise, and hello, everyone."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:28",
+                                    "text": "Thank you for joining us."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:31",
+                                    "text": "Today, I have the pleasure to introduce Raghu to you."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:38",
+                                    "text": "I heard many people in my life."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:41",
+                                    "text": "And -- but in very few cases, I have to really this type of positive that I had when I met Raghu first time."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:52",
+                                    "text": "He strike me as a clear thing or no known sense, no politics type of guy that we really needed to run our engineering organization, and he didn't disappoint."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:01:11",
+                                    "text": "Raghu was basically the at behind our big push into Maestro into adopting the new mode of engine that is changing the entire company."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:01:28",
+                                    "text": "So, Raghu, what brought you to UiPath, basically?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raghumalpani",
+                            "segments": [
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:01:35",
+                                    "text": "Yeah, Dan, thanks for the kind words."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:36",
+                                    "text": "I appreciate it, man."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:40",
+                                    "text": "Look, as many know here, I worked at Microsoft and Facebook prior to coming here."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:46",
+                                    "text": "Worked at Microsoft a few times, left it a couple of times."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:51",
+                                    "text": "Worked on Azure -- worked on (inaudible) became Azure in my first studio there."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:56",
+                                    "text": "And then the last time I left, I left the office organization to join UiPath, to join you and the team here about two years ago."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:05",
+                                    "text": "After spending close to 20 years in the industry, I wanted a place which met some expectations for what is it that I want?"
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:15",
+                                    "text": "Who is it that I work with?"
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:17",
+                                    "text": "And how is it that we work together?"
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:19",
+                                    "text": "So Dan, you and I had many conversations before I joined."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:24",
+                                    "text": "In fact, we met, I think, two or three times in person."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:27",
+                                    "text": "And then it was -- it is clear that the transition from RPA to Agentic automation to business station was the need of the hour."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:02:37",
+                                    "text": "The ACT I and Act transition that you've spoken about for a couple of years now made this to me a compelling -- a resoundingly compelling opportunity, actually."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:02:47",
+                                    "text": "And where my passion and my interest aligned with helping drive a significant transformation working with people I enjoy working with."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:02:58",
+                                    "text": "But more importantly, I think -- and we don't talk about it enough in the industry is what also drove me here is who I work with and how we work together."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:09",
+                                    "text": "It was clear that Daniel's way of leading and the culture inside of UiPath, best matched my ideal workplace."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:21",
+                                    "text": "It's a uniquely customer-centered organization where there is humility all around with everyone you work with regardless of levels and titles."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:31",
+                                    "text": "Being plainspoken and direct being humble and decisive being strategic and hands on at all levels, where everyone generally steers in the same directions was an important part of how I wanted to spend the next decade of my career."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:03:50",
+                                    "text": "So working in a frustration environment, making meaningful impact."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:03:54",
+                                    "text": "And I found this company, UiPath, meet the considerable needs for me to thrive doing the kind of work that I was passionate about."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:04",
+                                    "text": "And I'm so glad to be here, Daniel."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:05",
+                                    "text": "It meets all of my expectations."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:10",
+                                    "text": "As we all know, the world of software is changing so rapidly."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:14",
+                                    "text": "The winners and losers are to be decided to be quite honest."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:04:19",
+                                    "text": "But the technological mode that we have in the building, the customer base we have and we are growing, and most importantly, the culture of fast decision-making and the velocity and the customer centricity I think we have the ingredients to build a great company and strengthen the great company that we already have."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:04:38",
+                                    "text": "And so, I'm excited to be here."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:04:40",
+                                    "text": "It's been a fun couple of years and I'm looking forward to many more"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danieldines",
+                            "segments": [
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:04:42",
+                                    "text": "That is great having you here."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:04:47",
+                                    "text": "And you pass the best test of our engineering is in Romania, that was part of the hiring process."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:04:55",
+                                    "text": "So impressed that -- you were the only one, maybe or maybe two people that got a good review from that side."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raghumalpani",
+                            "segments": [
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:08",
+                                    "text": "It was both hard and easy to pass the test."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:11",
+                                    "text": "It was hard the first five minutes, but I knew whoever and the connection was deep and immediate, Daniel."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:16",
+                                    "text": "So I think I understood in those first human it's talking to some of those folks, what is expected and the cultural alignment was clear, clear from the get go."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danieldines",
+                            "segments": [
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:26",
+                                    "text": "And you were talking about the (inaudible) code in the interviews."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raghumalpani",
+                            "segments": [
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:05:32",
+                                    "text": "Yes."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danieldines",
+                            "segments": [
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:05:32",
+                                    "text": "Myself, I have asked you some kind of hypothetical coding staff because good."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:05:38",
+                                    "text": "So I think for -- it was really a good lesson to get some more"
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:05:45",
+                                    "text": "(inaudible)."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raghumalpani",
+                            "segments": [
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:05:45",
+                                    "text": "Yes, it's super important, Daniel."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:05:47",
+                                    "text": "And I think the leadership team that we have at you have had now between you and your direct reports."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:05:52",
+                                    "text": "I feel like we are -- we have that team where we can speak freely, we can spare openly, challenge each other and push the boundaries for what is possible."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:06:01",
+                                    "text": "So I'm -- I feel like we have a good start for all the reasons that we just discussed."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:06:07",
+                                    "text": "Daniel, I want to ask you a couple of questions that I'm sure is top of mind of many investors that are here."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:06:16",
+                                    "text": "There's is a narrative that AI could simplify or even eliminate large parts of the software stack."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:06:27",
+                                    "text": "In that world, what moat do you think (inaudible) UiPath have."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:06:32",
+                                    "text": "And how does our growth become you think, even more important?"
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:06:35",
+                                    "text": "Do you want to take a step at that?"
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:06:37",
+                                    "text": "And then I can add my two cents."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danieldines",
+                            "segments": [
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:06:39",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:06:40",
+                                    "text": "Yes, of course."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:06:41",
+                                    "text": "Look, as we all know, this is not a new narrative for us, for UiPath."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:06:48",
+                                    "text": "So I think we've been on this AI list, the first, I think, around 2023."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:06:56",
+                                    "text": "And then, we've been all know that left sometimes we be on the benefactors of the sometimes on the queue list."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:07:04",
+                                    "text": "So I would like debunk maybe a few things about what AI versus RPA and versus new UiPath."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:07:15",
+                                    "text": "So look, it's (inaudible), I think it's important to distinguish between using AI during implementation time, during design time, during process requirements definition and using AI during execution because I think first of the main important question is capable of executing a task as TA is doing."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:07:49",
+                                    "text": "Well, they are -- it's very new."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:07:53",
+                                    "text": "In some cases, it's capable in many cases, to run a complex multi-step task, growing multiple application completely autonomous it is not today."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:08:06",
+                                    "text": "So even the most interesting incarnation of that we have seen, like (inaudible), so they have meant who were doing at hog tasks and in the presence of the few."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:08:24",
+                                    "text": "So humans is ultimately what decides if the payment transaction is processed or not."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:08:32",
+                                    "text": "Our business is really about running complex processes, workflows in an unattended autonomous fashion."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:08:45",
+                                    "text": "And I think this is also able to philosophically."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:08:51",
+                                    "text": "It's not the territory of AI."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:08:54",
+                                    "text": "AI create a code that is running on an infrastructure, it's running on the framework."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:09:02",
+                                    "text": "But AI is not meant to replace that quote."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:09:06",
+                                    "text": "If it can, in a very simple example, I can multiply two numbers right now."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:09:15",
+                                    "text": "Look, sometimes, there can be errors."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:09:18",
+                                    "text": "If I really put it to test and give it very big numbers, AI might not succeed."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:09:26",
+                                    "text": "And anyway, if I have to multiply two numbers in a million times, AI will struck and it's not going to have 100% accuracy on that one."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:09:40",
+                                    "text": "Nobody ever is thinking that AI should multiply to numbers."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:09:46",
+                                    "text": "Everybody really understands that I will call the tool that to multiply these two numbers."
+                                },
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:09:53",
+                                    "text": "AI is worth enough to understand this is a request to multiply two numbers."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:09:57",
+                                    "text": "Therefore, I'm going to call a tool week, week."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:10:03",
+                                    "text": "So it waits hard to translate it into automation."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:10:08",
+                                    "text": "Obviously, AI can understand when is the right context to run an automation and is going to run that automation."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:10:19",
+                                    "text": "How do you create that automation?"
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:10:22",
+                                    "text": "This is where we shy and we offer amazing platform that makes it very compelling for most of the enterprise to build their automations on our cloud."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:10:35",
+                                    "text": "And also, as part of this -- it's not as simple as you create one automation, you run it and you are at."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:10:45",
+                                    "text": "This is -- if you look at the landscape of enterprise processes, it gives and so much complexity there."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:10:56",
+                                    "text": "When we speak of a process like procure to pay or order to cash, we might have hundreds of sub workflows involved that have to be clearly orchestrated by rules, by policies, like human judgment."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:11:16",
+                                    "text": "And so, you'll have always multiple actors."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:11:18",
+                                    "text": "It might be a dozen of people involved dealer process."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:11:24",
+                                    "text": "It's not -- people are not going to let just the black box say, AI do my order to cash and they -- people and AI have to raise over the system."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:11:41",
+                                    "text": "So right now, what I'm the most excited is actually the emergence of the coding agents because this is basically -- it's the best of both worlds."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:11:55",
+                                    "text": "Coding agents will help our customers and our partners to build automation and to build automation at a larger scale than we've seen before."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:12:09",
+                                    "text": "This is basically our biggest road map change that we had in the last few months."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:12:18",
+                                    "text": "So we pivoted the entire company to enable our platform to be used primarily."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:12:25",
+                                    "text": "We even see the primary person to use our platform is going to be the coordinated."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:12:33",
+                                    "text": "I think we will support a coding agents agnostic."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:12:36",
+                                    "text": "Of course, we work with Cloud, we work with Codex, and we will work with all the best coding agents out there."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:12:46",
+                                    "text": "But our ambition is to have our platform enabled since the inception of an idea of automation to creating a process specification, interviewing multiple stakeholders, understanding the process, the mitigate of the process, creating the solution architecture creating all the artifacts, including IP, including document understanding, to departing testing, deploying in production, monitoring and production, fixing."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:13:28",
+                                    "text": "All the exceptions that happens in production."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:13:31",
+                                    "text": "So AI will be the main factor in direct."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:13:37",
+                                    "text": "So it's going to be a very heavy use of AI, but who runs the pieces, the artifacts that run on our (inaudible) our code, are very reliable."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:13:50",
+                                    "text": "Work a million time in the same time, you can reason same input is going to produce the same amount."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:13:56",
+                                    "text": "It's (inaudible), it's secure, it's auditable."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:14:00",
+                                    "text": "So in a way for us, I know I see that really coding agent, it's an amazing accelerate."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raghumalpani",
+                            "segments": [
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:14:17",
+                                    "text": "Thanks, Daniel."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:14:18",
+                                    "text": "So how about -- it might be a good segue for us to talk a little bit about our product strategy, Daniel."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:14:24",
+                                    "text": "Talk to our investors on how -- like you mentioned, how we're going up that value chain from tasks to more complex processes and then how coding agents make -- is a massive force multiplier for platform."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:14:38",
+                                    "text": "So let's just jump right into the product road map presentation."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:14:43",
+                                    "text": "I'm going to share my slides."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:15:11",
+                                    "text": "ALLISE, Can you confirm?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "allisefurlani",
+                            "segments": [
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:15:15",
+                                    "text": "Yes, we can see your screen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raghumalpani",
+                            "segments": [
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:15:18",
+                                    "text": "Awesome."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:15:18",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:15:18",
+                                    "text": "So let's talk a little bit about what Daniel spoke at a very level for the vision of where we want to take our products over the coming months."
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:15:27",
+                                    "text": "We'll talk a little bit about our product strategy and how we believe we capitalize on the opportunities that are ahead of us in the coming year."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:15:38",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:15:39",
+                                    "text": "So let's first maybe look at the reality in the enterprise today."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:15:44",
+                                    "text": "There was a survey done that a few CIO was last month, where you'll see on the left that integration is the number one barrier for transformation, agentic transformation and automation transformation."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:15:59",
+                                    "text": "Nearly 50% of the CIOs say that connecting AI agents to existing systems like their databases, the CRMs is our challenge and it's compounded by all kinds of data quality issues."
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:16:12",
+                                    "text": "And on the right, you see the emergence of -- this surprised me, too, the emergence of shadow AI where about 20-odd percent of deployments are already unauthorized."
+                                },
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:16:23",
+                                    "text": "Now this makes it clear that enterprises need a unified platform that serves both sides, the deep integration into all types of systems and governance built in."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:16:36",
+                                    "text": "Now of course, (inaudible) for it, but it also clearly gives us signal that the best way to solve the problem is to really go up that value chain to take away this complexity from the CIO, the COE and even the business users and provide them more turnkey and end-to-end solutions."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:16:58",
+                                    "text": "Now let's take that enterprise reality and transition a bit to talking about how we are going to take our platforms and our products forward."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:17:10",
+                                    "text": "We want to introduce to you our agentic business orchestrator platform."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:17:16",
+                                    "text": "We'll read this from bottom to the top, you see -- we started where UiPath founded its first product market for and defined category leadership, as you know, at the task player with UI automation and pretty all-encompassing enterprise connectivity."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:17:33",
+                                    "text": "This is the foundation that let us reach into any application and any interface."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:17:38",
+                                    "text": "It's our biggest and deepest moat, as you all know."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:17:41",
+                                    "text": "And it cannot be overstated because the most complex enterprise processes have a mix of legacy and modern applications, and it's critical to have robust RPA support and API support to meet that diversity that we need."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:17:57",
+                                    "text": "Now then, as you may know, in the last 12 to 18 months, we've moved up that value chain to also include process orchestration in our product mix with Maestro coordinating robot, Siemens and AI agents, to orchestrate the most complex business processes end-to-end."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:18:16",
+                                    "text": "We've built some of the deepest technological motor with support for long-running workflow that run for hours, days, weeks, even months an agent, multiple systems and humans, work that gets interrupted, work that can fail, work that needs to recover and still complete with full visibility into where everything stands at our throughput, auditability and security, some things that enterprise customers really care about."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:18:49",
+                                    "text": "And then further up that chain is what we call agentic case management, where we embrace the dynamism that exists in business processes and the countless variations that they take."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:19:02",
+                                    "text": "These processes are chaotic to say the very least."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:19:05",
+                                    "text": "And our newest innovation, what we call our case manager agent, autonomously triage and resolve these complex and dynamic processes."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:19:15",
+                                    "text": "This is our newest offering, launching in May, and I'll talk a little bit about it in an upcoming slide."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:19:22",
+                                    "text": "And then we are now at the top of the value chain here on vertical solutions, where we offer industry-specific offerings that deliver and outcomes to customers that deliver the highest value business processes end-to-end."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:19:37",
+                                    "text": "And also, we'll cover this in a little bit."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:19:40",
+                                    "text": "Now that's really the (inaudible) story."
+                                },
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:19:42",
+                                    "text": "They're going from tasks to also include processes with our orchestration layer to cases and vertical solutions."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:19:49",
+                                    "text": "All these outcomes delivered on our secure and governed platform."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:19:56",
+                                    "text": "Now I'm going to spend a little bit more time talking about the modern agent native stack."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:20:02",
+                                    "text": "As Daniel described a bit earlier, and you've probably heard that the quote engagements are taking the software world by storm, and they are totally revolutionizing."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:20:13",
+                                    "text": "Our software is built and managed."
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:20:15",
+                                    "text": "Now UiPath, we are going all in and making our platform fully accessible by quoting agents."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:20:22",
+                                    "text": "This includes the full life cycle of automations."
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:20:25",
+                                    "text": "From building, operating, managing and obviously, of course, governing automations as well."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:20:31",
+                                    "text": "So on this slide, on the left, you see our platform start, which I just talked to you about."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:20:36",
+                                    "text": "On the right is the key unlock."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:20:37",
+                                    "text": "This is coding agents natively embedded in the platform."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:20:40",
+                                    "text": "They accelerate every phase of the automation life cycle."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:20:45",
+                                    "text": "The world trust is context, reading process documents and really capturing the requirements for a real business workthrough, the also and deploy, meaning they go from natural language to production-ready get workflows with guardrails."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:21:03",
+                                    "text": "And then they diagnose and repair proactively analyzing log setters, proposing fixes even and redeploying them in a closed loop."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:21:14",
+                                    "text": "And then critically, they support governance and operations, managing machines and making sure that SLA, business SLAs (inaudible)."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:21:28",
+                                    "text": "The key here is that coating agents compress the time to value dramatically."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:21:31",
+                                    "text": "Every developer, every operator on the platform becomes more productive."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:21:36",
+                                    "text": "What does that mean?"
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:21:36",
+                                    "text": "That means that more automations get bit secured and governed."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:21:41",
+                                    "text": "It means that we really can expand the value inside our existing accounts and accelerate new customer onboarding as we add new accounts to work for this."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:21:54",
+                                    "text": "Now there is a segue that I'll present here, which is our developer base expands also."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:22:03",
+                                    "text": "Today, as you know, we target what we call automation developers."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:22:08",
+                                    "text": "But coding agents allow us to target pro developers in the enterprise as well as those that are less technically proficient."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:22:13",
+                                    "text": "Now does this mean that our bets and investments on low cohort experiences go away, but we don't think so."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:22:22",
+                                    "text": "It actually becomes more important because it gives people, especially those that have less technical proficiency, the confidence to visually verify and inspect that their natural language intent matches the actual automation so down."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:22:37",
+                                    "text": "So we believe that the low core experience becomes even more critical, at least in the short, medium term in terms of how people express and manage their intentions."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:22:47",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:22:47",
+                                    "text": "So we've introduced the business orchestration platform."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:22:52",
+                                    "text": "Now I'll spend a few minutes to taking a deeper look at the orchestration layer, the case layer and the vertical solutions player."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:22:59",
+                                    "text": "Now this slide describes the very core foundation of our orchestration platform, the orchestration layer."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:23:08",
+                                    "text": "On the left, you see a real orchestration flow, this isn't, as you can see, a linear automation."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:23:16",
+                                    "text": "Even though it's simplified to fit the slide, you see that it's a reasonably complicated process with branching logic with human checkpoints, multiple agents and handoffs, all coordinated by Maestro."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:23:31",
+                                    "text": "On the right, I'll talk to you a little bit about what are the sets of saline capabilities we've built in here that makes this enterprise grade."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:23:40",
+                                    "text": "First and probably most importantly, it's an integrated and unified platform where you can model your most complex into in processes, but also implement every single constituent offer."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:23:53",
+                                    "text": "To be clear, Maestro's end part agnostic."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:23:56",
+                                    "text": "What we mean by that is you ran your own systems of record, you can bring your own agents built outside of UiPath, it doesn't matter."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:24:04",
+                                    "text": "The problem we saw this accreting these complex processes, planning systems, agents, build on multiple platforms. somewhat still needs to move the process along and execute it optimally."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:24:16",
+                                    "text": "Someone still needs to provide you the visibility on how the process is doing."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:24:20",
+                                    "text": "And that's the core of"
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:24:21",
+                                    "text": "(inaudible)."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:24:21",
+                                    "text": "It's like that control tower that gives you that visibility that drives the process along to completion."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:24:28",
+                                    "text": "Second, this is our technical mode, which is the durable execution."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:24:32",
+                                    "text": "When an agent fails, when a system goes down, especially for these complex senses and they happen all the time."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:24:39",
+                                    "text": "The orchestration layer needs to pick up exactly where it left us to ensure that we provide mission-critical reliability built on this engine we call the event"
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:24:51",
+                                    "text": "(inaudible)."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:24:51",
+                                    "text": "That's really at the cut of this new wave of products that (inaudible) building, Maestro, case management and of course, all of the vertical solutions as well."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:25:01",
+                                    "text": "And then, obviously, business user stain control."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:25:03",
+                                    "text": "Humans are in the loop, but there at moment for triaging escalations, approvals and so on."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:25:10",
+                                    "text": "Every step of Maestro is audited and government end-to-end."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:25:15",
+                                    "text": "So that -- as I mentioned earlier, there's concerns from the CIO is about governance, and this directly addresses that governance concerns that they raised."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:25:24",
+                                    "text": "And last, but critically probably equally important to all the rest is Maestro has or will soon have native integration for coding agents."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:25:35",
+                                    "text": "So these orchestrations don't take months to it."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:25:37",
+                                    "text": "Developers can use coding agents to also test and deploy them quickly closing the loop on time-to-value study that we just cover."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:25:45",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:25:45",
+                                    "text": "Now let's get real about what a business process actually looks like."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:25:50",
+                                    "text": "This is an actual insurance claims process and really just one variation of it."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:25:57",
+                                    "text": "Look at the complexity."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:25:58",
+                                    "text": "Our claim comes in, an AI agent runs evaluations and branches, maybe the confidence is low, it escalates to a human, the adjusted, correct the data."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:26:09",
+                                    "text": "It looks back and there's probably some lead and compliance coverage or reviews that need to happen in parallel, maybe some parts of the process needs to be reevaluated and so on."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:26:21",
+                                    "text": "Notice the notes here, there are AI agents participating in this process."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:26:26",
+                                    "text": "There are some deterministic automations, APIs and RPA automation on the mix."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:26:30",
+                                    "text": "The nodes that are darker, the red-colored nodes are the humans in the loop."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:26:36",
+                                    "text": "A single process we through all these three components, agent humans, APIs and robots continuously, it's not about really automating a single step."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:26:48",
+                                    "text": "It's really about orchestrating all of these constituents across all of the variations and exceptions and making sure that the work actually completes."
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:26:56",
+                                    "text": "This is why naive or simpler workflow tools to bring down."
+                                },
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:27:00",
+                                    "text": "They can handle the happy backlog."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:27:02",
+                                    "text": "But the exceptions, the handoffs but in the eye in humans, the parallel branches, that's where you need a true orchestration platform, and that's exactly what we put."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:27:11",
+                                    "text": "Now -- what you saw in the previous slide was the reality, right, the messy and tangle process."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:27:17",
+                                    "text": "The goal really isn't to create that perfectly linear flow."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:27:22",
+                                    "text": "We know it does not work."
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:27:24",
+                                    "text": "The goal is to orchestrate everything that needs to happen."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:27:28",
+                                    "text": "When and as it needs to happen with Maestro's agentic case management."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:27:35",
+                                    "text": "At the core of this is our newest technological mode, what we call the case managing agent."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:27:41",
+                                    "text": "This is a foundational investment that makes our push into these complex processes possible."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:27:47",
+                                    "text": "What does it do?"
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:27:48",
+                                    "text": "It maintains and manages state in context and progression of work across all of the stages that you've seen here."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:27:55",
+                                    "text": "Ahink of it like a brain that knows where every case stands and moves it along."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:28:02",
+                                    "text": "As you can see here, the process has broken up into these three stages, the intake step, where the claim comes in, an agent processor, an AI agent extracts the document, the case manager agent decides the path dynamically and not using a fixed flow chart."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:28:20",
+                                    "text": "Did with the second and third stages."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:28:23",
+                                    "text": "This is the same complex process, same variation, but now, it's orchestrated and governed and observable end-to-end because the case manager agent holds it all together built on top of our (inaudible) there."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:28:35",
+                                    "text": "And remember, even this is (inaudible) and power, like I mentioned earlier."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:28:40",
+                                    "text": "Moving on to -- and this is a bit glance at how this manifests in our product, we'll see a demo"
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:28:46",
+                                    "text": "(inaudible)."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:28:46",
+                                    "text": "Now moving further along the value chain to providing solutions, as I mentioned earlier."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:28:55",
+                                    "text": "This matters because many enterprises do not buy in the abstract, they don't want to buy outcomes."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:29:01",
+                                    "text": "They want fast cycle times."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:29:03",
+                                    "text": "They want measurable ROI."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:29:05",
+                                    "text": "Our solutions are explicitly designed to make value visible in days, not weeks and quarters."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:29:11",
+                                    "text": "And this is not a separate strategy from the platform."
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:29:14",
+                                    "text": "It is the platform."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:29:15",
+                                    "text": "Every vertical solution is powered by the same underlying platform that I just shared with you, same governance layers, the same AI trust layers, the same data and integration layers run on death."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:29:27",
+                                    "text": "It's key to note that we are not pivoting to solutions."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:29:30",
+                                    "text": "We are expanding our addressable market upwards from selling infrastructure to IT, but also selling outcomes to businesses now."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:29:37",
+                                    "text": "It'd be (inaudible) what makes us uniquely biased to succeed with this."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:29:44",
+                                    "text": "And our answer is a simpler core thesis is actually pretty simple."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:29:47",
+                                    "text": "AI, as you can all -- as you all know, we'll reengineered every major business process."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:29:52",
+                                    "text": "And we believe we are uniquely positioned to lead because we combine deterministic and (inaudible) in one credible platform with strong governance support (inaudible) regulated areas and systems."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:30:08",
+                                    "text": "And what we're building are solutions, not point products."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:30:11",
+                                    "text": "The architecture, as you can see in this picture includes what businesses care about."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:30:17",
+                                    "text": "Domain expertise is built in specialized agents that understand bespoke industry-specific logic and bespoke business-specific logic, workflows preconfigured for use cases and ROI dashboards that speak the businesses as language correctly."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:30:35",
+                                    "text": "And we're also disciplined about how the scale."
+                                },
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:30:40",
+                                    "text": "Instead of attempting massive transformation, we start with high-value subprocesses where we can prove impact quickly with trust and then broaden from there."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:30:48",
+                                    "text": "And then here, we are populating the previous picture with a few vertical solutions that we are investing in."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:30:55",
+                                    "text": "On the left, you see by industry where you'll see our investments in financial services, health care and life sciences."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:31:02",
+                                    "text": "These are our customers that we have -- these are industries where we have a proven strong customer base, and we understand these industries deeply."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:31:11",
+                                    "text": "On the right, you will see the departmental level use cases, QA testing account accounting and procurement Test Cloud is our beachhead into the QA department already a leader in the Gartner in Forester Quadrant, and we continue to see significant momentum there."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:31:29",
+                                    "text": "Now the key point is each of these solutions is built on the platform, as I mentioned earlier, this really means that every new solution we ship makes the platform stronger."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:31:38",
+                                    "text": "And then the platform becomes stronger with every new solution to it's that compounding one that makes the solutions and the platform stronger over time."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:31:47",
+                                    "text": "Now I'd like to make a lot of this reality."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:31:51",
+                                    "text": "I'd like to invite Mark Rubinstein, our Director of Product Management, who is walking through a real example of this vertical solution that is happening."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:32:01",
+                                    "text": "Mark, why don't you explain to us the product that you built your demo and then explain to our folks here."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:32:08",
+                                    "text": "So take it away."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "markrubinstein",
+                            "segments": [
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:32:09",
+                                    "text": "Okay, great."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:32:10",
+                                    "text": "Let me share my screen."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:32:19",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:32:22",
+                                    "text": "My name is Mark Rubinstein."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:32:23",
+                                    "text": "I'm helping lead our vertical solutions team on financial services."
+                                },
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:32:28",
+                                    "text": "And over the last several months, we've spent time with dozens of lenders sitting alongside loan officers, processors, underwriters, QA analysts, watching how the process actually works for loan origination."
+                                },
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:32:45",
+                                    "text": "And on the front end, before underwriting, loan officers and processors manually collate dozens of documents."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:32:52",
+                                    "text": "They're hunting for gaps that could stall underwriting and they're repeatedly circling back to the borrower for more information."
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:32:59",
+                                    "text": "And on the back end of the process after underwriting, QA analysts work through hundreds of business rule checks."
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:33:05",
+                                    "text": "They're manually leaping through dozens of documents to check and catch compliance or data entry issues before closing."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:33:13",
+                                    "text": "And ultimately, the result is that there's no single source of truth, cycle times drag until one of their competitors end up closing faster and winning the business and cost spike every time volume surges and risk keeps accumulating with every file that relies on humans to catch it."
+                                },
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:33:32",
+                                    "text": "And similar to what Raghu showed earlier, the process is nowhere near as linear as it looks, as I showed on the last slide, it's extremely dynamic."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:33:41",
+                                    "text": "It's heavy and fragmented."
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:33:43",
+                                    "text": "There's loan origination in one system, core banking in another, documents in another checklist in another, there's no orchestration layer connecting them, humans, these separate teams of humans are the glue that hold it all together."
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:33:57",
+                                    "text": "And that's exactly why there's errors, delays and high costs."
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:34:03",
+                                    "text": "And this is what their day-to-day actually looks like."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:34:05",
+                                    "text": "It's multiple systems that are open simultaneously."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:34:08",
+                                    "text": "They've got documents scattered across tabs."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:34:11",
+                                    "text": "Data is being manually cross-reference."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:34:14",
+                                    "text": "I can just field their pain looking at this slide."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:34:16",
+                                    "text": "And this is the environment that our solution must work within."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:34:21",
+                                    "text": "And these aren't just operational headaches."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:34:24",
+                                    "text": "They show up directly in the numbers, 42 days on average to close a conventional mortgage, nearly $11,000 to originate a single loan and 2/3 of that cost is labor, and 47%, almost half of critical defects that are found for these loans are directly tied to manual verification and calculation."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:34:46",
+                                    "text": "This is the cost that the process has that really hasn't fundamentally changed for a wide gamut of our customers."
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:34:55",
+                                    "text": "So this is where our UiPath solution for loan origination comes in."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:35:00",
+                                    "text": "It has two purpose-built modules."
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:35:03",
+                                    "text": "We have loans set up on the front end of the process between application and underwriting."
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:35:09",
+                                    "text": "It automatically reviews loan data and documents identifies gaps, recommends remediation and it helps expedite borrower follow-up."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:35:17",
+                                    "text": "And then we have the QA/QC module that sits after underwriting and after closing as well, that ensures that documents are clean, business rules are applied consistently, escalations can be handled efficiently and the lender is audit ready, and I'll demo this module in a bit."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:35:36",
+                                    "text": "And both are connected directly to existing loan origination systems, content management systems, core banking systems, there's no rip and replace needed, which is very important."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:35:46",
+                                    "text": "And together, they're designed to cut setup time and half, cut QA/QC review from hours down to minutes, so that they can lead to faster time to close, lower overhead loan and fewer defects."
+                                },
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:36:01",
+                                    "text": "And all of these is coordinated using UiPath Maestro, automations that pulling loan data and documents from their systems of record."
+                                },
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:36:10",
+                                    "text": "We have agents that extract relevant fields and execute hundreds of checks."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:36:15",
+                                    "text": "And then there's people that can operate this solution in a single workflow, which again, I'll show in a bit."
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:36:23",
+                                    "text": "None of this was built on assumptions, by the way."
+                                },
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:36:25",
+                                    "text": "It was all co-designed with a set of real customers deployed in real production environments."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:36:32",
+                                    "text": "We started with regional banks and credit unions, some of which are shown on the slide here so that we could move fast, we could learn, we can iterate quickly."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:36:40",
+                                    "text": "But we're seeing the same challenges at significantly larger global as and we're working to onboard more of these customers and expand."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:36:50",
+                                    "text": "So without further ado, let me switch over to our QA/QC demo, so I can show you a little bit about how this works."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:36:59",
+                                    "text": "So in this case, I'm the Head of Lending, I'm responsible for loan quality, and I care about reducing the number of bad loans that were originated due to air and staying in regulatory compliance, all while reducing our overhead."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:37:12",
+                                    "text": "And you can see right here, I can view all of the KPIs, metrics that I care about, things like processing time is decreasing, our defect rate is decreasing, our loan volume is increasing over time with fewer errors."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:37:25",
+                                    "text": "And most tactically up here, I can see all of the top issues that were found during QA review, so that we, as a processing team can improve and catch these issues further upstream."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:37:37",
+                                    "text": "Now let me switch over to an individual loan where I, as an individual QA analyst, would be doing my work."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:37:44",
+                                    "text": "This solution, again, it aggregates all of the data, it stitches together our existing loan origination, core banking and content management systems into one unified view."
+                                },
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:37:54",
+                                    "text": "These systems that were never really designed to talk to each other."
+                                },
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:37:57",
+                                    "text": "And on top, I can see a summary of the loan."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:38:00",
+                                    "text": "So if I come right in, I can see where the loan is at."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:38:03",
+                                    "text": "I can see exactly what my QA agents rather have already done on my behalf."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:38:09",
+                                    "text": "And below are a series of checklists that I have to work in."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:38:13",
+                                    "text": "And before these were all reviewed manually, they were tracked and Excel spreadsheets with dozens of documents and windows open on multiple monitors to triage hundreds of different business rules per loan."
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:38:25",
+                                    "text": "And these checklists are now suddenly smart."
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:38:27",
+                                    "text": "All of them are processed automatically using UiPath agents, deterministic workflows and intelligent document extraction, allowing me to focus just on the issues that need remediation."
+                                },
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:38:40",
+                                    "text": "Now let me go into one of these checklists where I see my review as needed."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:38:46",
+                                    "text": "So instead of needing to manually steer and compare between these two documents on separate monitors and scroll through them to hunt for what I need, the solution automatically extracts the key data points so I can confirm that they're accurate."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:38:58",
+                                    "text": "So I see right here, the first rule that I need to check is that the name on this document matches what's on this ID."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:39:06",
+                                    "text": "You can see that the agent automatically found that as a match."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:39:09",
+                                    "text": "And I, as a human reviewer can confirm it for auditing purposes."
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:39:13",
+                                    "text": "There's a series of rules here that are designed for this specific document."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:39:18",
+                                    "text": "I see right here that an agent found an issue with one of the rules."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:39:21",
+                                    "text": "And I can see, if I zoom in a little bit closer here that these dates are expected to be within 30 days of each other, and the agent found that they were in fact not."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:39:32",
+                                    "text": "So clearly, someone entered the wrong date on the credit approval memo."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:39:35",
+                                    "text": "So I, again, as a human can mark this as a no, not matching."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:39:41",
+                                    "text": "But let's just say that I disagree with the agents finding maybe you got something wrong, I can easily override that and include a note to indicate why the agent was wrong."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:39:50",
+                                    "text": "And this is both used for auditing purposes, but it also helps the agents learn and improve over time so that it can get more and more accurate."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:40:00",
+                                    "text": "All right."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:40:00",
+                                    "text": "Let me go back real quick."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:40:02",
+                                    "text": "And I just want to show two actions that I can take now as a QA analyst."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:40:07",
+                                    "text": "So one, very often when this is done, I need to escalate back to the processing team so that they can remediate the issues."
+                                },
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:40:13",
+                                    "text": "And before that required me to collate notes on another screen, write an e-mail and send it to them, but I can do all this automatically."
+                                },
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:40:20",
+                                    "text": "I can see right here that the issues have been all summarized for me."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:40:23",
+                                    "text": "These agents know everything about this loan, and I can easily send an e-mail right here."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:40:29",
+                                    "text": "The other action that I typically do is that I generate a report that can be used post closing for auditing purposes."
+                                },
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:40:37",
+                                    "text": "And before this is all done manually typed in award document, for example."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:40:41",
+                                    "text": "But given, again, the solution has all the necessary context, I can automatically generate this report, which before I again, had to do manually."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:40:52",
+                                    "text": "So everything you saw here was something that used to take me hours."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:40:56",
+                                    "text": "We can now be done in minutes."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:40:58",
+                                    "text": "And the solution augments and accelerates my entire team of QA analysts."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:41:03",
+                                    "text": "This was built fully as a UiPath process app on top of Maestro case management, which Raghu talked about a little bit earlier."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:41:12",
+                                    "text": "Everything from application submission to closing, all of the automations, escalation paths, agents are all defined and orchestrated within."
+                                },
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:41:27",
+                                    "text": "That is our QA/QC module for UiPath solution for loan origination."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:41:32",
+                                    "text": "Combined with our loan setup module, they're designed to accelerate time to closing, reduce operating expenses per loan and mitigate bad loan risk, all while working with bank's existing stacks."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:41:46",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:41:46",
+                                    "text": "Raghu, I'll pass it back over to you."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raghumalpani",
+                            "segments": [
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:41:53",
+                                    "text": "Mark, (inaudible) I'm not as sure as what this overall platform and product look in practice."
+                                },
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:42:02",
+                                    "text": "Now let's bring it home, like why you Pat."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:42:06",
+                                    "text": "We opened the session with the reality that CIOs face at about 50% of them struggling with integrations and data quality issues all kinds of governance challenges and shadow, AI."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:42:16",
+                                    "text": "These days aren't just AI problems."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:42:20",
+                                    "text": "They're also orchestration problem."
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:42:21",
+                                    "text": "And orchestration is exactly where we're building our moat."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:42:25",
+                                    "text": "We are the category leader in task automation that proven at scale and in the most complex and regulated industries."
+                                },
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:42:32",
+                                    "text": "We're adding core engagement support (inaudible) and barrel all throughout our stack to take developers from natural language to production-ready workflows."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:42:43",
+                                    "text": "Obviously, we're building HTCs orchestration and case management with the case manager agent that I talked to you about earlier, the coordinates work across people, humans and robots and drive processes, the most complex business processes along."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:42:57",
+                                    "text": "We're delivering out-of-the-box vertical solutions."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:43:01",
+                                    "text": "Just an example of which Mark just showed."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:43:05",
+                                    "text": "And then all of this is built on our enterprise grid governance and trust layers."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:43:12",
+                                    "text": "Now each of these modes reinforces the other."
+                                },
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:43:15",
+                                    "text": "No one else we believe, has this combination, the depth of automation and the breadth of orchestration and the discipline to deliver these outcomes, not just tools."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:43:29",
+                                    "text": "And that's why we believe we are uniquely potion to drive a lot of value to our customers upcoming."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:43:37",
+                                    "text": "Now I want to switch to helping bring this to life for the real customer example."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:43:45",
+                                    "text": "We recently sat down with Jason Paris, the CEO of One New Zealand, one of the country's leading telecommunications providers who is driving a pretty significant agenda to leverage AI as the petite edge across the business."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:44:02",
+                                    "text": "His organization, we believe, is a good example of what's possible when you combine agents deterministic automation and orchestration within a single platform."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:44:13",
+                                    "text": "And UiPath is at the core of their transformation strategy."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:44:17",
+                                    "text": "I think it took 5 weeks to bring their auto to cash process and to production."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:44:24",
+                                    "text": "It reduce their cycle time, the processing times from multiple days, 4, 5 days to 5, 10 minutes."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:44:30",
+                                    "text": "And they're not scaling their overall B2B operations with expected tens of millions in savings."
+                                },
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:44:39",
+                                    "text": "What stands out is this isn't a one-off use case."
+                                },
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:44:42",
+                                    "text": "It's the platform that they're bidding on for their long-term transformation with orchestration at the center."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:44:49",
+                                    "text": "Let's hear directly from Jason."
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:44:55",
+                                    "text": "Jake, do you want to take it away?"
+                                },
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:45:10",
+                                    "text": "Sorry, Jake and Allise can you take it away, please?"
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:45:13",
+                                    "text": "Jake, shared you're taking the time to share your story."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:45:34",
+                                    "text": "Can you walk us through your transformation goals and how you see one New Zealand evolves as AI transforms our industry?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jakelabella",
+                            "segments": [
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:45:43",
+                                    "text": "A thanks for having me and also thanks for the partnership that you give us."
+                                },
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:45:48",
+                                    "text": "We've been deploying variations of artificial intelligence for over a decade now, thousands of RPAs in our organization. using large language models, generative AI and now Agentic AI."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:46:04",
+                                    "text": "Our goal is to be the most AI-enabled telecommunications company on the planet."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:46:10",
+                                    "text": "And the only way that we can do that is with pace."
+                                },
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:46:12",
+                                    "text": "We're a small market, the bottom of the South Pacific."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:46:16",
+                                    "text": "And so when we're working with partners like yourselves, the thing that hopefully attracts you to us is the pace with which we will experiment and that we will deploy the technology."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:46:29",
+                                    "text": "We have a secondary kind of mission, which is AI first, but human we're at better."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:46:35",
+                                    "text": "So it's also important to state that AI is going to transform our entire organization but it's not going to stop human-to-human interaction being really, really important."
+                                },
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:46:47",
+                                    "text": "In fact, what we're finding is that it gives us more time to make those human moments even more important."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:46:55",
+                                    "text": "And the way that we can do that is by using a partnership with you to automate at scale."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:47:04",
+                                    "text": "And so there's pretty much not a single part of our organization currently, which is not being process met, rewired, automated and having Agenetic tools laid on top of that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raghumalpani",
+                            "segments": [
+                                {
+                                    "sync_id": "L375",
+                                    "time": "00:47:19",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L376",
+                                    "time": "00:47:19",
+                                    "text": "It's amazing that you've been able to take your employee base along JP as you've incorporated AI into your technology stack to the way work gets done in on New Zealand."
+                                },
+                                {
+                                    "sync_id": "L377",
+                                    "time": "00:47:29",
+                                    "text": "Now I'd be curious to understand what are the key parts of your AI transformation strategy?"
+                                },
+                                {
+                                    "sync_id": "L378",
+                                    "time": "00:47:36",
+                                    "text": "And then how does a platform like you have at specifically at (inaudible) fit into that strategy."
+                                },
+                                {
+                                    "sync_id": "L379",
+                                    "time": "00:47:44",
+                                    "text": "And I'd be curious also to learn a little bit about specific impact or ROI that you achieved with the platform."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jakelabella",
+                            "segments": [
+                                {
+                                    "sync_id": "L380",
+                                    "time": "00:47:52",
+                                    "text": "Yes, that's a great question because I think everyone is deploying artificial intelligence very few being able to bank cash."
+                                },
+                                {
+                                    "sync_id": "L381",
+                                    "time": "00:48:02",
+                                    "text": "That's not the case with our partnership, which is why we are scaling our partnership with UiPath."
+                                },
+                                {
+                                    "sync_id": "L382",
+                                    "time": "00:48:08",
+                                    "text": "So as I mentioned before, there's not a part of our organization that we are not trying to process map, automate and rewire using advanced artificial intelligence tools."
+                                },
+                                {
+                                    "sync_id": "L383",
+                                    "time": "00:48:24",
+                                    "text": "And that -- an important part of that ecosystem is a partnership with UiPath, you're most until we see as an orchestrator over the time of our AI and systems and people."
+                                },
+                                {
+                                    "sync_id": "L384",
+                                    "time": "00:48:39",
+                                    "text": "The thing we love about it is that we're a legacy business."
+                                },
+                                {
+                                    "sync_id": "L385",
+                                    "time": "00:48:43",
+                                    "text": "We've been around for 20, 30 years."
+                                },
+                                {
+                                    "sync_id": "L386",
+                                    "time": "00:48:47",
+                                    "text": "We've grown through acquisitions of different types of businesses, we've got multiple stacks, mobile billing platforms."
+                                },
+                                {
+                                    "sync_id": "L387",
+                                    "time": "00:48:56",
+                                    "text": "And so what we haven't needed to do is a major replatform or replacement to partner with UiPath."
+                                },
+                                {
+                                    "sync_id": "L388",
+                                    "time": "00:49:03",
+                                    "text": "And so the ability for you to map and then automate and orchestrate legacy technology without having to replace it has been awesome."
+                                },
+                                {
+                                    "sync_id": "L389",
+                                    "time": "00:49:13",
+                                    "text": "I'll just give you one example."
+                                },
+                                {
+                                    "sync_id": "L390",
+                                    "time": "00:49:15",
+                                    "text": "So customer -- business customer wants to replace the handset either because it's broken or they need to refresh it."
+                                },
+                                {
+                                    "sync_id": "L391",
+                                    "time": "00:49:26",
+                                    "text": "That's a path that goes across model parts of our businesses using multiple technologies, multiple processes, including external technology and external support."
+                                },
+                                {
+                                    "sync_id": "L392",
+                                    "time": "00:49:39",
+                                    "text": "Currently, we are used to be about 4 to 5 days to make that process happen end to end."
+                                },
+                                {
+                                    "sync_id": "L393",
+                                    "time": "00:49:45",
+                                    "text": "And then it's not acceptable when your mobile phone is your life promote."
+                                },
+                                {
+                                    "sync_id": "L394",
+                                    "time": "00:49:48",
+                                    "text": "If you want to refresh it or you need to get it replaced."
+                                },
+                                {
+                                    "sync_id": "L395",
+                                    "time": "00:49:50",
+                                    "text": "You need it replaced within a day, not within days."
+                                },
+                                {
+                                    "sync_id": "L396",
+                                    "time": "00:49:54",
+                                    "text": "And so what we've been able to do with UiPath is exactly what I've just said before, proceeds (inaudible) have an orchestration layer over our existing processes, no change to existing processes, and we've changed that 4 to 5 days to 5 to 10 minutes."
+                                },
+                                {
+                                    "sync_id": "L397",
+                                    "time": "00:50:12",
+                                    "text": "How incredible is that where you can use this technology with your existing technology, your existing processes, your existing workflows and move from 5 days to 5 to 10 minutes."
+                                },
+                                {
+                                    "sync_id": "L398",
+                                    "time": "00:50:26",
+                                    "text": "So the ROR and that, of course, is extremely strong, and that's why we're scaling this across the organization."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raghumalpani",
+                            "segments": [
+                                {
+                                    "sync_id": "L399",
+                                    "time": "00:50:33",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L400",
+                                    "time": "00:50:34",
+                                    "text": "JP, I mean, your commentary here really resonates."
+                                },
+                                {
+                                    "sync_id": "L401",
+                                    "time": "00:50:37",
+                                    "text": "I think the most complex enterprises, such as yourselves, is a combination of modern and legacy technology stack and our orchestration layer, as you found out and as you know, incorporates the most modern technologies as well as the legacy technologies and brings it all together."
+                                },
+                                {
+                                    "sync_id": "L402",
+                                    "time": "00:50:56",
+                                    "text": "So you don't have to rip out what is working for you."
+                                },
+                                {
+                                    "sync_id": "L403",
+                                    "time": "00:50:58",
+                                    "text": "You don't have to forcibly modernize what is there for you and so on."
+                                },
+                                {
+                                    "sync_id": "L404",
+                                    "time": "00:51:02",
+                                    "text": "So it's great that our actuation platform has worked for you in the way in the way that it has."
+                                },
+                                {
+                                    "sync_id": "L405",
+                                    "time": "00:51:07",
+                                    "text": "I also learned, JP, that you went from a proof of concept to production grade deployment."
+                                },
+                                {
+                                    "sync_id": "L406",
+                                    "time": "00:51:13",
+                                    "text": "It's just a handful of fix, like 4 or 5 weeks."
+                                },
+                                {
+                                    "sync_id": "L407",
+                                    "time": "00:51:16",
+                                    "text": "Can you talk a little bit about what enabled that level of speed for you?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jakelabella",
+                            "segments": [
+                                {
+                                    "sync_id": "L408",
+                                    "time": "00:51:21",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L409",
+                                    "time": "00:51:22",
+                                    "text": "Well, again, we think speed is an advantage for us, not just to attract partners like UiPath to work with us, but also as a differentiator of market."
+                                },
+                                {
+                                    "sync_id": "L410",
+                                    "time": "00:51:32",
+                                    "text": "And to be fair, we did have or proof of concepts."
+                                },
+                                {
+                                    "sync_id": "L411",
+                                    "time": "00:51:37",
+                                    "text": "As I mentioned before, we've deployed thousands of robotic processes across the organization."
+                                },
+                                {
+                                    "sync_id": "L412",
+                                    "time": "00:51:45",
+                                    "text": "In fact, we would estimate that we'd need about 20% more people in our organization, we've currently got if we didn't have robotic process automation in place."
+                                },
+                                {
+                                    "sync_id": "L413",
+                                    "time": "00:51:54",
+                                    "text": "That's a significant competitive advantage and cash advance just there."
+                                },
+                                {
+                                    "sync_id": "L414",
+                                    "time": "00:52:03",
+                                    "text": "The proof of concept that we had with UiPath gave us a huge amount of confidence."
+                                },
+                                {
+                                    "sync_id": "L415",
+                                    "time": "00:52:06",
+                                    "text": "It's an integrated platform, AI plus PA plus orchestration."
+                                },
+                                {
+                                    "sync_id": "L416",
+                                    "time": "00:52:12",
+                                    "text": "And again, because that proof of concept work well, that meant that we wanted to scale quickly."
+                                },
+                                {
+                                    "sync_id": "L417",
+                                    "time": "00:52:19",
+                                    "text": "So I think we built our very first Gentech agent within about 12 hours, and then it took us a few weeks to deploy it because we declared the data at, make sure that it was operating appropriately."
+                                },
+                                {
+                                    "sync_id": "L418",
+                                    "time": "00:52:30",
+                                    "text": "And so -- that's why depends so much confidence to scale so quickly."
+                                },
+                                {
+                                    "sync_id": "L419",
+                                    "time": "00:52:35",
+                                    "text": "I would say that's not just the mix of the technology, though, Raghu."
+                                },
+                                {
+                                    "sync_id": "L420",
+                                    "time": "00:52:40",
+                                    "text": "It's also the subject met experts, the capability that we've had sitting side by side."
+                                },
+                                {
+                                    "sync_id": "L421",
+                                    "time": "00:52:45",
+                                    "text": "We have a kind of in a box model."
+                                },
+                                {
+                                    "sync_id": "L422",
+                                    "time": "00:52:47",
+                                    "text": "I think as you'll be aware, we've got our own iteratives its working on the issue."
+                                },
+                                {
+                                    "sync_id": "L423",
+                                    "time": "00:52:52",
+                                    "text": "So it's something that we've really benefited from and getting UOP expertise to upskill and reskill our own people within the organization at the same time."
+                                },
+                                {
+                                    "sync_id": "L424",
+                                    "time": "00:53:02",
+                                    "text": "And then, of course, you want to make sure that you test it end-to-end for scalability."
+                                },
+                                {
+                                    "sync_id": "L425",
+                                    "time": "00:53:07",
+                                    "text": "And so again, the proof of concept did that well."
+                                },
+                                {
+                                    "sync_id": "L426",
+                                    "time": "00:53:12",
+                                    "text": "Five weeks, we can see the value, and now it's being scaled across the organization."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raghumalpani",
+                            "segments": [
+                                {
+                                    "sync_id": "L427",
+                                    "time": "00:53:17",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L428",
+                                    "time": "00:53:18",
+                                    "text": "The partnership has been incredible across (inaudible) for sure."
+                                },
+                                {
+                                    "sync_id": "L429",
+                                    "time": "00:53:21",
+                                    "text": "Now as you -- JP, as you scale this technology across your organization, where do you see the biggest opportunities for you next?"
+                                },
+                                {
+                                    "sync_id": "L430",
+                                    "time": "00:53:29",
+                                    "text": "And how central is you add to that longer-term AI transformation strategy for you?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jakelabella",
+                            "segments": [
+                                {
+                                    "sync_id": "L431",
+                                    "time": "00:53:37",
+                                    "text": "There is genuinely no part of our organization that is not going to be transformed through this technology."
+                                },
+                                {
+                                    "sync_id": "L432",
+                                    "time": "00:53:44",
+                                    "text": "And so your biggest decision is where do you prioritize first."
+                                },
+                                {
+                                    "sync_id": "L433",
+                                    "time": "00:53:50",
+                                    "text": "And so we're prioritizing we're really the biggest layers of volume and complexity and cost set."
+                                },
+                                {
+                                    "sync_id": "L434",
+                                    "time": "00:54:00",
+                                    "text": "So areas like provisioning, finance, us, fraud and also even really big complex programs and IT like SAP upgrade."
+                                },
+                                {
+                                    "sync_id": "L435",
+                                    "time": "00:54:16",
+                                    "text": "So -- but that's just our first bucket of priorities."
+                                },
+                                {
+                                    "sync_id": "L436",
+                                    "time": "00:54:21",
+                                    "text": "Genuinely, I can't see any part of our business that's not going to benefit from this from Maestro and from the technology you're providing us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "raghumalpani",
+                            "segments": [
+                                {
+                                    "sync_id": "L437",
+                                    "time": "00:54:31",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L438",
+                                    "time": "00:54:32",
+                                    "text": "And we're looking forward to supporting and partnering with you through this transformation that I know Loktak and barrel you're going through at an New Zealand."
+                                },
+                                {
+                                    "sync_id": "L439",
+                                    "time": "00:54:41",
+                                    "text": "That's fascinating."
+                                },
+                                {
+                                    "sync_id": "L440",
+                                    "time": "00:54:43",
+                                    "text": "Now you've -- I know you've evaluated a number of leading AI and automation platforms at One New Zealand Newer what ultimately led you to choose ads?"
+                                },
+                                {
+                                    "sync_id": "L441",
+                                    "time": "00:54:56",
+                                    "text": "And then what gives you confidence that UiPath can support that mission-critical execution of your most complex mission-critical automation is not just experimentation."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jakelabella",
+                            "segments": [
+                                {
+                                    "sync_id": "L442",
+                                    "time": "00:55:06",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L443",
+                                    "time": "00:55:07",
+                                    "text": "Well, I think the first part of it is like when you're looking and you're looking at what the technology is available to you, you want to make sure the technology partner is noted."
+                                },
+                                {
+                                    "sync_id": "L444",
+                                    "time": "00:55:20",
+                                    "text": "And so you need to make sure that it would work across a legacy lease environment with a lot of complex technology."
+                                },
+                                {
+                                    "sync_id": "L445",
+                                    "time": "00:55:27",
+                                    "text": "So that was the first tick at the UiPath received."
+                                },
+                                {
+                                    "sync_id": "L446",
+                                    "time": "00:55:33",
+                                    "text": "Then also, you want to make sure that it avoids kind of multi-tool complexity."
+                                },
+                                {
+                                    "sync_id": "L447",
+                                    "time": "00:55:38",
+                                    "text": "So again, it's an integrated tool that works in combination, not just to orchestration layer, but across AI and RPA, which makes sense."
+                                },
+                                {
+                                    "sync_id": "L448",
+                                    "time": "00:55:49",
+                                    "text": "And then when you start to test it, you want to make sure that it's got compatibility and you can actually deploy it within your organization, just take -- and then when we did the proof of concept, we could see that not only did it work, but it could scale and you can scale it quickly and you can."
+                                },
+                                {
+                                    "sync_id": "L449",
+                                    "time": "00:56:07",
+                                    "text": "As we talked about before, get a cash return on it."
+                                },
+                                {
+                                    "sync_id": "L450",
+                                    "time": "00:56:12",
+                                    "text": "So a pretty simple checklist that anyone should be going through as the platform agnostic and can work within your existing environment?"
+                                },
+                                {
+                                    "sync_id": "L451",
+                                    "time": "00:56:22",
+                                    "text": "Can it be an orchestration layer, which works both with advanced artificial intelligence but also robotic process automation."
+                                },
+                                {
+                                    "sync_id": "L452",
+                                    "time": "00:56:29",
+                                    "text": "And then can at scale across the organization and deliver the money step, right, cash that you can either bank or reinvest in other parts of our businesses."
+                                },
+                                {
+                                    "sync_id": "L453",
+                                    "time": "00:56:39",
+                                    "text": "So -- all of those have been taxed for us, and that's why we chose you and we're delighted that we did."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "allisefurlani",
+                            "segments": [
+                                {
+                                    "sync_id": "L454",
+                                    "time": "00:57:01",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L455",
+                                    "time": "00:57:01",
+                                    "text": "It's always valuable to hear directly from our customers."
+                                },
+                                {
+                                    "sync_id": "L456",
+                                    "time": "00:57:04",
+                                    "text": "With that, we'll open it up for Q&A."
+                                },
+                                {
+                                    "sync_id": "L457",
+                                    "time": "00:57:06",
+                                    "text": "Unfortunately, we only have time for one question."
+                                },
+                                {
+                                    "sync_id": "L458",
+                                    "time": "00:57:08",
+                                    "text": "So I'll combine a couple of themes that we've been seeing come through."
+                                },
+                                {
+                                    "sync_id": "L459",
+                                    "time": "00:57:08",
+                                    "text": "Daniel as customers begin to deploy more agents."
+                                },
+                                {
+                                    "sync_id": "L460",
+                                    "time": "00:57:08",
+                                    "text": "What are you seeing in practice around the need for orchestration?"
+                                },
+                                {
+                                    "sync_id": "L461",
+                                    "time": "00:57:08",
+                                    "text": "And more broadly, how do you think about adoption of Agentic solutions and UiPath to win in this space as it becomes more crowded?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danieldines",
+                            "segments": [
+                                {
+                                    "sync_id": "L462",
+                                    "time": "00:57:09",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L463",
+                                    "time": "00:57:09",
+                                    "text": "Allise, I would like first to give a quick explanation of what's the difference between agent-to-agent, orchestration and process orchestration because I think there is a bit of a confusion in the market."
+                                },
+                                {
+                                    "sync_id": "L464",
+                                    "time": "00:57:12",
+                                    "text": "I think when people speak right now about orchestration."
+                                },
+                                {
+                                    "sync_id": "L465",
+                                    "time": "00:57:15",
+                                    "text": "I think they implicitly pursue some kind of purely agent-to-agent orchestration, like having a swap of agents, we give them a goal."
+                                },
+                                {
+                                    "sync_id": "L466",
+                                    "time": "00:57:22",
+                                    "text": "And the agents will communicate to each other great planning will split the task something maybe more akin to like open grow is happening."
+                                },
+                                {
+                                    "sync_id": "L467",
+                                    "time": "00:57:33",
+                                    "text": "When we speak about orchestration, we speak about process orchestration."
+                                },
+                                {
+                                    "sync_id": "L468",
+                                    "time": "00:57:33",
+                                    "text": "So it means that in order to achieve an enterprise goal that is being compliant with all the regulation of the regulations in place and understanding the complexity and the many actors involved."
+                                },
+                                {
+                                    "sync_id": "L469",
+                                    "time": "00:57:57",
+                                    "text": "You need a bit of a different approach."
+                                },
+                                {
+                                    "sync_id": "L470",
+                                    "time": "00:58:00",
+                                    "text": "And typical way to an enterprise solve process orchestration and to have like a process view process description."
+                                },
+                                {
+                                    "sync_id": "L471",
+                                    "time": "00:58:14",
+                                    "text": "Many people would use something like this business process modeling notation for showing the beating, the process, the workflows involved with the caveat there can be, as I said in the beginning, hundreds of sub workflows there."
+                                },
+                                {
+                                    "sync_id": "L472",
+                                    "time": "00:58:34",
+                                    "text": "And each workflow can have many steps."
+                                },
+                                {
+                                    "sync_id": "L473",
+                                    "time": "00:58:37",
+                                    "text": "Some steps can be purely deterministic and they can be sold by RPA or API, automation, some steps will be agenetic some steps definitely will require humans in the loop to supervise as you've seen in these demos."
+                                },
+                                {
+                                    "sync_id": "L474",
+                                    "time": "00:58:58",
+                                    "text": "It's kind of clear from all the customers I talked to, in my case, it's almost no exception that the preferred method of bringing AI into the context of an enterprise process is basically injecting AI steps in a deterministic orchestration and workflow engine."
+                                },
+                                {
+                                    "sync_id": "L475",
+                                    "time": "00:59:26",
+                                    "text": "In this way, the AI is limited more to understanding a specific task work, understanding the work at the specific stage in the process."
+                                },
+                                {
+                                    "sync_id": "L476",
+                                    "time": "00:59:40",
+                                    "text": "So yes, I would say that the advent of agent makes even more compelling for enterprises to have platform that offers a building process orchestration."
+                                },
+                                {
+                                    "sync_id": "L477",
+                                    "time": "00:59:55",
+                                    "text": "It's much more -- it's much easier and more compelling proposition to have in the context of the same platform, the nondeterministic agent court, the (inaudible) and the humans."
+                                },
+                                {
+                                    "sync_id": "L478",
+                                    "time": "01:00:11",
+                                    "text": "And -- and enterprise workflows that organize that basically manage all the interaction between these actors."
+                                },
+                                {
+                                    "sync_id": "L479",
+                                    "time": "01:00:24",
+                                    "text": "We can apply the same on same governance, the same one security model, you will have the same audit trails, same observability, more the same analytics across the entire process, end to end."
+                                },
+                                {
+                                    "sync_id": "L480",
+                                    "time": "01:00:42",
+                                    "text": "This is very valuable for enterprises to be capable of understanding every single interaction that happens in order to deliver go across of an end-to-end process."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "allisefurlani",
+                            "segments": [
+                                {
+                                    "sync_id": "L481",
+                                    "time": "01:01:03",
+                                    "text": "Great."
+                                },
+                                {
+                                    "sync_id": "L482",
+                                    "time": "01:01:03",
+                                    "text": "Thanks, Daniel."
+                                },
+                                {
+                                    "sync_id": "L483",
+                                    "time": "01:01:04",
+                                    "text": "Unfortunately, that brings us to the bottom of the hour."
+                                },
+                                {
+                                    "sync_id": "L484",
+                                    "time": "01:01:06",
+                                    "text": "So Daniel, I'll turn it back to you for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danieldines",
+                            "segments": [
+                                {
+                                    "sync_id": "L485",
+                                    "time": "01:01:09",
+                                    "text": "Thank you so much, everyone, for staying with us."
+                                },
+                                {
+                                    "sync_id": "L486",
+                                    "time": "01:01:15",
+                                    "text": "I hope that this session gives you more clarity of what we are doing."
+                                },
+                                {
+                                    "sync_id": "L487",
+                                    "time": "01:01:24",
+                                    "text": "If I have to summarize everything, we are extremely focused on bringing coding agents into the picture."
+                                },
+                                {
+                                    "sync_id": "L488",
+                                    "time": "01:01:34",
+                                    "text": "I believe this is going to be a big accelerator into the adoption of our platform."
+                                },
+                                {
+                                    "sync_id": "L489",
+                                    "time": "01:01:42",
+                                    "text": "And I want to finish saying somehow under the hood, we built this amazing the (inaudible) platform in the market."
+                                },
+                                {
+                                    "sync_id": "L490",
+                                    "time": "01:01:53",
+                                    "text": "We are the only platform that is built right now on the top of a new model workflow engine that is really very good for -- to be used by coding agents."
+                                },
+                                {
+                                    "sync_id": "L491",
+                                    "time": "01:02:10",
+                                    "text": "And on the top of this engine, we built business friendly way to describe a process using BPM."
+                                },
+                                {
+                                    "sync_id": "L492",
+                                    "time": "01:02:18",
+                                    "text": "And then, we have our proven scalable engine that was capable of delivering for many years, automation escape."
+                                },
+                                {
+                                    "sync_id": "L493",
+                                    "time": "01:02:27",
+                                    "text": "And we are talking about hundreds and thousands of automations that run in parallel, concurrent rate big scale, you need to orchestrate them to manage them to have to feed them with data to understand analytics."
+                                },
+                                {
+                                    "sync_id": "L494",
+                                    "time": "01:02:44",
+                                    "text": "That's not something that you can build over a light in -- and it requires a lot of deep engineering architecture of thoughts."
+                                },
+                                {
+                                    "sync_id": "L495",
+                                    "time": "01:03:01",
+                                    "text": "And then the third important pillar, we have the task automation capabilities."
+                                },
+                                {
+                                    "sync_id": "L496",
+                                    "time": "01:03:07",
+                                    "text": "Basically, we have the capability to integrate with every system out there."
+                                },
+                                {
+                                    "sync_id": "L497",
+                                    "time": "01:03:12",
+                                    "text": "The legacy system and model system will continue to coexist for the foreseeable future."
+                                },
+                                {
+                                    "sync_id": "L498",
+                                    "time": "01:03:22",
+                                    "text": "And it's so powerful to have all of these components and a platform that offer integrated security and government."
+                                },
+                                {
+                                    "sync_id": "L499",
+                                    "time": "01:03:31",
+                                    "text": "So with this, again, thank you so much for staying with us."
+                                },
+                                {
+                                    "sync_id": "L500",
+                                    "time": "01:03:36",
+                                    "text": "We would like to connect in the next couple of weeks with as many as you possible."
+                                },
+                                {
+                                    "sync_id": "L501",
+                                    "time": "01:03:44",
+                                    "text": "Thank you."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16694984,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "AGNC Investment Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T00:42:57.523000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "71592AC3-4D3C-4A03-8755-676805C56839",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "AGNC Investment Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AGNC.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5575AA0F-A44F-4648-AED6-68B77078E505"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "EE4A9CD3-B7B8-4D03-BD67-B6E263C2FB23"
+    },
+    "Transcript": {
+        "TranscriptId": "4E8A0A77-587D-4BC4-97AD-F6696D36A335",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16558851,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "Calix Inc Investor Day",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T19:52:52.853000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Calix Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CALX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9F2642CD-230A-4990-9F39-D7E6BCA90080"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8E51B83C-36DC-4C40-BA59-733F47CC81A7"
+    },
+    "Transcript": {
+        "TranscriptId": "D4CE586A-A659-48A2-9555-BB94000F8C3E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

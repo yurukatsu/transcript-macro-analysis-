@@ -1,0 +1,60 @@
+{
+    "EventId": 16714212,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "Cue Biopharma Inc to Host Virtual R&D Day Event ",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T03:21:45.027000",
+    "Duration": {
+        "StartDateTime": "2026-04-07T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-07T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Cue Biopharma Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "CUE.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-07T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C2CC3B02-0A3F-450D-B49E-F6CB4289F216"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-08T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F5E7E0F5-892F-41C6-8832-DFEEEEF26A88"
+    },
+    "Transcript": {
+        "TranscriptId": "E0C6124C-FE17-42A0-BAF4-70EFAF25D0B9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

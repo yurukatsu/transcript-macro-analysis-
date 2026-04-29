@@ -1,0 +1,60 @@
+{
+    "EventId": 16701073,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Penguin Solutions Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-02T01:00:19.990000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Penguin Solutions Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PENG.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "52C68666-E2B5-479D-8510-B2A87D6B837C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "31113165-E1AF-4E80-9692-E834E87DA615"
+    },
+    "Transcript": {
+        "TranscriptId": "5B3270D9-7FFF-477D-BE10-666F97EEABB6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

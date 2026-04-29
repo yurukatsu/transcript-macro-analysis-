@@ -1,0 +1,64 @@
+{
+    "EventId": 16724672,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 First Hawaiian Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T21:55:43.137000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "759E384C-6878-42C0-B226-5473115F3628",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "First Hawaiian Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FHB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "97AA11B9-D2A6-4B27-81E3-612B83ED4127"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9746ABCE-C956-4C08-B747-D7A14C32248D"
+    },
+    "Transcript": {
+        "TranscriptId": "CBC94428-0E44-4EAB-9E50-8E7A97ACE37F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

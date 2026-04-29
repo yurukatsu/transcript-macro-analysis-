@@ -1,0 +1,71 @@
+{
+    "EventId": 16717905,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Pure Cycle Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T20:36:43.983000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Pure Cycle Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PCYO.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8722408702 ",
+        "Password": "415477947# ",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5D81C761-CEDC-4444-959F-1BBC41525F2B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "98A90AFF-8713-4FDB-93F6-E44859C9AE05"
+    },
+    "Transcript": {
+        "TranscriptId": "D82556E1-063D-4974-996E-034AB9F3F3CB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

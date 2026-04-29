@@ -1,0 +1,60 @@
+{
+    "EventId": 16725303,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Uxin Ltd Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-10T14:52:00.763000",
+    "Duration": {
+        "StartDateTime": "2026-04-10T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-10T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Uxin Ltd",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "UXIN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-10T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-10T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0F14DFCF-5626-4CF2-86D3-8761B93CECE4"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-10T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-11T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9B8ECA16-F043-4EF7-9FC0-3C10089B6A70"
+    },
+    "Transcript": {
+        "TranscriptId": "6C96BE30-F638-4637-A24B-7B7C60936A23",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

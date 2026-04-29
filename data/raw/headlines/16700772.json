@@ -1,0 +1,64 @@
+{
+    "EventId": 16700772,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Ally Financial Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-17T17:55:38.787000",
+    "Duration": {
+        "StartDateTime": "2026-04-17T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-17T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "5474CEF2-7B33-415B-B561-74D31F2BC935",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Ally Financial Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ALLY.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-17T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "043EB26E-FF2C-49B4-BC35-B6277A6EB2E9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-17T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-18T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "57120803-903E-4ADF-8FCD-4C5DE59043F1"
+    },
+    "Transcript": {
+        "TranscriptId": "05FAB0D5-7C3B-4D02-9ABE-8A9732E306DC",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

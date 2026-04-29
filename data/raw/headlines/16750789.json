@@ -1,0 +1,71 @@
+{
+    "EventId": 16750789,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "Erasca Inc Corporate Update Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T00:46:05.413000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Erasca Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ERAS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774073982",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4ED93B98-BF92-4FD1-96F9-EA60952CA8F8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1DC04521-D3A2-4F61-9366-7C88C3E08390"
+    },
+    "Transcript": {
+        "TranscriptId": "3D73F861-A4EE-41AE-B89B-12069ECA1F1C",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

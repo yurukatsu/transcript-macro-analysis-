@@ -1,0 +1,64 @@
+{
+    "EventId": 16688990,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Dow Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T13:15:36.910000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "8DECAFBB-029A-413D-A9A2-6FFF2D1FC3F2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Dow Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "DOW.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DCB7F429-2CE9-4216-97B9-48B5B16F5334"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-09T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2245ADAF-9418-4038-845B-B65A1C0E70D4"
+    },
+    "Transcript": {
+        "TranscriptId": "276AEFC5-56C3-4FD7-BDAA-EDA0D256A3CB",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

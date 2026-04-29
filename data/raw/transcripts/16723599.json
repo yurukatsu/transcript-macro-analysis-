@@ -1,0 +1,1341 @@
+{
+    "event_id": "16723599",
+    "last_edited": "2026-04-29T00:11:10Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   140986168013\nEvent Name: Q1 2026 Ventas Inc Earnings Call\nEvent Date: 2026-04-28T14:00:00 UTC\n\nP: Operator;;\nC: B J Grant;Ventas Inc;Investor Relations\nC: Debra Cafaro;Ventas Inc;Chairman of the Board, Chief Executive Officer\nC: J. Justin Hutchens;Ventas Inc;Executive Vice President - Senior Housing, Chief Investment Officer\nC: Robert Probst;Ventas Inc;Chief Financial Officer, Executive Vice President\nP: Julien Blouin;Goldman Sachs International;Analyst\nP: James Kammert;Evercore Inc;Equity Analyst\nP: Nick Joseph;Citi Infrastructure Investments LLC;Analyst\nP: Vikram Malhotra;Mizuho Securities USA LLC;Analyst\nP: Austin Wurschmidt;KeyBanc Capital Markets Inc;Analyst\nP: Michael Carroll;RBC Capital Markets Inc;Analyst\nP: Wesley Golladay;Robert W. Baird & Co Inc;Analyst\nP: Juan Sanabria;Bank of Montreal;Analyst\nP: Farrell Granath;Bank of America Merrill Lynch;Analyst\nP: Richard Anderson;Cantor Fitzgerald LP;Analyst\nP: Michael Goldsmith;UBS AG;Analyst\nP: Michael Stroyeck;Green Street Advisors, LLC;Analyst\nP: Michael Mueller;JPMorgan Chase & Co;Analyst\nP: Nicholas Yulico;Scotiabank GBM;Analyst\nP: Ronald Kamdem;Morgan Stanley;Analyst\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "bjgrant": {
+                "id": "bjgrant",
+                "first_name": "B J",
+                "last_name": "Grant",
+                "company_name": "Ventas Inc",
+                "position": "Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "debracafaro": {
+                "id": "debracafaro",
+                "first_name": "Debra",
+                "last_name": "Cafaro",
+                "company_name": "Ventas Inc",
+                "position": "Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "j.justinhutchens": {
+                "id": "j.justinhutchens",
+                "first_name": "J. Justin",
+                "last_name": "Hutchens",
+                "company_name": "Ventas Inc",
+                "position": "Executive Vice President - Senior Housing, Chief Investment Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "robertprobst": {
+                "id": "robertprobst",
+                "first_name": "Robert",
+                "last_name": "Probst",
+                "company_name": "Ventas Inc",
+                "position": "Chief Financial Officer, Executive Vice President",
+                "identified": true,
+                "organizer": true
+            },
+            "julienblouin": {
+                "id": "julienblouin",
+                "first_name": "Julien",
+                "last_name": "Blouin",
+                "company_name": "Goldman Sachs International",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jameskammert": {
+                "id": "jameskammert",
+                "first_name": "James",
+                "last_name": "Kammert",
+                "company_name": "Evercore Inc",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "nickjoseph": {
+                "id": "nickjoseph",
+                "first_name": "Nick",
+                "last_name": "Joseph",
+                "company_name": "Citi Infrastructure Investments LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "vikrammalhotra": {
+                "id": "vikrammalhotra",
+                "first_name": "Vikram",
+                "last_name": "Malhotra",
+                "company_name": "Mizuho Securities USA LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "austinwurschmidt": {
+                "id": "austinwurschmidt",
+                "first_name": "Austin",
+                "last_name": "Wurschmidt",
+                "company_name": "KeyBanc Capital Markets Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelcarroll": {
+                "id": "michaelcarroll",
+                "first_name": "Michael",
+                "last_name": "Carroll",
+                "company_name": "RBC Capital Markets Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "wesleygolladay": {
+                "id": "wesleygolladay",
+                "first_name": "Wesley",
+                "last_name": "Golladay",
+                "company_name": "Robert W. Baird & Co Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "juansanabria": {
+                "id": "juansanabria",
+                "first_name": "Juan",
+                "last_name": "Sanabria",
+                "company_name": "Bank of Montreal",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "farrellgranath": {
+                "id": "farrellgranath",
+                "first_name": "Farrell",
+                "last_name": "Granath",
+                "company_name": "Bank of America Merrill Lynch",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "richardanderson": {
+                "id": "richardanderson",
+                "first_name": "Richard",
+                "last_name": "Anderson",
+                "company_name": "Cantor Fitzgerald LP",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelgoldsmith": {
+                "id": "michaelgoldsmith",
+                "first_name": "Michael",
+                "last_name": "Goldsmith",
+                "company_name": "UBS AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelstroyeck": {
+                "id": "michaelstroyeck",
+                "first_name": "Michael",
+                "last_name": "Stroyeck",
+                "company_name": "Green Street Advisors, LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelmueller": {
+                "id": "michaelmueller",
+                "first_name": "Michael",
+                "last_name": "Mueller",
+                "company_name": "JPMorgan Chase & Co",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "nicholasyulico": {
+                "id": "nicholasyulico",
+                "first_name": "Nicholas",
+                "last_name": "Yulico",
+                "company_name": "Scotiabank GBM",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "ronaldkamdem": {
+                "id": "ronaldkamdem",
+                "first_name": "Ronald",
+                "last_name": "Kamdem",
+                "company_name": "Morgan Stanley",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you for standing by. My name is Bailey, and I will be your conference operator today. At this time, I would like to welcome everyone to the Ventas first-quarter 2026 earnings call. (Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I would now like to turn the call over to BJ Grant, Senior Vice President of Investor Relations. You may begin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "bjgrant",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, Bailey. Good morning, everyone, and welcome to the Ventas first-quarter 2026 results conference call. Yesterday, we issued our first-quarter 2026 earnings release, presentation materials, and supplemental information package, which are available on the Ventas website at ir.ventasreit.com."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "As a reminder, remarks today may include forward-looking statements and other matters. Forward-looking statements are subject to risks and uncertainties, and a variety of topics may cause actual results to differ materially from those contemplated in such statements. For a more detailed discussion of those factors, please refer to our earnings release for this quarter and to our most recent SEC filings, all of which are available on the Ventas website."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Certain non-GAAP financial measures will also be discussed on this call, and for a reconciliation of these measures to the most closely comparable GAAP measures, please refer to our supplemental information package posted on the Investor Relations website."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And with that, I'll turn the call over to Debra A. Cafaro, Chairman and CEO of Ventas."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, BJ, and good morning to all of our shareholders and other participants. I want to welcome you to the Ventas first quarter 2026 earnings call. Ventas continues to drive growth and outperformance as a leading participant in the longevity economy. We're already into our fifth consecutive year of double-digit annual growth in our senior housing operating portfolio or SHOP. Even more exciting, this year represents a new and positive inflection point when demographic demand jumps and growth remains elevated for over a decade."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our business and team have been built to meet this moment and seize the unprecedented opportunity for multiyear growth and value creation. With SHOP as our engine, Ventas is now a $56 billion, S&P 500 company with a portfolio of over 1,400 properties serving a large and growing aging population. We have developed a unique brand that stands for delivering for stakeholders and winning together. Our excellent first quarter results and improved full year outlook demonstrate our competitive advantages, the impact of our differentiated platform, strong execution of our 1-2-3 strategy and our momentum."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In the quarter, Ventas delivered 9% year-over-year growth in total same-store property NOI and normalized FFO per share. SHOP NOI grew over 15% and US occupancy increased 370 basis points, fueled by broad-based demand and our Ventas OI initiatives. Accretion from senior housing investment activity further contributed to our growth in the quarter, showing our strategy in action. And notably, our liquidity reached record levels, and our financial position continued to strengthen."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Based on our first-quarter results and our confidence, we have improved our outlook for the full year, increasing our midpoint guidance for FFO per share by $0.03 to $3.86 per share, led by SHOP same-store growth of 16%. As a result of our strategy and execution, we have already grown senior housing to over 60% of our business, and our communities now serve nearly 100,000 residents. In a large and highly fragmented sector where most operators run 10 or fewer communities, our platform gives us unique advantages to drive outperformance at scale through data and experiential insights. With our collaborative approach, Ventas OI also attracts many experienced operators who want to manage our communities and benefit from Ventas' aligned approach, people and platform, and we're just getting started."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In the investment market for SHOP, we have an outstanding private-to-public arbitrage opportunity. We have already closed $1.7 billion of attractive senior housing investments this year and over $6 billion since the beginning of 2024. Our number-one capital allocation priority remains US SHOP communities that meet our strategic framework and can deliver unlevered IRRs in the double digit to mid-teens range at pricing below replacement cost. Interestingly, because there is significant existing and new investor interest in senior housing for all the obvious reasons, we are seeing more owners and potential sellers bringing assets to market and engaging in conversations with us about transacting. This trend is expanding our pipeline significantly."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We are confident in our ability to capture more than our fair share of desirable deals because of our momentum in the market and our competitive moat. We have now increased our 2026 investment volume guidance to $3 billion. We are focused on increasing our SHOP business organically and externally to drive our forward enterprise growth rate and serve the nearly 70 million baby boomers who start turning 80 in 2026. In the next 5 years alone, this group will grow nearly 30%."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yet in the first quarter, senior housing construction starts totaled only about 1,500 new units. And total senior housing communities under construction remained at historic lows. With at least a 3-year start to finish development cycle, these favorable demand supply trends provide our advantaged platform with compelling and durable tailwinds. The Ventas team is unified and enthusiastic about outperforming at scale and the multiyear growth and value creation opportunity ahead. We are excited about our improved outlook for 2026 and the setup for the coming years as we pursue our mission to help people live longer, healthier and happier lives. With our unique brand standing for commitment to each other and our stakeholders, we are in it to win it together."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In closing, I want to recognize our admired colleague, Pete Bulgarelli. Pete is retiring after an extraordinary four decade career in commercial real estate and eight years leading our OM&R business with excellence and integrity. On behalf of all of us at Ventas, I thank Pete and wish him every continued success and happiness."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With that, I'm pleased to turn the call over to Justin."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, Debbie. I'm pleased to join you today to discuss another strong quarter of execution in senior housing, reflecting continued momentum across both organic performance and external growth in our SHOP portfolio. I'll start with SHOP performance, then provide updates on our active asset management and the full-year outlook and conclude with investments and capital deployment."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Starting with SHOP, the-first quarter results reflect both strong market fundamentals and sharp execution across the portfolio. In the first quarter, SHOP same-store NOI increased over 15% year over year, kicking off our fifth consecutive year of double-digit NOI growth. This is driven by a powerful combination of occupancy growth, pricing strength and operating leverage and increasingly supported by the Ventas OI initiatives we are deploying with our operators."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Occupancy continues to be the primary driver of performance. Same-store average occupancy increased 310 basis points year over year, reaching 90.4%. Performance this quarter was particularly broad-based. With so many operators contributing to our success, there are too many to name. The results in the US portfolio were especially strong, where same-store occupancy increased 370 basis points year-over-year and outperformed the NIC top 99 markets by 150 basis points."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "On pricing, RevPOR increased 5% year over year, reflecting strong in-house rate increases that are running at nearly 8% as well as continued improvement in street rates across geographies, operators and product types. Operating expenses increased 5.8% year-over-year, which was largely driven by higher occupancy levels and winter storm-related costs. Net-net, NOI grew over 15% year over year, and we delivered meaningful operating leverage with NOI margins expanding 170 basis points year over year to 30% and incremental margins at 50%. As we continue to deploy our active asset management, we're executing in close partnership with our best-in-class operators. And with a talented and recently expanded Ventas SHOP team that is driving performance at the unit, community and portfolio level."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Across the portfolio, we're focused on community level execution alongside our operating partners, supported by the continued evolution of Ventas OI. We are deploying targeted initiatives, including refresh CapEx, price volume optimization guidance and a sharp focus on sales culture with the ultimate goal of achieving zero loss revenue days in our highly occupied communities. We're also implementing unit level sales strategies supported by boots on the ground site visits from our team, and we're doing it in collaboration with operators, delivering strong revenue and NOI growth while ensuring the senior living value proposition is realized for residents and families through the care, services and peace of mind provided in our communities."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This combination of active asset management and structural demand tailwinds has led us to increase our 2026 SHOP outlook, including same-store NOI growth of 16% at the midpoint, which is up from 15%. This is driven by a higher expectation of occupancy growth of approximately 300 basis points, which is leading to increased revenue growth expectations of approximately 8.75%. As we've discussed previously, the key selling season runs from May through September. While we enter this season in a favorable position because of the first quarter strength, our success during the key selling season will determine the full-year outcome."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Looking ahead, there's real momentum building for us to expand on several key fronts. Over recent years, we've made intentional strategic moves to ensure Ventas stands ready to harness the growing surge in senior housing demand. Because of those efforts, we're confident that we'll continue to drive solid organic growth fueled by ongoing increases in occupancy and the operating leverage we are achieving across the SHOP portfolio. And with our US communities averaging about 87% occupancy, there's still significant runway for us to continue to drive outperformance. Importantly, the strength we're seeing in the SHOP performance gives us confidence to continue leaning into external growth."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Turning to investments,2026 is off to an excellent start as we execute our external growth strategy with focus and intention. Year to date, we have completed $1.7 billion of high-quality senior housing acquisitions in the US, building on the fast start we saw in January. Based on this activity and our outlook for the remainder of the year, we are increasing our senior housing-focused investment guidance from $2.5 billion to $3 billion for 2026."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "While there is heightened interest in senior housing investments as additional capital flows into the sector, Ventas remains competitively advantaged. Notably, of the $1.7 billion of investments closed year-to-date, more than 90% were relationship-driven. Over 60% were sourced off market and more than 40% were completed with repeat sellers."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Since the fourth quarter of 2024, we have now completed over $5.7 billion of senior housing acquisitions, adding more than 17,000 units to the SHOP portfolio. These investments have been carefully selected to closely align with our right market, right asset, right operator framework, and they are performing in line with our underwritten expectations. We are buying communities that enhance portfolio quality, are located in attractive markets with strong demand growth, are insulated from future supply risk and deliver low- to mid-teens unlevered IRRs."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our investment strategy and team are focused on senior housing investment opportunities with different combinations of growth and yield that can produce attractive risk-adjusted returns. For example, earlier this month, we completed a $540 million acquisition of the Revel portfolio, which represents a value-add lease-up opportunity at scale. This investment consists of newly built luxury independent living communities located in affluent high-growth markets across the Western US."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With average in-place occupancy in the mid-70% range, the combination of the newer assets, high barrier markets and significant embedded occupancy upside creates a highly attractive growth profile. This portfolio was acquired at a significant discount to replacement cost, even with its quality scale and amenity set. The seller elected to retain a 25% interest in the portfolio to share in the strategic and financial benefits of implementing Ventas OI initiatives across the portfolio to drive unlevered IRRs in the mid-teens. Transactions like this underscore the advantages of scale, relationships, operating expertise and decisiveness in today's market."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Excluding the Revel transaction, our remaining senior housing investments completed so far in 2026 are expected to generate a 6.9% year-one NOI yield and low- to mid-teens unlevered IRRs. These investments also allow us to expand our operator relationships. Our Ventas platform provides the capabilities to manage multiple operators at scale, enabling us to retain strong in-place operators and support their growth. Looking ahead, we plan to continue to pursue attractive senior housing investments that combine durable in-place cash flow, embedded growth and attractive risk-adjusted returns."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "In closing, we are encouraged by the performance of the SHOP business in the first quarter and excited about the opportunities ahead. We are executing from a position of strength with strong organic growth, compelling external investment opportunities and a long runway for value creation."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With that, I'll turn it over to Bob."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertprobst",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you, Justin, and good morning, everyone. I'll cover three areas this morning. First, our financial results for Q1; second, our balance sheet and capital activity; and finally, our updated outlook for 2026. Starting with our overall enterprise performance, we delivered a strong start to the year led by over 15% same-store cash NOI growth in our SHOP portfolio. Normalized FFO for the first quarter was $0.94 per share, up 9% year over year, driven by total company same-store property level growth of nearly 9% and accretive senior housing investments."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our outpatient medical and research portfolio or OMAR, delivered 2.4% same-store cash NOI growth, led by outpatient medical growing 3.1% year over year. Occupancy in outpatient medical reached almost 91% in the first quarter, a 50basis point increase year-over-year marks the seventh consecutive quarter of occupancy growth. Our triple net segment grew same-store cash NOI by 1.6% in the quarter, benefiting from the 35% Brookdale cash rent escalator, which went into effect January 1, 2026. This triple net result is in line with our expectations and supportive of our confirmed full-year guidance for the segment."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Turning next to our balance sheet, our balance sheet continues to strengthen as a result of organic SHOP growth and equity funded senior housing investments. Net debt to EBITDA improved to 5 times at quarter end, a 20-basis point sequential improvement with further improvement expected through the balance of the year. Liquidity is strong with $5.5 billion available at the end of the first quarter, providing Ventas with significant financial flexibility."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Our investment momentum has continued into 2026. To fund this growth, we raised approximately $2.4 billion of equity designated for 2026 investment activity, including $800 million settled during the first quarter, and $1.6 billion currently available through forward equity sales agreements."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Given our encouraging start to the year, we are improving our outlook for 2026. We now expect normalized FFO per share to range from $3.82 to $3.89 or $3.86 at the midpoint, a $0.03 increase from our prior outlook. Bridging from our prior guidance midpoint: The $0.03 increase is driven by stronger organic property performance led by SHOP and accretive senior housing investment activity, which together contributed $0.04 per share increase. These favorable items are partially offset by $0.01 from the higher forward interest rate curve. We're also increasing our total company same-store cash NOI growth outlook to nearly 10% at the midpoint, resulting from a 100-basis point higher SHOP midpoint of 16%. More fulsome discussion of our guidance assumptions can be found in our Q1 supplemental and earnings presentation posted to our website."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "To close, we are very pleased with our start to 2026. The first quarter reinforces the strength of our organic performance, the durability of senior housing demand and the embedded growth profile of our portfolio."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With that, I'll turn the call back to the operator."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "(Operator Instructions) Julien Blouin, Goldman Sachs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "julienblouin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I just wanted to touch maybe on the $540 million Revel investment. I guess, in your view, what has sort of driven the underperformance of that portfolio, keeping it in the mid-70% range. And then as we think of how Ventas OI sort of plugs in there, what are sort of the lowest hanging fruit that Ventas can sort of allow you to improve? And what are some of the longer-term gains that the platform gives you?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "It's Justin. Great question. So I'll step back a little bit, answer your question, give you a little history and then some of the attributes of the acquisition and the opportunity ahead. So this is a portfolio that was built by Wolf Company, which is a large multifamily developer with a very long history. They're based in Scottsdale, they entered this senior housing sector with this really exciting development because this is a -- it's a resort-like independent living product that would appeal to a very active senior, highly amenitized, luxury setting. And at the beginning, when they entered the space, they used third-party management. And when they got into it, they realized that they were probably better off setting up their own platform. So they set up Revel, and that was a slow start."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now, they have a team that is very talented, really across the board. One of the -- it's probably obvious that one of the reasons they want to work with Ventas is the Ventas OI platform and the ability also to stay into this joint venture, so they could participate in some of the upside. And what we like about it is the quality of the assets are really high. We're buying at below replacement costs. We see operational upside that's significant, and it's us and the Revel team and our team already been on the ground, and they're -- we're seeing pretty immediate sales upside. We're catching the portfolio at a time where it has pretty good momentum already. We're facing a forward market that has 1,200 basis points of net demand over the next few years. So we're playing into tailwinds as well. And so when you put the whole package together, it's a really exciting high-growth investment opportunity, really high-quality assets, sourced completely off market, and it should generate really good returns for us moving forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "julienblouin",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And then I guess, just more generally on the current transaction environment. I mean, how do you describe the current level of competition and capital chasing transactions? Are you seeing a lot more bidders showing up when you are participating in sort of more widely brokered opportunities. And are you starting to see that reflected in some of the cap rates? And have you changed sort of your expectations at all on the cap rate front for the rest of the year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So I'm going to step back again. It's another great question. But just important to frame it. So we just updated our investment guidance from $2.5 billion to $3 billion. We're doing this in a period where there is more interest in the sector. There's clearly new investors. There's a wide variety of PE that's entered the space, both large and small. Owner operators, other REITs, there's institutional capital."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And with that in mind, we've updated our investment guidance to the highest we've had in three years with high confidence. And the reason we can do that is because of all the advantages that Ventas has. We have our competitive moat, which includes the Ventas OI platform, the ability to manage operators at scale in a highly fragmented sector. We're up to 44 operators now."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "When we enter deals, we had no financing contingency. The liquidity, obviously, is very high. Our track record of executing on deals has been excellent, and I mentioned in the prepared remarks that 90% are relationship-oriented, 60% off market, 40% repeat sellers. We have a growing pipeline, the broader market has -- is bringing more to the market as well. And we just have a track record of delivering what we say we're going to do."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I mentioned on the previous call that we had -- there's a drift down in cap rates from the 7s and into the 6s. We printed in our supplemental around 6.5 all-in and that includes the Revel deal. It's 6.9 without. When you look at the rest of the pipeline throughout the year, we're expecting high 6s moving forward and that includes a mix of value-add and high-performing communities with upside moving forward. One thing that's interesting is that even though the cap rates have drifted down a bit, our IRRs have remained solid, and that's because of Revel and some other value-add opportunities we have that's delivering growth for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Jim Kammert, Evercore."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jameskammert",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Justin, I think you mentioned ExPor was 5.8% this quarter, if I'm not mistaken. But just generically, how much of that would you say is a recurring food and labor maybe versus temporal say, sales commissions or weather?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. It's -- actually, it wasn't Por. It was total expense was at 5.8%. And there's -- it was -- a lot of it was weather-related. We had a little bit of volume impact -- and then the full-year guide is 5.5% and that includes the weather-related expense in the first quarter, but also some volume impacts throughout the rest of the year."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertprobst",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes, the principal drive (technical difficulty) the OpEx guide from 5% to 5.5% is volume, Jim. It's more opportunity."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jameskammert",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "That's helpful. And do you think -- I mean, who knows, right, with labor costs, et cetera, how does Ventas educate its senior housing residents regarding that sort of expense dynamic vis-a-vis probable price increases? Do you think residents understand that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Jim, it's Debbie. So one important point to start the conversation is that the labor market has been pretty constructive. And so that's an important point given that we do hire caregivers to take care of the residents."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. And I think the other point on that is really the value proposition that the residents are realizing, and there's a wide variety. I mean they're engaging with us because they're looking for safety, socialization, peace of mind, ease of living, the amenities and the care delivery that they can receive in the assisted living and memory care settings. And if you're delivering services and care the right way and engaging with your residents or families in a way that builds and maintains that trust, the value proposition is well understood, and the price discussion is understood as well. And so there is certainly an active dialogue, particularly between our operators and the residents around the cost of service and care delivery and then the prices that we charge in association with that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Seth Bergey, Citi."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nickjoseph",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "It's Nick Joseph here for Seth. Just in terms of your comments on increased competition or more interest in the sector. And in your prepared remarks, you mentioned that supply and construction starts are still very low. So I guess the question is, at what point are you starting to see any of that capital, as returns compress or at least cap rates compress a bit, and you see more and more interest move into development, particularly given your comments on acquisitions versus replacement costs. I know there's still a gap there. But are we getting closer to some of that capital becoming interested in starting new supply?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So that's another really good question. We're still 20% to 40% off in terms of where rents need to be to -- for most developments to pencil. We talked about this before, when developments start to be delivered at some point, when you see starts announced it's most likely going to be a very high price point product, that's so disconnected from the existing market that the underwriting supports disposable high-end market that's available. And -- but if we just look across our markets, we see 20% to 40% higher rents needed to support new supply. Doesn't mean there's not an interest in it from potential capital players and operators and developers out there, given the fundamentals are so strong and the demand outlook is so incredibly strong. It makes sense, and we'll need it at some point, but it still doesn't seem near term."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nickjoseph",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And then just maybe in terms of the asset sales, obviously, just given the strength of the transaction market and the interest there, what's the opportunity from the Ventas portfolio side to recycle any of your senior housing assets that maybe you can harvest the value and redeploy into other opportunities?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So we've been -- each year, we have a small amount of targeted dispos usually a few hundred million or so, what we targeted. And there's always some and some of it is still senior housing. One of the key parts of our strategy is to make sure that we're in the right markets with the right assets. And if we see anything that we don't think supports the growth profile that we're targeting, then we'll introduce it to the market as a sale. We've been doing that consistently over the past several years, and we'll continue to always look for that bottom part of the portfolio that we can sell."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Vikram Malhotra, Mizuho."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vikrammalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I guess two for me. One, just going back to the Revel deal. Can you maybe give us a little bit of flavor as to maybe a bit more flavor as to why the occupancy kind of hasn't picked up and kind of the positioning of the portfolio in terms of the product mix? Are there more studios, for example, when people want larger studios? Is it a price point issue or a labor issue in terms of the right people? What could get you trending higher in terms of occupancy over the next year or two?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. So -- good question. So it's -- there's no structural issue. It's not a situation where you have studios in a one better market, for instance. This is an investment that was well built for the type of resident they're trying to serve. There -- the one thing that's interesting when you visit is you don't see many residents hanging around in their apartments. I mean these are very active communities that have a significant focus on health and wellness, fitness, education around those topics. There's a social event with music playing. There's an activity at the bar. We were there in the afternoon. And it's just a great time."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And so I think they've done a great job of introducing a product that will work and be real popular. And in many of the locations, it's already proven to deliver a stabilized occupancy, but a lot of the newer product is still in lease-up. And so we'll be targeting those communities and work with the team that's in place that has generated some momentum already to try to help improve on really sales delivery, sales execution, also, there's some price sophistication opportunities as well that we can bring through the Ventas OI platform."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "vikrammalhotra",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. And then just one more. I guess I'm wondering is it time for Ventas to maybe use the fund it already has or create a new fund in the sense monetize certain maybe core higher occupancy senior housing or maybe even some life sciences where you could perhaps get fees, promotes, et cetera, just given where we are in the cycle and the deviation in, say, Lifesci versus senior housing. I'm wondering if there's an opportunity for Ventas in the fund business."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Vikram, this is Debbie. Thanks for the question. We do have a Ventas investment management business that includes an open-end fund and some other vehicles. And certainly, with all the interest in senior housing and with Ventas' competitive advantages, and brand, we're well positioned to continue to try to expand our footprint in senior housing in a variety of ways, which could include things like additional vehicles."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Austin Wurschmidt, KeyBanc Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "austinwurschmidt",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Justin, the incremental margin within SHOP segment has remained around the 50% level, which I think you previously assumed in initial guidance. Has anything changed relative to what's assumed in the revised guidance? And I guess given occupancy within the same-store pool is now above 90%, when do you think you could start to see that incremental margin improve into the 60%, 70% range or better?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. Another one of our favorites. So -- the margin has been around -- the incremental margin is around 50%. It's been that way for years in a row now, and that's as we run that journey from the kind of mid-80s to 90% occupancy. And we're -- the guidance really assumes that it's in the 50s this year as we're at this 90% occupancy mark now. We know that in our portfolio that communities that are in that kind of 90% plus range of occupancy that have not had an occupancy change year over year. So they've had a flat occupancy, they deliver a 70% incremental margin. And obviously, we have a group of communities that were still in lease-up across our US portfolio, which is only 87% occupied. So we still have a lot of communities that are delivering occupancy growth, but when you isolate those and that didn't deliver occupancy growth year over year, that rule of thumb we've talked about is certainly achievable. And our goal over time is going to be to get as many communities in that category as possible."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "austinwurschmidt",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "That's helpful. And then you reiterated kind of that the May to September key selling season is really going to determine how the year plays out. But did go ahead and increase occupancy given, I guess, the lack of seasonality you saw in 1Q, how much of that occupancy guidance increase was specific to 1Q versus flowing through, I guess, a better outcome through the balance of the year?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. So it's -- this key selling season hasn't even started yet. And we do have optimism heading into it because of the strong start we had, but I would really think about it as the strong start, really delivering the increase from 270 to 300 on the full year. And knowing that we have a lot of execution left during the most important part of the year, which is the key selling season."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Michael Carroll, RBC Capital Markets."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcarroll",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With seniors housing occupancy now above 90%, I mean, does it make more sense for operators to push for higher rates as opposed when occupancy was in the low 80% range, I guess, or said another way, does the improved occupancy level allows these operators to be a little bit more aggressive for their operating strategy trying to push for higher rates?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Well, I would just want to remind you that we're 87% occupied in the US. So we see our opportunity very much is volume driven. We're happy that we're seeing good performance from both occupancy and from rate, and that's delivering that 8.75% revenue guide that we made on the full year. So everything is contributing to the revenue growth and the improved outlook on revenue. However, volume remains the number-one focus that we do know when you have higher occupied communities, that there's better opportunity for price performance, and we see that in our portfolio. But the opportunity really is to continue to drive occupancy in the US."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Right. And that's what sets up the multiyear growth and value creation opportunity from organic growth in SHOP the rate and occupancy working together to deliver outperformance."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelcarroll",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. Great. I appreciate that. And then just circling back on potential developments, I mean, have -- there have been interesting development opportunities that cross the Ventas desk that they're willing to pursue, or is it still just mainly focused on acquisitions at this point?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We are certainly focused on acquisitions. This has been -- we're in our third year of a very successful run of acquiring communities that have attractive -- they're accretive year one and have a growth profile that's supporting low to mid-teen unlevered IRRs. And we -- and that pipeline has grown, and we're executing on it. So that's our first priority. Along with, of course, continuing to drive organic performance across the SHOP portfolio and looking for opportunities to improve performance in those communities that we already own. Development opportunities, I'm sure there'll be some in the future, but that's not our focus at the time."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Wes Golladay, Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wesleygolladay",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I just want to go back to the Revel portfolio. Just looking on the website for a place for mom, looks really highly rated. And so I just want to go back into what the game plan will be. Is it really leaning into this Ventas OI giving the new, I guess, the operator more data, advice on pricing I'm just trying to see how near term -- what the near-term opportunity is, will the portfolio be ready for the key leasing season?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. Well, I'll start with the last part. It's absolutely ready for the key selling season. These are just really well constructed resort-like communities that will be very competitive. And as we met with Wolf in the early stages, it became very clear quickly that the combination of these great communities, high-demand markets, their newly reinvigorated talented management team and the Ventas OI platform, which includes the benefit of all of our data analytics, but also our boots on the ground approach, which has already started, that we can really create value in this together. That's why the joint venture was a great fit. And we look forward to doing that. Obviously, the biggest opportunity is to continue to drive sales. And also when you're working on sales, price and volume always work together. So we'll bring our expertise in both areas to the platform."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "wesleygolladay",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And then when you look at the pipeline, I mean, is this a unique opportunity you have you when you look at the future in are you seeing these were you have the core a little higher yield also have just get into the OI and then you get a nice fit in a few years?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. I think what -- you broke up a little bit, but I think what you're asking is, is this a unique opportunity? And are there other value-add opportunities in the portfolio? We've had a number like this already. They've just been smaller, and so this is the first one at scale that we're pretty excited about. We have other value add opportunities in the $3 billion guide. So we're looking forward to delivering accretive investments with growth (multiple speakers)."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Juan Sanabria, BMO Capital."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "juansanabria",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Just a question on seniors, there's been press articles about given the tight markets about operators being able to charge entrance fees and maybe generate some revenue off of waitlists. So just curious on your approach, and how that may or may not contribute to kind of the 100% occupancy goal or zero days downtime."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Well, it starts with the value proposition. I think it's really interesting that this is, as you know, a private pay, consumer-driven business that people are choosing for -- where they want to live for the security it offers them and their families. So that is very encouraging, especially when coupled with the demographic demand that we see accelerating and then remaining elevated for a long period of time. So that's really important to think about. And I'll turn it over to Justin really to talk about the different management of communities as they go up the curve in terms of occupancy, which we see happening and over time will happen more in our portfolio."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. Juan, you mentioned entrance fees. I'm going to reframe it and call it community fees, which is a fee that's been really a fee that's been part of the industry pricing package for many years. In more competitive periods, it would be reduced or waived. In this period, where we have increased demand, it's actually going up. So we are seeing higher community fees in across our portfolio. So that's consistent with what you're reading about. And we're also starting to see wait list form."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Now, we've had them for many years already in Canada. That's where our longest wait list exists in Quebec, and we're starting to have some wait lists in the US. And there's certainly deposits that are required for waitlist. And in some cases, you can charge to be on a waitlist. And we're at the front end of that. But there's demand. And as Debbie mentioned, the value proposition is very appealing to those that are interested. So it has supported better pricing."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "juansanabria",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And just going back to development or supply that's come up a couple of times, curious on the appetite to structure something either with maybe a preferred or mez-type components to where you guys could earn a return during the build-out or lease-up. Historically, you guys haven't done US development in senior's housing. So just curious if that is something that would be of interest. I mean, a couple of the leading operators, including Sunrise, have talked about looking at development. So it seems like it's coming near term. So just curious on your appetite maybe not traditional simple and in other structures to where you could earn a return during that initial phase?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Well, so there certainly are structures that can -- that we can utilize that makes sense. And when it comes to development, and we can -- with the right opportunity can underwrite returns. And we have a lot of partners that would be qualified to do that with. It's just not a big area of focus for us. We're focused on acquisitions, as described, delivering accretive growth opportunities, but also the unlevered IRRs there in the low to mid-teens. And so I know that's not quite what you're asking. The answer is yes, there's a way to do it. But it's also important to know that that's really not where we're focused on in scale at this point."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Farrell Granath, Bank of America."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "farrellgranath",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "This is Farrell Granath. I first just wanted to ask about the increase in the cash G&A. I know you had mentioned about adding some staff as well on the SHOP platform. I was curious if there's any other contributing factors, or are there any initiatives that are also going into that figure?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "robertprobst",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I'll take that one. For cash G&A, we mentioned in February, and you see it in the numbers in the first quarter. We are investing behind the business. We're obviously growing and scaling the platform. And so investing behind that people process technology in order to be able to accelerate that growth is definitely part of the playbook. We continue to believe that growth on cash G&A will be in line with the growth of the enterprise. We continue to stay focused on efficiency and effectiveness, but the first quarter is representative, I think, of the plan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "farrellgranath",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Great. And (technical difficulty), the rollout of Ventas OI, is that fully integrated with all your operators currently on your SHOP platform, or is there an additional rollout that we could expect?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. It's fully integrated. If you're new to us, it takes -- there's a period of time that has to pass before you're fully integrated. We have a number of new operators that have joined us in the recent months. But yes, this is a fully integrated platform across all of our operators across all of our geographies, primarily in the US and combining the advantage of the data analytics platform and the experiential insights that we deliver through a number of avenues, including boots on the ground site visits with our operators."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Rich Anderson, Cantor Fitzgerald."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardanderson",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Great quarter. Question number one is early on, Debbie, you said you're seeing increased engagement to do deals with Ventas. And I guess I'm curious why anyone would be a motivated seller with all everything just sort of starting to happen here. It's not like they're getting five caps on deals to get paid for the opportunity set going forward. So what is the -- I get the Revel deal, but like what is in it for people to be a seller today? And along those lines, do you think there'll be more in the way of JV type of deals that you'll have to accommodate to continue to grow maybe OP unit deals? I'm just curious how that dynamic might be playing into the future from external growth standpoint."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "I mean -- a good question. It is true that more and more people are bringing assets to market which is building our pipeline considerably and giving us a great opportunity set. And sellers come in different varieties: private equity sellers, other holders who have limited life vehicles or other holding periods that have been perhaps exceeded because of the last couple of years and who also want to make sure that they can achieve returns and then perhaps recycle capital."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "We see a lot of that. We see some debt maturities, and the truth is when the assets get in our hands are likely to perform better. And so we may be having better returns than the seller could have if they hold on to the asset. So it tends to be longer hold periods, different types of sellers, who maybe don't have the advantage platform that we have. This is a very difficult business to run in a just a one-off basis or in small scale. And that's why we're building this platform to be able to outperform at scale. So those are some of the reasons. I don't know if, Justin, you want to add any or did that cover it."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. Just -- there's a second part of the question regarding joint ventures. And what I would say is the Revel deal is obviously a joint venture is a strength on strength, joint venture opportunity to go create value. In any investment we make, we're always looking for alignment. And we found it that way, in that case, through a joint venture and most of our senior housing investments we're doing it through aligned management agreements. And so that's helping us to be on the same page with the operators from day 1 when we start a new relationship."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The rest of our expected investment activity is 100% equity ownership by Ventas."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "richardanderson",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. Next question is a lot of your a lot of REITs and others, again, to reiterate a recurring theme or sort of going after this opportunity, which you have to do, right? This is a great dynamic supply-demand dynamic going forward for the next several years. But everyone is sort of standing on the same side of the boat. And when that happens, eventually the boat tips."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And I'm wondering if do you see an opportunity of people that are buyers today that may be necessary sellers a couple of years from now when you think about development coming back into the fray. 20% below rents needed to justify development. Well, if you start today, three years from now, it might have made a whole lot of sense to start a development today. So I just wonder if you think that there is a second chapter of people that are buyers today will be sellers tomorrow for Ventas."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yeah. I mean, I would -- I agree with you, and the reason is more about the expertise and data that are necessary to really do well in this business. I do think some new entrants will find it more challenging, frankly, and they will likely be sellers because you really have to know what you're doing, as Justin does from his decades in the industry, and we've spent five years building this platform, and it's a very effective and differentiated. And if you don't have that, it's much harder to succeed. So I do think that will give us more opportunities as we look in the next couple of years."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Michael Goldsmith, UBS Financial."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelgoldsmith",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "It's Michael Goldsmith. I'm here with Justin [Huby.] Maybe sticking with the Revel investment. It sounded like you've done some smaller lease-up or unstabilized acquisitions in the past. This was clearly a bit bigger. So maybe the follow-up question to that is just are you more willing now to be a buyer of these type of properties? And if so, is that driven by the improved backdrop or something else in the environment that makes this more attractive now?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. I mean, we are -- we've been really from the beginning of this investment run we've been on, which started in '24, we've been focused on unlevered IRRs in the low- to mid-teens. We have been delivering on that through a variety of different types of investments in senior housing. And certainly, a value-add opportunity is is great because it will support more growth. And in this particular one, hits the mid-teens unlevered IRRs. And so we like that opportunity. There's other smaller opportunities like that, that we've had. We've had others that are in the pipeline in the $3 billion that we've mentioned that will deliver some more close to the mid-teens as well. And you're really pulling two levers to get there, right? You have the going-in year 1 yield. And then the expected growth profile of the asset over time and those are working together in everything we've been investing in to deliver the IRRs that we're targeting."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelgoldsmith",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got it. And as a follow-up, maybe can you provide an update on the Brookdale transitions, how those 45 assets are trending? Are you largely in line with your expectation of realizing $50 million of upside on those, and if so what’s the timeline there."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. So to remind everybody, that 45 communities that we transitioned late last year, earlier this year from our Brookdale lease to our SHOP portfolio, these are large-scale communities that are located in markets with high demand. So tailwinds that we're playing into. They require additional investment to be competitive. We've completed -- will have completed by next month, the majority of those investments in the portfolio. So the CapEx deployment is really on track. All 5 operators are fully integrated now into the communities, and they're getting a handle on the operation and really focused on the key selling season. So that's going as planned. And then like I said before, we really viewed '26 as the year to put all the pieces in place, and then '27 is, and beyond, is really the NOI growth opportunity. And you're right, we did see a double the NOI opportunity because it was around a $50 million run rate back at the end of '24 when we put this deal together, and we're anticipating over the next few years to be able to double that. And we've put all the pieces in place now to get started on that process."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Michael Stroyeck, Green Street."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelstroyeck",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "With the bidding tents getting more competitive, particularly within high-quality, well-stabilized product, have you seen meaningful declines in your win rates within that subset of the market?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Interestingly enough, our win rate has been pretty consistent in the pipeline has become bigger. The actual pipeline is a little bigger. And then -- and our win rate is consistent. Therefore, that's why we've raised our investment guidance. And so there's there's exceptional deals here and there that go for some pretty aggressive cap rates. But like I said, we've been able to exploit all the strengths that we have and a great track record and continue to have confidence in our ability to execute within the market."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And our win rates stayed high, too because a lot of the deals are really off market and bilateral in nature. And so that helps give us an advantage."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelstroyeck",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got it. Makes sense. Maybe a separate question. You've highlighted the growth in operator count over the years. Just philosophically, how does the company think about operator count what are the gives and takes of greater operator diversification? And do you expect your operator count to grow or contract from here?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "So Debbie mentioned in her prepared remarks that the fragmented nature of the sector. Most of the industry’s operators have 10 or fewer assets. So these are small operators. And then the large ones are usually around 100 or less. And so not particularly big. There's a few on the bigger side. So if you're going to invest in the space and you're going to do it at scale, you really need a platform that can accommodate multiple operators."
+                                },
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And so we're very focused on doing that right. And it starts with the operating selection criteria to ensure that that the operator has a strong local market focus and reputation. They have expertise in the particular product type that they're operating. The talent is experienced and the management team is a team that we can rely on to create value and deliver great care and services. The culture in senior housing is critical, so ensuring that they're measuring customer satisfaction, they're measuring employee satisfaction. They have initiatives in place to improve on those fronts and have strong engagement with their residents and their families. And then that's -- the managers can deliver growth and are these operators that we can do repeat business with and have more growth moving forward as well. And then will they engage with Ventas OI. And years ago, when we started putting the platform together, that was one of the big questions. It's no longer a question. It's become a competitive advantage and the engagement couldn’t be more collaborative, more positive, more impactful than it is. So we really like our competitive advantage to have more operators. And we have 44 now. Certainly, we continue to plan on growing within senior housing and believe to do that, you have to be able to manage… have a platform that can handle multiple operators."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Mike Mueller, JPMorgan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelmueller",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Just one here, for the US portfolio, what are your current thoughts on where your AL and IL occupancy should be able to max out to over time."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Well, that remains to be seen. We've had outperformance in our IL occupancy growth. And Debbie mentioned the demand kind of profile, and we're really not even to the point (technical difficulty) for our business yet. It's not surprising to see independent living. We've seen better performance in independent living as the baby boomer population start turning 80 this year. Assisted living has really strong demand as well. And we think both will have really strong demand, both will probably surpass previous industry highs and our goal is to outperform. So we'll tell you when we get there, but we would expect both categories to be well into the 90%."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Justin should be the leader in the zero lost revenue days. So he won't be happy until every room is happily occupied by happy residents."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes, keyword is happy because if you're delivering best-in-class care and services, then I think it's a mandate that people should live with us. And so we're going to do our best to deliver on that."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Nicholas Yulico, Scotiabank."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nicholasyulico",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Just going back to Revel. I know you gave the stats on 6 years old on average, mid-70% occupancy on average. Can you just give us a feel, though, in terms of the vacancy? Is it more -- is it concentrated sort of evenly across the portfolio? Is there more in like recent deliveries?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes, it's a little -- the vacancy is more in the more recent deliveries. We have -- there's a handful there stabilized and then there's the more recent deliveries that have the most upside. And so we were able to look at the track record of some of the early developments and see their lease-up once they got the new management team in place. And anticipate leveraging that approach, combined with the OI platform to deliver more occupancy growth where we have vacancy."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "nicholasyulico",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Okay. And then my second question is for you, Debbie. We spent, I don't know, the vast majority of this call talking about senior housing. It's where you're having a lot of operating success. You're expanding your portfolio, but it still SHOP as 56% of NOI. So my question is about the rest of the portfolio? And how are you thinking about it? Because when we look at outpatient medical, research, IRF, LTAC, health systems, they're not realizing it's just sort of these are legacy investments when there was diversification within health care REITs. There's a move away from that now. They're kind of not adding to your growth rate or your multiple. So my question is, how are you thinking about that? And is there an opportunity to JV asset, sell them, how are you thinking about that? And what would be the sort of the trigger where you would look to perhaps reduce exposure there?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Great. Well, when we developed our 1, 2, 3 strategy in 2023, the focus is on basically growing SHOP organically and externally. That's number 1 and 2. And number 3 is really to drive performance across the portfolio. And we have been successful in executing that strategy because as SHOP is growing fifth-year double-digit NOI growth, and we're adding $6-plus billion of investments in SHOP. We're seeing that become a much larger part of our portfolio, senior housing itself is over 60%. And the -- by definition, the other parts of the portfolio are becoming a smaller portion of the overall enterprise. And that is all part of the strategy. As far as actions, we've shown a willingness over time to take actions, to modify the portfolio when we really think it's going to create long-term value, and we're certainly open to that. But right now, our real focus is on growing SHOP organically and externally in that we're devoting all of our efforts to -- with great effect to that because we think it's creating value for stakeholders."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Ronald Kamdem, Morgan Stanley."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ronaldkamdem",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Just two quick ones. Just going back to pricing. I know the RevPAR guide was unchanged. But if you could talk about where the operators put out increases this year maybe versus last year? And maybe talk about how the philosophy about new versus renewal pricing, and where you think you could push?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "The revenue guide obviously increased to about 8.75%, and Justin will comment on the in-place increases."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Yes. We've had another good year. It was around 8% all-in in the January, which is where half the increases take place. It was around 7% last year. So we've seen improvement in that category. There's some underlying trends and move-in rents which are very favorable as well. And as we get into a period where demand continues to pick up and occupancies continue to go up, we would expect that to continue and still like all the occupancy upside opportunity though. So it's kind of volume first and then prices (technical difficulty) opportunity with rights down the road."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "ronaldkamdem",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Got it. That's helpful. And I guess just on the acquisition mix, I think a couple of years ago, you were much more focused on sort of the stabilized sort of assets. Obviously, with this Revel deal and maybe other deals upcoming, is this -- is there a sort of more of a shift to maybe taking on a little bit more lease-up risk given the better growth that given sort of your conviction of being to get those portfolios filled? I'm just wondering if is there's sort of a shift down versus what you were doing two or three years ago."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Sure. So the focus has really been to use the market, asset, operator framework to determine where we make investments. And obviously, if you get the market right and you have assets that can be competitive within those markets, you're well positioned. And then from there is finding the right operator, whether we're keeping operators in place or transitioning to new managers. And by the way, we're overwhelmingly keeping the operators. That's been our typical approach. And so once we get that right, then we're looking for the targeted returns, which at this stage are double digit to mid-teens. We've been delivering on low- to mid-teens."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Unlevered."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "j.justinhutchens",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Unlevered IRRs over the past few years. We've had a wide variety of different types of senior housing communities deliver on our underwritten expectations so far, and some of those did include value-add opportunities. This one just happens to be a little bit bigger. And so we're able to showcase it as a case study. And we'd anticipate really repeating the playbook moving forward."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "And there are no further questions at this time. I will now hand the call back over to Deborah Cafaro, Chairman and CEO of Ventas for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "debracafaro",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thanks, Bailey, and thanks to all of you for joining us today and for your interest in Ventas as we drive forward on this multiyear growth and value creation opportunity. And we look forward to seeing you in person soon."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": null,
+                                    "time": null,
+                                    "text": "Thank you. This concludes today's conference call. You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

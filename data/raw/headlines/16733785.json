@@ -1,0 +1,71 @@
+{
+    "EventId": 16733785,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Bancorp Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T18:47:40.070000",
+    "Duration": {
+        "StartDateTime": "2026-04-24T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-24T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bancorp Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TBBK.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "9545117",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-24T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0564F288-8E9A-4F99-9470-2D05DBD6213D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-24T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-25T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "560F19D8-74C5-4D80-B322-9F030A362985"
+    },
+    "Transcript": {
+        "TranscriptId": "A42EEB50-F085-4168-89BB-F3FC9C84A3CD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16710767,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Masco Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T05:15:32.193000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "7418D641-6CD8-4B51-885D-A5B5E7F1CF7D",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Masco Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MAS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T12:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "3880732",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4C346B06-6D24-40FB-902D-81C8B53C1E3A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "5F6100BD-C6CE-42CB-9B56-E4553325DF1C"
+    },
+    "Transcript": {
+        "TranscriptId": "72552EE2-DA11-442F-AEFE-C721C0440F63",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

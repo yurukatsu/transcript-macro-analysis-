@@ -1,0 +1,71 @@
+{
+    "EventId": 16737533,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 NextNRG Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T15:47:51",
+    "Duration": {
+        "StartDateTime": "2026-04-16T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "NextNRG Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NXXT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774079219 ",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "470B5CE5-96D8-4D60-8B85-3B59310E114A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2027-04-17T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "95FF5F81-367E-4B51-9E3F-2E2C6CE73612"
+    },
+    "Transcript": {
+        "TranscriptId": "C6E509D0-28C2-4633-958D-E42972F5D979",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

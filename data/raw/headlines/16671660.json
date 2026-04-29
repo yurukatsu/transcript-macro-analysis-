@@ -1,0 +1,71 @@
+{
+    "EventId": 16671660,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Forestar Group Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T18:16:56.967000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Forestar Group Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FOR.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062",
+        "Password": "264058",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C48057E4-6212-4F00-86AB-59CDEBAD47E9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-08-01T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DAE6BD2A-B566-4658-B331-16086F8DB46C"
+    },
+    "Transcript": {
+        "TranscriptId": "1C80EA95-DEF3-4ABC-A39B-24734DD8E7A6",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

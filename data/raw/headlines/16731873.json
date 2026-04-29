@@ -1,0 +1,60 @@
+{
+    "EventId": 16731873,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "AIM ImmunoTech Inc to Participate in Live Virtual Investor Closing Bell Event",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T11:43:16.880000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T20:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T20:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "AIM ImmunoTech Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "AIM.A"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T22:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9255AAE6-6186-42C0-80A8-44E9938D5E85"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T22:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-07-16T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0A8DE1E8-CBBE-4EF1-BF33-64C6B13084E6"
+    },
+    "Transcript": {
+        "TranscriptId": "B507AC2F-9044-4EE2-80BB-9CEA287652F9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

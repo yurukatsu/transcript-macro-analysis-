@@ -1,0 +1,60 @@
+{
+    "EventId": 16692452,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Lakeland Financial Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-14T21:02:04.613000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T19:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T19:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Lakeland Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LKFN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T19:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T21:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0138D53D-AD69-4647-8F67-C18F1D8A5EAB"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-14T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "8D764FDB-1A53-45D9-A023-27570CFFDE61"
+    },
+    "Transcript": {
+        "TranscriptId": "0A733CB9-BC3D-4CF1-9A35-B8ED05AD29CA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

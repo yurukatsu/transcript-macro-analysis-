@@ -1,0 +1,71 @@
+{
+    "EventId": 16714484,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2026 AstroNova Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-14T15:42:29.977000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "AstroNova Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ALOT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-2016898560",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "FB1C8AD2-5943-49DB-BE57-04318EF98B82"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-15T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "25921E7F-3426-4687-930A-4A8BF5A489B0"
+    },
+    "Transcript": {
+        "TranscriptId": "2F9DB5C5-9E17-4DFF-844F-91F69474DF24",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,64 @@
+{
+    "EventId": 16653296,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "HP Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-18T10:36:21",
+    "Duration": {
+        "StartDateTime": "2026-04-16T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "908C49F8-FC6C-4890-9886-6970D74EAEE7",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "HP Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "HPQ.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "9A5C541B-6B80-4D55-A01C-5CF0AC10A2A1"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "21E443AD-3C4C-4801-B1E8-A801BE1FA930"
+    },
+    "Transcript": {
+        "TranscriptId": "D764D289-4233-4A40-9A2F-56A5EB78EB8E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

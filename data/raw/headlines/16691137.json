@@ -1,0 +1,75 @@
+{
+    "EventId": 16691137,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 Lamb Weston Holdings Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-01T18:10:44.117000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "D3DCE2A5-88C1-4F89-A972-9F1570C11BA9",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Lamb Weston Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "LW.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8003306710",
+        "Password": "5641976",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "47796DB3-D527-4535-9657-01B984272CBC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "AE295609-D8EB-440C-B03F-68DE020603D1"
+    },
+    "Transcript": {
+        "TranscriptId": "1FDAC0C2-6CDB-4986-B773-9FB6E2DF1983",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16717913,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Skillz Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-01T23:29:48.187000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Skillz Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SKLZ.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6260E2E7-42B6-4CD8-9BD0-71AD2913C0F3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C835BF2F-DF78-4012-8A10-3C0F06BD37FE"
+    },
+    "Transcript": {
+        "TranscriptId": "5C5225D6-201A-4E47-851B-C130465EEB27",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

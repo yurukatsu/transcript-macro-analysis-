@@ -1,0 +1,64 @@
+{
+    "EventId": 16706208,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Essential Utilities Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T13:10:44.820000",
+    "Duration": {
+        "StartDateTime": "2026-04-29T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-29T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "4866E148-4BF2-4E77-8423-56BC86B27FE1",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Essential Utilities Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "WTRG.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-29T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-29T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "347FADFE-E61A-4B3A-AF17-169B99D6C151"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-29T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "68975D6D-40CF-44A7-BA13-012214BA9A95"
+    },
+    "Transcript": {
+        "TranscriptId": "A45E1D4C-EA79-429E-8643-1D588DAA9E68",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

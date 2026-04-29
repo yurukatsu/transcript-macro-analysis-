@@ -1,0 +1,64 @@
+{
+    "EventId": 16631203,
+    "EventType": "SalesAndTradingStatementCallsAndPresentations",
+    "Name": "March 2026 Costco Wholesale Corp Corporate Sales Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-12T22:55:51.850000",
+    "Duration": {
+        "StartDateTime": "2026-04-08T20:15:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-08T20:15:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "0F2E191E-C6A1-444E-98A5-DA92538C748B",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Costco Wholesale Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "COST.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T20:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-08T22:15:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4192C8A9-F5F2-4F7A-8995-47EB5C8E6CD8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-08T22:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-09T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "4DBF755C-0A5C-4835-971A-9F34140F7116"
+    },
+    "Transcript": {
+        "TranscriptId": "7C58E0B5-7F6C-4047-ADB7-1EE3D6379E46",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

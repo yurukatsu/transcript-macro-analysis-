@@ -1,0 +1,1395 @@
+{
+    "event_id": "16721715",
+    "last_edited": "2026-04-09T14:41:21Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   139231237785\nEvent Name: Q4 2025 Algorhythm Holdings Inc Earnings Call\nEvent Date: 2026-04-02T14:00:00 UTC\n\nP: Operator;;\nC: Gary Atkinson;Algorhythm Holdings Inc;Chief Executive Officer\nC: Alex Andre;Algorhythm Holdings Inc;Chief Financial Officer, General Counsel\nP: Theodore O'Neill;Litchfield Hills Research LLC;Analyst\nP: Jim McIlree;Chardan Capital Markets;Analyst\nP: Unidentified Participant;;\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "garyatkinson": {
+                "id": "garyatkinson",
+                "first_name": "Gary",
+                "last_name": "Atkinson",
+                "company_name": "Algorhythm Holdings Inc",
+                "position": "Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "alexandre": {
+                "id": "alexandre",
+                "first_name": "Alex",
+                "last_name": "Andre",
+                "company_name": "Algorhythm Holdings Inc",
+                "position": "Chief Financial Officer, General Counsel",
+                "identified": true,
+                "organizer": true
+            },
+            "theodoreo'neill": {
+                "id": "theodoreo'neill",
+                "first_name": "Theodore",
+                "last_name": "O'Neill",
+                "company_name": "Litchfield Hills Research LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jimmcilree": {
+                "id": "jimmcilree",
+                "first_name": "Jim",
+                "last_name": "McIlree",
+                "company_name": "Chardan Capital Markets",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "unidentifiedparticipant": {
+                "id": "unidentifiedparticipant",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": false,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:01",
+                                    "text": "Good day, everyone, and welcome to the Algorhythm Holdings full year 2025 financial results earnings call."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:07",
+                                    "text": "My name is Elvis, and I'll be your operator today."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:00:10",
+                                    "text": "As a reminder, this call is being recorded."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:00:12",
+                                    "text": "We have a brief safe harbor statement, and then we'll begin."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:00:17",
+                                    "text": "This call contains forward-looking statements under US federal securities laws."
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:00:21",
+                                    "text": "These statements are subject to risks and uncertainties that could cause actual results to differ materially from historical experience or present expectations."
+                                },
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:00:30",
+                                    "text": "A description of some of these risks and uncertainties can be found in the reports filed with the Securities and Exchange Commission, including the cautionary statement provided in our current and periodic filings."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:00:40",
+                                    "text": "Now I'll turn the call over to your host, Gary Atkinson, Company CEO."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:00:44",
+                                    "text": "Please go ahead, Gary."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "garyatkinson",
+                            "segments": [
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:00:46",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:00:47",
+                                    "text": "Good morning, ladies and gentlemen, and thank you for joining our 2025 year-end earnings call."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:00:53",
+                                    "text": "My name is Gary Atkinson, CEO of Algorhythm Holdings, and I'm joined this morning by our CFO and General Counsel, Alex Andre."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:01:02",
+                                    "text": "We're excited to share the momentum behind SemiCab, our AI-powered logistics platform and the significant traction that we've gained this year."
+                                },
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:01:11",
+                                    "text": "Over the past six weeks, we've seen an extraordinary surge in attention, both from the media and from within the logistics industry, all around our technology and its potential to solve one of freight's most persistent and costly problems today, which is empty miles."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:01:29",
+                                    "text": "This wave of exposure has accelerated our commercial sales pipeline, attracted industry veterans to our company and expanded our reach to key enterprise decision-makers at a scale that we had never anticipated."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:01:43",
+                                    "text": "Before diving into updates, I want to briefly reframe the core problem that we've been setting out to solve and why we believe SemiCab is positioned to lead the next wave and freight technology."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:01:58",
+                                    "text": "Firstly, the global truckload market is the backbone of the world's economy."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:02:02",
+                                    "text": "It is estimated to be a $3 trillion a year industry."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:02:07",
+                                    "text": "However, it's still very deeply inefficient."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:02:10",
+                                    "text": "Today, roughly one in every three miles that a truck drives is driven empty, resulting in close to $1 trillion in avoidable waste and inefficiency every year."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:02:22",
+                                    "text": "The SemiCab platform is purpose-built to address this problem."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:02:26",
+                                    "text": "Our collaborative AI platform continuously optimizes freight movement across multiple enterprises using our core planning, predicting and execution engine to build continuous movements or as we call, round trips to reduce waste."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:02:43",
+                                    "text": "And finally, we've been seeing the results, in real-world production environment, we've shown that we can reduce empty miles by more than 70%, and we have the capability to handle 4 times the freight volume without adding any additional headcount when compared to traditional freight brokers."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:03:01",
+                                    "text": "Put simply, we're building a platform that can reshape how $3 trillion of freight flows globally, eliminating up to $700 billion in inefficiency."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:03:13",
+                                    "text": "It's very rare to find a solution that simultaneously helps shippers save money, improves fleet utilization for carriers and can reduce carbon emission for the environment."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:03:24",
+                                    "text": "This is the kind of systemic change that SemiCab can enable."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:03:28",
+                                    "text": "And I believe we're on the verge of a larger shift that is starting to take place a movement towards freight as an orchestrated network as opposed to the current environment of freight as a series of independent transactions."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:03:44",
+                                    "text": "I will talk briefly about some of the growth and some of the full year highlights and then turn the call over to Alex, who will then discuss the financial results."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:03:54",
+                                    "text": "In 2025, we secured four new Fortune 500 clients in India and converted five pilot programs into multimillion-dollar contract expansions."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:04:05",
+                                    "text": "That momentum has pushed our annualized revenue run rate to nearly $10 million by year-end, and it is already meaningfully higher in the first quarter of 2026."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:04:17",
+                                    "text": "In addition to that, during the first quarter of '26, we have already achieved two new customers, MTR Foods and Coca-Cola India, plus an additional contract expansion in India."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:04:31",
+                                    "text": "To date, every single one of our pilot customers that has joined our network has come back to us looking for an expansion, whether it's a geographic expansion through more lanes or more volume."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:04:44",
+                                    "text": "These expansions are driven by real recurring demand from globally recognized shippers."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:04:50",
+                                    "text": "The shift from pilot to scale is accelerating, and we expect this trend to continue."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:04:57",
+                                    "text": "With that, I'll now turn the call over to Alex, who will now walk you through some of the results for the 2025 year."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:05:05",
+                                    "text": "Go ahead, Alex."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexandre",
+                            "segments": [
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:05:07",
+                                    "text": "Thank you, Gary."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:05:08",
+                                    "text": "Hello, everyone."
+                                },
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:05:09",
+                                    "text": "The annual report that we filed with the SEC earlier this morning presented our financial results for the years ended December 31, 2025, and '24."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:05:18",
+                                    "text": "Our 2025 financial results were heavily impacted by two major transactions that we completed this year."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:05:25",
+                                    "text": "First, on May 2, we acquired SMCB Solutions Private Limited, which owns and operates our SemiCab India business segment."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:05:31",
+                                    "text": "The financial results of SMCB are reflected in our financial statements for the period of May 2, 2025 through December 31 of '25."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:05:41",
+                                    "text": "Second, on August 1, we sold our legacy consumer electronics business."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:05:47",
+                                    "text": "Under applicable GAAP provisions, we reflected all financial results attributed to the consumer electronics business as discontinued operations in our financial statements."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:05:56",
+                                    "text": "As a result, our balance sheet, income statement and statement cash flows only reflect the financial results of our continuing operations, including the operations of SemiCab."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:06:07",
+                                    "text": "The financial results of the consumer electronics business for all periods reported in our financial statements are reflected in select line items referencing discontinued operations."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:06:17",
+                                    "text": "Moving on to our 2025 financial results."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:06:20",
+                                    "text": "Sales for the year ended 2025 increased 1,370% to $4.4 million from $300,000 last year, primarily due to the acquisition of SemiCab's Indian subsidiary, SMCB on May 2."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:06:34",
+                                    "text": "During the eight months that we owned it during 2025, SMC, SemiCab delivered $4.4 million of revenue."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:06:43",
+                                    "text": "SemiCab's legacy US business was responsible for $300,000 of revenue that we generated during 2024."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:06:50",
+                                    "text": "We recently announced that SemiCab's annualized revenue run rate had increased almost $10 million during December '25."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:06:57",
+                                    "text": "During the next 12 months, we expect our revenue to increase substantially with SemiCab's annualized revenue run rate expected to increase to between $15 million and $20 million by the end of 2026."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:07:07",
+                                    "text": "This will be largely attributable to growth in our SemiCab Indian managed services business, but will also reflect some revenue that we expect to begin generating from SemiCab's new SaaS business that we announced this past fall."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:07:19",
+                                    "text": "Gary will discuss each of these business segments further later during this call."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:07:25",
+                                    "text": "Gross loss for 2025 was $1.3 million compared to $194,000 last year."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:07:31",
+                                    "text": "Gross loss is a function of the revenue that SemiCab generates from the managed services that it provides in India and the freight handling and servicing costs that comprise its cost of sales that it incurs in connection with the provision of those services."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:07:45",
+                                    "text": "Under the managed services model, SemiCab pays for access to trucks and generates revenue by using these trucks to complete shipments for its customers."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:07:55",
+                                    "text": "It enters into contracts for access to trucks when it enters new territories in India, then begins generating revenue in these territories as it acquires customers there and is awarded more routes."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:08:05",
+                                    "text": "It takes time for SemiCab to acquire customers and expand its routes to fully utilized trucks that has under contract."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:08:12",
+                                    "text": "During this time, SemiCab incurs cost for the trucks that it has under contract, while its revenue scales more gradually as it begins to acquire customers."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:08:20",
+                                    "text": "Consequently, gross margins are negative."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:08:23",
+                                    "text": "As it obtains customers in these territories and is awarded more routes from its customers, SemiCab more fully utilizes the trucks it has in their contract."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:08:31",
+                                    "text": "As the truck utilization rate increases, a greater amount of revenues generated by the trucks, spreading a larger revenue base over the relatively same cost of the trucks it is using in these territories."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:08:41",
+                                    "text": "As the network matures in each region and the truck utilization rate improves, the growth in revenue begins to outpace the increases in trucking costs."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:08:49",
+                                    "text": "This drives a sharp improvement in gross margins."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:08:52",
+                                    "text": "We view this initial ramp-up period as a necessary investment in long-term scale and profitability."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:08:58",
+                                    "text": "We expect gross loss as a percentage of revenue to decrease over the next 12 months as the growth in revenue that SemiCab generates from obtaining new customers and routes exceeds the increase in cost of sales that it incurs as it enters into contracts for access to additional trucks."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:09:13",
+                                    "text": "Operating expenses for 2025 decreased almost 20% to $6.6 million from $8.2 million last year."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:09:20",
+                                    "text": "The decrease was due primarily to a decrease of $3.6 million for impairment of goodwill that we recorded during 2024, partially offset by an increase of $2 million in general and administrative expenses."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:09:32",
+                                    "text": "We expect general and administrative expenses to increase over the next 12 months as we continue to invest in the growth and development of our SemiCab business."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:09:40",
+                                    "text": "Net loss from continuing operations for 2025 decreased $3.7 million to $15.2 million from $18.9 million last year."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:09:51",
+                                    "text": "Of these amounts, $6.5 million of our 2025 net loss and $8.9 million of our 2024 net loss consisted of onetime noncash charges for warrants that we previously issued and capital raising transactions."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:10:03",
+                                    "text": "The decrease in net loss from continuing operations was due primarily to an increase of $5.2 million for cost of sales, partially offset by an increase of $4.1 million for revenue and a decrease in other expenses."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:10:16",
+                                    "text": "We expect our net loss from consuming operations to decrease over the next 12 months due to the previously described increase in revenue that we anticipate to generate and our expectation that we will not incur any future losses related to warrant issuances."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:10:29",
+                                    "text": "However, we expect this decrease to be partially offset by increases in the expenses we will incur in connection with the growth and development of our SemiCab business."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:10:39",
+                                    "text": "Finally, we are pleased to report that our balance sheet has strengthened significantly over the past 12 months."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:10:44",
+                                    "text": "We had cash on hand of $6.1 million at December 31, '25 d had $10.9 million of cash on hand as of March 25, 2026, putting us in a strong cash position to support the growth and development of our business for the remainder of 2026."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:11:00",
+                                    "text": "Additionally, we reduced our liabilities by almost 50% between December 31 of '24 and December 31 of '25 through a reduction of our outstanding liabilities."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:11:11",
+                                    "text": "This reduction in our liabilities substantially improved our ratio of liabilities to total assets on our balance sheet."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:11:18",
+                                    "text": "That concludes my overview of our 2025 financial results."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:11:22",
+                                    "text": "Gary?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "garyatkinson",
+                            "segments": [
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:11:25",
+                                    "text": "Thank you, Alex."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:11:26",
+                                    "text": "Before I open it up for questions, I want to draw a distinction between our two complementary business models."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:11:34",
+                                    "text": "Firstly, we have our managed services business in India and secondly, we have our recently announced Apex platform, which is our global SaaS offering."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:11:46",
+                                    "text": "Our managed services business in India, as Alex mentioned, is generating all of our revenue today."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:11:53",
+                                    "text": "There, we work with the India business segments of notable enterprise shippers such as Procter & Gamble, Unilever, Kellogg's and recently announced Coca-Cola."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:12:05",
+                                    "text": "In this managed services model, we don't own any of the trucks or employ any of the drivers."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:12:11",
+                                    "text": "We act as a virtual carrier, sourcing trucks and directing their continuous movements through our platform."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:12:21",
+                                    "text": "Contrast that with the new SemiCab Apex platform."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:12:26",
+                                    "text": "We're bringing the same multi-enterprise network model directly to shippers and to 3PLs worldwide through a scalable technology-first subscription model."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:12:38",
+                                    "text": "Apex differs from managed services in the sense that it is high margin and asset light."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:12:44",
+                                    "text": "It delivers recurring SaaS revenue with strong gross margins."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:12:49",
+                                    "text": "It's also very easily globally deployable."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:12:53",
+                                    "text": "It's relevant wherever empty miles are a problem, which is everywhere."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:12:58",
+                                    "text": "It's also very easy to implement, and this is an extremely important point."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:13:03",
+                                    "text": "We are not a TMS system."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:13:06",
+                                    "text": "The SemiCab platform sits adjacent to existing TMS systems and can be integrated simply without a heavy IT lift."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:13:15",
+                                    "text": "I believe Apex represents our future."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:13:18",
+                                    "text": "It's a platform capable of powering millions of loads while saving shippers money, keeping carriers trucks fully utilized and reducing unnecessary fuel consumption and reducing CO2 emission."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:13:31",
+                                    "text": "We're laying the groundwork to generate recurring platform fees on every optimized truck movement across every geography."
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:13:40",
+                                    "text": "We're excited for what lies ahead, and we're grateful for all of your continued support."
+                                },
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:13:45",
+                                    "text": "And with that now, I'd like to turn the call over for any questions."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:14:05",
+                                    "text": "(Operator Instructions) Theodore O'Neill of Litchfield Hills Research."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoreo'neill",
+                            "segments": [
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:14:09",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:14:12",
+                                    "text": "Gary, so on the SaaS business, can you give us some high-level overview of what the pipeline into that looks like, inquiries?"
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:14:22",
+                                    "text": "And if you've got a, if you're building a dedicated sales team to support that product?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "garyatkinson",
+                            "segments": [
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:14:29",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:14:29",
+                                    "text": "Thanks, Theodore."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:14:30",
+                                    "text": "I appreciate that question."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:14:31",
+                                    "text": "So clearly, with all of the recent media attention that we received over the last 1.5 months or so, it's been really transformative for the business."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:14:42",
+                                    "text": "And not just from a visibility perspective, but we're now talking to some of the largest logistics service providers in the world."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:14:51",
+                                    "text": "I mean these are some of everyday household brands that are delivering packages to everybody's front door."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:14:58",
+                                    "text": "And speaking with key C-level decision-makers that, I think, quite frankly, probably wouldn't have been talking to us months ago."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:15:08",
+                                    "text": "So the attention has been profound to what it is able to do for our SemiCab Apex platform."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:15:16",
+                                    "text": "And that's really what makes me the most excited."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:15:19",
+                                    "text": "So we have a very strong pipeline now of commercial sales opportunities with some of these largest LSPs."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:15:28",
+                                    "text": "Now that being said, these guys, they don't move quickly, right?"
+                                },
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:15:32",
+                                    "text": "These are not the types of companies that will be turning around and jumping into commercial agreements that quickly."
+                                },
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:15:40",
+                                    "text": "So these are sort of medium-term opportunities that are in the pipeline, but those are the types of deals and agreements that I think will be just transformative, particularly as we're talking about the Apex SaaS platform with all of these guys."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:15:56",
+                                    "text": "And the margin profile, I think you, that was part of your question, is definitely materially different from what we see in managed services."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:16:05",
+                                    "text": "With Apex, we're looking at closer to the traditional 90% SaaS margin, and it can scale very quickly."
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:16:13",
+                                    "text": "So hopefully, that answered your question, Theodore."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoreo'neill",
+                            "segments": [
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:16:18",
+                                    "text": "And what about a dedicated sales team for this?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "garyatkinson",
+                            "segments": [
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:16:23",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:16:23",
+                                    "text": "So that's the other advantage that we've seen here over the last few weeks is we've actually had quite a strong inbound flow of communication from some industry executives that had seen all of the media attention."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:16:39",
+                                    "text": "And these are guys that have been inside the industry long enough where they've been, they've seen how inefficient this empty mile problem is."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:16:48",
+                                    "text": "And I know a lot of different technology companies over the last 10 to 15 years, they've been trying to solve this problem."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:16:57",
+                                    "text": "And I think for a lot of these guys, it's been sort of a passion project."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:17:01",
+                                    "text": "And when they saw what we've been doing and having conversations with Ajesh and Vivek, the founder and co-founder of SemiCab and had a chance to do a demo of the platform, we've been able to attract some really high-caliber talent to the company to help lead up some of the sales efforts."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:17:20",
+                                    "text": "So again, these things take time, but we're very, very optimistic about where the Apex platform can go here in the near-term future."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "theodoreo'neill",
+                            "segments": [
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:17:31",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:17:32",
+                                    "text": "And my other question, the question I have for you is on the restricted cash, what's the, what are the restrictions there?"
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:17:39",
+                                    "text": "And how do you access that?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "garyatkinson",
+                            "segments": [
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:17:43",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:17:43",
+                                    "text": "Do you want to tackle that, Alex?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "alexandre",
+                            "segments": [
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:17:46",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:17:48",
+                                    "text": "The restricted cash consists of some of the cash that we received from Streeterville, and it's being held in a reserve account until such time as they are able to purchase securities from us."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:18:05",
+                                    "text": "And as that occurs, these funds get released to us."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:18:09",
+                                    "text": "So they have been releasing those funds to us over time since we first engaged in that transaction back in November."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:18:22",
+                                    "text": "From Chardan Capital Markets, we have Jim McIlree."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jimmcilree",
+                            "segments": [
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:18:31",
+                                    "text": "You mentioned that it will take some time to roll out Apex."
+                                },
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:18:37",
+                                    "text": "And I'm curious about two things."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:18:39",
+                                    "text": "One, if you can put a range around how much time you think it will take for customers to roll it out?"
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:18:47",
+                                    "text": "And then secondly, maybe more importantly, what are the obstacles or objections that the customers have?"
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:18:55",
+                                    "text": "Are they, do they require to test it for some short or extended period of time?"
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:19:05",
+                                    "text": "Can it only work on certain vehicles."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:19:09",
+                                    "text": "Do they, are they concerned about service and support?"
+                                },
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:19:13",
+                                    "text": "Are they concerned about your balance sheet?"
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:19:15",
+                                    "text": "Just general things like that, what are the customers, the pipeline customers worried about before they."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "garyatkinson",
+                            "segments": [
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:19:24",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:19:24",
+                                    "text": "No, that's a great question."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:19:26",
+                                    "text": "I appreciate that, Jim."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:19:26",
+                                    "text": "So I think, and I want to clarify something because I know that there's been a bit of a misconception, too."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:19:32",
+                                    "text": "In terms of the Apex platform, it's already rolled out."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:19:36",
+                                    "text": "It's already developed."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:19:37",
+                                    "text": "It's, the product itself is available today for customers to utilize."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:19:43",
+                                    "text": "As I mentioned in my prepared remarks earlier, there, it's not a heavy, it's not a TMS system."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:19:49",
+                                    "text": "So we're not talking about a long multi-month expensive integration cycle to get the platform up and working."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:19:56",
+                                    "text": "It's a relatively light TMS adjacent platform that's cloud-based that customers can basically connect to through some simple APIs."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:20:07",
+                                    "text": "So it's not a, this is not a technology restraint in terms of having customers use it."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:20:15",
+                                    "text": "It's really more of a commercial agreement cycle that has to happen."
+                                },
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:20:21",
+                                    "text": "I will say that we've had strong engagement and strong response."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:20:25",
+                                    "text": "I think part of what our sales cycle looks like as we, when we engage with prospective customers, we ask them for real historical shipping data, whether it's six months or a year of data."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:20:38",
+                                    "text": "And then we basically take that data and we have our SemiCab AI optimizer engine that just ingests all of that low data into it."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:20:49",
+                                    "text": "And then it's able to spit out and say, look, if this customer had given us all of their shipping loads over that period of time, we could have saved x million number of miles."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:21:04",
+                                    "text": "We could have driven down their freight spend by x millions of dollars over that period."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:21:12",
+                                    "text": "And so we basically bundle all of that data back up and we give it back to the customer."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:21:18",
+                                    "text": "And that's really been, I think, a very profound selling tactic that it's hard."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:21:26",
+                                    "text": "It's hard for a shipper to ignore those types of cost savings that could be accessible to them without any loss of service."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:21:37",
+                                    "text": "It's not like they would see any degradation in service in terms of pickups or deliveries."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:21:43",
+                                    "text": "It's the same quality of service that they would be used to seeing but just done more efficiently."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:21:50",
+                                    "text": "So it's been, I think, I'm not going to say an easy sell, but it's becoming easier."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:21:56",
+                                    "text": "One thing I will say, though, that has been, I think, probably the best takeaway from all of this media attention is, I remember, I went to a conference back in January."
+                                },
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:22:08",
+                                    "text": "It was a large logistics conference, and we were there pitching and doing demos of our SemiCab platform."
+                                },
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:22:15",
+                                    "text": "And when we would engage with customers and we'd start talking about multi-network or multi-enterprise collaborative shipping networks, I could just see their eyes glaze over."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:22:28",
+                                    "text": "There wasn't a lot of sort of it was almost dismissed as being too theoretical."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:22:37",
+                                    "text": "And I think now what we're seeing after all the recent media attention is people are really now, and people within the industry are now looking at our platform and saying, yes, like we think that the multi-enterprise network is kind of the next key change."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:22:53",
+                                    "text": "It's the next step-up in where freight technology is going."
+                                },
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:22:57",
+                                    "text": "And so there's kind of been a broader kind of acceptance and adoption around what we're doing, whereas before it was just perceived as maybe being too theoretical."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:23:06",
+                                    "text": "So it certainly helped just the industry-wide perception as to what we're doing."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:23:10",
+                                    "text": "So hopefully, that answers some of your questions, Jim."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jimmcilree",
+                            "segments": [
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:23:17",
+                                    "text": "Yes, it does."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:23:19",
+                                    "text": "Can I just press you a little bit on timing in terms of what you think the customers might require for their testing before they roll out?"
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:23:31",
+                                    "text": "Because I'm assuming they're going to test it first."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:23:33",
+                                    "text": "So they would test it for a month, six months?"
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:23:38",
+                                    "text": "Or is that discussion taking place yet?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "garyatkinson",
+                            "segments": [
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:23:43",
+                                    "text": "Well, yes."
+                                },
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:23:43",
+                                    "text": "I mean I think it's hard to give a broad, like it's not a one-size-fits-all response."
+                                },
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:23:48",
+                                    "text": "I think every customer, depending on how large or small they are, will have different appetites."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:23:54",
+                                    "text": "I mean, certainly, when you're dealing with, let's say, a top five logistics service provider in the world that's multi-billions of dollars of market cap, they're going to be a little bit more cautious."
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:24:05",
+                                    "text": "They're going to take a little bit more time."
+                                },
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:24:06",
+                                    "text": "They're going to test."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:24:07",
+                                    "text": "And the nice thing about our platform is we can enable sort of this concept of a private cloud network and a public cloud network."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:24:16",
+                                    "text": "So if we're dealing with a large enterprise shipper that has their own dedicated fleet where they own their own assets, we can basically open up a private cloud for them."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:24:28",
+                                    "text": "They can put all of their own assets on that network and it's completely private."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:24:33",
+                                    "text": "It's not open to what anybody else can see."
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:24:37",
+                                    "text": "And what we've seen there is that you'd be shocked or at least I've been shocked at just how much inefficiency can happen within a large Fortune 500 shipper that's moving consumer goods all over the country."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:24:54",
+                                    "text": "There's a tremendous amount of opportunities to make them more efficient."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:24:59",
+                                    "text": "So it's really hard for me to give you kind of an exact time line just because we don't have anybody that's sitting there pen in hand ready to sign contracts today."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:25:09",
+                                    "text": "But there are many, many conversations that are ongoing."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:25:13",
+                                    "text": "They're all, I think, very optimistic."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:25:16",
+                                    "text": "And I think every customer is going to have a different approach as to how quickly they want to jump in."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:25:21",
+                                    "text": "So it's just, it's hard to give a date."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:25:37",
+                                    "text": "Brian"
+                                },
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:25:41",
+                                    "text": "(inaudible)."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "unidentifiedparticipant",
+                            "segments": [
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:25:41",
+                                    "text": "Gary, good morning. you've really addressed my initial question."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:25:48",
+                                    "text": "So just, I guess, sort of a follow up on a few things you said."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:25:51",
+                                    "text": "Obviously, there's been significant media attention, which is great."
+                                },
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:25:56",
+                                    "text": "And you've also seen the dramatic increase in your cash position."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:26:00",
+                                    "text": "As you think about the next 12 to 24 months or so, what are maybe one or two key drivers that you believe could have the biggest impact on future revenue growth?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "garyatkinson",
+                            "segments": [
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:26:14",
+                                    "text": "Well, yes, that's a great question, Brian."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:26:16",
+                                    "text": "I appreciate that."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:26:17",
+                                    "text": "So I think, obviously, from what we've, a lot of the questions that I've touched on here is sort of the SaaS model and how quickly we can turn on that high-margin business."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:26:31",
+                                    "text": "So I think internally, that's the thing that I know we're all excited about."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:26:37",
+                                    "text": "That's the SemiCab team is excited about."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:26:39",
+                                    "text": "That's where we're investing into sales channels and pipelines and hiring people to support those types of SaaS opportunities and partnerships."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:26:50",
+                                    "text": "So that's the one thing that I think I would encourage everybody to be looking out for, and that's where we're going to be driving most of our attention is let's start landing some SaaS contracts."
+                                },
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:27:04",
+                                    "text": "That's what we're trying to do here."
+                                },
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:27:06",
+                                    "text": "And that's going to be what I believe to be transformative to the financial profile of the business, right?"
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:27:11",
+                                    "text": "I mean that's recurring revenue, much higher multiple, and it's sticky."
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:27:17",
+                                    "text": "I believe that when a customer starts utilizing this, I think when they fully understand."
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:27:23",
+                                    "text": "I mean, when we say to a customer, we can reduce their empty miles by upwards of 70%, I mean, that's, for anybody inside the industry, that's like jaw-dropping type of numbers."
+                                },
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:27:35",
+                                    "text": "I mean we've seen it now where we've had some lanes where empty miles have been 10% or less."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:27:42",
+                                    "text": "So when you take that type of technology and you get it into an enterprise customer that has huge, huge scale, I mean, the amount of efficiency opportunities and savings is just really, it's mind blowing."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:27:58",
+                                    "text": "And I think the platform has a lot of blue sky to capture all that."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:28:08",
+                                    "text": "And there's, I think, a tremendous amount of value that can get unlocked here."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:28:12",
+                                    "text": "So that's, we're still in the early stages."
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:28:15",
+                                    "text": "We're probably in the first or second inning."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:28:17",
+                                    "text": "But I'm just, again, I think there's just a lot of excitement and enthusiasm around what this technology can unlock."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:28:34",
+                                    "text": "And that concludes our question-and-answer session."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:28:39",
+                                    "text": "Gary, back over to you for any additional or closing comments."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "garyatkinson",
+                            "segments": [
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:28:43",
+                                    "text": "Okay."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:28:43",
+                                    "text": "Perfect."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:28:44",
+                                    "text": "Well, again, I want to thank everybody for taking the time today to learn more about Algorhythm Holdings and doing a deeper dive into our 2025 year-end financial results."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:28:53",
+                                    "text": "Also particularly appreciate all the good questions today."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:28:58",
+                                    "text": "So we've just recently concluded our first quarter ended March 31, and we'll be looking forward to sharing all of those results with you all next month."
+                                },
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:29:08",
+                                    "text": "So take care, everybody."
+                                },
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:29:09",
+                                    "text": "Thank you, and we'll talk again soon."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:29:13",
+                                    "text": "That concludes our meeting today."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:29:14",
+                                    "text": "You may now disconnect."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

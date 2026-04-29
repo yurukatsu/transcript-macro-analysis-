@@ -1,0 +1,60 @@
+{
+    "EventId": 16670609,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Otter Tail Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-13T18:05:09.853000",
+    "Duration": {
+        "StartDateTime": "2026-04-13T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-13T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Otter Tail Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "OTTR.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-13T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CB517A27-C112-4138-986F-4533B6F1E955"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-13T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-13T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "24A6D1AB-C5F6-4106-81D2-A0A930FA0803"
+    },
+    "Transcript": {
+        "TranscriptId": "DA12400F-4742-48C1-80D1-4FCDA577B383",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

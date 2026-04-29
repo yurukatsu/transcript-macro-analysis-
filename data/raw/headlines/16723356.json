@@ -1,0 +1,71 @@
+{
+    "EventId": 16723356,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 ArcBest Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-29T13:21:15.833000",
+    "Duration": {
+        "StartDateTime": "2026-04-28T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-28T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "ArcBest Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ARCB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "6423434",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0059B3DA-16C3-4799-8E5B-E9EF5C463004"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-28T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-29T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B0AA3B93-802E-41D0-8740-ECAD9D2EFE81"
+    },
+    "Transcript": {
+        "TranscriptId": "2E010DA8-A160-4D55-8223-5321FE37B06F",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

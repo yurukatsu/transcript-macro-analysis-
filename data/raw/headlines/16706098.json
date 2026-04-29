@@ -1,0 +1,71 @@
+{
+    "EventId": 16706098,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Kura Sushi USA Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T04:28:59.467000",
+    "Duration": {
+        "StartDateTime": "2026-04-07T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-07T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Kura Sushi USA Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "KRUS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-07T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-2016898471",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-07T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C092D329-B4D8-4527-91D1-BEFBBFC29BE9"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-08T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "83B6066C-7B7D-4035-B195-9D921FEF004D"
+    },
+    "Transcript": {
+        "TranscriptId": "1D987961-17D3-4254-BFDA-15181D2E9E67",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

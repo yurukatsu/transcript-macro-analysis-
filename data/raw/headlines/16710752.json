@@ -1,0 +1,71 @@
+{
+    "EventId": 16710752,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Byrna Technologies Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T16:27:13.587000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Byrna Technologies Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BYRN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8777098150",
+        "Password": "13759372",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CED6FBBF-B66F-4A6A-9C68-3F1A0CDA37AD"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DA074B6F-8406-42CB-82B3-AE6F44F097BA"
+    },
+    "Transcript": {
+        "TranscriptId": "A9F19B4A-227F-4093-9200-B75A4A0681D9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

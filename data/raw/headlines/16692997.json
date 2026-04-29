@@ -1,0 +1,64 @@
+{
+    "EventId": 16692997,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "PPG Industries Inc Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T17:20:18.100000",
+    "Duration": {
+        "StartDateTime": "2026-04-16T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-16T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "C50EDC09-939A-4210-B710-4BAD073FA0D2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "PPG Industries Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PPG.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-16T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DA582D74-B056-4952-A865-A9544B3E3FE3"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-16T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "289CF7C9-63C4-4FE3-A93D-8D7695902B67"
+    },
+    "Transcript": {
+        "TranscriptId": "5F9274A6-75A9-452E-BF7F-B6AEAA30EE59",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

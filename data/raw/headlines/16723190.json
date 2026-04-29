@@ -1,0 +1,64 @@
+{
+    "EventId": 16723190,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Tesla Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T01:30:58.690000",
+    "Duration": {
+        "StartDateTime": "2026-04-22T21:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-22T21:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "6C3DBEBE-10A8-49FF-A143-CE2E1EA0EE6B",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Tesla Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TSLA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T21:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-22T23:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A36482FC-C1A8-498D-992D-C6E9B5DCF638"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-22T23:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-23T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0D00A709-FC15-4804-B5E2-B9DC362AAEDF"
+    },
+    "Transcript": {
+        "TranscriptId": "920737C2-BC12-4ACC-A079-D2DC9A9A7DCA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

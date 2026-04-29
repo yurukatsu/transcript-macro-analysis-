@@ -1,0 +1,71 @@
+{
+    "EventId": 16735007,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Alliance Resource Partners LP Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T17:16:56.373000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T14:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T14:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Alliance Resource Partners LP",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "ARLP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T14:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774070784",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T16:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A87B0E12-E364-40EB-A193-D2AE70285A9B"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0E7172E7-8C90-4FB9-995E-C5E6ACC8BD14"
+    },
+    "Transcript": {
+        "TranscriptId": "B6E9C3B7-ECB1-4737-88AB-4E2C2C964948",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

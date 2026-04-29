@@ -1,0 +1,71 @@
+{
+    "EventId": 16736743,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Noble Corporation PLC Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T06:32:42.443000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Noble Corporation PLC",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NE.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T13:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "31391",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "CF7856CC-020C-4FDE-80D6-C8A5E5A3C658"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "868F3EBF-E14E-4520-9001-6D85EA913B78"
+    },
+    "Transcript": {
+        "TranscriptId": "867B04DE-0FF2-41CF-9276-F73879FEFA69",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,60 @@
+{
+    "EventId": 16704856,
+    "EventType": "CorporateAnalystMeetings",
+    "Name": "BK Technologies Corp Investor Day",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-02T17:49:05.360000",
+    "Duration": {
+        "StartDateTime": "2026-04-02T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-02T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "BK Technologies Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BKTI.A"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-02T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1817325B-F682-4818-B139-AA201A9E6F2D"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-02T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-03T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A1D33258-4FB6-421A-A336-93A30A8F10E3"
+    },
+    "Transcript": {
+        "TranscriptId": "78A57508-C4B8-43A5-B4BA-2F624AF90EDD",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

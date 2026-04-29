@@ -1,0 +1,71 @@
+{
+    "EventId": 16723650,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 SkyWest Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-24T02:09:53.680000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "SkyWest Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SKYW.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883302455",
+        "Password": "8322450",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6DE8F40B-3C12-4B45-9061-781C5EB8A855"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "17E45158-7B67-421A-9B82-064E9FFDA6D5"
+    },
+    "Transcript": {
+        "TranscriptId": "265946B7-8BAA-4BCD-ABF6-513D86D16AAC",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

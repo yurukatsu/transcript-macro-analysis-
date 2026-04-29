@@ -1,0 +1,71 @@
+{
+    "EventId": 16723132,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Bank7 Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-14T16:54:01.357000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Bank7 Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BSVN.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T15:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8883486421",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "702584B9-F73A-4F0C-81BE-3257853739D5"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-15T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "1C321CC2-35BA-410F-B240-DADF86F431B3"
+    },
+    "Transcript": {
+        "TranscriptId": "7CFD3556-D50B-410F-83DE-6BB1EC099355",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

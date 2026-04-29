@@ -1,0 +1,75 @@
+{
+    "EventId": 16508284,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Morgan Stanley Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-20T15:51:00.380000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T13:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T13:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "B0569505-C427-4B12-96E8-69DE0B85E72A",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Morgan Stanley",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MS.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T13:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8448862200",
+        "Password": "400700",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T13:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T15:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2E4CEAE2-A113-4EE4-8AFA-29ECCCF5D01C"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "67156136-7234-4F10-9170-EF981E8CDEDD"
+    },
+    "Transcript": {
+        "TranscriptId": "DCFFDC7B-51A8-4579-8929-0893BB982BEA",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

@@ -1,0 +1,75 @@
+{
+    "EventId": 16360069,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Bank of America Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-25T13:43:01.483000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "A796BED2-99AC-4398-A6DC-D29B6D2ABC5A",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Bank of America Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BAC.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8772004456",
+        "Password": "79795",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0CE52134-2375-46EB-BEF0-D53E1C46BDF6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "43821056-9C06-428D-9F7F-C8C50BE7AA5C"
+    },
+    "Transcript": {
+        "TranscriptId": "C5423411-8C0B-4E1E-AA37-BC191DD19B21",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

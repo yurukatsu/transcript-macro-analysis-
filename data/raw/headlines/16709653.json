@@ -1,0 +1,64 @@
+{
+    "EventId": 16709653,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Steel Dynamics Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T18:25:26.953000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T15:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T15:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "D456ADB2-557F-48D9-8948-89220FC61D43",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Steel Dynamics Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "STLD.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T17:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7958BB75-89BE-48B0-91CD-58478729E92A"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B411B69B-9C0D-4441-80B7-6C136880AA9B"
+    },
+    "Transcript": {
+        "TranscriptId": "0BBEAEE1-11BE-4A36-9B57-63778ED820B9",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

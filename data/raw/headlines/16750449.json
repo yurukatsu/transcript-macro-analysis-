@@ -1,0 +1,71 @@
+{
+    "EventId": 16750449,
+    "EventType": "MergerAndAcquisitionCallsAndPresentations",
+    "Name": "Real Brokerage Inc to Acquire Re/Max Holdings Inc",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T01:28:05.937000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Re/Max Holdings Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RMAX.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8885060062",
+        "Password": "176414",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "6836DC81-6B04-4E78-9CD3-48A3BC1F88C2"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0816E55F-743B-43BB-914A-66068087AE77"
+    },
+    "Transcript": {
+        "TranscriptId": "FCAF48B6-7344-4BE0-B78D-45FCB311C726",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

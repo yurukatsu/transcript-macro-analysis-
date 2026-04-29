@@ -1,0 +1,60 @@
+{
+    "EventId": 16697960,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Park National Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-28T04:54:14.307000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T18:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T18:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Park National Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "PRK.A"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T20:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F8F7D94E-9BDF-485E-BF65-E729A8E08446"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T20:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-27T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E17085B6-5222-4B1E-8ED2-6068464A9CBB"
+    },
+    "Transcript": {
+        "TranscriptId": "8DDCCAAD-E6D6-493F-818B-0CB359922215",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

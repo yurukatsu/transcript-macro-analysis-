@@ -1,0 +1,71 @@
+{
+    "EventId": 16737917,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Traws Pharma Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-16T00:35:01.880000",
+    "Duration": {
+        "StartDateTime": "2026-04-15T20:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-15T20:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Traws Pharma Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "TRAW.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T20:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774070789",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T20:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T22:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D7308819-416D-4691-B6E4-FE139CCA0AC8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-15T22:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-16T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "360721C9-6944-4D35-8CB0-0010C1C92B98"
+    },
+    "Transcript": {
+        "TranscriptId": "802992DA-8143-4B52-8FE6-F82986327063",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

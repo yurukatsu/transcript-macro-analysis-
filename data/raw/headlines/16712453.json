@@ -1,0 +1,71 @@
+{
+    "EventId": 16712453,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Rent the Runway Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-14T16:44:01.080000",
+    "Duration": {
+        "StartDateTime": "2026-04-14T12:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-14T12:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Rent the Runway Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RENT.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T12:30:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774073982",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T12:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-14T14:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "7B061C76-A849-49D5-BACA-8ABF2C152EEB"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-14T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-15T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "2E4AC095-9694-4DFC-8F18-59DD9296A503"
+    },
+    "Transcript": {
+        "TranscriptId": "319C3484-6BDB-4CDA-AB58-AA752FD60AF5",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

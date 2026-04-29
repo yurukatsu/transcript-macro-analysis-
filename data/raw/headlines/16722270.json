@@ -1,0 +1,64 @@
+{
+    "EventId": 16722270,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 RLI Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-23T19:20:47.037000",
+    "Duration": {
+        "StartDateTime": "2026-04-23T17:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-23T17:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "2D3B4F9C-E37A-4274-8EE5-CB529CB2FE9C",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "RLI Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "RLI.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T17:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-23T19:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "F7369A78-04A2-4DEC-8C60-F5EAFC6D8417"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-23T19:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-24T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0BC9D046-13BA-4E2F-BD0C-0F13889241AF"
+    },
+    "Transcript": {
+        "TranscriptId": "98F7518D-1BEA-4092-A267-BD0801E0E618",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

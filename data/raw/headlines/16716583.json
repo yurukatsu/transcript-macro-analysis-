@@ -1,0 +1,60 @@
+{
+    "EventId": 16716583,
+    "EventType": "BrokerageAnalystCalls",
+    "Name": "MP Materials Corp Fireside Chat Hosted by Deutsche Bank AG (Virtual)",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-13T19:40:11.393000",
+    "Duration": {
+        "StartDateTime": "2026-04-01T16:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-01T16:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "MP Materials Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "MP.N"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T16:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-01T18:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DB593EE2-D7DF-41E3-A4E9-1DDC2C9E264E"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-01T18:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-02T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "86485A33-22AC-4838-A295-6BE93022C718"
+    },
+    "Transcript": {
+        "TranscriptId": "7D58083B-D797-495E-88E2-73A01F5B0DBE",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

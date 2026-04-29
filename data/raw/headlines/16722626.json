@@ -1,0 +1,71 @@
+{
+    "EventId": 16722626,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q4 2025 Xcel Brands Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-08T00:02:03.147000",
+    "Duration": {
+        "StartDateTime": "2026-04-07T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-07T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Xcel Brands Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "XELB.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-07T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8007159871",
+        "Password": "4508248",
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-07T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "D5707A82-E730-4B06-964C-8DFE68C51D42"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-07T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-08T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "0E958AD4-895B-4389-BBFF-4CAC5FF63ED9"
+    },
+    "Transcript": {
+        "TranscriptId": "751D90CA-A08A-4E01-8D1B-0CBEBF6A40C3",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

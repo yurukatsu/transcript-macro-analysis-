@@ -1,0 +1,71 @@
+{
+    "EventId": 16714795,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q2 2026 Simulations Plus Inc Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-09T23:58:47.563000",
+    "Duration": {
+        "StartDateTime": "2026-04-09T21:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-09T21:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Simulations Plus Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "SLP.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T21:00:00",
+            "EndQualifier": "None",
+            "IsEstimate": false
+        },
+        "PhoneNumber": "+1-8774516152",
+        "Password": null,
+        "Status": "Available"
+    },
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T21:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-09T23:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "16FA916B-1CB2-41A1-A8A7-DB87BC4CFCEC"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-09T23:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-10T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "E498D8D3-3576-41EF-992B-7F04A2218B13"
+    },
+    "Transcript": {
+        "TranscriptId": "0A37AD56-B1B1-4968-B293-D56F86FD4016",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

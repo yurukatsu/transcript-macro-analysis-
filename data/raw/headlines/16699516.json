@@ -1,0 +1,64 @@
+{
+    "EventId": 16699516,
+    "EventType": "ShareholderAndAnnualMeetings",
+    "Name": "Northern Trust Corp Annual Shareholders Meeting",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T18:15:27.047000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T15:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T15:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "8825B1A6-D976-4DA3-B0BD-452E576D4EF2",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Northern Trust Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NTRS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T17:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "255DCD7E-9AB7-4DB9-9CC0-B98A1C05D6E6"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T17:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-19T12:00:00",
+            "EndQualifier": "DateOnly",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "DC2E4142-91D3-4766-B568-46167D6EAE96"
+    },
+    "Transcript": {
+        "TranscriptId": "EBBDB615-9075-4578-A940-89761CB076B1",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

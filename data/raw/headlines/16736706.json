@@ -1,0 +1,60 @@
+{
+    "EventId": 16736706,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q3 2026 FRMO Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-22T03:43:06.470000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T20:15:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T20:15:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "FRMO Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "FRMO.PK"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T20:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T22:15:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "B4535EB1-42EB-470E-BBD4-A8F56864BED8"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T22:15:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "A24255E3-0DD0-4A01-9B0F-997E18B4A1D2"
+    },
+    "Transcript": {
+        "TranscriptId": "2EDD863D-E0F9-484D-BE69-7F3C65C68CD0",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

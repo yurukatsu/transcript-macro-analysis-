@@ -1,0 +1,60 @@
+{
+    "EventId": 16730948,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Norwood Financial Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T18:00:57.207000",
+    "Duration": {
+        "StartDateTime": "2026-04-27T14:30:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-27T14:30:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "Norwood Financial Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NWFL.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T14:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-27T16:30:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "562206C2-29ED-444F-92E3-C74EC6A67566"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-27T16:30:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-28T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "905F6C1D-8818-4189-9A76-027A7B364A99"
+    },
+    "Transcript": {
+        "TranscriptId": "A7094740-9B42-4462-9432-452129723EEF",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}

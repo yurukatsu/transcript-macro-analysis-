@@ -1,0 +1,2332 @@
+{
+    "event_id": "16727151",
+    "last_edited": "2026-04-08T00:20:04Z",
+    "version": "1.0.0",
+    "notes": "\nEvent ID:   138445118088\nEvent Name: Gilead Sciences to Acquire Tubulis GmbH\nEvent Date: 2026-04-07T20:30:00 UTC\n\nP: Operator;;\nC: Jacquie Ross;Gilead Sciences Inc;Senior Vice President, Treasurer, and Head of Investor Relations\nC: Daniel O'Day;Gilead Sciences Inc;Chairman of the Board, Chief Executive Officer\nC: Dietmar Berger;Gilead Sciences Inc;Chief Medical Officer\nC: Cindy Perettie;Gilead Sciences Inc;Executive Vice President, Kite\nC: Andrew Dickinson;Gilead Sciences Inc;Chief Financial Officer\nP: Tyler Van Buren;TD Cowen;Analyst\nP: Geoff Meacham;Citi;Analyst\nP: Michael Yee;UBS AG;Analyst\nP: Salveen Richter;Goldman Sachs Group Inc;Analyst\nP: Carter Gould;Cantor Fitzgerald LP;Analyst\nP: Brian Abrahams;RBC Capital Markets Inc;Managing Director\nP: Daina Graybosch;Leerink Partners LLC;Analyst\nP: James Shin;Deutsche Bank AG;Research Analyst\nP: Evan Seigerman;Bank of Montreal;Analyst\nP: Amy Li;Jefferies LLC;Equity Analyst\nP: Louise Chen;Scotiabank GBM;Analyst\nP: Anish Nikhanj;Truist Securities Inc;Analyst\nP: Luke Herrmann;Robert W. Baird & Co Inc;Research Associate\n  ",
+    "transcript": {
+        "speakers": {
+            "operator": {
+                "id": "operator",
+                "first_name": null,
+                "last_name": null,
+                "company_name": "",
+                "position": "",
+                "identified": true,
+                "organizer": false
+            },
+            "jacquieross": {
+                "id": "jacquieross",
+                "first_name": "Jacquie",
+                "last_name": "Ross",
+                "company_name": "Gilead Sciences Inc",
+                "position": "Senior Vice President, Treasurer, and Head of Investor Relations",
+                "identified": true,
+                "organizer": true
+            },
+            "danielo'day": {
+                "id": "danielo'day",
+                "first_name": "Daniel",
+                "last_name": "O'Day",
+                "company_name": "Gilead Sciences Inc",
+                "position": "Chairman of the Board, Chief Executive Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "dietmarberger": {
+                "id": "dietmarberger",
+                "first_name": "Dietmar",
+                "last_name": "Berger",
+                "company_name": "Gilead Sciences Inc",
+                "position": "Chief Medical Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "cindyperettie": {
+                "id": "cindyperettie",
+                "first_name": "Cindy",
+                "last_name": "Perettie",
+                "company_name": "Gilead Sciences Inc",
+                "position": "Executive Vice President, Kite",
+                "identified": true,
+                "organizer": true
+            },
+            "andrewdickinson": {
+                "id": "andrewdickinson",
+                "first_name": "Andrew",
+                "last_name": "Dickinson",
+                "company_name": "Gilead Sciences Inc",
+                "position": "Chief Financial Officer",
+                "identified": true,
+                "organizer": true
+            },
+            "tylervanburen": {
+                "id": "tylervanburen",
+                "first_name": "Tyler",
+                "last_name": "Van Buren",
+                "company_name": "TD Cowen",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "geoffmeacham": {
+                "id": "geoffmeacham",
+                "first_name": "Geoff",
+                "last_name": "Meacham",
+                "company_name": "Citi",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "michaelyee": {
+                "id": "michaelyee",
+                "first_name": "Michael",
+                "last_name": "Yee",
+                "company_name": "UBS AG",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "salveenrichter": {
+                "id": "salveenrichter",
+                "first_name": "Salveen",
+                "last_name": "Richter",
+                "company_name": "Goldman Sachs Group Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "cartergould": {
+                "id": "cartergould",
+                "first_name": "Carter",
+                "last_name": "Gould",
+                "company_name": "Cantor Fitzgerald LP",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "brianabrahams": {
+                "id": "brianabrahams",
+                "first_name": "Brian",
+                "last_name": "Abrahams",
+                "company_name": "RBC Capital Markets Inc",
+                "position": "Managing Director",
+                "identified": true,
+                "organizer": false
+            },
+            "dainagraybosch": {
+                "id": "dainagraybosch",
+                "first_name": "Daina",
+                "last_name": "Graybosch",
+                "company_name": "Leerink Partners LLC",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "jamesshin": {
+                "id": "jamesshin",
+                "first_name": "James",
+                "last_name": "Shin",
+                "company_name": "Deutsche Bank AG",
+                "position": "Research Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "evanseigerman": {
+                "id": "evanseigerman",
+                "first_name": "Evan",
+                "last_name": "Seigerman",
+                "company_name": "Bank of Montreal",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "amyli": {
+                "id": "amyli",
+                "first_name": "Amy",
+                "last_name": "Li",
+                "company_name": "Jefferies LLC",
+                "position": "Equity Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "louisechen": {
+                "id": "louisechen",
+                "first_name": "Louise",
+                "last_name": "Chen",
+                "company_name": "Scotiabank GBM",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "anishnikhanj": {
+                "id": "anishnikhanj",
+                "first_name": "Anish",
+                "last_name": "Nikhanj",
+                "company_name": "Truist Securities Inc",
+                "position": "Analyst",
+                "identified": true,
+                "organizer": false
+            },
+            "lukeherrmann": {
+                "id": "lukeherrmann",
+                "first_name": "Luke",
+                "last_name": "Herrmann",
+                "company_name": "Robert W. Baird & Co Inc",
+                "position": "Research Associate",
+                "identified": true,
+                "organizer": false
+            }
+        },
+        "episode": {
+            "sections": [
+                {
+                    "type": "report",
+                    "name": "presentation",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L0",
+                                    "time": "00:00:58",
+                                    "text": "Good afternoon."
+                                },
+                                {
+                                    "sync_id": "L1",
+                                    "time": "00:00:59",
+                                    "text": "Thank you for attending today’s Gilead Sciences update on the proposed Tubulis, Ouro, and Arcellx acquisitions call."
+                                },
+                                {
+                                    "sync_id": "L2",
+                                    "time": "00:01:07",
+                                    "text": "My name is Tamia, and I will be your moderator for today’s call."
+                                },
+                                {
+                                    "sync_id": "L3",
+                                    "time": "00:01:10",
+                                    "text": "All lines will be muted during the presentation portion of the call, with an opportunity for questions and answers at the end."
+                                },
+                                {
+                                    "sync_id": "L4",
+                                    "time": "00:01:17",
+                                    "text": "(Operator Instructions)"
+                                },
+                                {
+                                    "sync_id": "L5",
+                                    "time": "00:01:17",
+                                    "text": "I would now like to pass the conference over to your host, Jacquie Ross, SVP, Treasurer and Head of Investor Relations."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jacquieross",
+                            "segments": [
+                                {
+                                    "sync_id": "L6",
+                                    "time": "00:01:31",
+                                    "text": "Thank you, Tamia."
+                                },
+                                {
+                                    "sync_id": "L7",
+                                    "time": "00:01:32",
+                                    "text": "Good afternoon, everyone, and welcome to today’s call to discuss this morning’s announcement of Gilead’s definitive agreement to acquire Tubulis, in addition to other recently announced transactions with Arcellx and Ouro."
+                                },
+                                {
+                                    "sync_id": "L8",
+                                    "time": "00:01:44",
+                                    "text": "The press release, in addition to the presentation slides from today’s call, are available on the Investors section of our website at gilead.com. The speakers on today’s call will be our Chairman and Chief Executive Officer, Daniel O’Day; our Chief Medical Officer, Dietmar Berger; the Executive Vice President of Kite, Cindy Perettie; and our Chief Financial Officer, Andrew Dickinson."
+                                },
+                                {
+                                    "sync_id": "L9",
+                                    "time": "00:02:09",
+                                    "text": "After that, we'll open the call to Q&A, where the team will be joined by Johanna Mercier, our Chief Commercial and Corporate Affairs Officer."
+                                },
+                                {
+                                    "sync_id": "L10",
+                                    "time": "00:02:17",
+                                    "text": "Before we get started, let me remind you that we will be making forward-looking statements."
+                                },
+                                {
+                                    "sync_id": "L11",
+                                    "time": "00:02:22",
+                                    "text": "Please refer to slide 2 regarding the risks and uncertainties relating to forward-looking statements that could cause actual results to differ materially."
+                                },
+                                {
+                                    "sync_id": "L12",
+                                    "time": "00:02:32",
+                                    "text": "With that, I will turn the call over to Dan."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielo'day",
+                            "segments": [
+                                {
+                                    "sync_id": "L13",
+                                    "time": "00:02:36",
+                                    "text": "Thank you, Jacquie, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L14",
+                                    "time": "00:02:39",
+                                    "text": "We’re really excited to connect with you following this morning’s announcement regarding our definitive agreement to acquire Tubulis."
+                                },
+                                {
+                                    "sync_id": "L15",
+                                    "time": "00:02:46",
+                                    "text": "We believe that Tubulis’ lead program could be transformative for ovarian cancer patients, and combined with all our existing internal programs and the recent announcements of both Arcellx and Ouro, the quality of Gilead’s pipeline has never been stronger."
+                                },
+                                {
+                                    "sync_id": "L16",
+                                    "time": "00:03:04",
+                                    "text": "Even prior to these announcements, 2026 was already an exciting moment in Gilead’s history."
+                                },
+                                {
+                                    "sync_id": "L17",
+                                    "time": "00:03:11",
+                                    "text": "Building on our recent consistent track record of commercial, clinical, and financial execution, Gilead’s portfolio is the most robust and diverse ever."
+                                },
+                                {
+                                    "sync_id": "L18",
+                                    "time": "00:03:23",
+                                    "text": "In 2026 alone, we expect five Phase 3 updates across virology, oncology, and inflammation, highlighting the productivity of our clinical pipeline."
+                                },
+                                {
+                                    "sync_id": "L19",
+                                    "time": "00:03:35",
+                                    "text": "Our pipeline is also driving up to 10 ongoing and potential new launches through 2027 across our three therapeutic areas of focus."
+                                },
+                                {
+                                    "sync_id": "L20",
+                                    "time": "00:03:46",
+                                    "text": "This reflects the success of the strategy that has been shaping Gilead over the last six years."
+                                },
+                                {
+                                    "sync_id": "L21",
+                                    "time": "00:03:52",
+                                    "text": "Combined with strong commercial execution and no major LOEs until 2036, we believe that this sets us up for a period of sustained and robust growth, establishing Gilead as one of the top growth companies in our sector."
+                                },
+                                {
+                                    "sync_id": "L22",
+                                    "time": "00:04:10",
+                                    "text": "From this position of strength, we are mindful of the opportunity for thoughtful business development to ensure that Gilead enters the 2030s with an even more differentiated portfolio that is expected to contribute additional top- and bottom-line growth and scale our patient impact."
+                                },
+                                {
+                                    "sync_id": "L23",
+                                    "time": "00:04:29",
+                                    "text": "Given the strength of our existing pipeline and our commitment to financial discipline, the bar for acquisitions is higher than ever before."
+                                },
+                                {
+                                    "sync_id": "L24",
+                                    "time": "00:04:39",
+                                    "text": "We’ve been disciplined and patient and have passed on dozens of deals that did not meet our high bar."
+                                },
+                                {
+                                    "sync_id": "L25",
+                                    "time": "00:04:45",
+                                    "text": "Indeed, Gilead has not completed a larger deal since early 2024 with the acquisition of CymaBay that led to the successful commercial launch of Livdelzi."
+                                },
+                                {
+                                    "sync_id": "L26",
+                                    "time": "00:04:57",
+                                    "text": "The proposed acquisitions of Tubulis, Ouro, and Arcellx are driven by, and consistent with, our strategic priorities."
+                                },
+                                {
+                                    "sync_id": "L27",
+                                    "time": "00:05:06",
+                                    "text": "Each builds on or extends capabilities and patient impact in one or more of our three therapeutic areas of focus."
+                                },
+                                {
+                                    "sync_id": "L28",
+                                    "time": "00:05:14",
+                                    "text": "Each offers unique and sizable commercial opportunities that potentially extend the longevity and growth of Gilead’s pipeline while also contributing to our financial goals."
+                                },
+                                {
+                                    "sync_id": "L29",
+                                    "time": "00:05:26",
+                                    "text": "Each meets the high bar we set for the quality of science, potential to address unmet needs, and expected contribution to Gilead’s growth ambitions."
+                                },
+                                {
+                                    "sync_id": "L30",
+                                    "time": "00:05:36",
+                                    "text": "And as a group, these acquisitions bring potential best-in-disease and first-in-class blockbusters, in addition to broader research and development platforms."
+                                },
+                                {
+                                    "sync_id": "L31",
+                                    "time": "00:05:48",
+                                    "text": "The fact that three acquisitions are expected to close in the second quarter does not reflect any change in the confidence we have in our existing clinical pipeline nor any change in our philosophy regarding M&A."
+                                },
+                                {
+                                    "sync_id": "L32",
+                                    "time": "00:06:02",
+                                    "text": "Rather, it simply reflects the fact that three companies met our high bar in quick succession."
+                                },
+                                {
+                                    "sync_id": "L33",
+                                    "time": "00:06:10",
+                                    "text": "Recognizing the pace of business development activity over the last few months, we expect to take some time now to focus on integration activities and more ordinary course business development transactions."
+                                },
+                                {
+                                    "sync_id": "L34",
+                                    "time": "00:06:24",
+                                    "text": "Andy will discuss the financial impact of the three transactions and our capital priorities in more detail, but there is no change to our commitment to operating expense discipline nor to our focus on execution across our existing commercial and clinical portfolios."
+                                },
+                                {
+                                    "sync_id": "L35",
+                                    "time": "00:06:42",
+                                    "text": "We look forward to sharing our first-quarter results on May 7."
+                                },
+                                {
+                                    "sync_id": "L36",
+                                    "time": "00:06:46",
+                                    "text": "In the meantime, I’ll hand the call over to Dietmar and Cindy to share more about our recent announcements regarding Tubulis with its lead asset in ovarian cancer, Ouro with its lead asset in autoimmune diseases, and Arcellx with its lead assets in multiple myeloma."
+                                },
+                                {
+                                    "sync_id": "L37",
+                                    "time": "00:07:03",
+                                    "text": "Dietmar?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dietmarberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L38",
+                                    "time": "00:07:05",
+                                    "text": "Thanks, Dan, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L39",
+                                    "time": "00:07:08",
+                                    "text": "Since 2019, Gilead has undergone an incredible transformation, building the most robust and differentiated pipeline in the company’s history."
+                                },
+                                {
+                                    "sync_id": "L40",
+                                    "time": "00:07:20",
+                                    "text": "In virology, Gilead’s team and our partners have a long history of world‑class innovation, resulting in the most exciting commercial portfolio and clinical pipeline in the industry and a proud legacy of global health impact."
+                                },
+                                {
+                                    "sync_id": "L41",
+                                    "time": "00:07:37",
+                                    "text": "Moving to our growing inflammation and oncology businesses, we are well on our way to delivering similar impacts for patients with autoimmune diseases and cancer."
+                                },
+                                {
+                                    "sync_id": "L42",
+                                    "time": "00:07:48",
+                                    "text": "While our existing pipeline sets a high bar, we continue to refine and add to it with the best science, where new breakthrough therapies are discovered through internal or external research."
+                                },
+                                {
+                                    "sync_id": "L43",
+                                    "time": "00:08:02",
+                                    "text": "Tubulis, Ouro Medicines, and Arcellx each offer potentially best‑in‑disease assets that I believe will build up and accelerate the progress made to date by our internal oncology and inflammation research and development teams."
+                                },
+                                {
+                                    "sync_id": "L44",
+                                    "time": "00:08:17",
+                                    "text": "We shared this morning that we reached an agreement to acquire Tubulis, a privately held clinical‑stage biotechnology company that has developed what we believe is an industry‑leading platform for antibody‑drug conjugate, or ADC, development."
+                                },
+                                {
+                                    "sync_id": "L45",
+                                    "time": "00:08:36",
+                                    "text": "ADCs represent one of the most promising modalities in cancer today."
+                                },
+                                {
+                                    "sync_id": "L46",
+                                    "time": "00:08:42",
+                                    "text": "Gilead has had a long‑running interest in this area and already has a leading ADC with Trodelvy which is a standard-of-care regimen in metastatic triple‑negative breast cancer and pre‑treated hormone receptor‑positive HER2‑negative metastatic breast cancer."
+                                },
+                                {
+                                    "sync_id": "L47",
+                                    "time": "00:08:59",
+                                    "text": "Additionally, we have deep late‑stage clinical programs for Trodelvy with several important Phase 3 updates expected later this year."
+                                },
+                                {
+                                    "sync_id": "L48",
+                                    "time": "00:09:09",
+                                    "text": "Building on our experience with Trodelvy and years of diligence, we first partnered with Tubulis in 2024 to apply their ADC platform to a Gilead‑provided antibody with an undisclosed target."
+                                },
+                                {
+                                    "sync_id": "L49",
+                                    "time": "00:09:24",
+                                    "text": "This Gilead‑owned ADC is currently in preclinical development."
+                                },
+                                {
+                                    "sync_id": "L50",
+                                    "time": "00:09:29",
+                                    "text": "Our experience working with the Tubulis platform has provided us with great insights into the platform’s capabilities."
+                                },
+                                {
+                                    "sync_id": "L51",
+                                    "time": "00:09:37",
+                                    "text": "In addition, the compelling clinical data that Tubulis has recently shared have increased our confidence that Tubulis has the right technology to meet our aspirations."
+                                },
+                                {
+                                    "sync_id": "L52",
+                                    "time": "00:09:49",
+                                    "text": "Tubulis adds complementary ADCs in new tumor types and a potentially industry‑leading platform for continued development of next‑generation ADCs."
+                                },
+                                {
+                                    "sync_id": "L53",
+                                    "time": "00:10:01",
+                                    "text": "Specifically, Tubulis has developed proprietary P5 conjugation, which, combined with a highly potent exatecan payload, forms their Tubutecan platform."
+                                },
+                                {
+                                    "sync_id": "L54",
+                                    "time": "00:10:15",
+                                    "text": "This platform produces highly differentiated ADCs with consistent and high drug‑to‑antibody ratios that are extremely stable in circulation compared to other ADC platforms."
+                                },
+                                {
+                                    "sync_id": "L55",
+                                    "time": "00:10:27",
+                                    "text": "It is the sum of these properties that has unlocked a broad range of new targets for ADCs, including NaPi2b, that have been elusive with prior ADC attempts."
+                                },
+                                {
+                                    "sync_id": "L56",
+                                    "time": "00:10:41",
+                                    "text": "Additionally, Tubulis has developed proprietary Alco5 conjugation, which takes this a step further by allowing for the development of ADCs with new classes of payloads, including various cytotoxins, protein degraders, and immune modulators."
+                                },
+                                {
+                                    "sync_id": "L57",
+                                    "time": "00:10:59",
+                                    "text": "By combining the capabilities unlocked by these technologies with our industry‑leading medicinal chemistry, we see an opportunity to drive an unprecedented wave of innovation in the ADC space across oncology, inflammation, and virology."
+                                },
+                                {
+                                    "sync_id": "L58",
+                                    "time": "00:11:18",
+                                    "text": "Moving to slide 5, you can see why we believe Tubulis’ investigational lead asset TUB‑040 has the potential to substantially transform ovarian cancer treatment."
+                                },
+                                {
+                                    "sync_id": "L59",
+                                    "time": "00:11:32",
+                                    "text": "First, TUB‑040 targets NaPi2b, which is expressed in approximately 90% of ovarian cancer cells while having minimal expression in normal cells."
+                                },
+                                {
+                                    "sync_id": "L60",
+                                    "time": "00:11:45",
+                                    "text": "This allows TUB-040 to deliver extremely potent tumor-killing payloads directly to the ovarian cancer cells expressing NaPi2b and still spare healthy cells to avoid toxicity."
+                                },
+                                {
+                                    "sync_id": "L61",
+                                    "time": "00:12:00",
+                                    "text": "Second, TUB-040s efficacy data is compelling compared to approved and investigational ADC options, especially given that patients were not selected for high NaPi2b expression or any other biomarker."
+                                },
+                                {
+                                    "sync_id": "L62",
+                                    "time": "00:12:16",
+                                    "text": "At ESMO in October 2025, Phase 1 data in 46 patients with platinum‑resistant ovarian cancer showed a confirmed overall response rate of 50%, or 59% including unconfirmed responses."
+                                },
+                                {
+                                    "sync_id": "L63",
+                                    "time": "00:12:31",
+                                    "text": "These responses occurred early and deepened over time."
+                                },
+                                {
+                                    "sync_id": "L64",
+                                    "time": "00:12:31",
+                                    "text": "Further, since ESMO, these data have matured promisingly with over 130 patients treated to date, and we look forward to sharing updates at a future medical congress."
+                                },
+                                {
+                                    "sync_id": "L65",
+                                    "time": "00:12:50",
+                                    "text": "Third, TUB‑040 showed potential for clear safety and tolerability differentiation versus other approved or investigational ADCs in ovarian cancer patients."
+                                },
+                                {
+                                    "sync_id": "L66",
+                                    "time": "00:13:03",
+                                    "text": "In the Phase 1 data, TUB‑040 showed potentially lower rates of Grade 3+ treatment‑emergent adverse events and no discontinuations due to adverse events."
+                                },
+                                {
+                                    "sync_id": "L67",
+                                    "time": "00:13:15",
+                                    "text": "Additionally, there were no clinically relevant bleeding, pneumonitis, ocular toxicity, stomatitis, or neuropathy observed."
+                                },
+                                {
+                                    "sync_id": "L68",
+                                    "time": "00:13:25",
+                                    "text": "TUB‑040 has already advanced to the Phase 2 portion of its trial in platinum‑resistant ovarian cancer patients and is expected to enter registrational Phase 3 studies for this population in 2027."
+                                },
+                                {
+                                    "sync_id": "L69",
+                                    "time": "00:13:42",
+                                    "text": "Overall, we are very excited by the potential of TUB‑040 in this difficult-to-treat cancer."
+                                },
+                                {
+                                    "sync_id": "L70",
+                                    "time": "00:13:49",
+                                    "text": "Now, moving to slide 6, we are equally excited by our recent definitive agreement to acquire Ouro Medicines, a privately held biotechnology company with a portfolio of potential best‑in‑class and first‑in‑class T‑cell engager therapies under evaluation for certain autoimmune conditions."
+                                },
+                                {
+                                    "sync_id": "L71",
+                                    "time": "00:14:10",
+                                    "text": "We are delighted to be partnering with Galapagos on this transaction, where the efficient use of capital and shared investment and expertise add value to both Gilead and Galapagos."
+                                },
+                                {
+                                    "sync_id": "L72",
+                                    "time": "00:14:23",
+                                    "text": "Ouro Medicines’ lead asset, OM‑336 or gamgertamig, is a clinical‑stage BCMA‑CD3 bispecific T‑cell engager with potentially superior potency and lower CRS than other BCMA T‑cell engagers."
+                                },
+                                {
+                                    "sync_id": "L73",
+                                    "time": "00:14:40",
+                                    "text": "In addition, OM‑336 is administered subcutaneously and has shown clinical proof of concept in approximately 60 patients across immune‑mediated diseases."
+                                },
+                                {
+                                    "sync_id": "L74",
+                                    "time": "00:14:53",
+                                    "text": "OM‑336 is in ongoing development for multiple orphan autoimmune indications with high unmet need, including autoimmune hemolytic anemia, immune thrombocytopenia, pemphigus vulgaris, pemphigus foliaceus, and idiopathic inflammatory myopathies."
+                                },
+                                {
+                                    "sync_id": "L75",
+                                    "time": "00:15:14",
+                                    "text": "These indications potentially accelerate Gilead’s expansion in inflammation, with potential Phase 3 registrational trials starting as early as 2027."
+                                },
+                                {
+                                    "sync_id": "L76",
+                                    "time": "00:15:26",
+                                    "text": "Beyond its initial indications, OM‑336 could have development potential in more than 20 immune‑mediated diseases that are driven by pathogenic B and plasma cells, such as myasthenia gravis, rheumatoid arthritis, Sjögren’s disease, and systemic lupus erythematosus, just to name a few."
+                                },
+                                {
+                                    "sync_id": "L77",
+                                    "time": "00:15:50",
+                                    "text": "OM‑336 reflects a compelling approach to achieving deep and sustained reduction in B and plasma cells."
+                                },
+                                {
+                                    "sync_id": "L78",
+                                    "time": "00:15:58",
+                                    "text": "Anito-cel, a BCMA‑directed CAR T, reflects a complementary approach."
+                                },
+                                {
+                                    "sync_id": "L79",
+                                    "time": "00:16:04",
+                                    "text": "Together, OM‑336 and anito-cel, or potentially also other CAR constructs, could enable a paradigm shift in the treatment of autoimmune diseases from chronic symptom control to potentially durable immune reset."
+                                },
+                                {
+                                    "sync_id": "L80",
+                                    "time": "00:16:20",
+                                    "text": "And with that, I’ll hand the call over to Cindy to highlight further Gilead and Kite’s strategy in this rapidly developing and transformative field of medicine."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "cindyperettie",
+                            "segments": [
+                                {
+                                    "sync_id": "L81",
+                                    "time": "00:16:31",
+                                    "text": "Thank you, Dietmar, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L82",
+                                    "time": "00:16:33",
+                                    "text": "Moving to Arcellx on slide 7."
+                                },
+                                {
+                                    "sync_id": "L83",
+                                    "time": "00:16:36",
+                                    "text": "The acquisition follows more than three years of our highly productive collaboration on anito-cel, a transformative and potentially best in disease asset in BCMA cell therapy."
+                                },
+                                {
+                                    "sync_id": "L84",
+                                    "time": "00:16:48",
+                                    "text": "Strategically, the acquisition allows us to maximize the long-term blockbuster potential of anito-cel, notably in earlier-line settings."
+                                },
+                                {
+                                    "sync_id": "L85",
+                                    "time": "00:16:57",
+                                    "text": "We are excited by this opportunity to unlock the over $20 billion CAR-T multiple myeloma market and believe that anito-cel's potential here is underappreciated."
+                                },
+                                {
+                                    "sync_id": "L86",
+                                    "time": "00:17:10",
+                                    "text": "We are now less than nine months away from our FDA PDUFA date in fourth line-plus multiple myeloma, and our preparations for the potential launch are well underway."
+                                },
+                                {
+                                    "sync_id": "L87",
+                                    "time": "00:17:22",
+                                    "text": "We are also -- we also have an ongoing pivotal trial in the second line-plus population."
+                                },
+                                {
+                                    "sync_id": "L88",
+                                    "time": "00:17:28",
+                                    "text": "In addition, we are preparing for the clinical program in the newly diagnosed setting, where there's an even more sizable population of patients that could benefit."
+                                },
+                                {
+                                    "sync_id": "L89",
+                                    "time": "00:17:39",
+                                    "text": "Our confidence in anito-cel's potential to reach across lines of therapy is underpinned by the exceptional ASH data from the IMAGINE-1 study in fourth line-plus multiple myeloma."
+                                },
+                                {
+                                    "sync_id": "L90",
+                                    "time": "00:17:53",
+                                    "text": "The data demonstrated clinically meaningful, deep and durable efficacy as well as a differentiated safety profile, including no delayed or non-ICAN neurotoxicities and enterocolitis."
+                                },
+                                {
+                                    "sync_id": "L91",
+                                    "time": "00:18:08",
+                                    "text": "Importantly, anito-cel complements our portfolio and leverages our end-to-end expertise in cell therapy."
+                                },
+                                {
+                                    "sync_id": "L92",
+                                    "time": "00:18:16",
+                                    "text": "In addition to our commercial footprint and our network of authorized treatment centers, we believe that our track record of manufacturing reliably has yet to be matched in the industry."
+                                },
+                                {
+                                    "sync_id": "L93",
+                                    "time": "00:18:30",
+                                    "text": "This positions us well to scale rapidly as we did at launch."
+                                },
+                                {
+                                    "sync_id": "L94",
+                                    "time": "00:18:35",
+                                    "text": "Bringing the development of anito-cel fully in-house also enables streamlined decision-making."
+                                },
+                                {
+                                    "sync_id": "L95",
+                                    "time": "00:18:42",
+                                    "text": "This allows us to rapidly explore emerging opportunities such as smoldering multiple myeloma and community studies."
+                                },
+                                {
+                                    "sync_id": "L96",
+                                    "time": "00:18:50",
+                                    "text": "Beyond anito-cel, the acquisition of Arcellx earlier-stage clinical programs, in addition to differentiated and scalable technology platform built on the proprietary D-domain binders."
+                                },
+                                {
+                                    "sync_id": "L97",
+                                    "time": "00:19:04",
+                                    "text": "These binders have the potential to expand our pipeline and research efforts to next-generation autologous CAR Ts, in vivo CAR Ts as well as T cell engagers over time."
+                                },
+                                {
+                                    "sync_id": "L98",
+                                    "time": "00:19:18",
+                                    "text": "Following the acquisition, we will capture the full economics of anito-cel sales by eliminating cost sharing and royalties as well as up to $1.5 billion in anticipated regulatory and development milestone payments."
+                                },
+                                {
+                                    "sync_id": "L99",
+                                    "time": "00:19:34",
+                                    "text": "Combining our Arcellx and Ouro acquisitions with our internal programs, I'm more excited than ever about the potential of CAR T and T cell engagers to deliver therapeutic innovation and potentially immune reset"
+                                },
+                                {
+                                    "sync_id": "L100",
+                                    "time": "00:19:49",
+                                    "text": "With that, I'm going to turn it over to Andy."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewdickinson",
+                            "segments": [
+                                {
+                                    "sync_id": "L101",
+                                    "time": "00:19:52",
+                                    "text": "Thank you, Cindy, and good afternoon, everyone."
+                                },
+                                {
+                                    "sync_id": "L102",
+                                    "time": "00:19:56",
+                                    "text": "Before we get to your questions, I wanted to touch on the P&L impact of these transactions on slide 8."
+                                },
+                                {
+                                    "sync_id": "L103",
+                                    "time": "00:20:02",
+                                    "text": "With these acquisitions, we continue to evolve our clinical and preclinical programs with the company's long-term growth firmly in mind."
+                                },
+                                {
+                                    "sync_id": "L104",
+                                    "time": "00:20:11",
+                                    "text": "At the same time, we remain committed to operating expense discipline to ensure that we are appropriately balancing shorter-term goals including upcoming product launches with longer-term goals, including the progression of earlier-stage clinical assets that are also fundamental to Gilead's sustainability and continued growth."
+                                },
+                                {
+                                    "sync_id": "L105",
+                                    "time": "00:20:32",
+                                    "text": "The acquisitions of Tubulis, Ouro, and Arcellx are all currently expected to close in the second quarter, and we will update our full-year 2026 guidance in due course."
+                                },
+                                {
+                                    "sync_id": "L106",
+                                    "time": "00:20:44",
+                                    "text": "In the meantime, and excluding transaction-related IPR&D, I can share that we do not expect a significant increase in operating expenses in 2026."
+                                },
+                                {
+                                    "sync_id": "L107",
+                                    "time": "00:20:55",
+                                    "text": "This reflects the careful prioritization of operational spend, consistent with our track record over the last several years, in addition to the share development expenses with Galapagos and the existing collaboration agreement with Arcellx."
+                                },
+                                {
+                                    "sync_id": "L108",
+                                    "time": "00:21:10",
+                                    "text": "With regards to R&D specifically, we expect a modest and manageable dollar increase compared to our start of the year guidance for 2026, and expect R&D as a percentage of total revenue to be less than 20% for the full year."
+                                },
+                                {
+                                    "sync_id": "L109",
+                                    "time": "00:21:26",
+                                    "text": "As noted previously, and excluding the IPR&D impact of the transaction, we expect the Arcellx acquisition to be modestly dilutive to non-GAAP EPS in 2026 and 2027 and accretive thereafter."
+                                },
+                                {
+                                    "sync_id": "L110",
+                                    "time": "00:21:42",
+                                    "text": "Given the significantly smaller scale of the Ouro and Tubulis transactions, the additional operating expenses are expected to be manageable and within our broader research and development budget, which is relatively constant even as Phase 3 programs roll on and new programs progress into the portfolio."
+                                },
+                                {
+                                    "sync_id": "L111",
+                                    "time": "00:22:02",
+                                    "text": "Moving to slide 9 and in terms of funding the acquisitions of Arcellx and Ouro, we are using cash and adding liquidity to our balance sheet through a short-term $5 billion loan that we expect to repay before the end of 2026."
+                                },
+                                {
+                                    "sync_id": "L112",
+                                    "time": "00:22:17",
+                                    "text": "Additionally, we expect to issue senior unsecured notes to fund the acquisition of Tubulis in the second quarter of 2026, and after which our total long-term debt is expected to be approximately $24 billion or flat with our long-term debt level at the end of 2025."
+                                },
+                                {
+                                    "sync_id": "L113",
+                                    "time": "00:22:36",
+                                    "text": "As we look forward, and considering the pace of our activity in the first four months of 2026, our business development focus in the near term will be closing and ensuring the successful integration of these programs with a commitment to maintaining strong clinical momentum."
+                                },
+                                {
+                                    "sync_id": "L114",
+                                    "time": "00:22:52",
+                                    "text": "At the same time, we will continue to pursue ordinary course business development transactions."
+                                },
+                                {
+                                    "sync_id": "L115",
+                                    "time": "00:22:58",
+                                    "text": "It's less likely that we will pursue more sizable M&A this year, although we will always leave the door open to consider strategic acquisitions if a compelling opportunity emerges."
+                                },
+                                {
+                                    "sync_id": "L116",
+                                    "time": "00:23:08",
+                                    "text": "With that, I'll invite the operator to begin the Q&A."
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "type": "report",
+                    "name": "q-and-a",
+                    "turns": [
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L117",
+                                    "time": "00:23:15",
+                                    "text": "(Operator Instructions) Tyler Van Buren, TD Cowen."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "tylervanburen",
+                            "segments": [
+                                {
+                                    "sync_id": "L118",
+                                    "time": "00:23:38",
+                                    "text": "Congratulations on the recently announced string of transactions, which were very exciting."
+                                },
+                                {
+                                    "sync_id": "L119",
+                                    "time": "00:23:43",
+                                    "text": "I'm going to ask about Tubulis since that's the most recent."
+                                },
+                                {
+                                    "sync_id": "L120",
+                                    "time": "00:23:48",
+                                    "text": "So is it fair to assume that the clear majority of the 3.15 upfront valuation comes from TUB-040 in ovarian?"
+                                },
+                                {
+                                    "sync_id": "L121",
+                                    "time": "00:23:56",
+                                    "text": "Or is lung included?"
+                                },
+                                {
+                                    "sync_id": "L122",
+                                    "time": "00:23:59",
+                                    "text": "And specifically, what have you seen in the ovarian data since ESMO to increase your confidence in its best-in-class potential with a particular focus on durability and would love to hear anything you have to say about what we should expect to ASCO as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewdickinson",
+                            "segments": [
+                                {
+                                    "sync_id": "L123",
+                                    "time": "00:24:17",
+                                    "text": "Hey, Tyler, it's Andy."
+                                },
+                                {
+                                    "sync_id": "L124",
+                                    "time": "00:24:18",
+                                    "text": "Maybe I'll start and then hand it over to Dietmar for the second part of your question."
+                                },
+                                {
+                                    "sync_id": "L125",
+                                    "time": "00:24:23",
+                                    "text": "In terms of the opportunity, we are excited by the fact that Tubulis is more than just the lead asset."
+                                },
+                                {
+                                    "sync_id": "L126",
+                                    "time": "00:24:30",
+                                    "text": "There's a number of additional assets and then there's the very strong platform that you heard us talk about in the prepared remarks."
+                                },
+                                {
+                                    "sync_id": "L127",
+                                    "time": "00:24:37",
+                                    "text": "In terms of the upfront valuation, it is supported by the ovarian cancer indications alone."
+                                },
+                                {
+                                    "sync_id": "L128",
+                                    "time": "00:24:43",
+                                    "text": "So there's a significant opportunity, not only in the PROC, but also in other forms of ovarian cancer and earlier lines that we're excited about."
+                                },
+                                {
+                                    "sync_id": "L129",
+                                    "time": "00:24:52",
+                                    "text": "So the deal value represents the entirety of the transaction and the platform, but the opportunity in ovarian cancer alone is really significant."
+                                },
+                                {
+                                    "sync_id": "L130",
+                                    "time": "00:25:02",
+                                    "text": "Do you want to talk about the clinical data, Dietmar?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dietmarberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L131",
+                                    "time": "00:25:03",
+                                    "text": "Yeah, of course."
+                                },
+                                {
+                                    "sync_id": "L132",
+                                    "time": "00:25:04",
+                                    "text": "So thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L133",
+                                    "time": "00:25:06",
+                                    "text": "When you look at the data and the data that has been presented at ESMO in 2025, that data is already really exciting."
+                                },
+                                {
+                                    "sync_id": "L134",
+                                    "time": "00:25:15",
+                                    "text": "But when you look at, yes, unprecedented efficacy, looking at the objective response rates, the disease control rate, coming with a really strong safety profile."
+                                },
+                                {
+                                    "sync_id": "L135",
+                                    "time": "00:25:29",
+                                    "text": "None of the major toxicities that you see with some of the other ADCs around really low neutropenia rates, et cetera, and good efficacy actually across a variety of dosing spectrum and also good durability of that efficacy, all validate the platform, but also more importantly, validate the opportunity in ovarian cancer."
+                                },
+                                {
+                                    "sync_id": "L136",
+                                    "time": "00:25:53",
+                                    "text": "What we've seen, obviously, is further maturation of that data in these 130 patients that we spoke about."
+                                },
+                                {
+                                    "sync_id": "L137",
+                                    "time": "00:26:00",
+                                    "text": "We cannot share details on that data at this point in time."
+                                },
+                                {
+                                    "sync_id": "L138",
+                                    "time": "00:26:04",
+                                    "text": "But let's say these data, we also see those as encouraging and further validating the data that have been seen before."
+                                },
+                                {
+                                    "sync_id": "L139",
+                                    "time": "00:26:11",
+                                    "text": "And yes, absolutely, you will see more data during the year in upcoming medical conferences."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L140",
+                                    "time": "00:26:21",
+                                    "text": "(Operator Instructions) Geoff Meacham, Citi."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "geoffmeacham",
+                            "segments": [
+                                {
+                                    "sync_id": "L141",
+                                    "time": "00:26:24",
+                                    "text": "Congrats on these deals."
+                                },
+                                {
+                                    "sync_id": "L142",
+                                    "time": "00:26:25",
+                                    "text": "I had one on Arcellx I know obviously, you guys have been a partner here for quite a while."
+                                },
+                                {
+                                    "sync_id": "L143",
+                                    "time": "00:26:47",
+                                    "text": "Maybe just curious what the tipping point was to ultimately consolidate all the economics."
+                                },
+                                {
+                                    "sync_id": "L144",
+                                    "time": "00:26:53",
+                                    "text": "Did you see something in the emerging clinical dataset?"
+                                },
+                                {
+                                    "sync_id": "L145",
+                                    "time": "00:26:57",
+                                    "text": "Was it just confidence in the differentiation as you look to opportunities and newly diagnosed or first or second line."
+                                },
+                                {
+                                    "sync_id": "L146",
+                                    "time": "00:27:07",
+                                    "text": "And I want to get your -- maybe your perspective of the where we are from an FDA perspective about more rapidly looking at things like MRD negativity as an approvable endpoint in earlier stages of myeloma."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielo'day",
+                            "segments": [
+                                {
+                                    "sync_id": "L147",
+                                    "time": "00:27:25",
+                                    "text": "Yeah, terrific."
+                                },
+                                {
+                                    "sync_id": "L148",
+                                    "time": "00:27:26",
+                                    "text": "Thanks, Geoff."
+                                },
+                                {
+                                    "sync_id": "L149",
+                                    "time": "00:27:27",
+                                    "text": "I'm going to start, Dan, and I'll certainly turn it over to Cindy."
+                                },
+                                {
+                                    "sync_id": "L150",
+                                    "time": "00:27:31",
+                                    "text": "But just to frame this, I mean, obviously, Arcellx is a company and an opportunity that we have full knowledge about."
+                                },
+                                {
+                                    "sync_id": "L151",
+                                    "time": "00:27:39",
+                                    "text": "And really what's important here is I think when we look at anito-cel, we see a transformative the potentially best in disease asset in BCMA cell therapy with an opportunity that's underappreciated by the Street."
+                                },
+                                {
+                                    "sync_id": "L152",
+                                    "time": "00:27:52",
+                                    "text": "In particular, I would say, to your question about why and why now."
+                                },
+                                {
+                                    "sync_id": "L153",
+                                    "time": "00:27:56",
+                                    "text": "I think the opportunity to really accelerate and achieve the full potential of anito-cel across the populations in multiple myeloma."
+                                },
+                                {
+                                    "sync_id": "L154",
+                                    "time": "00:28:06",
+                                    "text": "By combining this into -- fully into Gilead, it allows us to move with speed, both in the initial launches but also very importantly, as we expand into the earlier lines of therapy, we're seeing and we have the potential to see really transformative changes in terms of this disease course."
+                                },
+                                {
+                                    "sync_id": "L155",
+                                    "time": "00:28:29",
+                                    "text": "And that's really driven quite a bit of this in our ability to make sure that we can maximize the potential of this."
+                                },
+                                {
+                                    "sync_id": "L156",
+                                    "time": "00:28:37",
+                                    "text": "And what I would say is why now, I think we are kind of at the right point of the risk continuum."
+                                },
+                                {
+                                    "sync_id": "L157",
+                                    "time": "00:28:42",
+                                    "text": "We had seen the significant derisking of the data at the end of last year in terms of the profile of the product in a relatively large term of patients over a long period -- a longer period of time."
+                                },
+                                {
+                                    "sync_id": "L158",
+                                    "time": "00:28:57",
+                                    "text": "That, combined with the fact that the acceptance of the FDA BLA allowed us to really take this opportunity and believe this was the right opportunity to fully acquire and maximize this."
+                                },
+                                {
+                                    "sync_id": "L159",
+                                    "time": "00:29:12",
+                                    "text": "And then finally, I'll say, the opportunity to look beyond just the pure anito-cel concept in the platform and the D-domain profile allows us to consider this contract in other types of platforms for future diseases, including, of course, oncology, but other diseases as well."
+                                },
+                                {
+                                    "sync_id": "L160",
+                                    "time": "00:29:31",
+                                    "text": "With that, I'll have Cindy give a greater granularity on a couple of these things."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "cindyperettie",
+                            "segments": [
+                                {
+                                    "sync_id": "L161",
+                                    "time": "00:29:36",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L162",
+                                    "time": "00:29:36",
+                                    "text": "No, I think you highlighted the points that are important as to why now."
+                                },
+                                {
+                                    "sync_id": "L163",
+                                    "time": "00:29:41",
+                                    "text": "And of course, our launch plays into that as well, and we wanted to have ample time for preparation in addition to what Dan has shared."
+                                },
+                                {
+                                    "sync_id": "L164",
+                                    "time": "00:29:48",
+                                    "text": "You saw the data at ASH."
+                                },
+                                {
+                                    "sync_id": "L165",
+                                    "time": "00:29:49",
+                                    "text": "It's incredibly compelling."
+                                },
+                                {
+                                    "sync_id": "L166",
+                                    "time": "00:29:51",
+                                    "text": "And we think that this has significant commercial opportunity that may be underrepresented today, particularly in the early lines."
+                                },
+                                {
+                                    "sync_id": "L167",
+                                    "time": "00:29:59",
+                                    "text": "I think the second piece I would talk about is you've asked about the second-line study and our filings."
+                                },
+                                {
+                                    "sync_id": "L168",
+                                    "time": "00:30:06",
+                                    "text": "Starting with our filing, we continue to have good dialogue with the FDA and none of the questions that we're receiving today are what we would consider surprising."
+                                },
+                                {
+                                    "sync_id": "L169",
+                                    "time": "00:30:16",
+                                    "text": "So the filing is going really well."
+                                },
+                                {
+                                    "sync_id": "L170",
+                                    "time": "00:30:19",
+                                    "text": "We also are in the process of completing this quarter, the enrollment in IMAGINE-3 and we're excited as that continues to progress and read out in the 2027 timeframe."
+                                },
+                                {
+                                    "sync_id": "L171",
+                                    "time": "00:30:34",
+                                    "text": "The discussions with FDA on the IMAGINE-3 protocol occurred when we submitted it, and they understand the dual endpoints."
+                                },
+                                {
+                                    "sync_id": "L172",
+                                    "time": "00:30:43",
+                                    "text": "And obviously, we'll continue to have that dialogue when we get the data."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L173",
+                                    "time": "00:30:55",
+                                    "text": "Michael Yee, UBS."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "michaelyee",
+                            "segments": [
+                                {
+                                    "sync_id": "L174",
+                                    "time": "00:31:01",
+                                    "text": "Congrats on the transactions."
+                                },
+                                {
+                                    "sync_id": "L175",
+                                    "time": "00:31:03",
+                                    "text": "On Ouro, can you talk a little bit about how you think about the competitive landscape versus, say, other, say, directly competitive BCMA TCs like candid, which seem to have strong efficacy and safety as well."
+                                },
+                                {
+                                    "sync_id": "L176",
+                                    "time": "00:31:18",
+                                    "text": "Do you view yourself as best-in-class or first-in-class or just different indications and targets."
+                                },
+                                {
+                                    "sync_id": "L177",
+                                    "time": "00:31:25",
+                                    "text": "How do you think about comparing that given the competitive landscape?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dietmarberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L178",
+                                    "time": "00:31:30",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L179",
+                                    "time": "00:31:31",
+                                    "text": "Michael, this is Dietmar."
+                                },
+                                {
+                                    "sync_id": "L180",
+                                    "time": "00:31:34",
+                                    "text": "Obviously, as you can imagine, we looked at the landscape really carefully, and we have experience in the landscape also from a CAR T perspective, right, really focusing on the target of BCMA."
+                                },
+                                {
+                                    "sync_id": "L181",
+                                    "time": "00:31:48",
+                                    "text": "We decided to really look at Ouro and do the acquisition there because we think it's a really well-differentiated asset with a lot of potential across the board in different B and plasma cell-driven disease."
+                                },
+                                {
+                                    "sync_id": "L182",
+                                    "time": "00:32:05",
+                                    "text": "And what really helped us in there is also some of the early data that we've seen."
+                                },
+                                {
+                                    "sync_id": "L183",
+                                    "time": "00:32:10",
+                                    "text": "You may know that there has been a case study that has been published in the England Journal of Medicine and with two patients with autoimmune hemolytic anemia that showed rapid improvement with a short course of treatment, which was very encouraging."
+                                },
+                                {
+                                    "sync_id": "L184",
+                                    "time": "00:32:26",
+                                    "text": "And of course, we have additional data that have not been shared so far."
+                                },
+                                {
+                                    "sync_id": "L185",
+                                    "time": "00:32:32",
+                                    "text": "That could also lead to OM336 entering registration trials as early as 2027."
+                                },
+                                {
+                                    "sync_id": "L186",
+                                    "time": "00:32:38",
+                                    "text": "So all of these factors, the efficacy that we've seen, the safety that we've seen in the broad applicability and also the data that we have that could lead to rather short term also regulatory upside has really led us to go with Ouro in a, yes, granted, rather competitive field."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L187",
+                                    "time": "00:33:06",
+                                    "text": "Salveen Richter, Goldman Sachs."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "salveenrichter",
+                            "segments": [
+                                {
+                                    "sync_id": "L188",
+                                    "time": "00:33:12",
+                                    "text": "You highlighted in the press release that Tubulis' next-generation ADC technologies, combined with your capabilities, could unlock new classes of payloads and drive ADC innovation across additional categories, including I&I and virology."
+                                },
+                                {
+                                    "sync_id": "L189",
+                                    "time": "00:33:30",
+                                    "text": "Could you just speak to that?"
+                                },
+                                {
+                                    "sync_id": "L190",
+                                    "time": "00:33:32",
+                                    "text": "And also talk to how this platform compares to industry leaders like AstraZeneca or emerging players such as Immuno?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dietmarberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L191",
+                                    "time": "00:33:43",
+                                    "text": "Yeah."
+                                },
+                                {
+                                    "sync_id": "L192",
+                                    "time": "00:33:44",
+                                    "text": "Thanks, Salveen, for the question."
+                                },
+                                {
+                                    "sync_id": "L193",
+                                    "time": "00:33:46",
+                                    "text": "The Tubulis platform really has two very specific types of innovation that we feel are broadly applicable."
+                                },
+                                {
+                                    "sync_id": "L194",
+                                    "time": "00:33:55",
+                                    "text": "One is the P5 conjugation which is really phosphorus-based chemistry, which is very different from anything else in the ADC space."
+                                },
+                                {
+                                    "sync_id": "L195",
+                                    "time": "00:34:06",
+                                    "text": "And that allows, together with a highly potent exatecan payload, now to have this broader application of this Tubutecan platform in oncology with various targets, right?"
+                                },
+                                {
+                                    "sync_id": "L196",
+                                    "time": "00:34:17",
+                                    "text": "So there's a lot of combinability on that basis."
+                                },
+                                {
+                                    "sync_id": "L197",
+                                    "time": "00:34:21",
+                                    "text": "And then you have -- on top of that, you have this Alco5 conjugation, which expands that even further."
+                                },
+                                {
+                                    "sync_id": "L198",
+                                    "time": "00:34:28",
+                                    "text": "And what that does is it does allow to actually enter entirely new classes of payloads into the mix."
+                                },
+                                {
+                                    "sync_id": "L199",
+                                    "time": "00:34:36",
+                                    "text": "And this is where it gets really interesting where you could have cytotoxin, you could have protein degraders, you could have immune modulators and other types of payloads, which then become really attractive, for example, in immunology or in virology."
+                                },
+                                {
+                                    "sync_id": "L200",
+                                    "time": "00:34:53",
+                                    "text": "Think about potential antiviral payloads, think about potential immunologically modulating payload."
+                                },
+                                {
+                                    "sync_id": "L201",
+                                    "time": "00:35:01",
+                                    "text": "So that's where we see the real opportunity, and that's also where our chemistry and medicinal chemistry, but also biological capabilities come in, in combination with this unique platform that Tubulis has developed."
+                                },
+                                {
+                                    "sync_id": "L202",
+                                    "time": "00:35:17",
+                                    "text": "So we're really excited about those opportunities."
+                                },
+                                {
+                                    "sync_id": "L203",
+                                    "time": "00:35:20",
+                                    "text": "Yes, of course, oncology, ovarian cancer, and then other areas in oncology are the first directions, but there is real opportunity to build out and move into inflammation and into virology."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L204",
+                                    "time": "00:35:40",
+                                    "text": "Carter Gould, Cantor."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "cartergould",
+                            "segments": [
+                                {
+                                    "sync_id": "L205",
+                                    "time": "00:35:45",
+                                    "text": "Congrats on the announcements."
+                                },
+                                {
+                                    "sync_id": "L206",
+                                    "time": "00:35:48",
+                                    "text": "Dietmar and team, I guess you alluded to it a bit, but how did you get comfortable with 040 given the prior track record of agents targeting NaPi2b."
+                                },
+                                {
+                                    "sync_id": "L207",
+                                    "time": "00:35:56",
+                                    "text": "Your early efficacy data are compelling, but were there other aspects of your own ADC capabilities that gave you insight into explaining the failure and setbacks of prior agents here and how did that help you gain confidence in the fidelity of the data?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dietmarberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L208",
+                                    "time": "00:36:12",
+                                    "text": "I'm well aware of some of the other attempts to target NaPi2b."
+                                },
+                                {
+                                    "sync_id": "L209",
+                                    "time": "00:36:18",
+                                    "text": "And obviously, they were most limited by the therapeutic index that they saw, right?"
+                                },
+                                {
+                                    "sync_id": "L210",
+                                    "time": "00:36:25",
+                                    "text": "What we've seen here with TUB-040 is, first of all, the data is really encouraging from an efficacy perspective, from a safety perspective, from a durability perspective."
+                                },
+                                {
+                                    "sync_id": "L211",
+                                    "time": "00:36:40",
+                                    "text": "But also when you look at the characteristics of the molecule, it is -- due to this new linker technology, it is highly stable in circulation, which really leads to a situation where you do not a lot of leakage, where you do not get a lot of unwanted toxicity by release of the payload into the circulation and systemic toxicity."
+                                },
+                                {
+                                    "sync_id": "L212",
+                                    "time": "00:37:02",
+                                    "text": "You get the efficacy really where you need it, which is obviously in the tumor where the target is expressed."
+                                },
+                                {
+                                    "sync_id": "L213",
+                                    "time": "00:37:10",
+                                    "text": "And you also see this longstanding durability."
+                                },
+                                {
+                                    "sync_id": "L214",
+                                    "time": "00:37:13",
+                                    "text": "And we try to describe that really as, as you know, the mix of these different characteristics leads to a different type of therapeutic index."
+                                },
+                                {
+                                    "sync_id": "L215",
+                                    "time": "00:37:23",
+                                    "text": "So I think the biological basis for it, the chemistry and the biological basis really underpins what we see clinically from an efficacy and safety perspective."
+                                },
+                                {
+                                    "sync_id": "L216",
+                                    "time": "00:37:33",
+                                    "text": "And that's where we think the differentiation really is."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L217",
+                                    "time": "00:37:44",
+                                    "text": "Brian Abrahams, RBC Capital."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "brianabrahams",
+                            "segments": [
+                                {
+                                    "sync_id": "L218",
+                                    "time": "00:37:50",
+                                    "text": "Congrats on all the deal activity."
+                                },
+                                {
+                                    "sync_id": "L219",
+                                    "time": "00:37:54",
+                                    "text": "Back on Ouro, I was wondering if you could talk about what are the key additional data that you're looking for here to drive what indications to prioritize for the initial pivotals?"
+                                },
+                                {
+                                    "sync_id": "L220",
+                                    "time": "00:38:04",
+                                    "text": "And when and how might you look to explore some of those broader indications that you mentioned?"
+                                },
+                                {
+                                    "sync_id": "L221",
+                                    "time": "00:38:08",
+                                    "text": "Is there an optimal population or a safety bar to generally think about?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dietmarberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L222",
+                                    "time": "00:38:15",
+                                    "text": "Yes."
+                                },
+                                {
+                                    "sync_id": "L223",
+                                    "time": "00:38:15",
+                                    "text": "Thanks for the question."
+                                },
+                                {
+                                    "sync_id": "L224",
+                                    "time": "00:38:18",
+                                    "text": "There are ongoing studies."
+                                },
+                                {
+                                    "sync_id": "L225",
+                                    "time": "00:38:20",
+                                    "text": "And obviously, I'm speaking here about also the collaboration with Galapagos, and we will do that together with a partner."
+                                },
+                                {
+                                    "sync_id": "L226",
+                                    "time": "00:38:28",
+                                    "text": "When you think about addressing B cells and plasma cells with BCMA-targeted molecules, you're thinking largely autoantibody-driven disease, right?"
+                                },
+                                {
+                                    "sync_id": "L227",
+                                    "time": "00:38:40",
+                                    "text": "And that's what we're looking for obviously, more information from the ongoing studies on efficacy on safety also on durability of the effect."
+                                },
+                                {
+                                    "sync_id": "L228",
+                                    "time": "00:38:50",
+                                    "text": "The question of what you need to do to get to a real immune reset, for example, do you need to retreat?"
+                                },
+                                {
+                                    "sync_id": "L229",
+                                    "time": "00:38:57",
+                                    "text": "So all of those are ongoing questions that you're currently exploring, how can we strategize between the ongoing CAR T portfolio that we have and the overall opportunity with the T cell engagers."
+                                },
+                                {
+                                    "sync_id": "L230",
+                                    "time": "00:39:12",
+                                    "text": "How I'm thinking about this, there are some immediate, and we've spoken about that, there are some immediate indications that are heavily driven by autoantibodies and literally by the plasma and B-cell component."
+                                },
+                                {
+                                    "sync_id": "L231",
+                                    "time": "00:39:25",
+                                    "text": "That's the autoimmune hemolytic anemia."
+                                },
+                                {
+                                    "sync_id": "L232",
+                                    "time": "00:39:27",
+                                    "text": "We have seen some early data published in the New England Journal of Medicine."
+                                },
+                                {
+                                    "sync_id": "L233",
+                                    "time": "00:39:31",
+                                    "text": "But also ITP, also pemphigus vulgaris, foliaceus, et cetera, the indications that we've mentioned."
+                                },
+                                {
+                                    "sync_id": "L234",
+                                    "time": "00:39:38",
+                                    "text": "And then going into further and larger indications like SLE, like rheumatoid arthritis that are also driven obviously by B cells, by autoantibodies, that's again where we need to see further data."
+                                },
+                                {
+                                    "sync_id": "L235",
+                                    "time": "00:39:55",
+                                    "text": "We have actually some of those data are currently generated, and we're really looking forward to share those with you, and then to share a broader update on the overall strategy for the molecule and the overall strategy that we have in addressing B cell-driven diseases through deep B-cell depletion."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L236",
+                                    "time": "00:40:21",
+                                    "text": "Daina Graybosch, Leerink Partners."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dainagraybosch",
+                            "segments": [
+                                {
+                                    "sync_id": "L237",
+                                    "time": "00:40:27",
+                                    "text": "I'm wondering if you could talk about strategically two of these acquisitions were of current partners."
+                                },
+                                {
+                                    "sync_id": "L238",
+                                    "time": "00:40:33",
+                                    "text": "And you have a lot of other partners."
+                                },
+                                {
+                                    "sync_id": "L239",
+                                    "time": "00:40:35",
+                                    "text": "In fact, you've really prioritized doing a broad set of collaborations and partnerships."
+                                },
+                                {
+                                    "sync_id": "L240",
+                                    "time": "00:40:40",
+                                    "text": "What makes a partner acquirable versus making more sense to continue the partnership or collaboration?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielo'day",
+                            "segments": [
+                                {
+                                    "sync_id": "L241",
+                                    "time": "00:40:51",
+                                    "text": "Sure."
+                                },
+                                {
+                                    "sync_id": "L242",
+                                    "time": "00:40:51",
+                                    "text": "Maybe I'll start, Daina, and then ask any others to add."
+                                },
+                                {
+                                    "sync_id": "L243",
+                                    "time": "00:40:55",
+                                    "text": "The first thing I would say is one of the real strengths of Gilead is that in addition to believing in our own innovation, we believe in outside-in innovation."
+                                },
+                                {
+                                    "sync_id": "L244",
+                                    "time": "00:41:05",
+                                    "text": "In other words, we have a lot of partnerships."
+                                },
+                                {
+                                    "sync_id": "L245",
+                                    "time": "00:41:07",
+                                    "text": "And I think in all different stages of risk, in all different stages of development, that allows us to make sure we're tapping into the best science at all different periods of time."
+                                },
+                                {
+                                    "sync_id": "L246",
+                                    "time": "00:41:17",
+                                    "text": "And there is no one size fits all for how those partnerships will eventually evolve."
+                                },
+                                {
+                                    "sync_id": "L247",
+                                    "time": "00:41:23",
+                                    "text": "Some of them progress, some of them dissolve because of a result of the science."
+                                },
+                                {
+                                    "sync_id": "L248",
+                                    "time": "00:41:29",
+                                    "text": "And some of them, we feel just would be helpful for us to fully integrate into the further strength of Gilead."
+                                },
+                                {
+                                    "sync_id": "L249",
+                                    "time": "00:41:38",
+                                    "text": "I've already mentioned on the call, Cindy and I, the Arcellx transaction."
+                                },
+                                {
+                                    "sync_id": "L250",
+                                    "time": "00:41:43",
+                                    "text": "And I think the Tubulis one is just another really nice example of having our scientists to really appreciate the benefit that each other brings."
+                                },
+                                {
+                                    "sync_id": "L251",
+                                    "time": "00:41:55",
+                                    "text": "I mean, the opportunity to have complementary skill-sets on a scientific level is another rationale for why we felt that by combining the two companies, we get the best of both world."
+                                },
+                                {
+                                    "sync_id": "L252",
+                                    "time": "00:42:10",
+                                    "text": "As Dietmar said on the Tubulis side, our really strong chemistry and biology in different therapeutic areas, combined with really the unique chemistry and capabilities of Tubulis as it relates to the specific attributes that Dietmar mentioned in both the linker and payload capability."
+                                },
+                                {
+                                    "sync_id": "L253",
+                                    "time": "00:42:30",
+                                    "text": "So I think it really depends."
+                                },
+                                {
+                                    "sync_id": "L254",
+                                    "time": "00:42:33",
+                                    "text": "I would say, that this does not mean that every partner that we have ends up with an acquisition."
+                                },
+                                {
+                                    "sync_id": "L255",
+                                    "time": "00:42:39",
+                                    "text": "That is not the right size, and there is no one size fits all."
+                                },
+                                {
+                                    "sync_id": "L256",
+                                    "time": "00:42:43",
+                                    "text": "But where we think the synergies combined can be a bigger impact for patients or accelerate that type of development, I think that's where we'll lead into the opportunity."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L257",
+                                    "time": "00:42:58",
+                                    "text": "James Shin, Deutsche Bank."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jamesshin",
+                            "segments": [
+                                {
+                                    "sync_id": "L258",
+                                    "time": "00:43:05",
+                                    "text": "I'm going to keep Dietmar busy for a bit."
+                                },
+                                {
+                                    "sync_id": "L259",
+                                    "time": "00:43:09",
+                                    "text": "Dietmar, have you thought about applying Tubulis' P5 and Alco5 tech to improve Trodelvy stability?"
+                                },
+                                {
+                                    "sync_id": "L260",
+                                    "time": "00:43:16",
+                                    "text": "Or are there any plans to rebuild the TROP-2 from the ground up with Tubulis?"
+                                },
+                                {
+                                    "sync_id": "L261",
+                                    "time": "00:43:20",
+                                    "text": "And then as it relates to TUB-040, ovarian is very competitive."
+                                },
+                                {
+                                    "sync_id": "L262",
+                                    "time": "00:43:23",
+                                    "text": "Any thoughts on including [LUS] comparator and stratified by FR alpha a little bit in subsequent ovarian trials?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dietmarberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L263",
+                                    "time": "00:43:35",
+                                    "text": "James, thank you for the questions."
+                                },
+                                {
+                                    "sync_id": "L264",
+                                    "time": "00:43:39",
+                                    "text": "In thinking about the capabilities that we have with Tubulis and that we're now newly applying to different areas, I look at this as like several tiers of activity, right?"
+                                },
+                                {
+                                    "sync_id": "L265",
+                                    "time": "00:43:55",
+                                    "text": "The first tier really being with TUB-040, we have a very promising molecule that you do want to move forward as quickly as possible, right?"
+                                },
+                                {
+                                    "sync_id": "L266",
+                                    "time": "00:44:06",
+                                    "text": "That's one of our priorities, and we want to do that obviously with the team that's there, but also with our team and apply those capabilities also on a global scale, right?"
+                                },
+                                {
+                                    "sync_id": "L267",
+                                    "time": "00:44:18",
+                                    "text": "Then you've got an earlier portfolio that's coming out of Tubulis."
+                                },
+                                {
+                                    "sync_id": "L268",
+                                    "time": "00:44:23",
+                                    "text": "We haven't spoken about TUB-030, right, the 5T4 targeting ADC, and then there's actually a slew of additional ADCs that they have in development."
+                                },
+                                {
+                                    "sync_id": "L269",
+                                    "time": "00:44:37",
+                                    "text": "That we will also focus on how can we maximize those and how can we really build on the capability."
+                                },
+                                {
+                                    "sync_id": "L270",
+                                    "time": "00:44:42",
+                                    "text": "And then I think the world is actually wide open."
+                                },
+                                {
+                                    "sync_id": "L271",
+                                    "time": "00:44:45",
+                                    "text": "But we can look at a variety of targets, and we will evaluate a variety of targets."
+                                },
+                                {
+                                    "sync_id": "L272",
+                                    "time": "00:44:50",
+                                    "text": "And obviously, TROP2 is an important target."
+                                },
+                                {
+                                    "sync_id": "L273",
+                                    "time": "00:44:53",
+                                    "text": "We haven't taken any decisions about which targets to work on."
+                                },
+                                {
+                                    "sync_id": "L274",
+                                    "time": "00:44:56",
+                                    "text": "But I think with those capabilities and those technologies, we have the possibility to address really a large spectrum of really important targets, and TROP2 could be one of them."
+                                },
+                                {
+                                    "sync_id": "L275",
+                                    "time": "00:45:12",
+                                    "text": "Thinking about would you include specific competitors?"
+                                },
+                                {
+                                    "sync_id": "L276",
+                                    "time": "00:45:17",
+                                    "text": "We will inform you about our clinical plans as those evolve."
+                                },
+                                {
+                                    "sync_id": "L277",
+                                    "time": "00:45:22",
+                                    "text": "Please keep in mind that folate receptor alpha doesn't show the same expression level in ovarian cancer as NaPi2b does, right?"
+                                },
+                                {
+                                    "sync_id": "L278",
+                                    "time": "00:45:36",
+                                    "text": "So just thinking clinically, when you have a highly expressed target, where you basically don't need a biomarker, you don't necessarily want to compare to a target that's expressed only in part of the population, right?"
+                                },
+                                {
+                                    "sync_id": "L279",
+                                    "time": "00:45:49",
+                                    "text": "So in principle, we will, of course, very carefully choose the clinical plan."
+                                },
+                                {
+                                    "sync_id": "L280",
+                                    "time": "00:45:55",
+                                    "text": "We will inform you about it as it emerges."
+                                },
+                                {
+                                    "sync_id": "L281",
+                                    "time": "00:45:58",
+                                    "text": "But we think there is a key opportunity for TUB-040, just also based on the fact, besides efficacy and tolerability, just based on the fact that we do not expect to run a biomarker-driven program here."
+                                },
+                                {
+                                    "sync_id": "L282",
+                                    "time": "00:46:13",
+                                    "text": "The activity that has been seen is in an unselected population, and we think that's the right approach should be ovarian cancer population."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L283",
+                                    "time": "00:46:27",
+                                    "text": "Evan Seigerman, BMO Capital."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "evanseigerman",
+                            "segments": [
+                                {
+                                    "sync_id": "L284",
+                                    "time": "00:46:33",
+                                    "text": "One for Cindy."
+                                },
+                                {
+                                    "sync_id": "L285",
+                                    "time": "00:46:34",
+                                    "text": "So with whole ownership of anito-cel, how do you think you'll be able to accelerate the launch of the asset once approved?"
+                                },
+                                {
+                                    "sync_id": "L286",
+                                    "time": "00:46:41",
+                                    "text": "Do you see a meaningful streamlining in these efforts once you have that fully in-house?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "cindyperettie",
+                            "segments": [
+                                {
+                                    "sync_id": "L287",
+                                    "time": "00:46:50",
+                                    "text": "I think there's a couple of aspects of it that are going to be really important as it relates to the launch."
+                                },
+                                {
+                                    "sync_id": "L288",
+                                    "time": "00:46:55",
+                                    "text": "The first is if you think about our field-facing personnel, we'll have one team focused on that launch."
+                                },
+                                {
+                                    "sync_id": "L289",
+                                    "time": "00:47:03",
+                                    "text": "And what we've seen with some of the other constructs in the space, when you have two teams going to market, it can create sometimes confusion with the HCPs and who they follow up with."
+                                },
+                                {
+                                    "sync_id": "L290",
+                                    "time": "00:47:14",
+                                    "text": "So we really think having one field-facing team will make a huge difference."
+                                },
+                                {
+                                    "sync_id": "L291",
+                                    "time": "00:47:18",
+                                    "text": "It also allows us to target both academic centers as well as community as one."
+                                },
+                                {
+                                    "sync_id": "L292",
+                                    "time": "00:47:24",
+                                    "text": "So in some cases, getting referrals."
+                                },
+                                {
+                                    "sync_id": "L293",
+                                    "time": "00:47:26",
+                                    "text": "In other cases, we may be able to unlock the community, as we shared before, because of the safety profile and tremendous efficacy that we see with anito-cel."
+                                },
+                                {
+                                    "sync_id": "L294",
+                                    "time": "00:47:35",
+                                    "text": "So in our go-to-market strategy, we're very excited to be a single company who is well established in the space going to market and leveraging our current infrastructure."
+                                },
+                                {
+                                    "sync_id": "L295",
+                                    "time": "00:47:46",
+                                    "text": "The piece that we're also excited about is around the development and how we expand rapidly and have single decision-making in-house and be able to move into new areas as we suggested, like our newly diagnosed studies coming forward, the smoldering population and then being able to leverage a lot of the great science coming out of Arcellx with their D-domain binders more broadly in next-generation autologous therapies as well as our in vivo therapies and now within our T-cell engager platform."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L296",
+                                    "time": "00:48:24",
+                                    "text": "Akash Tewari, Jefferies."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "amyli",
+                            "segments": [
+                                {
+                                    "sync_id": "L297",
+                                    "time": "00:48:29",
+                                    "text": "This is Amy on for Akash."
+                                },
+                                {
+                                    "sync_id": "L298",
+                                    "time": "00:48:31",
+                                    "text": "Congrats on all the recent transactions."
+                                },
+                                {
+                                    "sync_id": "L299",
+                                    "time": "00:48:34",
+                                    "text": "So what's interesting to us about the Tubulis deal, and you've also emphasized it several times on this call, is that you're getting a fairly combinable asset."
+                                },
+                                {
+                                    "sync_id": "L300",
+                                    "time": "00:48:43",
+                                    "text": "So BioNTech ovarian cancer data suggests an improved response rate with their TROP-2 ADC and PD-L1 VEGF combo."
+                                },
+                                {
+                                    "sync_id": "L301",
+                                    "time": "00:48:50",
+                                    "text": "How should we think about your combination strategy from here?"
+                                },
+                                {
+                                    "sync_id": "L302",
+                                    "time": "00:48:53",
+                                    "text": "Can we anticipate Gilead entering the PD-1 VEGF space at some point?"
+                                },
+                                {
+                                    "sync_id": "L303",
+                                    "time": "00:48:58",
+                                    "text": "And finally, how are you thinking about ADC-ADC combination for the Tubulis platform?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dietmarberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L304",
+                                    "time": "00:49:09",
+                                    "text": "I mean, obviously, we are not commenting on really in detail right now what is the clinical development plan for TUB-040."
+                                },
+                                {
+                                    "sync_id": "L305",
+                                    "time": "00:49:20",
+                                    "text": "You're absolutely right."
+                                },
+                                {
+                                    "sync_id": "L306",
+                                    "time": "00:49:22",
+                                    "text": "One area that really attracted us is the tolerability of TUB-040, which then translates into what we expect to be a good combinability."
+                                },
+                                {
+                                    "sync_id": "L307",
+                                    "time": "00:49:34",
+                                    "text": "And that combinability obviously can play out in different ways."
+                                },
+                                {
+                                    "sync_id": "L308",
+                                    "time": "00:49:38",
+                                    "text": "Most importantly, combinability with current standard of care, right?"
+                                },
+                                {
+                                    "sync_id": "L309",
+                                    "time": "00:49:45",
+                                    "text": "And that then gives us the possibility to potentially also move into earlier lines of therapy."
+                                },
+                                {
+                                    "sync_id": "L310",
+                                    "time": "00:49:51",
+                                    "text": "And out of the platinum-resistant into more of a platinum-sensitive space."
+                                },
+                                {
+                                    "sync_id": "L311",
+                                    "time": "00:49:57",
+                                    "text": "And then beyond that, beyond combinations with standard of care, of course, we will aim to combine with the most promising agents that are out there."
+                                },
+                                {
+                                    "sync_id": "L312",
+                                    "time": "00:50:09",
+                                    "text": "And that can play a role to further lead to benefit in the ovarian cancer patient population."
+                                },
+                                {
+                                    "sync_id": "L313",
+                                    "time": "00:50:16",
+                                    "text": "PD-1 VEGF is one opportunity."
+                                },
+                                {
+                                    "sync_id": "L314",
+                                    "time": "00:50:19",
+                                    "text": "These are active principles, obviously, in ovarian cancer."
+                                },
+                                {
+                                    "sync_id": "L315",
+                                    "time": "00:50:25",
+                                    "text": "Another ADC could be another opportunity."
+                                },
+                                {
+                                    "sync_id": "L316",
+                                    "time": "00:50:28",
+                                    "text": "ADC-ADC combinations is an interesting question in that, again, you need to look at therapeutic index and tolerability."
+                                },
+                                {
+                                    "sync_id": "L317",
+                                    "time": "00:50:38",
+                                    "text": "And that's, of course, what we're trying to bring to ovarian cancer patients is really efficacy benefit and good tolerability."
+                                },
+                                {
+                                    "sync_id": "L318",
+                                    "time": "00:50:48",
+                                    "text": "And that's what we need to see is that possibly in the ADC plus ADC space."
+                                },
+                                {
+                                    "sync_id": "L319",
+                                    "time": "00:50:54",
+                                    "text": "If it is, we think TUB-040 with the safety profile and the efficacy could be an ideal combination partner in that space as well."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L320",
+                                    "time": "00:51:15",
+                                    "text": "Louise Chen, Scotiabank."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "louisechen",
+                            "segments": [
+                                {
+                                    "sync_id": "L321",
+                                    "time": "00:51:16",
+                                    "text": "Congratulations on all the deals."
+                                },
+                                {
+                                    "sync_id": "L322",
+                                    "time": "00:51:18",
+                                    "text": "I wanted to ask you about Ouro, Tubulis, and Arcellx and how you think about R&D spend in 2027 and beyond in addition to your existing pipeline, maybe just high-level thoughts would be helpful."
+                                },
+                                {
+                                    "sync_id": "L323",
+                                    "time": "00:51:30",
+                                    "text": "And then secondly, as you start to think about these products, when do you expect to commercialize product from Ouro and Tubulis?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "andrewdickinson",
+                            "segments": [
+                                {
+                                    "sync_id": "L324",
+                                    "time": "00:51:41",
+                                    "text": "Hey, Louise, it's Andy."
+                                },
+                                {
+                                    "sync_id": "L325",
+                                    "time": "00:51:43",
+                                    "text": "And I hit on some of this in our prepared remarks."
+                                },
+                                {
+                                    "sync_id": "L326",
+                                    "time": "00:51:47",
+                                    "text": "But for R&D, when you look at all of these together, we expect a modest and manageable dollar increase in R&D as compared to our guidance from the start of the year."
+                                },
+                                {
+                                    "sync_id": "L327",
+                                    "time": "00:52:00",
+                                    "text": "And we continue to expect that R&D as a percentage of total revenue would be less than 20% for the full year."
+                                },
+                                {
+                                    "sync_id": "L328",
+                                    "time": "00:52:08",
+                                    "text": "We also highlighted that going forward, we always have programs that are rolling off."
+                                },
+                                {
+                                    "sync_id": "L329",
+                                    "time": "00:52:15",
+                                    "text": "So at a high level, Louise, we had an opportunity to add to our portfolio because we had room in the R&D budget, certainly in '28 and beyond."
+                                },
+                                {
+                                    "sync_id": "L330",
+                                    "time": "00:52:24",
+                                    "text": "So the overall message is very manageable in the short run, and we were going to need to add to our mid- to late-stage portfolio in any event, and these are three incredibly exciting deals that allow us to leverage that R&D spend and the capacity that we had against what we believe are blockbuster opportunities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dietmarberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L331",
+                                    "time": "00:52:45",
+                                    "text": "And Louise, thank you also for the question on the -- when would these potentially come to patients."
+                                },
+                                {
+                                    "sync_id": "L332",
+                                    "time": "00:52:53",
+                                    "text": "Of course, for all of these three, we are trying to bring these to patients as quickly as possible, and we will use the fastest both clinical and registrational pathway possible to do that."
+                                },
+                                {
+                                    "sync_id": "L333",
+                                    "time": "00:53:06",
+                                    "text": "As discussed during our prepared remarks, for both Tubulis and Ouro, we expect to enter registration studies in 2027, which then we haven't commented on what kind of launch that would lead to, but we'll try to bring these to patients as quickly as possible."
+                                },
+                                {
+                                    "sync_id": "L334",
+                                    "time": "00:53:30",
+                                    "text": "That's a high priority for us."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L335",
+                                    "time": "00:53:38",
+                                    "text": "Gregory Renza, Truist Securities."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "anishnikhanj",
+                            "segments": [
+                                {
+                                    "sync_id": "L336",
+                                    "time": "00:53:40",
+                                    "text": "Hey, guys."
+                                },
+                                {
+                                    "sync_id": "L337",
+                                    "time": "00:53:43",
+                                    "text": "It's Anish on for Greg."
+                                },
+                                {
+                                    "sync_id": "L338",
+                                    "time": "00:53:45",
+                                    "text": "Congrats on the deal."
+                                },
+                                {
+                                    "sync_id": "L339",
+                                    "time": "00:53:46",
+                                    "text": "Just first, as you consider the broader CAR T strategy for Gilead with the integration of Arcellx, how are you framing your positioning in niche within the competitive landscape of in vivo CAR T?"
+                                },
+                                {
+                                    "sync_id": "L340",
+                                    "time": "00:53:58",
+                                    "text": "And just a quick one for Andy."
+                                },
+                                {
+                                    "sync_id": "L341",
+                                    "time": "00:54:00",
+                                    "text": "Just playing off the Tubulis acquisition, how policy set under the current administration such as tariffs and tax treatments for offshore developmental programs factored into your appetite for ex-US assets and BD?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "cindyperettie",
+                            "segments": [
+                                {
+                                    "sync_id": "L342",
+                                    "time": "00:54:15",
+                                    "text": "As it relates to the Arcellx question and the context with which we considered the acquisition."
+                                },
+                                {
+                                    "sync_id": "L343",
+                                    "time": "00:54:23",
+                                    "text": "It is broad."
+                                },
+                                {
+                                    "sync_id": "L344",
+                                    "time": "00:54:24",
+                                    "text": "And as we suggested earlier, we have a number of next-generation autologous constructs that we're looking at where you would do dual targeting part of that."
+                                },
+                                {
+                                    "sync_id": "L345",
+                                    "time": "00:54:34",
+                                    "text": "The in vivo opportunity is also one, but it's earlier in development and the T cell engager."
+                                },
+                                {
+                                    "sync_id": "L346",
+                                    "time": "00:54:41",
+                                    "text": "So it was a broad position."
+                                },
+                                {
+                                    "sync_id": "L347",
+                                    "time": "00:54:43",
+                                    "text": "But just to be clear, we are really excited about the data that we've seen out of our Arcellx and the potential of anito-cel, and we do believe it is a best-in-disease opportunity for patients as we come to market."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "danielo'day",
+                            "segments": [
+                                {
+                                    "sync_id": "L348",
+                                    "time": "00:54:58",
+                                    "text": "Maybe I'll just add to Cindy's comment."
+                                },
+                                {
+                                    "sync_id": "L349",
+                                    "time": "00:55:00",
+                                    "text": "Obviously, the acquisition of Arcellx also allows us then to use the D-domain binders in our in vivo efforts as we've highlighted before."
+                                },
+                                {
+                                    "sync_id": "L350",
+                                    "time": "00:55:07",
+                                    "text": "And then on your question on ex-US business development, look, our business development deals are focused on the quality of the science and the clinical data."
+                                },
+                                {
+                                    "sync_id": "L351",
+                                    "time": "00:55:15",
+                                    "text": "And you've heard Dietmar comments on why we're so excited about and Cindy, all three of these opportunities."
+                                },
+                                {
+                                    "sync_id": "L352",
+                                    "time": "00:55:23",
+                                    "text": "We have a large global supply chain with all of our products."
+                                },
+                                {
+                                    "sync_id": "L353",
+                                    "time": "00:55:27",
+                                    "text": "We look at manufacturing, and we have time to kind of think about where we want to place manufacturing and potentially having multiple different sources of manufacturing globally."
+                                },
+                                {
+                                    "sync_id": "L354",
+                                    "time": "00:55:36",
+                                    "text": "But it really -- so to answer your question, it hasn't changed anything."
+                                },
+                                {
+                                    "sync_id": "L355",
+                                    "time": "00:55:39",
+                                    "text": "If we find great science in Europe, or in Asia, it's no different than finding great science in the US."
+                                },
+                                {
+                                    "sync_id": "L356",
+                                    "time": "00:55:45",
+                                    "text": "And we are really excited about the quality of science that we're seeing and our ability to bring these programs in and benefit patients globally."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L357",
+                                    "time": "00:56:00",
+                                    "text": "Brian Skorney, Baird."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "lukeherrmann",
+                            "segments": [
+                                {
+                                    "sync_id": "L358",
+                                    "time": "00:56:01",
+                                    "text": "This is Luke on for Brian."
+                                },
+                                {
+                                    "sync_id": "L359",
+                                    "time": "00:56:08",
+                                    "text": "On Tubulis and 040 in particular, given the impressive therapeutic index thus far, do you think there's headroom on the dose response curve to go even higher?"
+                                },
+                                {
+                                    "sync_id": "L360",
+                                    "time": "00:56:17",
+                                    "text": "Or are you fairly comfortable with the current range?"
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "dietmarberger",
+                            "segments": [
+                                {
+                                    "sync_id": "L361",
+                                    "time": "00:56:27",
+                                    "text": "When you look at the data that was presented at ESMO, the efficacy across the dose range started across the dose range studies was actually really convincing, right?"
+                                },
+                                {
+                                    "sync_id": "L362",
+                                    "time": "00:56:41",
+                                    "text": "And we need to see as we move forward, how can we further optimize that."
+                                },
+                                {
+                                    "sync_id": "L363",
+                                    "time": "00:56:49",
+                                    "text": "We have tested higher doses or Tubulis have tested higher doses as well."
+                                },
+                                {
+                                    "sync_id": "L364",
+                                    "time": "00:56:54",
+                                    "text": "So we'll absolutely optimize the dose both in monotherapy as well as in combination so that we can bring the best benefit-risk to patients."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L365",
+                                    "time": "00:57:10",
+                                    "text": "The final question comes from -- Apologies."
+                                },
+                                {
+                                    "sync_id": "L366",
+                                    "time": "00:57:17",
+                                    "text": "There are no more questions at this time."
+                                },
+                                {
+                                    "sync_id": "L367",
+                                    "time": "00:57:19",
+                                    "text": "I'll pass it back over to Jacquie for closing remarks."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "jacquieross",
+                            "segments": [
+                                {
+                                    "sync_id": "L368",
+                                    "time": "00:57:23",
+                                    "text": "Thank you."
+                                },
+                                {
+                                    "sync_id": "L369",
+                                    "time": "00:57:25",
+                                    "text": "As always, the Investor Relations team is happy to help with any additional questions you have on our recent acquisition announcements."
+                                },
+                                {
+                                    "sync_id": "L370",
+                                    "time": "00:57:31",
+                                    "text": "Otherwise, as Dan mentioned, we're planning to share first quarter of 2026 results on Thursday, May 7."
+                                },
+                                {
+                                    "sync_id": "L371",
+                                    "time": "00:57:38",
+                                    "text": "We appreciate your continued interest in Gilead, and thank you for taking the time on short notice to join our call this afternoon."
+                                }
+                            ]
+                        },
+                        {
+                            "speaker_id": "operator",
+                            "segments": [
+                                {
+                                    "sync_id": "L372",
+                                    "time": "00:57:49",
+                                    "text": "This concludes today's conference call."
+                                },
+                                {
+                                    "sync_id": "L373",
+                                    "time": "00:57:51",
+                                    "text": "Thank you for your participation."
+                                },
+                                {
+                                    "sync_id": "L374",
+                                    "time": "00:57:53",
+                                    "text": "You may now (technical difficulty) your line."
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

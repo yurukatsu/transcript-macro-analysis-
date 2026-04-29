@@ -1,0 +1,60 @@
+{
+    "EventId": 16745082,
+    "EventType": "CorporateCallsAndPresentations",
+    "Name": "BIOAGE Labs Inc Update Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-27T06:13:44.523000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T12:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T12:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": null,
+    "Organization": {
+        "Name": "BIOAGE Labs Inc",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "BIOA.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T12:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T14:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "C5836F95-DF27-4215-AAA1-BD6A6FCE2915"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T14:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-22T03:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "967052C5-23E5-41EA-AAA7-42FD0F6C7C99"
+    },
+    "Transcript": {
+        "TranscriptId": "A15B4C1E-6AD1-4062-B1FB-11BFA0BCC05E",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Intraday"
+    },
+    "RsvpRequired": false
+}

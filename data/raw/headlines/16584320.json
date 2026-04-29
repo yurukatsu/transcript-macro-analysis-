@@ -1,0 +1,64 @@
+{
+    "EventId": 16584320,
+    "EventType": "EarningsCallsAndPresentations",
+    "Name": "Q1 2026 Northern Trust Corp Earnings Call",
+    "CountryCode": "US",
+    "LastUpdate": "2026-04-21T17:48:56.470000",
+    "Duration": {
+        "StartDateTime": "2026-04-21T13:00:00",
+        "StartQualifier": "DateTime",
+        "EndDateTime": "2026-04-21T13:00:00",
+        "EndQualifier": "None",
+        "IsEstimate": false
+    },
+    "Brief": {
+        "BriefId": "23AD81F5-ABA1-4F7C-8E31-4F6E6E39F643",
+        "Locale": "en-US",
+        "Status": "Final"
+    },
+    "Organization": {
+        "Name": "Northern Trust Corp",
+        "Symbols": {
+            "Symbol": [
+                {
+                    "Type": "RIC",
+                    "Value": "NTRS.OQ"
+                }
+            ]
+        }
+    },
+    "LiveDialIn": null,
+    "LiveWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T13:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-04-21T15:00:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "822F9D63-E867-441A-B1E1-DC21082C1E41"
+    },
+    "ReplayWebcast": {
+        "Duration": {
+            "StartDateTime": "2026-04-21T15:00:00",
+            "StartQualifier": "DateTime",
+            "EndDateTime": "2026-05-20T04:59:00",
+            "EndQualifier": "DateTime",
+            "IsEstimate": false
+        },
+        "Provider": "WindowsMedia",
+        "Type": "ThirdParty",
+        "Url": null,
+        "WebcastId": "13F44185-3CCF-459D-B807-EE4718093BB2"
+    },
+    "Transcript": {
+        "TranscriptId": "D7D4F802-16C9-4A34-8EB4-87A280731530",
+        "Locale": "en-US",
+        "Status": "Final",
+        "DeliveryType": "Live"
+    },
+    "RsvpRequired": false
+}
